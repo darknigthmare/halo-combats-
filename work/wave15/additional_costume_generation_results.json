@@ -1,0 +1,29 @@
+[
+  {
+    "id": "johnson_ce_reference_v01",
+    "entity_id": "johnson_ce",
+    "status": "fulfilled",
+    "prompt_key": "additional_costume_prompts.json::johnson_ce_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-costume-references/johnson_ce.png",
+      "/tmp/halo-v15-costume-references/johnson_ce_closeup_preview.png"
+    ],
+    "output_local_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-bf535729-dfc8-460c-ae2e-7389edc64bc4.png",
+    "output_repo_path": "assets/costumes_wave15/johnson_ce_reference_v01.png",
+    "call_index": 1,
+    "attempt": 1
+  },
+  {
+    "id": "chimera_firewall_reference_v01",
+    "entity_id": "chimera_firewall",
+    "status": "fulfilled",
+    "prompt_key": "additional_costume_prompts.json::chimera_firewall_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-costume-references/chimera_armor_hall.png"
+    ],
+    "output_local_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-542b794f-2b9e-4f72-8a75-2e08e2ce2cdd.png",
+    "output_repo_path": "assets/costumes_wave15/chimera_firewall_reference_v01.png",
+    "call_index": 2,
+    "attempt": 1
+  }
+]

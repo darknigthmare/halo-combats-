@@ -1,0 +1,113 @@
+[
+  {
+    "id": "gretchen_spartan_reference_v01",
+    "entity_id": "gretchen_spartan",
+    "path": "assets/characters_wave15/gretchen_spartan_reference_v01.png",
+    "source_version": "Halo Encyclopedia (2022), illustration officielle de Gretchen Ketola Spartan-IV",
+    "observed_facing": "front_three_quarter",
+    "notes": [
+      "Armure gris/olive, visière verte, épaulière gauche anatomique verte et prothèse de jambe gauche (à droite de l’image) conservées ; fusil diagonal et pose comparés à l’illustration d’Isaac Hannaford.",
+      "Corps et fusil entiers avec transparence native ; marquages, arêtes et articulations fines reconstruits. Des franges colorées très fines restent visibles sur certains contours. Aucune vue de dos ni animation produite."
+    ],
+    "reference_urls": [
+      "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza",
+      "https://wpassets.halowaypoint.com/wp-content/2022/06/ENC-Gretchen.jpg"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "root_prompts.json::gretchen_spartan_reference_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V15 ; animations et moveset encore à produire."
+  },
+  {
+    "id": "karve_profile_reference_v01",
+    "entity_id": "event_karve",
+    "path": "assets/bosses_wave15/karve_profile_reference_v01.png",
+    "type": "vehicle_pose",
+    "source_version": "Halo Encyclopedia (2022), Karve paria introduit dans Halo: Shadows of Reach",
+    "observed_facing": "left_broadside_slightly_above",
+    "notes": [
+      "Vue de profil en haut à gauche de la planche officielle de Martin Deschambault retenue seule : proue à gauche, coque gris/rouge scindée, canons, antennes et blocs arrière entiers.",
+      "Vaisseau isolé avec alpha natif, sans fond spatial ; proportions comparées au concept. Panneaux fins, mécanique et usure réinterprétés. Quelques franges rouges de contour à reprendre avant animation ; aucune vue opposée générée.",
+      "Le rattachement à la catégorie boss décrit le catalogue d’événements spatiaux Halo Combats ; il ne rend pas le vaisseau jouable et ne définit pas une rencontre canonique."
+    ],
+    "reference_urls": [
+      "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza",
+      "https://wpassets.halowaypoint.com/wp-content/2022/06/ENC-Karve.jpg"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": null,
+    "whole_object_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "root_prompts.json::karve_profile_reference_v01",
+    "implementation_status": "Visuel du vaisseau intégré au catalogue V15 ; événement spatial, collisions et animations encore à produire."
+  },
+  {
+    "id": "genesis_gateway_master_v01",
+    "entity_id": "st_genesis_h5",
+    "path": "assets/stages_wave15/genesis_gateway_master_v01.png",
+    "type": "stage_master",
+    "source_version": "Halo 5: Guardians — The Breaking, sommet et passerelle du Gateway de Genesis",
+    "observed_facing": "perspective axiale vers le Gateway",
+    "notes": [
+      "Passerelle sombre centrale, plateformes symétriques angulaires, grands arcs ouverts cyan et double flèche du Gateway conservés selon la capture de presse Halo 5.",
+      "Master aplati en perspective ; lumière et textures renforcées, formes secondaires et nuages reconstruits. Ne représente pas le sentier naturel de Reunion. Aucun calque séparé, collision ou caméra de duel latéral produit."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H5G_-_Genesis_summit.jpg",
+      "https://www.halopedia.org/images/4/4c/H5G_-_Genesis_summit.jpg?c6386"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_stage_master",
+    "prompt_key": "root_prompts.json::genesis_gateway_master_v01",
+    "implementation_status": "Master de décor intégré au catalogue V15 ; parallaxe, objets indépendants et collisions à produire.",
+    "visual_lock": "Halo 5: Guardians, mission The Breaking, sommet/passerelle du Gateway de Genesis ; garder distinct le sentier de Reunion."
+  },
+  {
+    "id": "sunaion_powerwalkways_master_v01",
+    "entity_id": "st_sunaion_h5",
+    "path": "assets/stages_wave15/sunaion_powerwalkways_master_v01.png",
+    "type": "stage_master",
+    "source_version": "Halo 5: Guardians — Battle of Sunaion, passerelles et générateurs extérieurs au-dessus de la mer",
+    "observed_facing": "perspective trois-quarts sur les passerelles",
+    "notes": [
+      "Passerelles obliques reliant les plateformes circulaires sur mer, cylindres suspendus, générateurs cyan et éclairages orange conservés depuis la capture de presse ; ville dans l’état intact de cette scène.",
+      "Petits ennemis de la référence omis pour le décor ; gravures, câbles et arcs lumineux reconstruits, contraste accru. Master aplati : eau et arcs sont peints, sans animation, parallaxe ni collision."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H5G_PK_BattleOfSunaionPower_Screenshot.jpg",
+      "https://www.halopedia.org/images/5/56/H5G_PK_BattleOfSunaionPower_Screenshot.jpg?890bd"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_stage_master",
+    "prompt_key": "root_prompts.json::sunaion_powerwalkways_master_v01",
+    "implementation_status": "Master de décor intégré au catalogue V15 ; parallaxe, objets indépendants et collisions à produire.",
+    "visual_lock": "Halo 5: Guardians, Battle of Sunaion, passerelles des générateurs dans la ville intacte au-dessus de la mer ; pas les ruines après ascension du Gardien."
+  },
+  {
+    "id": "boneyard_junkyard_master_v01",
+    "entity_id": "st_boneyard_reach",
+    "path": "assets/stages_wave15/boneyard_junkyard_master_v01.png",
+    "type": "stage_master",
+    "source_version": "Halo: Reach dans The Master Chief Collection — Boneyard, vue Junkyard",
+    "observed_facing": "perspective surélevée trois-quarts sur le chantier",
+    "notes": [
+      "Coque de frégate démontée, deux grues jaunes, coursive industrielle, bâtiments ocre/gris et conduite du premier plan comparés à la capture du jeu par JackVibe. Montagnes et ciel sombre conservés.",
+      "Le petit Scorpion de la cour a été omis pour le décor ; textures, éléments fins et volumes secondaires redessinés, éclairage plus lisible. Master aplati : grues, conduites et éléments de coque restent incorporés, sans parallaxe, objets indépendants ni collisions."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HR_Boneyard_Junkyard.png",
+      "https://www.halopedia.org/images/c/cd/HR_Boneyard_Junkyard.png"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_stage_master",
+    "prompt_key": "root_prompts.json::boneyard_junkyard_master_v01",
+    "implementation_status": "Master de décor intégré au catalogue V15 ; parallaxe, objets indépendants et collisions à produire.",
+    "visual_lock": "Boneyard de Halo: Reach, vue Junkyard documentée dans MCC ; conserver coque démontée et disposition du chantier, distinctes d’une vue générique de chantier UNSC."
+  }
+]

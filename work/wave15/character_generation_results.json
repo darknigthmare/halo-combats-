@@ -1,0 +1,54 @@
+[
+  {
+    "id": "kelly_h5_reference_v01",
+    "entity_id": "kelly_h5",
+    "status": "fulfilled",
+    "prompt_key": "character_prompts.json::kelly_h5_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-character-references/kelly_h5.png"
+    ],
+    "output_local_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-9ccfe465-c294-4162-987e-983e8c6f9910.png",
+    "output_repo_path": "assets/characters_wave15/kelly_h5_reference_v01.png",
+    "call_index": 1,
+    "attempt": 1
+  },
+  {
+    "id": "romeo_odst_reference_v01",
+    "entity_id": "romeo_odst",
+    "status": "fulfilled",
+    "prompt_key": "character_prompts.json::romeo_odst_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-character-references/romeo_odst.png"
+    ],
+    "output_local_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-260ba59e-f2bb-449b-80aa-14e399f36b79.png",
+    "output_repo_path": "assets/characters_wave15/romeo_odst_reference_v01.png",
+    "call_index": 2,
+    "attempt": 1
+  },
+  {
+    "id": "didact_h4_reference_v01",
+    "entity_id": "didact_h4",
+    "status": "rejected",
+    "prompt_key": "character_prompts.json::didact_h4_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-character-references/didact_h4.png"
+    ],
+    "call_index": 3,
+    "attempt": 1,
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 08d3cd44-63ce-43cf-a128-0da040123b5e.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+  },
+  {
+    "id": "romeo_odst_reference_v02",
+    "entity_id": "romeo_odst",
+    "status": "fulfilled",
+    "prompt_key": "character_prompts.json::romeo_odst_reference_v02",
+    "input_reference_paths": [
+      "/tmp/halo-combats-09ff880d5fad/assets/characters_wave15/romeo_odst_reference_v01.png",
+      "/tmp/halo-v15-character-references/romeo_odst.png"
+    ],
+    "output_local_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-f409e104-c973-43bb-ac3c-82677f33aab5.png",
+    "output_repo_path": "assets/characters_wave15/romeo_odst_reference_v02.png",
+    "call_index": 4,
+    "attempt": 2
+  }
+]

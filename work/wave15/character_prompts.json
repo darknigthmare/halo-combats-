@@ -1,0 +1,29 @@
+[
+  {
+    "id": "kelly_h5_reference_v01",
+    "entity_id": "kelly_h5",
+    "reference_path": "/tmp/halo-v15-character-references/kelly_h5.png",
+    "prompt": "Use case: identity-preserve. Create one individual full-body transparent PNG character sprite of Kelly-087 in her Halo 5: Guardians HERMES GEN2 armor, using the supplied complete official render as the visual reference. Faithfully redraw the same frontal three-quarter pose, proportions, pale blue-gray armor, thin gold panel edging, large amber-gold visor, black undersuit, and the same black shotgun held diagonally across her torso with its muzzle pointing down toward image-right. Preserve every visible distinctive armor silhouette and equipment placement; no mirror and no mixing with other Halo versions. Keep her entire helmet, both boots, hands, elbows and entire shotgun visible, with generous clear margins on all sides. High-resolution detailed game character artwork with clean readable edges and the reference's restrained metallic materials. Genuine transparent alpha background including all gaps, no floor, no shadow plane, no text, no labels, no border, no extra objects."
+  },
+  {
+    "id": "romeo_odst_reference_v01",
+    "entity_id": "romeo_odst",
+    "reference_path": "/tmp/halo-v15-character-references/romeo_odst.png",
+    "prompt": "Use case: identity-preserve. Produce one individual full-body transparent PNG game character sprite of Kojo 'Romeo' Agu from Halo 3: ODST. The supplied full-body promotional render is the sole design reference. Closely preserve its frontal three-quarter pose, tall compact ODST proportions, black and dark olive equipment, worn blue-gray chest and left shoulder plates, closed ODST helmet with paired round sensors above the visor on image-left, exposed fingertips, thigh pouches, heavy shin plates and boots. Preserve the long Halo 3 sniper rifle held diagonally down toward image-right, including its scope, paired folded supports/bipod and full long barrel, as shown. Keep the whole character and the entire rifle within the frame, with clear transparent margins; do not mirror or substitute Spartan armor or modern weapons. Refined detailed raster artwork faithful to the reference, clean isolated silhouette. Native transparent background through every gap; no floor, text, frame, shadow plane or additional object."
+  },
+  {
+    "id": "didact_h4_reference_v01",
+    "entity_id": "didact_h4",
+    "reference_path": "/tmp/halo-v15-character-references/didact_h4.png",
+    "prompt": "Use case: identity-preserve. Create one individual full-body transparent PNG game character sprite of the masked Ur-Didact from Halo 4, precisely following the supplied complete character render. Preserve the same near-frontal three-quarter pose: his right arm reaches outward toward image-left with an open gloved palm; his other arm is lowered on image-right. Keep the elongated crested helmet and face mask, orange eye slits and thin orange armor tracery, dark layered Forerunner armor with large floating pointed shoulder panels, dark red upper-arm underlayers, articulated hands, elongated legs and split pointed feet. Preserve the reference's exact silhouette, visible plating and cool cyan edge lighting without adding weapons, magic effects or different-era parts. Entire crest, both hands, shoulder tips and both feet must be inside the image with generous clear margins. Crisp detailed raster game artwork faithful to the reference. Genuine transparent alpha background throughout the gaps between floating armor pieces; no black background, floor, shadow plane, text, border or extra object."
+  },
+  {
+    "id": "romeo_odst_reference_v02",
+    "entity_id": "romeo_odst",
+    "reference_paths": [
+      "/tmp/halo-combats-09ff880d5fad/assets/characters_wave15/romeo_odst_reference_v01.png",
+      "/tmp/halo-v15-character-references/romeo_odst.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image 1 is the edit target, our Kojo 'Romeo' Agu Halo 3: ODST sprite. Image 2 is the original official reference for the very outer edges. Correct only the cramped framing of image 1: zoom out and expand the truly transparent canvas so the complete figure and entire rifle have at least 8 percent clear space on all four sides. The highest point of his helmet, farthest image-left elbow, farthest image-right rifle muzzle and both boots must sit comfortably inside the canvas. Recover the tiny clipped outer helmet/elbow edges from image 2 if needed. Keep pose, equipment, proportions, markings, palette, materials and rifle unchanged, with the same front three-quarter direction, no mirroring. Do not invent extra details or surroundings. Native transparent alpha, no opaque background, text, frame or floor."
+  }
+]

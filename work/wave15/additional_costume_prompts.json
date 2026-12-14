@@ -1,0 +1,19 @@
+[
+  {
+    "id": "johnson_ce_reference_v01",
+    "entity_id": "johnson_ce",
+    "reference_paths": [
+      "/tmp/halo-v15-costume-references/johnson_ce.png",
+      "/tmp/halo-v15-costume-references/johnson_ce_closeup_preview.png"
+    ],
+    "prompt": "Use case: identity-preserve. Create one individual full-body transparent PNG game sprite of Sergeant Avery Johnson in Halo: Combat Evolved CLASSIC (2001 graphics). Image 1 is the full-body costume and pose reference; image 2 is a closer view of the same classic game model to clarify face, cap and MA5B rifle. Preserve the gray-green camouflage fatigues and matching soft military cap with its small front badge, the light gray sleeveless padded vest with dark blue-black straps, unarmored hands, trouser pockets and heavy black boots. Preserve the source's stocky proportions, moustached dark-skinned face and simplified angular classic-game geometry. He holds the MA5B assault rifle at shoulder height, pointing toward the front-left as in image 1. Do not mix in Anniversary, Halo 2, Halo 3, or newer remake armor. Keep this same standing pose and both feet, both elbows, the entire cap and entire rifle comfortably inside the frame; leave at least 8 percent clear space on every side. Faithful detailed raster game character artwork without modernizing the outfit or facial design. Genuine transparent alpha background including gaps; no grass, trees, ground plane, shadows, labels, text or borders."
+  },
+  {
+    "id": "chimera_firewall_reference_v01",
+    "entity_id": "chimera_firewall",
+    "reference_paths": [
+      "/tmp/halo-v15-costume-references/chimera_armor_hall.png"
+    ],
+    "prompt": "Use case: identity-preserve. Create one individual full-body transparent PNG game sprite of the CHIMERA Executor armor from Halo Infinite. The sole design reference is the CENTRAL full-body mannequin labelled CHIMERA in this official Armor Hall screenshot. Ignore every other suit, especially the dark bulky armor at the far right. Reproduce the central mannequin's exact visible configuration, proportions and quiet three-quarter standing pose with empty hands lowered. Preserve the enclosed pale gray helmet and narrow yellow-orange visor, light gray segmented chest shell and thigh plates, round patterned shoulder pads, dark blue-black ribbed synthetic body, exposed magenta cable accents at the ribs, thighs and lower legs, angular forearms, long shins and pointed mechanical boots. Keep the same side placements, armor shapes and color blocks; do not mirror or add weapons, packs, alternate helmets or attachments. Render as clean detailed raster character artwork faithful to the source. Full helmet, fingertips and both feet comfortably within the portrait canvas with at least 8 percent clear space on each side. Genuine transparent alpha background, including all small gaps. Remove the interface, all text, circular pedestal, floor, scenery and other suits completely."
+  }
+]

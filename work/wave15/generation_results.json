@@ -1,0 +1,199 @@
+[
+  {
+    "id": "gretchen_spartan_reference_v01",
+    "entity_id": "gretchen_spartan",
+    "status": "fulfilled",
+    "prompt_key": "root_prompts.json::gretchen_spartan_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/09ff880d5fad/reference-inspection/ENC-Gretchen.jpg"
+    ],
+    "output_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-74acf00c-3a99-4e43-b53f-21de067fef11.png",
+    "attempt": 1,
+    "journal_group": "root",
+    "source_log": "root_generation_results.json"
+  },
+  {
+    "id": "karve_profile_reference_v01",
+    "entity_id": "event_karve",
+    "status": "fulfilled",
+    "prompt_key": "root_prompts.json::karve_profile_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/ENC-Karve.jpg"
+    ],
+    "output_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-ee4d102c-a71e-4655-86c4-017b28994618.png",
+    "attempt": 1,
+    "journal_group": "root",
+    "source_log": "root_generation_results.json"
+  },
+  {
+    "id": "chief_h4_reference_v01",
+    "entity_id": "chief_h4_markvi",
+    "status": "rejected",
+    "prompt_key": "root_prompts.json::chief_h4_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/Halo_4_Master_Chief_front.png",
+      "/tmp/halo-v15-references/H4-MasterChief-Renders.jpg"
+    ],
+    "error_code": "moderation_blocked",
+    "moderation_stage": "output",
+    "moderation_categories": [
+      "other"
+    ],
+    "request_id": "39f2b5b0-7053-4bf5-97c1-1501e789e3b3",
+    "error": "Your request was rejected by the safety system.",
+    "attempt": 1,
+    "output_path": null,
+    "journal_group": "root",
+    "source_log": "root_generation_results.json"
+  },
+  {
+    "id": "cortana_h4_reference_v01",
+    "entity_id": "costume_cortana_h4",
+    "status": "rejected",
+    "prompt_key": "root_prompts.json::cortana_h4_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/H4-Cortana-FullBody.png"
+    ],
+    "error_code": "moderation_blocked",
+    "moderation_stage": "output",
+    "moderation_categories": [
+      "sexual"
+    ],
+    "request_id": "69c61c11-994c-4d45-8ec3-0db94068bf9f",
+    "error": "Your request was rejected by the safety system. safety_violations=[sexual].",
+    "attempt": 1,
+    "output_path": null,
+    "journal_group": "root",
+    "source_log": "root_generation_results.json"
+  },
+  {
+    "id": "genesis_gateway_master_v01",
+    "entity_id": "st_genesis_h5",
+    "status": "fulfilled",
+    "prompt_key": "root_prompts.json::genesis_gateway_master_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/H5G_-_Genesis_summit.jpg"
+    ],
+    "output_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-cf7887a7-65b2-4c07-808c-b53027dbc74c.png",
+    "attempt": 1,
+    "journal_group": "root",
+    "source_log": "root_generation_results.json"
+  },
+  {
+    "id": "sunaion_powerwalkways_master_v01",
+    "entity_id": "st_sunaion_h5",
+    "status": "fulfilled",
+    "prompt_key": "root_prompts.json::sunaion_powerwalkways_master_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/H5G_PK_BattleOfSunaionPower_Screenshot.jpg"
+    ],
+    "output_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-8b95b4ae-8a71-4f98-bdf0-d0e73842536e.png",
+    "attempt": 1,
+    "journal_group": "root",
+    "source_log": "root_generation_results.json"
+  },
+  {
+    "id": "boneyard_junkyard_master_v01",
+    "entity_id": "st_boneyard_reach",
+    "status": "fulfilled",
+    "prompt_key": "root_prompts.json::boneyard_junkyard_master_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/HR_Boneyard_Junkyard.png"
+    ],
+    "output_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-3b3a0add-c178-4ecb-9ce8-e251e504648f.png",
+    "attempt": 1,
+    "journal_group": "root",
+    "source_log": "root_generation_results.json"
+  },
+  {
+    "id": "kelly_h5_reference_v01",
+    "entity_id": "kelly_h5",
+    "status": "fulfilled",
+    "prompt_key": "character_prompts.json::kelly_h5_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-character-references/kelly_h5.png"
+    ],
+    "output_local_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-9ccfe465-c294-4162-987e-983e8c6f9910.png",
+    "output_repo_path": "assets/characters_wave15/kelly_h5_reference_v01.png",
+    "call_index": 1,
+    "attempt": 1,
+    "journal_group": "characters",
+    "source_log": "character_generation_results.json"
+  },
+  {
+    "id": "romeo_odst_reference_v01",
+    "entity_id": "romeo_odst",
+    "status": "fulfilled",
+    "prompt_key": "character_prompts.json::romeo_odst_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-character-references/romeo_odst.png"
+    ],
+    "output_local_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-260ba59e-f2bb-449b-80aa-14e399f36b79.png",
+    "output_repo_path": "assets/characters_wave15/romeo_odst_reference_v01.png",
+    "call_index": 2,
+    "attempt": 1,
+    "journal_group": "characters",
+    "source_log": "character_generation_results.json"
+  },
+  {
+    "id": "didact_h4_reference_v01",
+    "entity_id": "didact_h4",
+    "status": "rejected",
+    "prompt_key": "character_prompts.json::didact_h4_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-character-references/didact_h4.png"
+    ],
+    "call_index": 3,
+    "attempt": 1,
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 08d3cd44-63ce-43cf-a128-0da040123b5e.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "journal_group": "characters",
+    "source_log": "character_generation_results.json"
+  },
+  {
+    "id": "romeo_odst_reference_v02",
+    "entity_id": "romeo_odst",
+    "status": "fulfilled",
+    "prompt_key": "character_prompts.json::romeo_odst_reference_v02",
+    "input_reference_paths": [
+      "/tmp/halo-combats-09ff880d5fad/assets/characters_wave15/romeo_odst_reference_v01.png",
+      "/tmp/halo-v15-character-references/romeo_odst.png"
+    ],
+    "output_local_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-f409e104-c973-43bb-ac3c-82677f33aab5.png",
+    "output_repo_path": "assets/characters_wave15/romeo_odst_reference_v02.png",
+    "call_index": 4,
+    "attempt": 2,
+    "journal_group": "characters",
+    "source_log": "character_generation_results.json"
+  },
+  {
+    "id": "johnson_ce_reference_v01",
+    "entity_id": "johnson_ce",
+    "status": "fulfilled",
+    "prompt_key": "additional_costume_prompts.json::johnson_ce_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-costume-references/johnson_ce.png",
+      "/tmp/halo-v15-costume-references/johnson_ce_closeup_preview.png"
+    ],
+    "output_local_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-bf535729-dfc8-460c-ae2e-7389edc64bc4.png",
+    "output_repo_path": "assets/costumes_wave15/johnson_ce_reference_v01.png",
+    "call_index": 1,
+    "attempt": 1,
+    "journal_group": "costumes",
+    "source_log": "additional_costume_generation_results.json"
+  },
+  {
+    "id": "chimera_firewall_reference_v01",
+    "entity_id": "chimera_firewall",
+    "status": "fulfilled",
+    "prompt_key": "additional_costume_prompts.json::chimera_firewall_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-costume-references/chimera_armor_hall.png"
+    ],
+    "output_local_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-542b794f-2b9e-4f72-8a75-2e08e2ce2cdd.png",
+    "output_repo_path": "assets/costumes_wave15/chimera_firewall_reference_v01.png",
+    "call_index": 2,
+    "attempt": 1,
+    "journal_group": "costumes",
+    "source_log": "additional_costume_generation_results.json"
+  }
+]

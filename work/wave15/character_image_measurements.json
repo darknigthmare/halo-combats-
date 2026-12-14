@@ -1,0 +1,104 @@
+[
+  {
+    "path": "assets/characters_wave15/kelly_h5_reference_v01.png",
+    "size": [
+      912,
+      1724
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      17,
+      12,
+      898,
+      1708
+    ],
+    "sha256": "85c568a610a09d8d5ec2987d3ca69c915cf6d7a30e5385199b7a60a67b736cd6",
+    "bytes": 1526743,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "alpha_zero_pixels": 901517,
+    "alpha_255_pixels": 222,
+    "margins": [
+      17,
+      12,
+      14,
+      16
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "path": "assets/characters_wave15/romeo_odst_reference_v01.png",
+    "size": [
+      1081,
+      1455
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      7,
+      0,
+      1076,
+      1454
+    ],
+    "sha256": "d1f6f115debf7e023d8545dbff77f92ebe7720f51023ea9d2a2a2ef5e1ca5695",
+    "bytes": 1319996,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "alpha_zero_pixels": 1033255,
+    "alpha_255_pixels": 1249,
+    "margins": [
+      7,
+      0,
+      5,
+      1
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "assets/characters_wave15/romeo_odst_reference_v02.png",
+    "size": [
+      1081,
+      1455
+    ],
+    "mode": "RGBA",
+    "bbox": [
+      69,
+      93,
+      1020,
+      1381
+    ],
+    "sha256": "9203979529dc1bfd6cc2a28d14ea9a6e36eaf293eb54bebdde70523301c24480",
+    "bytes": 1092662,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "alpha_zero_pixels": 1134426,
+    "alpha_255_pixels": 1615,
+    "margins": [
+      69,
+      93,
+      61,
+      74
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]
