@@ -1,0 +1,63 @@
+{
+  "version": 16,
+  "checkedAt": "2026-12-14T21:53:16.872Z",
+  "scope": "DOM simulé : gestionnaires réels, filtres, fiches et navigation hors ligne ; aucun contrôle navigateur, CSS ou appareil",
+  "success": true,
+  "count": 11,
+  "checks": [
+    {
+      "name": "ouverture hors ligne : les données embarquées initialisent l’interface et ses compteurs sans réseau",
+      "passed": true
+    },
+    {
+      "name": "l’ancre #nouveautes active le filtre et ne montre que les fiches portant un PNG V16",
+      "passed": true
+    },
+    {
+      "name": "désactivation du filtre et pagination préservent les fiches historiques sans répétition",
+      "passed": true
+    },
+    {
+      "name": "la catégorie se combine au filtre du dernier lot par les vrais boutons",
+      "passed": true
+    },
+    {
+      "name": "recherche normalisée et filtre d’œuvre trouvent le sujet sans mélanger son incarnation",
+      "passed": true
+    },
+    {
+      "name": "la fiche ouvre le PNG préféré entier, son incarnation propre, ses références et le statut de prototype limité",
+      "passed": true
+    },
+    {
+      "name": "navigation de fiche et fermeture restent dans la sélection filtrée",
+      "passed": true
+    },
+    {
+      "name": "sélection d’une variante historique et erreur d’image ne modifient jamais le catalogue",
+      "passed": true
+    },
+    {
+      "name": "Ethan V02 → V01 → V02 : le badge et les options suivent la revue du visuel sans changer le statut de la fiche",
+      "passed": true
+    },
+    {
+      "name": "les manquants conservent une fiche consultable sans PNG fictif ni verrou de paiement",
+      "passed": true
+    },
+    {
+      "name": "une recherche vide affiche un état explicite et sa réinitialisation restaure le catalogue",
+      "passed": true
+    }
+  ],
+  "dataSnapshot": {
+    "entries": 256,
+    "pngs": 157,
+    "latestEntries": 9
+  },
+  "testedFiles": {
+    "prototype/halo_universe_v16.html": "e32521c9e4eea82f96db9cc19533a66772c353eb8f608d228403e8ddd9571467",
+    "prototype/universe_v16/catalog.js": "73af0a2e6a427657bdb677372eac1d1a54bf287a9ab2c1e66036d8caa529c67d",
+    "prototype/universe_v16/app.js": "b2b2186eaf22a073fbd04762bfc3cdfe80b8380f594080b4c4236a8f60672d66"
+  }
+}

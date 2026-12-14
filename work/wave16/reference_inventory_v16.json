@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-14",
+  "base_commit": "6eb117247fd254b188a6f290ee9aaa8602b23d6f",
+  "scope": "Nine original reference inputs for ten V16 successful static-image outputs. The tenth is the targeted Citadel V02 edit of the preserved V01 output.",
+  "fidelity_1_to_1_certified": false,
+  "references": [
+    {
+      "entity_id": "boss_condor_hw2",
+      "source_version": "Halo Wars 2 G81 Condor Gunship, colored artist model sheet, left front three-quarter view",
+      "source_type": "credited_artist_render_rehosted",
+      "page_url": "https://www.halopedia.org/File:HW2_-_Condor_models.jpg",
+      "image_url": "https://www.halopedia.org/images/a/ac/HW2_-_Condor_models.jpg",
+      "attributed_primary_url": "https://www.artstation.com/artwork/l45bO",
+      "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW2_-_Condor_models.jpg",
+      "visual_anchors": [
+        "Olive elongated fuselage and paired cockpit glazing",
+        "Four engine nacelles, short wings and white stripes",
+        "Articulated ventral turrets with orange-red rings and elongated blue railgun"
+      ],
+      "provenance_limits": [
+        "Kai Du and Microsoft/343 credits visible on sheet; original portfolio page did not load in reader.",
+        "Two complete views on source sheet; output selected only the larger left-hand front view."
+      ],
+      "reference_dimensions": [
+        1920,
+        1080
+      ],
+      "reference_bytes": 210710,
+      "reference_sha256": "2729f4ef3cefae1fd9e97baef36760fd5a8fedece58da92f0f9a85ae4995fe08",
+      "reference_visually_inspected": true
+    },
+    {
+      "entity_id": "st_nmpd_odst",
+      "source_version": "Halo 3 ODST as shown in The Master Chief Collection promotional establishing view",
+      "source_type": "official_press_kit_rehosted",
+      "page_url": "https://www.halopedia.org/File:HTMCC-H3ODST-NMPD.jpg",
+      "image_url": "https://www.halopedia.org/images/7/7d/HTMCC-H3ODST-NMPD.jpg",
+      "attributed_primary_url": "https://web.archive.org/web/20150818053132/https://www.halowaypoint.com/en-us/games/halo-the-master-chief-collection",
+      "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HTMCC-H3ODST-NMPD.jpg",
+      "visual_anchors": [
+        "White-blue facade, NMPD seal, horizontal walkway",
+        "Amber trapezoidal control-tower windows and rounded lower balconies",
+        "Black pipes, circular spotlights and cranes"
+      ],
+      "provenance_limits": [
+        "Exact exterior establishing location, not the later crashed-Pelican rooftop encounter."
+      ],
+      "reference_dimensions": [
+        1920,
+        1080
+      ],
+      "reference_bytes": 1232294,
+      "reference_sha256": "330cb6a4a4929d60bc24bb42e8941af7ded52399696e216066d95d738e8f42f9",
+      "reference_visually_inspected": true
+    },
+    {
+      "entity_id": "esparza_infinite",
+      "source_version": "Halo Infinite 2021 official promotional Pilot source-model render",
+      "source_type": "official_promotional_development_render_rehosted",
+      "page_url": "https://www.halopedia.org/File:HINF_Pilot_Render.png",
+      "image_url": "https://www.halopedia.org/images/c/c6/HINF_Pilot_Render.png",
+      "attributed_primary_url": "https://www.halowaypoint.com/news/inside-infinite-october-2021",
+      "primary_image_url": "https://content.halocdn.com/media/Default/BlogPost/InsideInfinite-Oct2021/haloinfinite_pilot-4k-fc16b9d25f8b489bb7b15f10fa5bba47.png",
+      "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HINF_Pilot_Render.png",
+      "visual_anchors": [
+        "Brown hair and beard, uncovered head",
+        "Blue-grey flight suit, worn olive flotation vest and harness",
+        "Hollow flight helmet held by anatomical right hand, image-left",
+        "Thigh straps, large knee pockets and grey boots"
+      ],
+      "provenance_limits": [
+        "Official article states these high-resolution source-model captures use development tools and may not represent exact in-game appearance.",
+        "Describe this precise promotional source version, not certified final gameplay likeness."
+      ],
+      "reference_dimensions": [
+        1920,
+        3840
+      ],
+      "reference_bytes": 5723708,
+      "reference_sha256": "e864b3c1a53a9a9b6d75635d871015c936e32e4809db45ee1faecde93a3db740",
+      "reference_visually_inspected": true
+    },
+    {
+      "entity_id": "anders_hw",
+      "source_version": "Halo Wars 2009 cinematic Professor Ellen Anders, laboratory clothing portfolio render",
+      "source_type": "cinematic_character_artist_portfolio_render_rehosted",
+      "page_url": "https://www.halopedia.org/File:HW_EllenAnders_LabClothing_Render.jpg",
+      "image_url": "https://www.halopedia.org/images/e/eb/HW_EllenAnders_LabClothing_Render.jpg",
+      "attributed_primary_url": "https://www.artstation.com/artwork/L38PbP",
+      "artist_url": "https://www.szejones.com/gallery-cinematic-characters",
+      "artist_resume_url": "https://szejones.artstation.com/resume",
+      "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW_EllenAnders_LabClothing_Render.jpg",
+      "visual_anchors": [
+        "Tied brown hair, open white labcoat with red piping and three-quarter sleeves",
+        "Badge on anatomical left chest/image-right and patch on left upper arm",
+        "Brown-orange top, black zipped collar, black belt and loose black trousers",
+        "Left hand on hip, right arm down, both dark shoes visible"
+      ],
+      "provenance_limits": [
+        "Sze Jones portfolio attribution for Blur cinematic character; not a Halo Wars 2 model.",
+        "Calibration spheres, height wall and small foot pedestal are studio presentation aids, not costume elements."
+      ],
+      "reference_dimensions": [
+        1250,
+        1531
+      ],
+      "reference_bytes": 421022,
+      "reference_sha256": "e3a2cf7e4a5ec9d150d1fa4757490f127763fbb6fdd4a49350d2d14e3df1fb0f",
+      "reference_visually_inspected": true
+    },
+    {
+      "entity_id": "st_meridian_h5",
+      "source_version": "Halo 5 Guardians Meridian Station main street, official promotional screenshot",
+      "source_type": "official_press_kit_rehosted",
+      "page_url": "https://www.halopedia.org/File:H5G_PK_MeridianStation_Screenshot.jpg",
+      "image_url": "https://www.halopedia.org/images/0/0e/H5G_PK_MeridianStation_Screenshot.jpg",
+      "attributed_primary_url": "https://web.archive.org/web/20151213052842/https://www.halowaypoint.com/en-us/community/blog-posts/art-showcase",
+      "reference_path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H5G_PK_MeridianStation_Screenshot.jpg",
+      "visual_anchors": [
+        "White rounded modular buildings with yellow trim",
+        "Teal SUPPLIES STATION sign left foreground and red FOOD sign below center-left",
+        "Yellow metal stairs around mid-frame",
+        "White elevated tank left",
+        "Suspended overhead cables",
+        "White truck on road mid-right",
+        "Glassed dark cliffs behind; cold blue industrial light"
+      ],
+      "provenance_limits": [
+        "Two promotional corner logos are not environmental features",
+        "Flattened scenic master only; no gameplay collision or parallax certification"
+      ],
+      "contributor": null,
+      "upload_date": null,
+      "reference_dimensions": [
+        1920,
+        1080
+      ],
+      "reference_bytes": 458770,
+      "reference_sha256": "b7e2ce38b57cd70baa250135e885876e9d9ddd54e694cb1790f76ec7ba59219d",
+      "reference_visually_inspected": true
+    },
+    {
+      "entity_id": "st_silent_auditorium",
+      "source_version": "Halo Infinite Silent Auditorium central chamber, intact state",
+      "source_type": "attributed_game_screenshot",
+      "page_url": "https://www.halopedia.org/File:HINF_SA_Central_Chamber.png",
+      "image_url": "https://www.halopedia.org/images/a/aa/HINF_SA_Central_Chamber.png",
+      "attributed_primary_url": null,
+      "reference_path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/HINF_SA_Central_Chamber.png",
+      "visual_anchors": [
+        "Dark bronze round chamber",
+        "Golden circular ceiling aperture on center axis",
+        "Round engraved central floor platform",
+        "Angular pillars surrounding floor circle",
+        "Long vertical monument on far wall",
+        "Slanted side windows with rows of luminous cyan cylix glyphs",
+        "Large upper side monuments partly out of frame"
+      ],
+      "provenance_limits": [
+        "This is the intact chamber, not collapsed Harbinger boss arena state",
+        "Flattened scenic master only; no hidden-side geometry or gameplay validation"
+      ],
+      "contributor": "Faber 00-07",
+      "upload_date": "2021-12-14",
+      "reference_dimensions": [
+        2560,
+        1440
+      ],
+      "reference_bytes": 6145670,
+      "reference_sha256": "c9de83e587024b77947488e60a43e0b89125f6f4b9ed098f6e943b59aa65e483",
+      "reference_visually_inspected": true
+    },
+    {
+      "entity_id": "st_citadel_h3",
+      "source_version": "Halo 3 campaign The Covenant Citadel, seven holographic rings interior",
+      "source_type": "attributed_game_screenshot",
+      "page_url": "https://www.halopedia.org/File:H3_ArkCitadel_HaloRings.jpg",
+      "image_url": "https://www.halopedia.org/images/b/b0/H3_ArkCitadel_HaloRings.jpg",
+      "attributed_primary_url": null,
+      "reference_path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H3_ArkCitadel_HaloRings.jpg",
+      "visual_anchors": [
+        "Large white/cyan luminous ring at front left",
+        "Smaller ring holograms receding rightwards in depth",
+        "Blue projection beams at pedestals",
+        "Bronze-grey Forerunner pillars and angled panels",
+        "Low-angle tilted perspective along walkway"
+      ],
+      "provenance_limits": [
+        "Large foreground ring is strongly blown out, obscuring exact surface detail",
+        "Tiny clutter or bodies at far lower right may need removal for clean stage",
+        "Only this photographed view is documented; no orthographic or playable geometry certification"
+      ],
+      "contributor": "JackVibe",
+      "upload_date": "2020-08-24",
+      "reference_dimensions": [
+        1920,
+        1080
+      ],
+      "reference_bytes": 340096,
+      "reference_sha256": "e28910a4d07fb0cd4eab893619ff4f8142ca4bce87cb7fc013e83a262b8e06c5",
+      "reference_visually_inspected": true
+    },
+    {
+      "entity_id": "spark_h3",
+      "source_version": "Halo 3, neutral blue 343 Guilty Spark, contributor screenshot crop",
+      "source_type": "community_gameplay_screenshot_crop",
+      "page_url": "https://www.halopedia.org/File:H3-343GuiltySpark.png",
+      "image_url": "https://www.halopedia.org/images/3/33/H3-343GuiltySpark.png?cfe06",
+      "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_inspection/H3-343GuiltySpark.png",
+      "visual_anchors": [
+        "Object silhouette is complete. Dark silver rounded cuboid/spherical shell, forward cyan eye with white center and dark divisions, cyan segmented grooves around the eye, radial angular struts, large dark-blue recess on the image-right side, lower central metal spine. Eye points toward image-left in three-quarter view."
+      ],
+      "provenance_limits": [
+        "Halopedia screenshot category Halo 3. Current image recropped by Shazamikaze 2013-10-10 20:15; no original presskit attribution. Source metadata marked incomplete.",
+        "Community screenshot, not official render or approved model extraction. Rough rectangular background remains around silhouette. No claim about unseen back; do not copy background fragments or replace blue state with red rampancy."
+      ],
+      "reference_dimensions": [
+        1220,
+        1140
+      ],
+      "reference_bytes": 934852,
+      "reference_sha256": "4b76abfafb81456a84324c61e5eceae6c345e93e91b6076ef8fd084caaf0fd3d",
+      "reference_visually_inspected": true
+    },
+    {
+      "entity_id": "penitent_tangent_h2",
+      "source_version": "Halo 2 classic 2401 Penitent Tangent, according to current archive description",
+      "source_type": "community_gameplay_screenshot_crop",
+      "page_url": "https://www.halopedia.org/File:H2-2401PentitentTangent_Render.png",
+      "image_url": "https://www.halopedia.org/images/1/12/H2-2401PentitentTangent_Render.png?89bfa",
+      "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_root/H2-2401PentitentTangent_Render.png",
+      "visual_anchors": [
+        "Whole unoccluded monitor visible, no Gravemind tentacle. Weathered pale grey shell, red circular eye, large open top aperture and image-right cavity, angular front prongs, red illumination. Shape differs from the H3 Spark shell."
+      ],
+      "provenance_limits": [
+        "Contributor screenshot created by Guardian117, uploaded 2025-03-14 20:34. Current description/category says Halo 2. Initial file-history comment has an apparent Halo Infinite template attribution mismatch, unresolved.",
+        "Provenance mismatch needs confirmation before calling this exact Halo 2 reference. Do not simply recolor Spark. Earlier 2401_Penitent_Tangent_Render.png is obscured by tentacles and rejected for clean isolated-object production.",
+        "Parent and independent auditor compared the 2025 image with a 2013 Halo 2 screenshot and found the same shell morphology. This does not erase the contradictory historical Infinite tag or establish primary-source provenance."
+      ],
+      "crosscheck_reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_root/H2-2401PenitentTangent.png",
+      "reference_dimensions": [
+        1128,
+        1080
+      ],
+      "reference_bytes": 1629202,
+      "reference_sha256": "aaef9aba2a9bbd5e3489ba8cada27d7c84609e1a79c2ad49f499d7a9bbc0fd79",
+      "reference_visually_inspected": true
+    }
+  ],
+  "generation_refusals_no_output": [
+    {
+      "entity_id": "boss_kinsano_cyclops",
+      "reason": "Generation service rejected output (moderation category other); no image produced and no retry."
+    },
+    {
+      "entity_id": "boss_johnson_green",
+      "reason": "Generation service rejected output (moderation category other); no image produced and no retry."
+    },
+    {
+      "entity_id": "eaglestrike_entrenched",
+      "reason": "Generation service rejected output (moderation category other); no image produced and no retry."
+    },
+    {
+      "entity_id": "yoroi_tenrai",
+      "reason": "Generation service rejected output (moderation category other); no image produced and no retry."
+    }
+  ],
+  "insufficient_reference_candidates": [
+    {
+      "entity_id": "jacob_keyes_ce",
+      "reason": "Only bust located, no full body."
+    },
+    {
+      "entity_id": "halsey_reach",
+      "reason": "Scan origin unattributed; one foot occluded."
+    },
+    {
+      "entity_id": "cutter_hw2",
+      "reason": "File named Fullbody is actually cut at thighs; reject for full-body reconstruction."
+    },
+    {
+      "entity_id": "st_ivanoff_h4",
+      "reason": "Available masters have strong glare/cropped Composer or elevator bars occluding the scene."
+    }
+  ],
+  "historical_exclusions": [
+    "Didact, Chief Halo 4 and Cortana Halo 4 refused in V15; no retry in this lot.",
+    "Kurt, Glory, Abaddon and Helioskrill references documented as truncated in V15."
+  ],
+  "output_count": 10,
+  "original_reference_count": 9,
+  "derived_edit_inputs": [
+    {
+      "asset_id": "citadel_h3_rings_reference_v02",
+      "revision_of": "citadel_h3_rings_reference_v01",
+      "input_repository_path": "assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+      "input_sha256": "6e7eacb6ac105d3dc19348cecc34a733cfe7e613a6876c4bd223b7d3ae9cc7e9",
+      "original_reference_entity_id": "st_citadel_h3"
+    }
+  ]
+}

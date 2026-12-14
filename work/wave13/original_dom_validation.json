@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "checks": 16,
+  "scope": "DOM contract simulation, actual app.js and real expansion data",
+  "verified": [
+    "all fifty dossiers render",
+    "zero produced images remains visible",
+    "fighter filter",
+    "equipment and species search",
+    "fighter detail preserves equipment limits",
+    "four special techniques displayed",
+    "close returns focus to invoking button",
+    "straight apostrophe matches typographic name",
+    "stage filter",
+    "stage-specific detail branch renders",
+    "boss chassis search",
+    "boss phases and proposed melee route render",
+    "enemy filter",
+    "enemy-specific detail branch renders",
+    "empty result state",
+    "clear resets results and returns input focus"
+  ],
+  "files": {
+    "app_sha256": "6062e9e32c338abbf0ad57638316e0edc31392a9ccff8076ec20615f97543d72",
+    "data_sha256": "1832be4c7cefef5bc14c2b5d72d4a05d18e586a0b2d7d7c584da81fc211af832"
+  },
+  "not_verified": [
+    "native browser dialog behavior",
+    "CSS layout",
+    "visual rendering",
+    "touch devices"
+  ]
+}

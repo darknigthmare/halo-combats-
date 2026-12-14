@@ -1,0 +1,437 @@
+{
+  "version": 15,
+  "checkedAt": "2026-12-14T15:00:31.663Z",
+  "phase": "offline",
+  "executionMode": "Isolated browser phases; each phase uses fresh page contexts. Not a continuous-session endurance test.",
+  "scope": "Real headless Chromium; catalogue HTTP desktop/mobile and file:// offline. No combat-engine acceptance.",
+  "expected": {
+    "entries": 256,
+    "images": 147,
+    "missing": 142,
+    "latestEntries": 9,
+    "latestAssets": 10
+  },
+  "checks": [
+    {
+      "name": "The latest lot has recorded images",
+      "passed": true
+    },
+    {
+      "name": "Portal works with network disabled",
+      "passed": true
+    },
+    {
+      "name": "Embedded catalogue and latest filter work offline",
+      "passed": true
+    },
+    {
+      "name": "offline: preferred image event_karve",
+      "passed": true,
+      "observed": "karve_profile_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image karve_profile_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "event_karve",
+        "assetId": "karve_profile_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Encyclopedia (2022), Karve paria introduit dans Halo: Shadows of Reach",
+        "incarnationShown": true,
+        "src": "file:///tmp/halo-combats-09ff880d5fad/assets/bosses_wave15/karve_profile_reference_v01.png",
+        "width": 1920,
+        "height": 819,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image gretchen_spartan",
+      "passed": true,
+      "observed": "gretchen_spartan_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image gretchen_spartan_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "gretchen_spartan",
+        "assetId": "gretchen_spartan_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Encyclopedia (2022), illustration officielle de Gretchen Ketola Spartan-IV",
+        "incarnationShown": true,
+        "src": "file:///tmp/halo-combats-09ff880d5fad/assets/characters_wave15/gretchen_spartan_reference_v01.png",
+        "width": 945,
+        "height": 1664,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image johnson_ce",
+      "passed": true,
+      "observed": "johnson_ce_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image johnson_ce_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "johnson_ce",
+        "assetId": "johnson_ce_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo: Combat Evolved — graphismes classiques (capture en pied et complément MCC classique)",
+        "incarnationShown": true,
+        "src": "file:///tmp/halo-combats-09ff880d5fad/assets/costumes_wave15/johnson_ce_reference_v01.png",
+        "width": 839,
+        "height": 1875,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image chimera_firewall",
+      "passed": true,
+      "observed": "chimera_firewall_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image chimera_firewall_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "chimera_firewall",
+        "assetId": "chimera_firewall_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Infinite — CHIMERA de l’Armor Hall, configuration illustrée dans les notes officielles Saison 3",
+        "incarnationShown": true,
+        "src": "file:///tmp/halo-combats-09ff880d5fad/assets/costumes_wave15/chimera_firewall_reference_v01.png",
+        "width": 1024,
+        "height": 1536,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image st_genesis_h5",
+      "passed": true,
+      "observed": "genesis_gateway_master_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image genesis_gateway_master_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "st_genesis_h5",
+        "assetId": "genesis_gateway_master_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 5: Guardians — The Breaking, sommet et passerelle du Gateway de Genesis",
+        "incarnationShown": true,
+        "src": "file:///tmp/halo-combats-09ff880d5fad/assets/stages_wave15/genesis_gateway_master_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image kelly_h5",
+      "passed": true,
+      "observed": "kelly_h5_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image kelly_h5_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "kelly_h5",
+        "assetId": "kelly_h5_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 5: Guardians — rendu promotionnel Kelly HERMES GEN2 (2015)",
+        "incarnationShown": true,
+        "src": "file:///tmp/halo-combats-09ff880d5fad/assets/characters_wave15/kelly_h5_reference_v01.png",
+        "width": 912,
+        "height": 1724,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image romeo_odst",
+      "passed": true,
+      "observed": "romeo_odst_reference_v02"
+    },
+    {
+      "name": "offline: complete unmirrored image romeo_odst_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "romeo_odst",
+        "assetId": "romeo_odst_reference_v01",
+        "badge": "À corriger",
+        "incarnation": "Halo 3: ODST — rendu promotionnel Bungie (2009)",
+        "incarnationShown": true,
+        "src": "file:///tmp/halo-combats-09ff880d5fad/assets/characters_wave15/romeo_odst_reference_v01.png",
+        "width": 1081,
+        "height": 1455,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: complete unmirrored image romeo_odst_reference_v02",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "romeo_odst",
+        "assetId": "romeo_odst_reference_v02",
+        "badge": "Candidat",
+        "incarnation": "Halo 3: ODST — rendu promotionnel Bungie (2009)",
+        "incarnationShown": true,
+        "src": "file:///tmp/halo-combats-09ff880d5fad/assets/characters_wave15/romeo_odst_reference_v02.png",
+        "width": 1081,
+        "height": 1455,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image st_boneyard_reach",
+      "passed": true,
+      "observed": "boneyard_junkyard_master_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image boneyard_junkyard_master_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "st_boneyard_reach",
+        "assetId": "boneyard_junkyard_master_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo: Reach dans The Master Chief Collection — Boneyard, vue Junkyard",
+        "incarnationShown": true,
+        "src": "file:///tmp/halo-combats-09ff880d5fad/assets/stages_wave15/boneyard_junkyard_master_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image st_sunaion_h5",
+      "passed": true,
+      "observed": "sunaion_powerwalkways_master_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image sunaion_powerwalkways_master_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "st_sunaion_h5",
+        "assetId": "sunaion_powerwalkways_master_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 5: Guardians — Battle of Sunaion, passerelles et générateurs extérieurs au-dessus de la mer",
+        "incarnationShown": true,
+        "src": "file:///tmp/halo-combats-09ff880d5fad/assets/stages_wave15/sunaion_powerwalkways_master_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: no runtime exceptions",
+      "passed": true,
+      "observed": []
+    },
+    {
+      "name": "offline: no renderer crashes",
+      "passed": true,
+      "observed": {
+        "pageCrashes": [],
+        "targetCrashes": []
+      }
+    },
+    {
+      "name": "offline: no failed resource requests",
+      "passed": true,
+      "observed": []
+    },
+    {
+      "name": "offline: no HTTP errors on visited pages",
+      "passed": true,
+      "observed": []
+    }
+  ],
+  "assets": [
+    {
+      "mode": "offline",
+      "entryId": "event_karve",
+      "assetId": "karve_profile_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo Encyclopedia (2022), Karve paria introduit dans Halo: Shadows of Reach",
+      "incarnationShown": true,
+      "src": "file:///tmp/halo-combats-09ff880d5fad/assets/bosses_wave15/karve_profile_reference_v01.png",
+      "width": 1920,
+      "height": 819,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "gretchen_spartan",
+      "assetId": "gretchen_spartan_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo Encyclopedia (2022), illustration officielle de Gretchen Ketola Spartan-IV",
+      "incarnationShown": true,
+      "src": "file:///tmp/halo-combats-09ff880d5fad/assets/characters_wave15/gretchen_spartan_reference_v01.png",
+      "width": 945,
+      "height": 1664,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "johnson_ce",
+      "assetId": "johnson_ce_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo: Combat Evolved — graphismes classiques (capture en pied et complément MCC classique)",
+      "incarnationShown": true,
+      "src": "file:///tmp/halo-combats-09ff880d5fad/assets/costumes_wave15/johnson_ce_reference_v01.png",
+      "width": 839,
+      "height": 1875,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "chimera_firewall",
+      "assetId": "chimera_firewall_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo Infinite — CHIMERA de l’Armor Hall, configuration illustrée dans les notes officielles Saison 3",
+      "incarnationShown": true,
+      "src": "file:///tmp/halo-combats-09ff880d5fad/assets/costumes_wave15/chimera_firewall_reference_v01.png",
+      "width": 1024,
+      "height": 1536,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "st_genesis_h5",
+      "assetId": "genesis_gateway_master_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo 5: Guardians — The Breaking, sommet et passerelle du Gateway de Genesis",
+      "incarnationShown": true,
+      "src": "file:///tmp/halo-combats-09ff880d5fad/assets/stages_wave15/genesis_gateway_master_v01.png",
+      "width": 1672,
+      "height": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "kelly_h5",
+      "assetId": "kelly_h5_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo 5: Guardians — rendu promotionnel Kelly HERMES GEN2 (2015)",
+      "incarnationShown": true,
+      "src": "file:///tmp/halo-combats-09ff880d5fad/assets/characters_wave15/kelly_h5_reference_v01.png",
+      "width": 912,
+      "height": 1724,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "romeo_odst",
+      "assetId": "romeo_odst_reference_v01",
+      "badge": "À corriger",
+      "incarnation": "Halo 3: ODST — rendu promotionnel Bungie (2009)",
+      "incarnationShown": true,
+      "src": "file:///tmp/halo-combats-09ff880d5fad/assets/characters_wave15/romeo_odst_reference_v01.png",
+      "width": 1081,
+      "height": 1455,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "romeo_odst",
+      "assetId": "romeo_odst_reference_v02",
+      "badge": "Candidat",
+      "incarnation": "Halo 3: ODST — rendu promotionnel Bungie (2009)",
+      "incarnationShown": true,
+      "src": "file:///tmp/halo-combats-09ff880d5fad/assets/characters_wave15/romeo_odst_reference_v02.png",
+      "width": 1081,
+      "height": 1455,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "st_boneyard_reach",
+      "assetId": "boneyard_junkyard_master_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo: Reach dans The Master Chief Collection — Boneyard, vue Junkyard",
+      "incarnationShown": true,
+      "src": "file:///tmp/halo-combats-09ff880d5fad/assets/stages_wave15/boneyard_junkyard_master_v01.png",
+      "width": 1672,
+      "height": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "st_sunaion_h5",
+      "assetId": "sunaion_powerwalkways_master_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo 5: Guardians — Battle of Sunaion, passerelles et générateurs extérieurs au-dessus de la mer",
+      "incarnationShown": true,
+      "src": "file:///tmp/halo-combats-09ff880d5fad/assets/stages_wave15/sunaion_powerwalkways_master_v01.png",
+      "width": 1672,
+      "height": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    }
+  ],
+  "pageErrors": [],
+  "pageCrashes": [],
+  "targetCrashes": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "screenshots": [],
+  "testedFiles": {
+    "index.html": "51c8fc226c394a6c6b95fe98c4e916acf9a6b524ad38b778950458e4a14acb0a",
+    "prototype/portal_v15.js": "f7e18c75fcc4f4c2f9a2326dc552639000b25351ca04a5ef319f3c33695f67c6",
+    "prototype/halo_universe_v15.html": "1ff46ddffca95e30ccf5899cc62d7fcedda77f69a70c4940f4cdad7f14bc8704",
+    "prototype/universe_v15/app.js": "e2c7bacfbdbcdc19e2376c4eaf5394a5ff5b2a90a35d2fa80f259d4bc4f4e1c9",
+    "prototype/universe_v15/catalog.js": "c49e4347d6f627a6eea2d6f0070186ce95d8fe270561e95f2dc72c357ab8991b",
+    "prototype/universe_v15/style.css": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d",
+    "prototype/halo_projectiles_v13.html": "8fae6c4a09311565147b3d47b5bc421f9d8993163ca0f602fbc1a2af403105d5",
+    "prototype/halo_originals_v13.html": "1c52984d531b5095b4353dfc0ed82d3b95cb4d0e7486d4efd0f3d650fe51010b"
+  },
+  "browserVersion": "158.0.8127.0",
+  "executablePath": "/tmp/chromium",
+  "passed": true
+}

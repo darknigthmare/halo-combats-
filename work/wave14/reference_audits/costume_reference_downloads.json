@@ -1,0 +1,58 @@
+[
+  {
+    "id": "chief_h2_anniversary",
+    "path": "/tmp/halo-refs-1827faf/chief_h2_anniversary.png",
+    "page": "https://www.halopedia.org/File:H2A_MC_FullBody_Render.png",
+    "direct_image": "https://www.halopedia.org/images/7/70/H2A_MC_FullBody_Render.png?55b89",
+    "dimensions": [
+      614,
+      1399
+    ],
+    "mode": "RGBA",
+    "bytes": 900665,
+    "sha256": "91a82469b2d588493879063b47eacb93b5370263f08ec92fa0da25da29c0caaa",
+    "inspection_preview": "/tmp/halo-refs-1827faf/chief_h2_anniversary_inspection.png"
+  },
+  {
+    "id": "arbiter_h2_anniversary",
+    "path": "/tmp/halo-refs-1827faf/arbiter_h2_anniversary.jpg",
+    "page": "https://www.halopedia.org/File:H2A-ArbiterThelVadam-Render.jpg",
+    "direct_image": "https://www.halopedia.org/images/e/ee/H2A-ArbiterThelVadam-Render.jpg?3f9a2",
+    "dimensions": [
+      1420,
+      800
+    ],
+    "mode": "RGB",
+    "bytes": 334929,
+    "sha256": "6fe188aaccee0fbd4e0ea8424d90e3aa3918ce2274078ed940ebe0ae12a8f30b",
+    "inspection_preview": "/tmp/halo-refs-1827faf/arbiter_h2_anniversary_inspection.png"
+  },
+  {
+    "id": "costume_chief_ce_mark_v",
+    "path": "/tmp/halo-refs-1827faf/costume_chief_ce_mark_v.png",
+    "page": "https://www.halopedia.org/File:HCE-MarkV.png",
+    "direct_image": "https://www.halopedia.org/images/3/31/HCE-MarkV.png?1359d",
+    "dimensions": [
+      1344,
+      3018
+    ],
+    "mode": "RGBA",
+    "bytes": 2757620,
+    "sha256": "22c30f08ec17ef07a1998e461e10d2dd3c8d0606fe62441dcd20f75e2eceb54e",
+    "inspection_preview": "/tmp/halo-refs-1827faf/costume_chief_ce_mark_v_inspection.png"
+  },
+  {
+    "id": "chief_h5_markvi",
+    "path": "/tmp/halo-refs-1827faf/chief_h5_markvi.png",
+    "page": "https://www.halopedia.org/File:H5G-MarkVI-GEN2.png",
+    "direct_image": "https://www.halopedia.org/images/2/2c/H5G-MarkVI-GEN2.png?06dd8",
+    "dimensions": [
+      713,
+      1080
+    ],
+    "mode": "RGBA",
+    "bytes": 661465,
+    "sha256": "d40e0fdb502945573757dedabdfbca9a452937e799b3aa4454623a11c5e1e0dc",
+    "inspection_preview": "/tmp/halo-refs-1827faf/chief_h5_markvi_inspection.png"
+  }
+]

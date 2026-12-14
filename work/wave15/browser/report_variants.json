@@ -1,0 +1,97 @@
+{
+  "version": 15,
+  "checkedAt": "2026-12-14T15:01:16.012Z",
+  "phase": "variants",
+  "executionMode": "Isolated browser phases; each phase uses fresh page contexts. Not a continuous-session endurance test.",
+  "scope": "Real headless Chromium; catalogue HTTP desktop/mobile and file:// offline. No combat-engine acceptance.",
+  "expected": {
+    "entries": 256,
+    "images": 147,
+    "missing": 142,
+    "latestEntries": 9,
+    "latestAssets": 10
+  },
+  "checks": [
+    {
+      "name": "The latest lot has recorded images",
+      "passed": true
+    },
+    {
+      "name": "HTTP: historical variants remain available",
+      "passed": true,
+      "observed": {
+        "first": 0,
+        "clean": 1
+      }
+    },
+    {
+      "name": "HTTP: historical correction badge follows the selected image",
+      "passed": true,
+      "observed": [
+        "Candidat",
+        "À corriger",
+        "Candidat"
+      ]
+    },
+    {
+      "name": "offline: historical variants remain available",
+      "passed": true,
+      "observed": {
+        "first": 0,
+        "clean": 1
+      }
+    },
+    {
+      "name": "offline: historical correction badge follows the selected image",
+      "passed": true,
+      "observed": [
+        "Candidat",
+        "À corriger",
+        "Candidat"
+      ]
+    },
+    {
+      "name": "variants: no runtime exceptions",
+      "passed": true,
+      "observed": []
+    },
+    {
+      "name": "variants: no renderer crashes",
+      "passed": true,
+      "observed": {
+        "pageCrashes": [],
+        "targetCrashes": []
+      }
+    },
+    {
+      "name": "variants: no failed resource requests",
+      "passed": true,
+      "observed": []
+    },
+    {
+      "name": "variants: no HTTP errors on visited pages",
+      "passed": true,
+      "observed": []
+    }
+  ],
+  "assets": [],
+  "pageErrors": [],
+  "pageCrashes": [],
+  "targetCrashes": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "screenshots": [],
+  "testedFiles": {
+    "index.html": "51c8fc226c394a6c6b95fe98c4e916acf9a6b524ad38b778950458e4a14acb0a",
+    "prototype/portal_v15.js": "f7e18c75fcc4f4c2f9a2326dc552639000b25351ca04a5ef319f3c33695f67c6",
+    "prototype/halo_universe_v15.html": "1ff46ddffca95e30ccf5899cc62d7fcedda77f69a70c4940f4cdad7f14bc8704",
+    "prototype/universe_v15/app.js": "e2c7bacfbdbcdc19e2376c4eaf5394a5ff5b2a90a35d2fa80f259d4bc4f4e1c9",
+    "prototype/universe_v15/catalog.js": "c49e4347d6f627a6eea2d6f0070186ce95d8fe270561e95f2dc72c357ab8991b",
+    "prototype/universe_v15/style.css": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d",
+    "prototype/halo_projectiles_v13.html": "8fae6c4a09311565147b3d47b5bc421f9d8993163ca0f602fbc1a2af403105d5",
+    "prototype/halo_originals_v13.html": "1c52984d531b5095b4353dfc0ed82d3b95cb4d0e7486d4efd0f3d650fe51010b"
+  },
+  "browserVersion": "158.0.8127.0",
+  "executablePath": "/tmp/chromium",
+  "passed": true
+}

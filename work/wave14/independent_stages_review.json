@@ -1,0 +1,202 @@
+{
+  "review_id": "wave14_independent_stages_review",
+  "reviewer": "halo_references",
+  "reviewed_on": "2026-12-14",
+  "scope": "Comparaison visuelle indépendante des quatre masters PNG V14 aux captures exactes choisies pour CE classique/Halo 2 classique. Masses, cadrage, objets, disposition et limites de production.",
+  "method": "Les quatre PNG livrés et leurs quatre références principales ont été ouverts séparément avec view_image puis comparés visuellement. Les dimensions et empreintes ci-dessous identifient les versions effectivement vues. Il ne s’agit pas d’une comparaison du modèle 3D ni d’une mesure pixel à pixel.",
+  "reference_packet": "/tmp/halo-stage-reference-notes.json",
+  "overall": {
+    "decision": "retain_as_reference_guided_flat_master_candidates",
+    "blocking_incarnation_mix_detected": false,
+    "global_1_to_1_certified": false,
+    "playable_stage_verified": false,
+    "parallax_ready": false,
+    "reason": "Les signatures principales des quatre lieux et leurs incarnations sont reconnaissables et cohérentes avec les captures. Les décors ont un premier plan simplifié pour la lisibilité. La caméra, le détail de surface et certaines positions ont été réinterprétés ; la validation visuelle stricte reste partielle.",
+    "production_state": "4 images RGB de 1672×941, sans alpha et sans séparation avant/milieu/arrière-plan. Elles documentent des maîtres aplatis ; elles ne constituent pas des couches de parallaxe, une géométrie de collision ou quatre stages jouables éprouvés.",
+    "promotion_limit": "Ne pas promouvoir ces entrées en fidélité globale 1:1 validée sur la seule base de ce rapport."
+  },
+  "stages": [
+    {
+      "catalog_id": "st_library_ce",
+      "name": "La Bibliothèque — CE classique",
+      "catalog_visual_lock": "Perspective latérale adaptée à partir d’un palier identifiable.",
+      "output": {
+        "path": "/tmp/halo-combats-1827faf/assets/stages_wave14/library_ce_master_v01.png",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "sha256": "71c0a9beccc425b9986332edcbe5679fac4f41d9cc27d93f60045e05d5c2efcf"
+      },
+      "reference": {
+        "path": "/tmp/halo-refs-1827faf/library_ce_floor.jpg",
+        "dimensions": [
+          1910,
+          1080
+        ],
+        "sha256": "92d148d022ff765ec2a1d0598064aa17d60b04c32627e29c0a265962adbbd8b0",
+        "page_url": "https://www.halopedia.org/File:Libraryon04.jpg",
+        "direct_url": "https://www.halopedia.org/images/6/67/Libraryon04.jpg?65588",
+        "source_class": "secondary_CE_classic_MCC_screenshot",
+        "web_ref": "turn915582523view0"
+      },
+      "decision": "retain_candidate_with_reservations",
+      "reference_geometry_match": "strong_for_visible_major_masses",
+      "incarnation": "Halo CE classique, chambre de l’Index depuis le palier",
+      "confirmed": [
+        "Large plateforme centrale, colonne d’énergie cyan, passerelle axiale et vide de chaque côté présents dans le même ordre de profondeur.",
+        "Contreforts polygonaux sombres et corniches répétées conservent les masses caractéristiques de la capture.",
+        "Petits pylônes noirs inclinés autour du puits, signes cyan et palette bleu-violet conservés.",
+        "Aucun combattant, HUD ni objet d’une incarnation Anniversary ajouté."
+      ],
+      "adaptations": [
+        "Sol du premier plan beaucoup plus lisible et éclairci ; motifs de plaques redessinés.",
+        "Cadrage presque axial de la source conservé : ce n’est pas une vraie vue latérale orthogonale du niveau.",
+        "Le rayon et les petits signes cyan ont des détails/épaisseurs réinterprétés ; leur identité générale reste la même."
+      ],
+      "strict_fidelity_gaps": [
+        "Répétition exacte des plaques, marquages et épaisseurs de corniches non certifiée.",
+        "Faces cachées et structure du niveau hors champ non documentées.",
+        "Les paliers/vides visibles ne définissent pas à eux seuls une surface de combat et ses collisions."
+      ],
+      "required_for_candidate_integration": []
+    },
+    {
+      "catalog_id": "st_control_room_ce",
+      "name": "Vallée de la salle de contrôle",
+      "catalog_visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "output": {
+        "path": "/tmp/halo-combats-1827faf/assets/stages_wave14/control_room_ce_master_v01.png",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "sha256": "97b389b325c20695776bc8c69e4a7ac3f9d7f85d4b3775b264af03a6c98b5fd9"
+      },
+      "reference": {
+        "path": "/tmp/halo-refs-1827faf/controlroom_ce.jpg",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "f3f54ddbeaa4f2e748bad14abdca424df4a1edcc563673b005c6a87425432b08",
+        "page_url": "https://www.halopedia.org/File:Controlroom.jpg",
+        "direct_url": "https://www.halopedia.org/images/a/a0/Controlroom.jpg?7d266",
+        "source_class": "secondary_CE_classic_screenshot",
+        "web_ref": "turn504201542view1"
+      },
+      "decision": "retain_candidate_with_layout_adaptation_explicit",
+      "reference_geometry_match": "major_signature_preserved_layout_changed",
+      "incarnation": "Halo CE classique, vallée extérieure de la salle de contrôle",
+      "confirmed": [
+        "Pont rocheux naturel devant la façade métallique étagée, et non un pont métallique inventé.",
+        "Pyramide inclinée, arête/rampe centrale, haute colonne technique à lignes cyan, falaises froides et neige présents.",
+        "Pins sombres et petits pylônes lumineux suivent la même logique générale de vallée.",
+        "Ghosts, combattants et corps de la capture retirés ; le décor reste propre."
+      ],
+      "adaptations": [
+        "Caméra abaissée et composition rendue plus frontale ; large bande neigeuse continue ajoutée au premier plan.",
+        "Les arbres sont déplacés et leurs échelles redistribuées, notamment les grands pins latéraux.",
+        "Ravin central raccourci et reculé dans la composition ; son ouverture/son contour ne correspondent plus exactement à la vue source.",
+        "Brume et lumière plus homogènes, contraste gauche/droite atténué."
+      ],
+      "strict_fidelity_gaps": [
+        "La disposition précise des arbres, rochers et contours du ravin ne doit pas être déclarée identique à la capture.",
+        "Le sommet de la colonne reste hors champ, comme dans la capture ; aucune référence du sommet complet fournie.",
+        "La bande de neige avant constitue une adaptation de scène de combat, pas une preuve d’une portion précise du sol du jeu."
+      ],
+      "required_for_candidate_integration": []
+    },
+    {
+      "catalog_id": "st_metropolis_h2",
+      "name": "Pont de New Mombasa",
+      "catalog_visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "output": {
+        "path": "/tmp/halo-combats-1827faf/assets/stages_wave14/metropolis_h2_master_v01.png",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "sha256": "f631e26022ab47b316ab70dd13257c679a00051b468db00dc1c19258743d8892"
+      },
+      "reference": {
+        "path": "/tmp/halo-refs-1827faf/metropolis_h2.jpg",
+        "dimensions": [
+          1600,
+          1200
+        ],
+        "sha256": "734aa9d0c6c27cbdac0b55eb221c8bfdf647177cf64c39d5e7055b2f60c0def0",
+        "page_url": "https://www.halopedia.org/File:H2_MombasaBridge.jpg",
+        "direct_url": "https://www.halopedia.org/images/e/ee/H2_MombasaBridge.jpg?c0229",
+        "source_class": "secondary_Halo2_classic_screenshot",
+        "web_ref": "turn504201542view2"
+      },
+      "decision": "retain_candidate_with_framing_reservations",
+      "reference_geometry_match": "strong_for_major_masses_not_exact_details",
+      "incarnation": "Halo 2 classique, pont de New Mombasa vers la ville",
+      "confirmed": [
+        "Arche verticale arrondie, câbles convergents, garde-corps à panneaux rectangulaires et route centrale conservés.",
+        "Skyline brun composé de grands volumes prismatiques, liaison haute entre tours et ascenseur spatial vertical présents dans la même logique.",
+        "Croiseur Covenant dans le quart supérieur gauche et ciel orange-brun préservent les marqueurs de la capture.",
+        "Débris, corps, véhicules et projectiles ont été dégagés du tablier."
+      ],
+      "adaptations": [
+        "Référence 4:3 recomposée en 16:9 ; cadrage légèrement recentré et route de premier plan élargie.",
+        "La vue reste dirigée dans l’axe du pont : profondeur frontale, pas une vue latérale documentant son flanc.",
+        "Croiseur légèrement réduit/repositionné dans le cadre ; textures de coque et petits éléments réinterprétés.",
+        "Texture de chaussée et liaisons de câbles reconstruites ; précision supplémentaire visible mais non prouvée par la source."
+      ],
+      "strict_fidelity_gaps": [
+        "Nombre exact de câbles, modules de garde-corps, détails de coque du vaisseau et motifs routiers non certifiés.",
+        "L’image ne documente pas le dessous du pont ou ses faces extérieures.",
+        "La résolution de la capture limite les petits volumes urbains ; les détails ajoutés ne constituent pas une restauration validée."
+      ],
+      "required_for_candidate_integration": []
+    },
+    {
+      "catalog_id": "st_cairo_h2",
+      "name": "Station Le Caire",
+      "catalog_visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "output": {
+        "path": "/tmp/halo-combats-1827faf/assets/stages_wave14/cairo_h2_commons_master_v01.png",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "sha256": "5e8a1f26bdd405da6e2e1038dd271494c43527498a92a42e45fdcddf8eb5c12d"
+      },
+      "reference": {
+        "path": "/tmp/halo-refs-1827faf/cairo_h2.jpg",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "1d62da4d8bbce8efcae080942a0fd7d80981fcf3ca15e10732e39e91349b5308",
+        "page_url": "https://www.halopedia.org/File:HTMCC-H2_Cairo_Habitat.jpg",
+        "direct_url": "https://www.halopedia.org/images/e/e8/HTMCC-H2_Cairo_Habitat.jpg?57ceb",
+        "source_class": "official_MCC_E3_2014_presskit_Halo2_classic_screenshot_mirrored_on_halopedia",
+        "web_ref": "turn759399485view0"
+      },
+      "decision": "retain_candidate_with_surface_reservations",
+      "reference_geometry_match": "strong_for_visible_major_masses_and_asymmetry",
+      "incarnation": "Halo 2 classique, Le Caire Commons R-01 / arboretum récréatif",
+      "confirmed": [
+        "Mur haut gris-brun à panneaux et piliers verticaux à gauche ; jardin/plateforme surélevé avec rambarde vitrée à droite.",
+        "Panneaux de soubassement à renforts en X, pots sombres polygonaux, arbres maigres et fougères préservent la disposition caractéristique.",
+        "Verrière étoilée et bandes lumineuses blanches maintenues ; le lieu reste l’arboretum, pas un hangar ou une passerelle de commandement.",
+        "Asymétrie principale gauche mur / droite plateforme conservée."
+      ],
+      "adaptations": [
+        "Fougère du premier plan gauche moins envahissante et sol avant dégagé en bande plus horizontale.",
+        "Feuillage et étoiles plus nets et plus contrastés ; texture de sol/perforations reconstruite.",
+        "Quelques dimensions de bacs, traverses de rambarde et espacement de panneaux redessinés."
+      ],
+      "strict_fidelity_gaps": [
+        "Détails feuille par feuille, nombre de petites étoiles et arrangement exact des trous/rivets non certifiés.",
+        "La vue ne prouve pas l’autre côté du Commons R-01 ni le plan complet de la salle.",
+        "La bande de sol avant reste intégrée à une seule image : pas de calque séparé de feuillage, vitre ou plateforme."
+      ],
+      "required_for_candidate_integration": []
+    }
+  ]
+}

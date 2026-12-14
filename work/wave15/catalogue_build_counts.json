@@ -1,0 +1,70 @@
+{
+  "entries": 256,
+  "legacy_entries": 256,
+  "new_entries": 0,
+  "titles": 112,
+  "titles_with_entries": 50,
+  "by_category": {
+    "boss": 34,
+    "character": 128,
+    "costume": 24,
+    "projectile": 19,
+    "stage": 46,
+    "vfx": 5
+  },
+  "new_by_category": {},
+  "coverage_by_category": {
+    "boss": {
+      "entries": 34,
+      "illustrated": 23,
+      "missing": 11
+    },
+    "character": {
+      "entries": 128,
+      "illustrated": 63,
+      "missing": 65
+    },
+    "costume": {
+      "entries": 24,
+      "illustrated": 7,
+      "missing": 17
+    },
+    "projectile": {
+      "entries": 19,
+      "illustrated": 6,
+      "missing": 13
+    },
+    "stage": {
+      "entries": 46,
+      "illustrated": 15,
+      "missing": 31
+    },
+    "vfx": {
+      "entries": 5,
+      "illustrated": 0,
+      "missing": 5
+    }
+  },
+  "unique_png_assets": 147,
+  "legacy_png_assets": 137,
+  "new_png_assets": 10,
+  "new_png_by_category": {
+    "boss": 1,
+    "character": 4,
+    "costume": 2,
+    "stage": 3
+  },
+  "illustrated_entries": 114,
+  "missing_images": 142,
+  "missing_images_before": 151,
+  "newly_illustrated_entries": 9,
+  "enriched_existing_entries": 0,
+  "corrected_existing_entries": 0,
+  "generation_calls": 13,
+  "generation_successes": 10,
+  "generation_rejections": 3,
+  "certified_1_to_1_assets": 0,
+  "new_animation_clips": 0,
+  "independent_parallax_layers": 0,
+  "original_expansion_counted_separately": true
+}

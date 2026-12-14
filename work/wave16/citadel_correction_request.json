@@ -1,0 +1,7 @@
+{
+  "key": "citadel_h3_rings_reference_v02",
+  "entity": "st_citadel_h3",
+  "ref": "/workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+  "transparent": false,
+  "prompt": "Use case: precise-object-edit. Correct ONLY the distant holographic rings in this Halo 3 Citadel interior master. Keep the existing architecture, exact camera tilt, large nearest ring, medium second ring, materials, lighting, composition and every environment object unchanged. There must be EXACTLY SEVEN floating holographic rings in the whole scene: the existing huge foreground ring is ring 1, the existing large middle ring is ring 2, and ONLY FIVE more progressively smaller rings form the distant row toward image right. Each distant ring must have a single readable circular luminous rim; do not produce doubled circles, extra glowing ring fragments, ghost contours or a chain of more than five distant rings. Clarify the currently crowded far ring contours with restrained bloom and small gaps where needed while preserving the original depth axis. Count 1 foreground + 1 middle + 5 distant = 7 total. Keep the ring base emitters correctly aligned. No other changes; no labels, annotations, text, interface or added objects. Single full-bleed wide 16:9 master stage image."
+}

@@ -1,0 +1,59 @@
+{
+  "version": 13,
+  "checkedAt": "2026-12-14T10:14:13.063Z",
+  "scope": "DOM simulé : gestionnaires réels, filtres, fiches et navigation hors ligne ; aucun contrôle navigateur, CSS ou appareil",
+  "success": true,
+  "count": 10,
+  "checks": [
+    {
+      "name": "ouverture hors ligne : les données embarquées initialisent l’interface et ses compteurs sans réseau",
+      "passed": true
+    },
+    {
+      "name": "l’ancre #nouveautes active le filtre et ne montre que les fiches portant un PNG V13",
+      "passed": true
+    },
+    {
+      "name": "désactivation du filtre et pagination préservent les fiches historiques sans répétition",
+      "passed": true
+    },
+    {
+      "name": "la catégorie se combine au filtre du dernier lot par les vrais boutons",
+      "passed": true
+    },
+    {
+      "name": "recherche normalisée et filtre d’œuvre trouvent le sujet sans mélanger son incarnation",
+      "passed": true
+    },
+    {
+      "name": "la fiche ouvre le PNG préféré entier, ses références et le statut de prototype limité",
+      "passed": true
+    },
+    {
+      "name": "navigation de fiche et fermeture restent dans la sélection filtrée",
+      "passed": true
+    },
+    {
+      "name": "sélection d’une variante historique et erreur d’image ne modifient jamais le catalogue",
+      "passed": true
+    },
+    {
+      "name": "les manquants conservent une fiche consultable sans PNG fictif ni verrou de paiement",
+      "passed": true
+    },
+    {
+      "name": "une recherche vide affiche un état explicite et sa réinitialisation restaure le catalogue",
+      "passed": true
+    }
+  ],
+  "dataSnapshot": {
+    "entries": 256,
+    "pngs": 123,
+    "latestEntries": 11
+  },
+  "testedFiles": {
+    "prototype/halo_universe_v13.html": "78a7454cebad17f5de3ba0c0306ea94e228e5eeb9aa81172d2a522a67a6b7e52",
+    "prototype/universe_v13/catalog.js": "d32667c75bae66cef23f7cb52fa0925af5782410cb2033d3c3d474ab340cb522",
+    "prototype/universe_v13/app.js": "94dc48d66aa088d1ca0d0ada399a6e3f72bd4a043944b45b927d227cecb9b12c"
+  }
+}

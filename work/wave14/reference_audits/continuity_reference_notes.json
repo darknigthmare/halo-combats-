@@ -1,0 +1,79 @@
+{
+  "checked_on": "2026-12-14",
+  "purpose": "Reference audit only; no generated assets and no repository mutations",
+  "entries": [
+    {
+      "id": "jul_mdama_h4",
+      "local_reference": "/tmp/halo-refs-1827faf/jul_mdama_h4.png",
+      "inspection_preview": "/tmp/halo-refs-1827faf/jul_mdama_h4_inspection.png",
+      "page": "https://www.halopedia.org/File:H4-JulMdama-ScanRender.png",
+      "direct_image": "https://www.halopedia.org/images/8/81/H4-JulMdama-ScanRender.png?9bfa4",
+      "provenance": "Published-art scan hosted by Halopedia; file page lacks precise original publication attribution. Do not claim verified official press-kit provenance.",
+      "observed_visual_locks": [
+        "Entire figure from high helmet to broad armored feet; front view with one leg flexed.",
+        "Deep blue-black curved shell armor with raised fins and blue cyan small lamps; uncovered upper arms with pale grey mottled/reptilian skin.",
+        "Large cyan holographic glyph at forehead; distinct white glyphs on chest and both outer arm plates. Keep source asymmetries rather than mirroring.",
+        "Long exposed arms, hand/claw anatomy and digitigrade alien legs; preserve Halo 4 design rather than Halo 5 model.",
+        "Hands empty in reference; adding an energy sword would require independent reference."
+      ],
+      "limitations": [
+        "The file contains visible scans, page lines and partially clipped printed text behind silhouette. These are not character graphics and must not be copied.",
+        "Back and hidden sides are not documented by this image."
+      ]
+    },
+    {
+      "id": "ava_lang_raven",
+      "local_references": [
+        "/tmp/halo-refs-1827faf/ava_lang_raven.png",
+        "/tmp/halo-refs-1827faf/ava_lang_profile.png"
+      ],
+      "inspection_previews": [
+        "/tmp/halo-refs-1827faf/ava_lang_raven_inspection.png",
+        "/tmp/halo-refs-1827faf/ava_lang_profile_inspection.png"
+      ],
+      "pages": [
+        "https://www.halopedia.org/File:HFR-Ava.png",
+        "https://www.halopedia.org/File:HFR_AvaLang_Render_Profile.png"
+      ],
+      "direct_images": [
+        "https://www.halopedia.org/images/3/35/HFR-Ava.png?e2095",
+        "https://www.halopedia.org/images/e/e1/HFR_AvaLang_Render_Profile.png?3820d"
+      ],
+      "provenance": "Both file pages explicitly identify official Halo Fireteam Raven press kit with original filenames FireteamRaven_Render_SpartansLineUp_HelmetsOff1.png and FireteamRaven_Render_SpartanLang_Profile.png.",
+      "primary_source_locator": "https://www.halowaypoint.com/en-us/forums/92f069f023a1483db48c88ce05eb4ccf/topics/halo-fireteam-raven-community-content-care-pack/f38ead46-d2bd-4813-9ef3-7dd1f8c82ccf/posts",
+      "observed_visual_locks": [
+        "Purple painted chest/arms/knees/shins against worn charcoal-grey metal and black fabric undersuit.",
+        "Front unhelmeted reference: short swept black hair, central LANG chest plate above white UNSC eagle, two front abdomen pouches and strap belt.",
+        "Front reference holds purple/dark ODST helmet under right arm (viewer left); no duplicate helmet when generating helmeted version.",
+        "Profile reference shows worn helmet with rounded top, thin purple stripes, dark blue/purple visor and segmented cheek/mouth shell.",
+        "One lowered MA5B rifle in profile reference; dark barrel, broad grey casing, sling/gear and compact backpack visible.",
+        "Long black fabric thighs and segmented shin armor; avoid changing into Mjolnir Spartan body proportions."
+      ],
+      "limitations": [
+        "Any fighting pose would be an adaptation of official model renders, not extracted animation.",
+        "No automatic mirroring: preserve labeled and asymmetric equipment."
+      ]
+    },
+    {
+      "id": "ethan_graves_raven",
+      "local_reference": "/tmp/halo-refs-1827faf/ethan_graves_raven.png",
+      "inspection_preview": "/tmp/halo-refs-1827faf/ethan_graves_raven_inspection.png",
+      "page": "https://www.halopedia.org/File:HFR_Ethan_Graves_render.png",
+      "direct_image": "https://www.halopedia.org/images/2/27/HFR_Ethan_Graves_render.png?6d096",
+      "provenance": "Official Halo Fireteam Raven press kit, original filename FireteamRaven_Render_SpartanGraves_Action.png; metadata from Halopedia.",
+      "primary_source_locator": "https://www.halowaypoint.com/en-us/forums/92f069f023a1483db48c88ce05eb4ccf/topics/halo-fireteam-raven-community-content-care-pack/f38ead46-d2bd-4813-9ef3-7dd1f8c82ccf/posts",
+      "observed_visual_locks": [
+        "Whole helmeted ODST in blue steel/charcoal armor over black fabric.",
+        "Three-quarter front stance aimed right; both hands hold MA5B, feet spread with one knee bent.",
+        "MA5B long broad light silver-grey upper casing, black lower receiver/barrel, small green detail. Do not swap an MA40/BR/DMR.",
+        "Dark blue visor, rounded helmet roof with longitudinal plates; prominent angular shoulder/chest and calf armor.",
+        "Knife horizontally strapped outside right forearm in view, plus waist pouches and front groin flap.",
+        "Keep conventional ODST proportions and blue worn surface pattern rather than Mjolnir armor."
+      ],
+      "limitations": [
+        "Chest name label is partly occluded by arm/weapon in action image. Do not invent unreadable label text.",
+        "Arm/weapon overlaps make certain hidden edges uncertain."
+      ]
+    }
+  ]
+}

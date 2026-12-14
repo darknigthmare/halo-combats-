@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "wave": 13,
+  "audited_on": "2026-12-14",
+  "reviewer": "audit_halo independent sub-agent",
+  "scope": "Visual sourcing packet. Official and mirrored reference images remain work references and are not newly created assets. No images were modified.",
+  "repo": "https://github.com/darknigthmare/halo-combats-",
+  "baseline": {
+    "branch": "main",
+    "commit": "1e4c3c2548fd1ef4488df5eaa8bed5731fa81bf9",
+    "catalog": "data/universe_catalog_v10.json",
+    "catalog_entries": 256,
+    "illustrated_entries": 84,
+    "missing_art_entries": 172,
+    "existing_unique_png": 111,
+    "v12_recovered": false,
+    "note": "Baseline established before wave13 changes. PR7 contains V10. PR8 adds optional tooling; no V12 catalogue in repository."
+  },
+  "rules": [
+    "One standalone full subject per generated transparent PNG; no automatic mirroring.",
+    "An inspected reference does not certify unseen surfaces, animation, collisions or gameplay.",
+    "Source labels distinguish official original content mirrored by Halopedia, artist portfolio material, and uploader screenshots.",
+    "Source date/version is preserved; prerelease and cropped references are qualified."
+  ],
+  "supporting_primary_pages": [
+    {
+      "url": "https://news.microsoft.com/stories/halo5/",
+      "role": "Official Kelly identity/HERMES and shotgun context; not a substitute for the exact visual render."
+    },
+    {
+      "url": "https://www.halowaypoint.com/en-us/news/start-your-spartan-journey-on-dec-8",
+      "role": "Official Agryna/Academy identity context; not the source of the uploader screenshot."
+    },
+    {
+      "url": "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+      "role": "Official weapon inventory identity context. No contemporary balance values imported into the project contract."
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "kelly_h5",
+      "name": "Kelly-087 — Halo 5",
+      "category": "character",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_reference_ready",
+      "visual_prompt_notes": [
+        "Silhouette élancée ; armure HERMES GEN2 bleu-gris ardoise, sous-combinaison noire, taille étroite et longues jambes.",
+        "Très grande visière arrondie or/ambre, mentonnière grise épaisse ; fin liseré jaune/or aux plaques du thorax, épaules, hanches, tibias et bottes.",
+        "Fusil à pompe noir tenu à deux mains en diagonale, crosse en haut à gauche de l’image, bouche vers le bas à droite. Main droite anatomique à la gâchette et gauche au support."
+      ],
+      "limits": [
+        "Conserver le fusil du render fourni sans lui substituer un DMR, une lunette ou le casque ARGUS. Le modèle précis de fusil de ce render promotionnel n’est pas assimilé automatiquement à Oathsworn.",
+        "Dos et côté opposé non visibles."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/kelly_h5.png",
+          "source_page": "https://www.halopedia.org/File:H5G-Render-Kelly.png",
+          "direct_image_url": "https://www.halopedia.org/images/b/b6/H5G-Render-Kelly.png?71a63",
+          "source_class": "official_presskit_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            540,
+            1020
+          ],
+          "mode": "RGBA",
+          "bytes": 568284,
+          "sha256": "d440a19986e12e4dfa8829f55ca46215a5d0c2859ead1dc1e7a44ce21dbfc9a8",
+          "primary_or_original_source": "https://web.archive.org/web/20150629031730/https://www.halowaypoint.com/en-us/games/halo-5-guardians/xbox-one"
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "romeo_odst",
+      "name": "Kojo Romeo Agu — Halo 3 ODST",
+      "category": "character",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_reference_ready",
+      "visual_prompt_notes": [
+        "Sous-combinaison et plaques olive très sombre/noir ; thorax bleu usé et grosse épaulière bleu pâle à gauche anatomique, donc à droite de cette vue frontale.",
+        "Casque ODST à visière bleu-vert sombre ; module optique à deux objectifs ronds, grand et petit, fixé au-dessus du côté droit anatomique du casque.",
+        "Gants laissant les extrémités des doigts nues, poches utilitaires aux cuisses et jambes. Long fusil de précision avec lunette et bipied, canon entièrement visible."
+      ],
+      "limits": [
+        "Ne pas remplacer par une armure MJOLNIR.",
+        "Le dépôt files.bungie.org est l’archive communautaire HBO, pas un site de Bungie Studios ; le contenu qu’il archive est un press kit officiel."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/romeo_odst.png",
+          "source_page": "https://www.halopedia.org/File:Halo3_ODST_Romeo.png",
+          "direct_image_url": "https://www.halopedia.org/images/4/48/Halo3_ODST_Romeo.png?78bb8",
+          "source_class": "official_presskit_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            1985,
+            2674
+          ],
+          "mode": "RGBA",
+          "bytes": 3529901,
+          "sha256": "72932c4b25c5fed4935c894cbf4a388310797b29f653331707b867612556cb15",
+          "primary_or_original_source": "https://files.bungie.org/odst_assets/"
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "agryna_infinite",
+      "name": "Laurette Agryna — Halo Infinite",
+      "category": "character",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_reference_ready",
+      "visual_prompt_notes": [
+        "Personnage debout bras croisés. Casque, épaules, haut du thorax, genoux et dessus des mains ivoire/crème ; membres et bassin gris sauge ; sous-combinaison noire.",
+        "Grande visière miroir bleue. Module caméra à deux optiques au côté droit anatomique du casque, à gauche de la vue frontale.",
+        "Emblème UNSC jaune sur le thorax et écusson/lion jaune sur le bassin ; peinture usée. Mains sans arme."
+      ],
+      "limits": [
+        "Capture réalisée par un contributeur dans le tutoriel Academy, pas render promotionnel officiel.",
+        "Bras croisés masquent le thorax ; dos et bras décroisés non documentés."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/agryna_infinite.jpg",
+          "source_page": "https://www.halopedia.org/File:HINF_Commander_Agryna_armor.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/a/a1/HINF_Commander_Agryna_armor.jpg?6d856",
+          "source_class": "uploader_game_screenshot",
+          "visually_inspected": true,
+          "dimensions": [
+            999,
+            1992
+          ],
+          "mode": "RGB",
+          "bytes": 1281234,
+          "sha256": "887f1eaa995b818f0e9acb69217a9617d13d48703dd050b1e9615bbfeda1949d",
+          "limits": "Capture de jeu 2021, attribuée au contributeur Necrontir."
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "let_volir_hw2",
+      "name": "Let ’Volir — Halo Wars 2",
+      "category": "character",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_reference_ready",
+      "visual_prompt_notes": [
+        "Sangheili élancé à peau noire ; armure rouge sombre, argent et noire. Haute crête bifide rouge bordée d’argent et grand col ovale très marqué.",
+        "Épaules rouges ; avant-bras argent ; cuisses noires bordées d’argent ; longues jambières argent et pieds fendus.",
+        "Mains vides légèrement écartées à quatre doigts ; mandibules protégées. Préserver la vue trois-quarts du render et ses volumes, sans arme ajoutée."
+      ],
+      "limits": [
+        "Modèle cinématique Blur ; cette incarnation ne constitue pas une preuve de détails du modèle RTS à petite échelle.",
+        "Source primaire de l’artiste identifiée mais page ArtStation limitée à son interface de connexion durant la recherche ; image visible via le miroir Halopedia."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/let_volir_hw2.jpg",
+          "source_page": "https://www.halopedia.org/File:HW2_LetVolir_Render_1.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/2/28/HW2_LetVolir_Render_1.jpg?8ab29",
+          "source_class": "credited_creator_render_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            1832,
+            2000
+          ],
+          "mode": "RGB",
+          "bytes": 754981,
+          "sha256": "6020607a90a87d903289ba27e50dceadc8d1355eb0f8b9f9714e18baa5f0f0bb",
+          "primary_or_original_source": "https://www.artstation.com/artwork/2G2qY",
+          "limits": "David Munoz Velazquez : model/textures/lookdev pour Blur ; peau Sangheili créditée à Mathieu Aerni."
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "grunt_heavy_reach",
+      "name": "Unggoy Heavy — Halo Reach",
+      "category": "character",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_reference_ready",
+      "visual_prompt_notes": [
+        "Silhouette courte et trapue, jambes courtes, grands pieds griffus ; peau gris-brun plissée et avant-bras nus hérissés.",
+        "Armure vert olive ; gros masque intégral à deux oculaires circulaires possédant chacun une fente cyan horizontale, respirateur rond au centre ; réservoir de méthane bombé vert.",
+        "Fuel Rod Gun de Reach, dit Korva, grand carénage ocre/or anguleux, tenu par la main droite anatomique visible à gauche de l’image. Main gauche libre."
+      ],
+      "limits": [
+        "Ne pas mélanger le casque Heavy Reach avec un Grunt Minor orange ou la géométrie des autres jeux.",
+        "Détourage de miroir ; le fichier source presskit était JPG."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/grunt_heavy_reach.png",
+          "source_page": "https://www.halopedia.org/File:HReach_-_Heavy_Unggoy.png",
+          "direct_image_url": "https://www.halopedia.org/images/4/42/HReach_-_Heavy_Unggoy.png?eed48",
+          "source_class": "official_presskit_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            920,
+            980
+          ],
+          "mode": "RGBA",
+          "bytes": 894858,
+          "sha256": "e887764edae040cd74972d70814f36066982a529ff5f4ffd5c8b3215b27b6cfe",
+          "primary_or_original_source": "https://web.archive.org/web/20110905043313/http://www.bungie.net/projects/reach/images.aspx?c=53&page=0"
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "didact_h4",
+      "name": "Ur-Didacte masqué — Halo 4",
+      "category": "character",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_reference_ready",
+      "visual_prompt_notes": [
+        "Humanoïde très grand et massif ; masque métallique fermé à traits squelettiques, yeux orange ; armure charbon et argent, minces rainures lumineuses orange.",
+        "Épaulières pointues séparées ou flottantes, tissu rouge sombre autour du haut des épaules et du cou ; sous-combinaison noire et or nervurée.",
+        "Grande main droite anatomique ouverte levée, main gauche abaissée, doigts griffus. Sans arme et sans visage découvert."
+      ],
+      "limits": [
+        "Rim-light bleu du render à distinguer d’une peinture d’armure bleue.",
+        "Source primaire Kolby Jukes identifiée ; page ArtStation partiellement accessible. Un ancien commentaire d’upload mal étiqueté Halo Infinite ne remplace pas l’identification courante Halo4."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/didact_h4.png",
+          "source_page": "https://www.halopedia.org/File:Didact_Masked_Render.png",
+          "direct_image_url": "https://www.halopedia.org/images/c/c5/Didact_Masked_Render.png?8639f",
+          "source_class": "credited_creator_render_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            1230,
+            1857
+          ],
+          "mode": "RGBA",
+          "bytes": 2141412,
+          "sha256": "b6408096cb0d2fce56ffa38b08d4466c822f10a0b2e3026bb91848750a1a2bbd",
+          "primary_or_original_source": "https://www.artstation.com/artwork/RnY4D"
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "knight_h4",
+      "name": "Chevalier standard — Halo 4",
+      "category": "character",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_reference_ready",
+      "visual_prompt_notes": [
+        "Grande carapace très large aux épaules, tête projetée basse à visage/crâne métallique, gris métallique et articulations noires éclairées d’orange.",
+        "Longues jambes étroites et pieds griffus, petits bras internes sous le thorax.",
+        "Fusil/canon du côté droit anatomique, à gauche de l’image ; lame longue au bras gauche anatomique. Dans la pose Standard retenue, la pointe traverse vers la gauche de l’image."
+      ],
+      "limits": [
+        "La source Standard est un détourage de capture de jeu dont la provenance originale est manquante sur la page ; ne pas la qualifier de presskit officiel.",
+        "Le render E3 officiel montre une autre pose avec la lame vers la droite. Une direction différente n’est pas à elle seule une erreur anatomique : la correction V01 porte sur la pose choisie.",
+        "Ne pas confondre avec Chevalier Battlewagon/Lancer ni Halo5."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/knight_h4.png",
+          "source_page": "https://www.halopedia.org/File:H4-Knight-Standard.png",
+          "direct_image_url": "https://www.halopedia.org/images/8/88/H4-Knight-Standard.png?c1c92",
+          "source_class": "game_screenshot_crop_source_incomplete",
+          "visually_inspected": true,
+          "dimensions": [
+            2600,
+            2210
+          ],
+          "mode": "RGBA",
+          "bytes": 3693657,
+          "sha256": "0eede0295ec260c0e6212dafcdc2751d33d4a2ec58f453d8699cede7256b2c0f"
+        },
+        {
+          "file": "work/wave13/references/knight_h4_e3.png",
+          "source_page": "https://www.halopedia.org/File:H4-Knight.png",
+          "direct_image_url": "https://www.halopedia.org/images/d/d5/H4-Knight.png?4acee",
+          "source_class": "official_presskit_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            1800,
+            2080
+          ],
+          "mode": "RGBA",
+          "bytes": 2278724,
+          "sha256": "39078bf47a9a207e103fca902f70c730afbab8a34e5bb7b9b0a7550c89ce45da",
+          "primary_or_original_source": "http://halo.xbox.com/en-us/Universe/Detail/e3-2012-halo-4-renders/600518a8-d6fd-4c01-9f46-d9a97fcd9cc1",
+          "limits": "Pose dynamique E3 2012 différente de Standard ; ne pas fusionner les deux poses."
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "costume_chief_ce_mark_v",
+      "name": "John-117 — Mark V CE classique",
+      "category": "costume",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_reference_ready",
+      "visual_prompt_notes": [
+        "Mark V classique polygonal, vert olive assez vif et réfléchissant, large visière or/noir, mentonnière épaisse ventilée.",
+        "Épaulières anguleuses volumineuses, sous-combinaison noire nervurée, ceinture utilitaire noire ; petits témoins blanc-bleu sur biceps et cuisse.",
+        "Bottes épaisses à semelle noire, armure de tibia simple ; MA5B tenu à deux mains en visant vers la caméra."
+      ],
+      "limits": [
+        "Rendu du modèle de jeu par un contributeur, pas preuve de presskit officiel.",
+        "Le fichier HCE-MarkVCropped.png coupe les jambes : utiliser HCE-MarkV.png pour le personnage entier.",
+        "Ne pas importer la géométrie Anniversary, Campaign Evolved ou Infinite dans cette variante."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/chief_ce_full.png",
+          "source_page": "https://www.halopedia.org/File:HCE-MarkV.png",
+          "direct_image_url": "https://www.halopedia.org/images/3/31/HCE-MarkV.png?1359d",
+          "source_class": "uploader_game_model_render",
+          "visually_inspected": true,
+          "dimensions": [
+            1344,
+            3018
+          ],
+          "mode": "RGBA",
+          "bytes": 2757620,
+          "sha256": "22c30f08ec17ef07a1998e461e10d2dd3c8d0606fe62441dcd20f75e2eceb54e"
+        },
+        {
+          "file": "work/wave13/references/chief_ce_classic.png",
+          "source_page": "https://www.halopedia.org/File:HCE-MarkVCropped.png",
+          "direct_image_url": "https://www.halopedia.org/images/3/32/HCE-MarkVCropped.png?2cf59",
+          "source_class": "uploader_game_model_render",
+          "visually_inspected": true,
+          "dimensions": [
+            1344,
+            1810
+          ],
+          "mode": "RGBA",
+          "bytes": 2251188,
+          "sha256": "536aab6fbaa4277e30fc9d2f4faa2e33a364960918e2091c4131330b18d3e410",
+          "limits": "Secondaire : recadrage aux cuisses, insuffisant seul pour la fidélité des pieds."
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "chief_h2_classic",
+      "name": "John-117 — Halo 2 classique",
+      "category": "costume",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_promotional_reference_ready",
+      "visual_prompt_notes": [
+        "Mark VI olive usé sur combinaison noire, casque à visière dorée plus étroite et anguleuse que CE ; thorax compact et abdomen noir nervuré.",
+        "Grandes genouillères, bottes vertes et semelles sombres. Fusil à pompe noir M90 à deux mains, bas en diagonale vers la droite de l’image.",
+        "Conserver proportions et angles du render ; ne pas ajouter un numéro 117 blanc absent de cette référence."
+      ],
+      "limits": [
+        "Image du presskit OXM juin2004, donc prérelease. Elle ne suffit pas à certifier tous détails du modèle retail Halo2.",
+        "Ne pas la mélanger avec Halo2 Anniversary."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/chief_h2_classic.png",
+          "source_page": "https://www.halopedia.org/File:Halo2-MasterChiefShotgun.png",
+          "direct_image_url": "https://www.halopedia.org/images/f/f9/Halo2-MasterChiefShotgun.png?05ec2",
+          "source_class": "official_prerelease_presskit_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            800,
+            1280
+          ],
+          "mode": "RGBA",
+          "bytes": 527271,
+          "sha256": "0b3ffa7cc55610f901de4e86124efc904b9038769ddfe70414f26f35d5a7d3f8",
+          "primary_or_original_source": "http://halo.bungie.net/projects/halo2/",
+          "limits": "Original oxm-chiefshotgun-040204.jpg ; OXM juin2004."
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "chief_h3_markvi",
+      "name": "John-117 — Halo 3",
+      "category": "costume",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "secondary_low_resolution_only",
+      "visual_prompt_notes": [
+        "Mark VI olive/tan usé, visière or et noir, plaques segmentées sur combinaison noire. Personnage entier, arme noire abaissée à droite anatomique et main opposée ouverte.",
+        "Tibias et genouillères volumineux ; silhouette H3 à garder distincte des armures GEN2."
+      ],
+      "limits": [
+        "Seulement300×459 pixels et source originale non explicitée : référence secondaire insuffisante pour certifier microdétails ou génération1:1 à grande résolution.",
+        "Trouver un render officiel plus grand ou captures retail supplémentaires avant validation.",
+        "Complément officiel2560×1440 retrouvé et inspecté, mais il montre seulement le haut du corps dans une version prérelease de Crow’s Nest. Il ne résout pas la validation entière retail."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/chief_h3.png",
+          "source_page": "https://www.halopedia.org/File:H3_Master_Chief_pose.png",
+          "direct_image_url": "https://www.halopedia.org/images/c/c9/H3_Master_Chief_pose.png?6cc03",
+          "source_class": "mirror_origin_not_documented",
+          "visually_inspected": true,
+          "dimensions": [
+            300,
+            459
+          ],
+          "mode": "RGBA",
+          "bytes": 170366,
+          "sha256": "1e783bdbc02b38e98813ae2afdf37fd8ba12a0046e0645ddb21197cd2f45f973"
+        },
+        {
+          "file": "work/wave13/references/chief_h3_presskit.jpg",
+          "source_page": "https://www.halopedia.org/File:H3_MasterChiefhighres.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/0/02/H3_MasterChiefhighres.jpg?f66eb",
+          "source_class": "official_prerelease_presskit_game_screenshot_mirrored",
+          "primary_or_original_source": "http://halo.bungie.net/projects/Halo3/",
+          "visually_inspected": true,
+          "dimensions": [
+            2560,
+            1440
+          ],
+          "mode": "RGB",
+          "bytes": 2602664,
+          "sha256": "eab1938f852ce323f1e78a12903a19b135494e8e0a0844d3a4845d3b6959bad0",
+          "limits": "Gros plan du haut du corps avec MA5C, version prérelease de Crow’s Nest. Les jambes sont coupées ; appoint officiel de casque/torse/arme seulement."
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "chief_h5_markvi",
+      "name": "John-117 — Halo 5",
+      "category": "costume",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_reference_ready",
+      "visual_prompt_notes": [
+        "Mark VI GEN2 olive mat ; grande visière or à texture alvéolée, mentonnière gris-olive détaillée et cou noir.",
+        "Thorax arrondi fragmenté en plaques, épaules latérales rectangulaires, grands vides noirs aux aisselles et à l’aine, jambes vertes segmentées.",
+        "MA5D noir à deux mains en diagonale, crosse en haut gauche et canon en bas droite. Ne pas ajouter de numéro117 blanc absent du render."
+      ],
+      "limits": [
+        "Vue de face trois-quarts : dos et équipements masqués non documentés."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/chief_h5.png",
+          "source_page": "https://www.halopedia.org/File:H5G-MarkVI-GEN2.png",
+          "direct_image_url": "https://www.halopedia.org/images/2/2c/H5G-MarkVI-GEN2.png?06dd8",
+          "source_class": "official_presskit_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            713,
+            1080
+          ],
+          "mode": "RGBA",
+          "bytes": 661465,
+          "sha256": "d40e0fdb502945573757dedabdfbca9a452937e799b3aa4454623a11c5e1e0dc",
+          "primary_or_original_source": "https://web.archive.org/web/20150629031730/https://www.halowaypoint.com/en-us/games/halo-5-guardians/xbox-one"
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "boss_mantis_h4",
+      "name": "Mantis — Halo 4",
+      "category": "boss",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "full_body_reference_ready",
+      "visual_prompt_notes": [
+        "Cockpit blindé cuboïde gris-vert sur taille centrale étroite ; longues jambes mécaniques à articulations noires et pistons, larges patins bas.",
+        "Mitrailleuse montée au bras droit anatomique, à gauche des références de face ; ensemble de cinq tubes lance-roquettes au bras gauche, à droite de l’image.",
+        "Grande pièce circulaire/disque visible près du haut de l’ensemble missiles ; boîtiers rectangulaires, peu de surfaces arrondies. Conserver les jambes minces du modèle."
+      ],
+      "limits": [
+        "Render officiel entier à préférer au concept. La capture MCC officielle documente les armes et dessous en forte contre-plongée mais coupe les pieds.",
+        "Aucun propulseur ou bras robotique à main ajoutés."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/mantis_h4.jpg",
+          "source_page": "https://www.halopedia.org/File:H4_PK_Mantis_Render.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/5/51/H4_PK_Mantis_Render.jpg?165f9",
+          "source_class": "official_presskit_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            1280,
+            720
+          ],
+          "mode": "RGB",
+          "bytes": 184143,
+          "sha256": "95a9a35e5b5a2de4ce4d86215187e2fc6193076c5444bf4a89b20a099eb710fd",
+          "primary_or_original_source": "http://halo.xbox.com/en-us/Universe/detail/newly-released-halo-4-renders-/48a60682-c7b8-48f3-8834-8bdbc402f656"
+        },
+        {
+          "file": "work/wave13/references/mantis_h4_ingame.jpg",
+          "source_page": "https://www.halopedia.org/File:HTMCC-H4_PressKit_Mantis.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/e/e7/HTMCC-H4_PressKit_Mantis.jpg?48f33",
+          "source_class": "official_presskit_game_screenshot_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            2560,
+            1440
+          ],
+          "mode": "RGB",
+          "bytes": 269247,
+          "sha256": "9eaed61051984cdf51d7d71ae637d829bbbed7135fd7e9ac6e065ee6f9807eb1",
+          "primary_or_original_source": "https://www.halowaypoint.com/news/halo-mcc-july-2023-update",
+          "limits": "Campagne Infinity ; pieds coupés, éclairage vert de hangar."
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "proj_dynamo_infinite",
+      "name": "Grenade dynamo — Halo Infinite",
+      "category": "projectile",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "single_object_reference_ready",
+      "visual_prompt_notes": [
+        "Long manche brun gainé en spirale ; tête large cylindrique en acier sombre avec deux rangées de pastilles circulaires sur le flanc.",
+        "Deux ailettes argentées montantes sur les côtés, sommet en couronne crénelée. Anneaux jaunes lumineux sous la couronne, sous la tête et au pommeau.",
+        "Petit témoin cyan sur le cylindre juste au-dessus du manche. Préparer une grenade entière isolée, pas un nuage électrique."
+      ],
+      "limits": [
+        "Le gros plan est issu de la technical preview de septembre2021. Une capture de campagne retail a maintenant été inspectée via sa vignette serveur1600×900 : forme générale, ailettes, tête à pastilles, manche et anneaux jaunes concordent. Les détails fins et faces cachées ne sont pas certifiés.",
+        "Un PNG statique ne constitue ni animation de rotation ni éclair, ni implémentation du statut shock."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/dynamo_infinite.png",
+          "source_page": "https://www.halopedia.org/File:HINF_DynamoGrenade.png",
+          "direct_image_url": "https://www.halopedia.org/images/1/1a/HINF_DynamoGrenade.png?cc486",
+          "source_class": "uploader_prerelease_game_screenshot",
+          "visually_inspected": true,
+          "dimensions": [
+            1657,
+            2751
+          ],
+          "mode": "RGBA",
+          "bytes": 3352751,
+          "sha256": "85eb390d582db8ce32ce3efe832c5b97575ae3af11fb1affc67ef975777396ba"
+        },
+        {
+          "file": "work/wave13/references/dynamo_campaign.png",
+          "source_page": "https://www.halopedia.org/File:HINF_DynamoGrenades.png",
+          "direct_image_url": "https://www.halopedia.org/images/8/8e/HINF_DynamoGrenades.png?a5b56",
+          "source_class": "uploader_game_screenshot",
+          "visually_inspected": true,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "mode": "RGB",
+          "bytes": 11414466,
+          "sha256": "4fb23e0e9b2c6b88b98722fdde696c5ceca8874c74dce751062c8bbb7cb9a7cb",
+          "limits": "Capture campagne montrant quatre grenades posées sur une caisse ; comparaison de silhouette seulement, vue arrière/inférieure différente du gros plan.",
+          "visual_inspection_method": "Via the publisher-served 1600×900 thumbnail of this exact image; original file retained unchanged."
+        },
+        {
+          "file": "work/wave13/references/dynamo_campaign_preview.png",
+          "source_page": "https://www.halopedia.org/File:HINF_DynamoGrenades.png",
+          "direct_image_url": "https://www.halopedia.org/images/thumb/8/8e/HINF_DynamoGrenades.png/1600px-HINF_DynamoGrenades.png?20240702184605",
+          "source_class": "uploader_game_screenshot_server_thumbnail",
+          "visually_inspected": true,
+          "dimensions": [
+            1600,
+            900
+          ],
+          "mode": "RGB",
+          "bytes": 1921166,
+          "sha256": "6f441aef40a2074605c42810af50eaa4e84e01593bc3e02f33bcb56d57b0de61",
+          "derivative_of_reference": "work/wave13/references/dynamo_campaign.png",
+          "limits": "Vignette fournie par le serveur Halopedia, aucune modification locale ; quatre grenades retail visibles."
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "proj_skewer_infinite",
+      "name": "Empaleur — projectile Halo Infinite",
+      "category": "projectile",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "single_object_reference_ready",
+      "visual_prompt_notes": [
+        "Pic métallique noir très long sans ailettes : pointe conique effilée, large anneau bronze à sa base puis épaulement noir.",
+        "Collier étroit or pâle entre épaulement et long fût cylindrique ; arrière arrondi.",
+        "La capture montre une traînée rouge/orange derrière l’objet. Pour un sprite de projectile matériel, garder le pic distinct du FX et ne pas reprendre le décor Academy."
+      ],
+      "limits": [
+        "Capture de jeu réalisée par un contributeur ; pas render officiel isolé.",
+        "Ne pas convertir ce projectile en missile à ailettes ou en balle de fusil classique."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/skewer_projectile.png",
+          "source_page": "https://www.halopedia.org/File:HINF_Skewer_Projectile.png",
+          "direct_image_url": "https://www.halopedia.org/images/2/27/HINF_Skewer_Projectile.png?a288a",
+          "source_class": "uploader_game_screenshot",
+          "visually_inspected": true,
+          "dimensions": [
+            1791,
+            1326
+          ],
+          "mode": "RGBA",
+          "bytes": 3957465,
+          "sha256": "6cd8ae1ce63c160abccf4dcf9de01e8cbe4c9639dcee63b5cffb929d342939c1"
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "st_truth_hangar_ce",
+      "name": "Truth and Reconciliation — hangar CE classique",
+      "category": "stage",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "architecture_reference_ready_not_parallax",
+      "visual_prompt_notes": [
+        "Intérieur Covenant sombre bleu-violet ; volume rectangulaire très haut sur plusieurs niveaux, fines colonnes verticales violettes et tracés lumineux bleus.",
+        "Coursives en balcon et sol inférieur portant des caisses violettes ; boucliers déployables fins mauves sur la coursive, Spirit visible en haut à gauche.",
+        "Vue en plongée depuis un bord de baie ; grandes portes bleues à motifs en zigzag, plateformes et ouverture latérale conservées dans leur disposition visible."
+      ],
+      "limits": [
+        "Capture1280×800 CE classique, pas Anniversary ni Campaign Evolved.",
+        "Caméra en plongée sombre ; la conversion en décor latéral implique une interprétation qui doit rester signalée.",
+        "Aucune couche de parallaxe séparée ni occlusion arrière prouvée par cette seule image."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/truth_reconciliation_hangar_ce.jpg",
+          "source_page": "https://www.halopedia.org/File:Cc_bay3.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/1/12/Cc_bay3.jpg?12d34",
+          "source_class": "uploader_game_screenshot",
+          "visually_inspected": true,
+          "dimensions": [
+            1280,
+            800
+          ],
+          "mode": "RGB",
+          "bytes": 597393,
+          "sha256": "1ee5c0f1b746b6f4c57bc493b4cd6f9c2c26ee5297d9caa1d8884cbe9071604a"
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    },
+    {
+      "entity_id": "st_guardian_h3",
+      "name": "Guardian — Halo 3",
+      "category": "stage",
+      "baseline_v10": "missing_art",
+      "reference_readiness": "multi_view_architecture_reference_ready_not_parallax",
+      "visual_prompt_notes": [
+        "Immenses troncs moussus et lianes autour de plateformes Forerunner gris froid suspendues au-dessus du vide ; brume turquoise profonde.",
+        "Plateforme centrale circulaire en secteurs/pétales pâles, passerelles angulaires et parapets ; consoles cyan, plafonds en encorbellement au-dessus du côté droit.",
+        "Vue SniperTower : tour cylindrique à plaques verticales entre les arbres, passerelle supérieure étroite et accès inférieur. Vue YellowLift : grand puits vertical doré, deux ouvertures superposées, paroi anguleuse grise et appareils cyan."
+      ],
+      "limits": [
+        "Les vues d’ensemble proviennent du miroir ; source originale non documentée dans les métadonnées consultées.",
+        "Les PK05/06 sont des images promotionnelles officielles mais majoritairement occupées par des Spartans ; PK05 ajoute une réfraction de bulle qui déforme le décor. Les utiliser seulement comme appoint matériaux/lumière.",
+        "Aucune couche de parallaxe indépendante livrée ici."
+      ],
+      "references": [
+        {
+          "file": "work/wave13/references/guardian_h3_env4.jpg",
+          "source_page": "https://www.halopedia.org/File:H3_MP_Guardian_Env4.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/3/3d/H3_MP_Guardian_Env4.jpg?8502d",
+          "source_class": "game_screenshot_mirror_origin_not_documented",
+          "visually_inspected": true,
+          "dimensions": [
+            1000,
+            563
+          ],
+          "mode": "RGB",
+          "bytes": 82482,
+          "sha256": "69eca6e7ee93deb0327a1f9a53c83ae87ac588887e03a54721f810409cf7b7ce"
+        },
+        {
+          "file": "work/wave13/references/guardian_h3_tower.jpg",
+          "source_page": "https://www.halopedia.org/File:H3_Guardian_SniperTowerOverlook.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/4/41/H3_Guardian_SniperTowerOverlook.jpg?21202",
+          "source_class": "game_screenshot_mirror_origin_not_documented",
+          "visually_inspected": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "mode": "RGB",
+          "bytes": 224201,
+          "sha256": "be075f59a6cc8ca7a21099711f4d220a9aeafb0e2b340a6c60d140289d5ace73"
+        },
+        {
+          "file": "work/wave13/references/guardian_h3_yellow.jpg",
+          "source_page": "https://www.halopedia.org/File:H3_Guardian_YellowLiftOverlook.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/b/be/H3_Guardian_YellowLiftOverlook.jpg?9dc5e",
+          "source_class": "game_screenshot_mirror_origin_not_documented",
+          "visually_inspected": true,
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "mode": "RGB",
+          "bytes": 267168,
+          "sha256": "6bfa85083291a180bf8a6a05877b7ea632a3e98120f7d89d08b8642403008c59"
+        },
+        {
+          "file": "work/wave13/references/guardian_h3_pk05.jpg",
+          "source_page": "https://www.halopedia.org/File:HTMCC-H3-PK-MP-05.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/6/6c/HTMCC-H3-PK-MP-05.jpg?c6318",
+          "source_class": "official_presskit_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "mode": "RGB",
+          "bytes": 2949374,
+          "sha256": "55a4cf1386965edb4a1736187cf688819a86c29e90ba4756025c35137aab9e02",
+          "primary_or_original_source": "https://www.halowaypoint.com/en-us/forums/f3681fbc78fa43878c4aec9a63a46224/topics/halo-3-screenshots-and-wallpapers---updated/6b8fe1d3-cd92-49d0-87f9-db56ffadba6d/posts",
+          "limits": "Spartans et réfraction de bulle : écarté comme master architecture."
+        },
+        {
+          "file": "work/wave13/references/guardian_h3_pk06.jpg",
+          "source_page": "https://www.halopedia.org/File:HTMCC-H3-PK-MP-06.jpg",
+          "direct_image_url": "https://www.halopedia.org/images/8/85/HTMCC-H3-PK-MP-06.jpg?9919e",
+          "source_class": "official_presskit_mirrored",
+          "visually_inspected": true,
+          "dimensions": [
+            3840,
+            2160
+          ],
+          "mode": "RGB",
+          "bytes": 2985980,
+          "sha256": "0ae6e17ca20b035a393bf30ca4d7746070347a29e99538affe4cd834abca4554",
+          "limits": "Couloir partiellement masqué par Spartans : appoint uniquement."
+        }
+      ],
+      "fidelity_1_to_1_certified": false
+    }
+  ],
+  "entity_count": 16,
+  "downloaded_reference_count": 26,
+  "visually_inspected_reference_count": 26,
+  "all_fidelity_certifications": false,
+  "distinct_reference_images": 25,
+  "note_on_reference_count": "26 reference files represent25 distinct images plus one server-served thumbnail; these are source references, not produced assets."
+}

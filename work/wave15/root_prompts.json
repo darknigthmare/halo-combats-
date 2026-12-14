@@ -1,0 +1,76 @@
+[
+  {
+    "key": "gretchen_spartan_reference_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/workspace/scratch/09ff880d5fad/reference-inspection/ENC-Gretchen.jpg"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: a single individual full-body transparent PNG character sprite for the Halo Combats fan-game catalogue. The supplied official Halo Encyclopedia illustration by Isaac Hannaford is the visual reference for Gretchen Ketola, Spartan-IV. Recreate this exact full-body design as a crisp detailed hand-painted 2D game sprite: silver gray and muted olive armor, dark undersuit, closed helmet with luminous green visor, anatomical LEFT shoulder olive green at viewer right, silver right shoulder, rifle held diagonally across the torso with the muzzle lowered to viewer right. Crucially preserve her mechanical prosthetic anatomical LEFT leg at viewer right, with its exposed mechanical knee, long straight shin strut and broad robotic foot; keep the other leg organically proportioned and armored as shown. Preserve the reference pose, three-quarter angle, proportions, weapon shape, asymmetrical panels and colors without mirroring. Entire helmet, weapon muzzle, both feet and all limbs visible with a comfortable 6 percent transparent margin on every side. One figure only; native transparent alpha background, including the openings between limbs and rifle. No white background, no ground, no pedestal, no cast shadow, no label, no additional equipment. Keep all observed details faithful; do not invent hidden surfaces."
+    }
+  },
+  {
+    "key": "karve_profile_reference_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-v15-references/ENC-Karve.jpg"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual transparent PNG spaceship sprite for the Halo Combats fan-game catalogue. Visual reference: the official Karve Banished warship concept art by Martin Deschambault from the Halo Encyclopedia. Recreate ONLY the complete ship in the TOP LEFT view of the supplied sheet, at the same broadside angle with its prow facing LEFT. Do not depict the second ship view at lower right. Preserve the exact observed silhouette: long blunt split prow with the massive curved dark red lower forward hull and long gray upper forward hull, recessed black center machinery, slender forward gun barrels, stepped rectangular rear engine housings, sparse small upper antennae, dark gray metal with muted Banished red armor panels. Keep the lengths, spacing, silhouette gaps, panel divisions and asymmetry faithful to that chosen source view. Crisp polished hand-painted 2D game sprite with restrained realistic material detail. Entire vessel and every protruding barrel visible with at least 6 percent clear margin on all sides. Native alpha transparency everywhere outside the ship and through silhouette gaps. One spaceship only; no stars, no planet, no hangar, no exhaust glow, no shadow plane, no text, no frame. No invented wings or Phantom-like nose. Landscape canvas."
+    }
+  },
+  {
+    "key": "chief_h4_reference_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-v15-references/Halo_4_Master_Chief_front.png",
+        "/tmp/halo-v15-references/H4-MasterChief-Renders.jpg"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG costume sprite for Halo Combats. Recreate John-117 in this exact Halo 4 armor. Image 1 is the PRIMARY pose and weapon reference; image 2 is supporting armor reference only, not a layout to copy. Preserve image 1's standing three-quarter pose, weathered muted olive plating, helmet gold orange visor with segmented zigzag line, large armored chin, sloped split chest plates, black hexagonal undersuit, separated angular knees and shin guards, and the assault rifle held diagonally at low ready. Match visible proportions, armor panel shapes, fingers, boots and firearm silhouette closely. Crisp realistic hand-painted 2D game sprite. One figure only; entire helmet, rifle muzzle, arms and both feet safely inside a portrait canvas with 7 percent empty margin. Genuine native alpha transparency behind and between silhouette parts. No background, no ground shadow, no typography or logos, no contact sheet. No Halo 5 or Infinite armor substitution, no mirroring, no invented weapons."
+    }
+  },
+  {
+    "key": "cortana_h4_reference_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-v15-references/H4-Cortana-FullBody.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG costume sprite for the Halo Combats fan-game catalogue. Visual reference: Cortana's official Halo 4 holographic avatar in the supplied render. Faithfully redraw this exact non-explicit digital avatar, composed entirely of projected blue light and circuit patterns: the Halo 4 face, short dark blue bob haircut, small horizontal scan lines and irregular blue luminous circuitry across her smooth holographic form. Keep her reference standing pose with hands held behind the back, legs together and both feet visible, and the same front three-quarter view. Preserve reference proportions and face; crisp detailed 2D game sprite with restrained holographic glow that stays close to the silhouette. One full-body figure on genuine native alpha transparency with generous empty margin around head and feet. Remove all black or white cutout debris outside her silhouette from the reference, leave no opaque background. No additional clothing, weapons, scenery, projector base, ground plane, title or text. Do not mix the Halo 3 or Halo 5 design."
+    }
+  },
+  {
+    "key": "genesis_gateway_master_v01",
+    "entity_id": "st_genesis_h5",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-v15-references/H5G_-_Genesis_summit.jpg"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: stylized-concept. Asset type: one 16:9 painted environment master for the Halo Combats stage catalogue. Faithfully reconstruct the exact Halo 5 Guardians scene in the supplied official screenshot: Genesis, the summit approach to the Gateway during The Breaking. Maintain the same camera axis and architecture: central dark reflective walkway leading inward, symmetrical massive angular silver gray platforms on both sides, sharp geometric ramp edges, cyan inset light strips, tall split twin-spire structure centered in the distance, huge open concentric arcs sweeping across the stormy midnight-blue sky. Closely preserve source placement, relative scale, silhouettes, connections, lighting and palette; do not combine this with Reunion's natural landscape. Crisp detailed hand-painted 2D game environment, faithful textured metal and blue ambient light. The entire image is the stage environment. No characters, weapons, HUD, caption, title, developer logo, watermark or interface. No invented fighting platform, no newly added statues or buildings. Full opaque landscape master; this is one coherent scenery image, not separate layers or a collage."
+    }
+  },
+  {
+    "key": "sunaion_powerwalkways_master_v01",
+    "entity_id": "st_sunaion_h5",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-v15-references/H5G_PK_BattleOfSunaionPower_Screenshot.jpg"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: stylized-concept. Asset type: one 16:9 painted environment master for the Halo Combats stage catalogue. Faithfully reconstruct the precise Halo 5 Guardians Battle of Sunaion exterior walkway scene in the supplied official screenshot. Keep the same camera and composition: ornate purple gray Covenant circular platforms suspended over the sea, the sloped bridge running across the foreground toward the right-hand platform, huge suspended cylindrical structures with bright cyan generator discs and electrical arcs, tall central pipes and hanging cylinders, narrow gold details and small amber orange lights. Preserve the intact city state in this reference, the visible water below, exact scene depth, masses, bridge angles, lighting and muted purple cyan orange palette. Crisp polished hand-painted 2D game environment with fine readable material detail. Render the location without the tiny background enemies, shields or characters. Do not mix in damaged Sunaion or generic Sangheili architecture. No HUD, developer logos, text, watermarks or collage. Full opaque coherent landscape master; preserve the observed geometry rather than adding an invented flat arena floor."
+    }
+  },
+  {
+    "key": "boneyard_junkyard_master_v01",
+    "entity_id": "st_boneyard_reach",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-v15-references/HR_Boneyard_Junkyard.png"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: stylized-concept. Asset type: one 16:9 painted environment master for the Halo Combats stage catalogue. Faithfully reconstruct this precise Boneyard location from Halo Reach, as seen in the supplied in-game screenshot. Preserve the elevated three-quarter camera, the enormous dismantled gray UNSC frigate and exposed industrial decks dominating center-left, the giant yellow tower crane at right extending horizontally above the ship, the smaller angled yellow crane at far left, sandy tan workyard, ochre and gray maintenance buildings, pipe crossing the foreground, railings, open steel structure at right, distant dry mountains and overcast dark blue sky. Match the source architecture, exact arrangement of large shapes, hull gaps, ramps, lighting and palette rather than inventing a different shipyard. Crisp detailed hand-painted 2D game environment. Remove only the tiny Scorpion tank from the central courtyard so that the environment can be used without a baked-in vehicle. No people, no HUD, no captions or developer logos, no extra spacecraft, no new arena platform. Full opaque landscape scene, one coherent master, not separated layers."
+    }
+  }
+]

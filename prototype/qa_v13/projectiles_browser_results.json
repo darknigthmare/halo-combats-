@@ -1,0 +1,18 @@
+{
+  "version": 13,
+  "checkedAt": "2026-12-14T10:02:24.534Z",
+  "success": false,
+  "checks": [],
+  "count": 0,
+  "errors": [
+    "browserType.launch: Executable doesn't exist at /home/agent/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+  ],
+  "failedRequests": [],
+  "testedFiles": {
+    "prototype/halo_projectiles_v13.html": "51e2f4ef92c2c8009839c29a8e2e3716de9d6b7cf14ac4e62c149fb96399be2f",
+    "prototype/projectiles_v13/app.js": "3242f578b973773c5ba894cc9e1b3a0b8dae6573f5d68e3bb4436c3ebf019790",
+    "prototype/projectiles_v13/rules.js": "17b4b61303c44de2a90c6c6521802661a11dce339c58caaa766d409e5cdee6f9",
+    "prototype/projectiles_v13/assets.js": "a00e4bd501301e9fe80e9a104eaca724b4be6eb74b27a4d80c285f077a9840ee",
+    "prototype/projectiles_v13/style.css": "930720cf23e6a2f0b451ab4e58f299cc6dc12a09cb47699279a8e43a3a15fa6c"
+  }
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "file": "/workspace/scratch/2198b6f1f47c/generated_images/exec-cf45876e-90ab-400a-9708-6745beeeb261.png",
+    "sha256": "9186e11d7ad71e34121a7b12675ba7209559c6a3e16630ac4682a7cbde192ea6",
+    "bytes": 1809142,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alpha_range": [
+      0,
+      254
+    ],
+    "alpha_bbox_nonzero": [
+      0,
+      17,
+      1506,
+      1024
+    ],
+    "alpha_bbox_gt16": [
+      151,
+      39,
+      1360,
+      998
+    ],
+    "margins_gt16": [
+      151,
+      39,
+      176,
+      26
+    ],
+    "alpha_bbox_gt128": [
+      151,
+      40,
+      1359,
+      998
+    ],
+    "margins_gt128": [
+      151,
+      40,
+      177,
+      26
+    ],
+    "alpha_bbox_gt250": [
+      157,
+      44,
+      1358,
+      992
+    ],
+    "margins_gt250": [
+      157,
+      44,
+      178,
+      32
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "sample_alpha": {
+      "(100, 100)": 0,
+      "(500, 100)": 0,
+      "(250, 700)": 253,
+      "(250, 850)": 0,
+      "(1400, 800)": 0
+    },
+    "alpha_zero_pixels": 1045362,
+    "alpha_255_pixels": 0
+  },
+  {
+    "file": "/workspace/scratch/2198b6f1f47c/generated_images/exec-c028d295-5efd-489f-a33e-12c81afe878d.png",
+    "sha256": "cd1d761ea88ae2366d56d1583d0e508a117bd438eb6b5768a19ee821ef626173",
+    "bytes": 2490051,
+    "dimensions": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "alpha_range": null,
+    "alpha_bbox_nonzero": null
+  }
+]

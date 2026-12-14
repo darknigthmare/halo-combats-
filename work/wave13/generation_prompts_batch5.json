@@ -1,0 +1,30 @@
+[
+  {
+    "id": "chief_h5",
+    "entity_id": "chief_h5_markvi",
+    "refs": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/chief_h5.png"
+    ],
+    "transparent": true,
+    "prompt": "Create ONE full-body individual static character sprite of John-117 / Master Chief in his EXACT Halo 5 Guardians Mark VI GEN2 incarnation, based strictly on the supplied Halo 5 press render. Genuine transparent RGBA background. Reproduce this specific full-body pose: torso turned slightly toward image-left, head tilted left, MA5D assault rifle held diagonally across the torso with muzzle downward toward image-right, anatomical right hand at trigger image-left and left hand supporting the fore-end image-right. Both boots and helmet completely visible with 8% transparent safety margin. Faithfully match the matte olive fragmented rounded chest armour, black segmented under-suit, rectangular segmented shoulder plates, amber-gold honeycomb visor, Halo 5 helmet geometry with two upper forehead blocks, detailed forearms, asymmetric scuffs, thigh/cod armour, kneepads and large boots from this image. Maintain the long-limbed thick armoured adult Spartan proportions. Do not substitute Halo 3 Mark VI or Infinite armour, and do not invent a white 117 chest marking absent from this reference. Preserve gun silhouette and all major joints. High clarity faithful original game rendered appearance, no background, no floor, no shadow plane, no text, no sheet, no duplicate views, no cartoon or pixel stylisation. Exact visible construction takes priority over decorative additions.",
+    "attempt": 2
+  },
+  {
+    "id": "chief_ce_classic",
+    "entity_id": "costume_chief_ce_mark_v",
+    "refs": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/chief_ce_full.png"
+    ],
+    "transparent": true,
+    "prompt": "Create ONE individual full-body transparent PNG sprite of Master Chief wearing the EXACT original Halo Combat Evolved classic Mark V armour shown in the supplied render of the game model. Use this precise reference, including its 2001 low-polygon game design and original olive metallic textures. This is NOT Anniversary, Halo Reach or a modern redesign. Preserve the reference pose, three-quarter body facing image-left, head turned more toward camera, black MA5B held in both hands aiming diagonally toward the viewer with its upper bulky box and small muzzle/light visible. Keep full helmet, both overlapping legs, both large chunky boots and weapon inside the image, with 8% empty transparent margin all around. Faithfully match the broad gold visor with dark reflections, thick black helmet brow, olive helmet top, square shoulder forms, blue-white tiny armour lights on upper arms and thighs, heavy thigh and shin blocks, black ribbed under-suit and enormous original Mark V boot soles. Do not invent extra pouches, emblems, smooth modern armour segmentation or a white 117 marking. Maintain the precise proportions and faceted geometry of this source. Genuine transparent RGBA background, no environment, no shadow plane, no text, no UI, no collage. One static pose only. This is a faithful reproduction of the supplied visible model, not an extrapolation of unseen views."
+  },
+  {
+    "id": "truth_hangar_ce",
+    "entity_id": "st_truth_hangar_ce",
+    "refs": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/truth_reconciliation_hangar_ce.jpg"
+    ],
+    "transparent": false,
+    "prompt": "Create one complete 16:9 landscape environment master background reproducing the Truth and Reconciliation Covenant hangar from ORIGINAL Halo Combat Evolved classic, strictly based on the provided actual screenshot. Preserve the same high diagonal camera, immense purple-blue interior, tall rectangular pillars lined with narrow blue lights, two clearly visible balcony levels and upper recessed openings, central lower rectangular cargo court with its rim and exact dark violet crate silhouettes, upper-left black-purple U-shaped Spirit dropship on the balcony, purple crescent energy shields, and repeating blue angular circuit-band relief along the balcony wall. Preserve the original game's flat polygon architecture, dark 2001 purple-blue lighting, textured metal, column positions, bridge topology and floor levels. Do not redesign using Halo Anniversary or Halo 4 organic metallic curves. Remove all humanoid characters and small bodies on the floor, leaving a clean empty environment. Keep the environmental crates, fixed energy shields and Spirit as they appear. Show the architecture clearly while preserving dark atmosphere; no new light sources or extra buildings. Fill the complete frame edge to edge, no text, no HUD, no logo. One flat master image, not separate parallax layers, no invented 2D foreground floor."
+  }
+]

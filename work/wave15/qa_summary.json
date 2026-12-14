@@ -1,0 +1,214 @@
+{
+  "version": 15,
+  "recorded_at_utc": "2026-12-14T15:04:45.091942+00:00",
+  "status": "Catalogue checks passed in separate browser sessions; continuous-session stability remains unverified.",
+  "baseline_commit": "2fd697462ce5f8719c3e54e98dbf32e28b1276a2",
+  "scope": "Catalogue, new PNG delivery, image selection and navigation. No full combat-engine, animation or artistic 1:1 certification.",
+  "counts": {
+    "entries": 256,
+    "legacy_entries": 256,
+    "new_entries": 0,
+    "titles": 112,
+    "titles_with_entries": 50,
+    "by_category": {
+      "boss": 34,
+      "character": 128,
+      "costume": 24,
+      "projectile": 19,
+      "stage": 46,
+      "vfx": 5
+    },
+    "new_by_category": {},
+    "coverage_by_category": {
+      "boss": {
+        "entries": 34,
+        "illustrated": 23,
+        "missing": 11
+      },
+      "character": {
+        "entries": 128,
+        "illustrated": 63,
+        "missing": 65
+      },
+      "costume": {
+        "entries": 24,
+        "illustrated": 7,
+        "missing": 17
+      },
+      "projectile": {
+        "entries": 19,
+        "illustrated": 6,
+        "missing": 13
+      },
+      "stage": {
+        "entries": 46,
+        "illustrated": 15,
+        "missing": 31
+      },
+      "vfx": {
+        "entries": 5,
+        "illustrated": 0,
+        "missing": 5
+      }
+    },
+    "unique_png_assets": 147,
+    "legacy_png_assets": 137,
+    "new_png_assets": 10,
+    "new_png_by_category": {
+      "boss": 1,
+      "character": 4,
+      "costume": 2,
+      "stage": 3
+    },
+    "illustrated_entries": 114,
+    "missing_images": 142,
+    "missing_images_before": 151,
+    "newly_illustrated_entries": 9,
+    "enriched_existing_entries": 0,
+    "corrected_existing_entries": 0,
+    "generation_calls": 13,
+    "generation_successes": 10,
+    "generation_rejections": 3,
+    "certified_1_to_1_assets": 0,
+    "new_animation_clips": 0,
+    "independent_parallax_layers": 0,
+    "original_expansion_counted_separately": true
+  },
+  "node": {
+    "passed": 7,
+    "total": 7,
+    "receipt": "prototype/qa_v15/catalog_node_results.txt"
+  },
+  "dom": {
+    "passed": 11,
+    "total": 11,
+    "receipt": "prototype/qa_v15/catalog_dom_results.json",
+    "simulated": true
+  },
+  "chromium": {
+    "browser_version": "158.0.8127.0",
+    "execution": "Four separate Chromium processes; fresh contexts are used within phases.",
+    "final_segments_passed": true,
+    "continuous_session_validated": false,
+    "passed_execution_results": 82,
+    "distinct_checks": 79,
+    "deduplication": "Exact check names across the four final reports; three repeated initial lot checks removed. Interrupted attempts excluded.",
+    "phases": {
+      "http": {
+        "passed": 36,
+        "total": 36,
+        "checked_at": "2026-12-14T14:59:48.699Z",
+        "report": "work/wave15/browser/report_http.json"
+      },
+      "mobile": {
+        "passed": 11,
+        "total": 11,
+        "checked_at": "2026-12-14T15:01:31.397Z",
+        "report": "work/wave15/browser/report_mobile.json"
+      },
+      "offline": {
+        "passed": 26,
+        "total": 26,
+        "checked_at": "2026-12-14T15:00:31.663Z",
+        "report": "work/wave15/browser/report_offline.json"
+      },
+      "variants": {
+        "passed": 9,
+        "total": 9,
+        "checked_at": "2026-12-14T15:01:16.012Z",
+        "report": "work/wave15/browser/report_variants.json"
+      }
+    },
+    "http_new_images_verified": 10,
+    "offline_new_images_verified": 10,
+    "offline_mode": "file:// with network disabled",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000,
+        "mode": "desktop"
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "mode": "mobile simulated"
+      }
+    ],
+    "final_segment_errors": {
+      "pageErrors": 0,
+      "pageCrashes": 0,
+      "targetCrashes": 0,
+      "failedRequests": 0,
+      "httpErrors": 0
+    },
+    "interrupted_continuous_attempts": [
+      {
+        "report": "work/wave15/browser/report_attempt1.json",
+        "passed_before_interruption": 7,
+        "interruption": "Renderer target crashed before opening Karve"
+      },
+      {
+        "report": "work/wave15/browser/report_attempt2.json",
+        "passed_before_interruption": 33,
+        "interruption": "Renderer target crashed during historical Ethan variant checks"
+      }
+    ],
+    "crash_cause": "Unknown. Available observations do not establish an out-of-memory cause.",
+    "archived_continuous_script": "work/wave15/browser/continuous_attempts.cjs",
+    "capture_test_correction": "Mobile screenshot synchronization now waits for image.decode() and two animation frames. Mobile phase rerun; final screenshot visually reviewed. No product file changed.",
+    "captures": [
+      "work/wave15/browser/catalogue-desktop.png",
+      "work/wave15/browser/catalogue-mobile.png",
+      "work/wave15/browser/detail-mobile.png"
+    ]
+  },
+  "integrity": {
+    "legacy_png_count": 137,
+    "legacy_png_byte_identical": true,
+    "historical_asset_metadata_preserved": true,
+    "new_png_byte_identical_to_generated_output": 10,
+    "new_png_candidates": 9,
+    "new_png_needs_correction": 1,
+    "new_preferred_assets": 9,
+    "all_new_preferred_assets_candidate": true,
+    "new_png_copies_receipt": "work/wave15/delivery_integrity.json",
+    "legacy_receipt": "work/wave15/reconciliation.json",
+    "rejected_generations_with_no_output": [
+      "chief_h4_reference_v01",
+      "cortana_h4_reference_v01",
+      "didact_h4_reference_v01"
+    ]
+  },
+  "tested_product_sha256": {
+    "index.html": "51c8fc226c394a6c6b95fe98c4e916acf9a6b524ad38b778950458e4a14acb0a",
+    "prototype/portal_v15.js": "f7e18c75fcc4f4c2f9a2326dc552639000b25351ca04a5ef319f3c33695f67c6",
+    "prototype/halo_universe_v15.html": "1ff46ddffca95e30ccf5899cc62d7fcedda77f69a70c4940f4cdad7f14bc8704",
+    "prototype/universe_v15/app.js": "e2c7bacfbdbcdc19e2376c4eaf5394a5ff5b2a90a35d2fa80f259d4bc4f4e1c9",
+    "prototype/universe_v15/catalog.js": "c49e4347d6f627a6eea2d6f0070186ce95d8fe270561e95f2dc72c357ab8991b",
+    "prototype/universe_v15/style.css": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d",
+    "prototype/halo_projectiles_v13.html": "8fae6c4a09311565147b3d47b5bc421f9d8993163ca0f602fbc1a2af403105d5",
+    "prototype/halo_originals_v13.html": "1c52984d531b5095b4353dfc0ed82d3b95cb4d0e7486d4efd0f3d650fe51010b"
+  },
+  "same_product_files_across_final_segments": true,
+  "receipt_sha256": {
+    "work/wave15/browser/report_http.json": "67bf6a2684a7f75bda86576ae0ae6832ac5963e6bc52e145bfc2f78b41ea30a8",
+    "work/wave15/browser/report_mobile.json": "ae3a3e8132d44e2fccc26fdab1a3c176f9702a924fb41167857abebd0e43850c",
+    "work/wave15/browser/report_offline.json": "8e9ff0edb05df432e0685881ef93d8dd5c8dfb70cc8dea3df907519ea37beaad",
+    "work/wave15/browser/report_variants.json": "28cbeb0b23fbb8677940ee9873bf594c6c3694b16c7d7b764740284ad790af9c",
+    "prototype/qa_v15/catalog_node_results.txt": "5231364f2b10b5f9b731cb24b08ce2a3e02d5603e1a4960f0643b534339eaf5f",
+    "prototype/qa_v15/catalog_dom_results.json": "abb0423f627206135182d63ca44aa1d5683d15191560ffe09692d221bb92816f",
+    "work/wave15/reconciliation.json": "95ff4c81bcd6830bb9dc4eb2cdfccb1cae1d8441083d0e80bf5c470dea987a46",
+    "work/wave15/delivery_integrity.json": "b0bcc1f13605ffb02320a652386cc7e9f670f6800fc2b22c73af4d10a64c12a4"
+  },
+  "test_script_sha256": {
+    "prototype/qa_v15/catalog.test.cjs": "d36a02ca56ae03513db095bb77e08626ba4d391f6edbe68cf6e60fd13945d552",
+    "prototype/qa_v15/catalog.dom.cjs": "467ba47fbbace691b6fabe25da39e2ff53f6b0e45a6f17a1636cba5e0bf9a3e1",
+    "prototype/qa_v15/catalog.browser.cjs": "42a60977d590d1975fc875327bab6fa029951ccb4027a1b6d06015af9e497dd6"
+  },
+  "limitations": [
+    "Continuous browser-session stability not validated after two renderer crashes.",
+    "Mobile checks use a simulated viewport, not a physical phone.",
+    "New art is static and candidate-level; stage layers and collisions are not produced.",
+    "Historical V13/V14 receipts are retained and are not represented as rerun."
+  ]
+}

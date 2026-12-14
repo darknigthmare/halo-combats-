@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-14",
+  "source_images_published_in_repository": false,
+  "references": [
+    {
+      "entity_id": "johnson_ce",
+      "source_type": "Community game screenshots of CE classic graphics, not an official press kit",
+      "source_urls": [
+        "https://www.halopedia.org/File:HaloCE-SgtAveryJohnson.png",
+        "https://www.halopedia.org/images/7/7b/HaloCE-SgtAveryJohnson.png?bcfe8",
+        "https://www.halopedia.org/File:HTMCC-HCE_Johnson_CloseUp.png",
+        "https://halo.wiki.gallery/images/thumb/c/ca/HTMCC-HCE_Johnson_CloseUp.png/800px-HTMCC-HCE_Johnson_CloseUp.png?20260827122928"
+      ],
+      "full_body_path": "/tmp/halo-v15-costume-references/johnson_ce.png",
+      "full_body_dimensions": [
+        272,
+        608
+      ],
+      "full_body_sha256": "748ba285cb2859f73ea655238bf90b1e3cf7d381060dfb4f431f9429bb71d9e2",
+      "detail_path": "/tmp/halo-v15-costume-references/johnson_ce_closeup_preview.png",
+      "detail_dimensions": [
+        800,
+        600
+      ],
+      "detail_sha256": "c19576bdc0ff7b5e76238a4a56156d0c9a20b1653caed950746b875a4af898b7",
+      "provenance": "The full-body file is categorised as Avery Johnson in Halo: Combat Evolved and has a December 2011 upload. It lacks a complete file-info source description. The supplemental close-up explicitly identifies the Halo level in MCC / CE classic and uploader capture. Both were visually inspected and agree in cap, face, outfit and rifle.",
+      "design_lock": [
+        "gray soft military cap, not helmet",
+        "gray-green fatigues and light padded vest",
+        "classic faceted face and moustache",
+        "black boots",
+        "classic MA5B aimed forward-left"
+      ],
+      "limitations": [
+        "Low-resolution full-body reference.",
+        "Tiny badge and fabric details reconstructed; no 1:1 certification.",
+        "Reference close-up was a source-provided 800px thumbnail, not a local edited image."
+      ]
+    },
+    {
+      "entity_id": "chimera_firewall",
+      "source_type": "Official Halo Support Season 3 patch-note screenshot of Armor Hall",
+      "source_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/13604235246356-Halo-Infinite-Season-3-Echoes-Within-Patch-Notes",
+        "https://support.halowaypoint.com/hc/article_attachments/13634234439060",
+        "https://www.halowaypoint.com/news/canon-fodder-system-shocks"
+      ],
+      "full_body_path": "/tmp/halo-v15-costume-references/chimera_armor_hall.png",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "2f55ab31f366ae865fa20e136434481d4cfaacae561d53ba2755abf29b8486cc",
+      "inspection_render_path": "/tmp/halo-v15-costume-references/chimera_inspection.png",
+      "inspection_method": "Source was displayed unmodified in a local Chromium HTML image and a scaled viewport screenshot was viewed, because the 7 MB original exceeded tool display limits. Only this read-only inspection capture was scaled; source image and generated asset bytes were not modified.",
+      "subject": "Only central mannequin labelled CHIMERA; other suits and interface excluded.",
+      "design_lock": [
+        "near-frontal three-quarter pose toward image-left",
+        "hands empty and lowered",
+        "pale gray plates",
+        "yellow-orange visor",
+        "dark blue-black synthetic structure and magenta cable accents"
+      ],
+      "configuration_claim": "The exact published screenshot configuration is locked. It is not claimed to enumerate all default customization choices or all CHIMERA permutations.",
+      "limitations": [
+        "Underlying cosmetic option names are not enumerated by the source image.",
+        "Small cable paths and hidden surfaces remain reconstructed.",
+        "RGB background glow is zero-alpha at measured sample points."
+      ]
+    }
+  ],
+  "deferred_candidates": [
+    {
+      "entity_id": "eaglestrike_entrenched",
+      "status": "not_generated",
+      "reason": "The short search found official promotional panoramas, item icons and concept art; none was selected as a complete released base configuration reference. No armor parts were invented from them.",
+      "reviewed_pages": [
+        "https://www.halopedia.org/Eaglestrike",
+        "https://www.halopedia.org/File:HINF-Eaglestrike.jpg"
+      ]
+    }
+  ],
+  "rejected_references": [
+    {
+      "entity_id": "chimera_firewall",
+      "source_url": "https://wpassets.halowaypoint.com/wp-content/2023/03/Infinite_Firewall_PK_01.jpg",
+      "reason": "Promotional image is cropped above the knees and uses another appearance; not used for generation."
+    }
+  ],
+  "new_animation_clips": 0,
+  "fidelity_1_to_1_certified": false
+}

@@ -1,0 +1,63 @@
+{
+  "entity_id": "st_citadel_h3",
+  "version": "v02",
+  "reviewer": "stage_refs independent visual reviewer",
+  "verdict": "candidate",
+  "output": {
+    "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-e0269e24-7e0a-4ad8-b5d6-fe6be61d6822.png",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "format": "PNG",
+    "bytes": 2256656,
+    "sha256": "9ad43fc26e1fb09f2d262b9a9d1bff721e71ae345eb765649aa33938e6b9a6f9"
+  },
+  "reference_path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H3_ArkCitadel_HaloRings.jpg",
+  "reference_url": "https://www.halopedia.org/File:H3_ArkCitadel_HaloRings.jpg",
+  "observed_ring_count": 7,
+  "expected_ring_count": 7,
+  "count_method": "Manual independent contour tracing on displayed native frame: two large foreground rings, followed by five separate progressively smaller circles. No additional ring observed.",
+  "ring_observations": [
+    {
+      "index": 1,
+      "position": "Giant front-left ring"
+    },
+    {
+      "index": 2,
+      "position": "Large middle ring, lower and right of first"
+    },
+    {
+      "index": 3,
+      "position": "First small rear ring; approximate left edge x1116"
+    },
+    {
+      "index": 4,
+      "position": "Second small rear ring; approximate left edge x1178"
+    },
+    {
+      "index": 5,
+      "position": "Third small rear ring; approximate left edge x1233"
+    },
+    {
+      "index": 6,
+      "position": "Fourth small rear ring; approximate left edge x1262"
+    },
+    {
+      "index": 7,
+      "position": "Fifth and final small rear ring; approximate left edge x1278"
+    }
+  ],
+  "coordinate_note": "Approximate visual coordinates in the 1672px-wide output, not measured segmentation.",
+  "camera_architecture": "Tilted upward perspective, tall bronze/grey paneled structure, right-hand walkway, scale progression and blue projector bases remain consistent with reference composition.",
+  "remaining_reservations": [
+    "Seven rings are distinguishable, but exact glyphs and markings obscured by source bloom are not certified.",
+    "Output is warmer amber and has less broad bloom than source.",
+    "The flattened scene master does not validate hidden geometry, collision or playable parallax."
+  ],
+  "previous_v01_verdict": "needs_correction",
+  "previous_v01_preserved": true,
+  "one_to_one_certified": false,
+  "repository_or_pixels_modified": false
+}

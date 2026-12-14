@@ -1,0 +1,19 @@
+[
+  {
+    "id": "chief_h2_classic",
+    "file": "chief_h2_classic.png",
+    "prompt": "Use case: identity-preserve. Create ONE full-body independent sprite of John-117 / Master Chief specifically from the ORIGINAL Halo 2 (2004), using the supplied render as the sole exact visual design reference. Preserve this Mark VI armor's broad simple olive-green polished plates, black ribbed undersuit, gold visor with angular etched shapes, original helmet shape and vented chin, original chest and shoulder geometry, thigh/knee/shin/boot shapes. Keep its long black shotgun held at low ready diagonally across the torso, muzzle toward image-right and lower, the right hand on trigger and left supporting. Keep all asymmetries and the reference's native three-quarter pose, tall proportions and both full boots. Re-render clearly as a polished detailed 2D game character cutout while respecting the original polygonal plate design; do not substitute Halo 2 Anniversary, Halo 3, Halo 4 or Halo Infinite armor and do not add modern white 117 marking. Entire character and shotgun in frame with ample 8 percent empty margins. True transparent RGBA canvas, no scene, no floor or shadow, no text, label, border, other character, extra effects or mirrored version."
+  },
+  {
+    "id": "mantis_h4",
+    "entity_id": "boss_mantis_h4",
+    "file": "mantis_h4.jpg",
+    "prompt": "Use case: identity-preserve / background-extraction. Isolate and faithfully recreate ONE complete Halo 4 Mantis combat walker from the supplied original press-kit render as an independent game sprite on a truly transparent RGBA background. Retain the exact 2012 production model and the native three-quarter-front stance: broad rectangular olive green and pale grey central armored cockpit, tiny dark front view slit and vents, two long slender articulated mechanical legs, two-part foot pads, visible black pistons and joints. The machinegun is on its anatomical RIGHT weapon arm at image-left; the FIVE-tube rocket rack is on its anatomical LEFT arm at image-right with its distinctive pale circular cover above that side. Preserve asymmetric weapon mounts, leg geometry, cockpit silhouette and antenna/equipment details. Do not invent humanoid hands, a human head, jetpack, modern Halo 5 changes or a different missile-tube count. Clear high-detail 2D game sprite, neutral lighting, restrained worn metal textures. Center the ENTIRE machine and both weapons within a portrait canvas with 8 percent clear empty margins. No grid, blueprint background, floor, ground shadow, platform, text, label or duplicate views. Keep original orientation, no mirroring."
+  },
+  {
+    "id": "dynamo_infinite",
+    "entity_id": "proj_dynamo_infinite",
+    "file": "dynamo_infinite.png",
+    "prompt": "Use case: identity-preserve. Produce ONE standalone asset sprite of the fictional Dynamo grenade from Halo Infinite, exactly matching the provided game-item reference. Keep its upright shape and relative proportions: long brown rough wrapped cylindrical grip, compact metal pommel with a yellow illuminated inset, heavy grey cylindrical upper body with two rows of circular recesses, narrow yellow glowing collar rings, two large outward/upward diagonal metallic prongs and dark vented crown. Match the precise silhouette, panel positioning, grey steel, brown grip, yellow bands and single tiny blue indicator. Render only the closed inactive object, no firing, arcs, discharge, explosion, exploded view or added parts. Polished highly detailed game-item cutout with crisp edges and neutral lighting. Full object entirely visible at a readable scale with 10 percent empty transparent margins around all tips, top and base. True transparent RGBA background, no hands, ground, shadow, stand, words, label, frame or duplicate views. Native reference orientation."
+  }
+]

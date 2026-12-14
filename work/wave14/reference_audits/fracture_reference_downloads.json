@@ -1,0 +1,24 @@
+[
+  {
+    "key": "yoroi_hikeshi_tenrai",
+    "page_url": "https://www.halopedia.org/File:HINF_-_Event_-_Tenrai_-_Hikeshi_focus.png",
+    "image_url": "https://www.halopedia.org/images/8/8b/HINF_-_Event_-_Tenrai_-_Hikeshi_focus.png?fba53",
+    "path": "/tmp/halo-refs-1827faf/yoroi_hikeshi_tenrai.png",
+    "bytes": 13412623,
+    "width": 2160,
+    "height": 3840,
+    "mode": "RGBA",
+    "sha256": "0b16a630841d2bdb8267002158d985dddca78547681b87e8e361e2298195252b"
+  },
+  {
+    "key": "eaglestrike_entrenched",
+    "page_url": "https://www.halopedia.org/File:HINF-Eaglestrike.jpg",
+    "image_url": "https://www.halopedia.org/images/d/d7/HINF-Eaglestrike.jpg?23572",
+    "path": "/tmp/halo-refs-1827faf/eaglestrike_entrenched.jpg",
+    "bytes": 538053,
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "sha256": "260628b41cd2f401cb42072816e53055084b171a56516d1a60c66540889fc1ea"
+  }
+]

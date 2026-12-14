@@ -1,0 +1,101 @@
+[
+  {
+    "key": "library_ce",
+    "page_url": "https://www.halopedia.org/File:HCE-LibraryIndexChamber-screen3.png",
+    "image_url": "https://www.halopedia.org/images/e/e6/HCE-LibraryIndexChamber-screen3.png?47e40",
+    "path": "/tmp/halo-refs-1827faf/library_ce.png",
+    "bytes": 1080678,
+    "width": 1278,
+    "height": 600,
+    "mode": "RGBA",
+    "sha256": "d6c28b03be33ab2386557757bb7fe0508558801d3eaade6f40d27bd06cc6eb2e"
+  },
+  {
+    "key": "controlroom_ce",
+    "page_url": "https://www.halopedia.org/File:Controlroom.jpg",
+    "image_url": "https://www.halopedia.org/images/a/a0/Controlroom.jpg?7d266",
+    "path": "/tmp/halo-refs-1827faf/controlroom_ce.jpg",
+    "bytes": 2333929,
+    "width": 1920,
+    "height": 1080,
+    "mode": "RGB",
+    "sha256": "f3f54ddbeaa4f2e748bad14abdca424df4a1edcc563673b005c6a87425432b08"
+  },
+  {
+    "key": "metropolis_h2",
+    "page_url": "https://www.halopedia.org/File:H2_MombasaBridge.jpg",
+    "image_url": "https://www.halopedia.org/images/e/ee/H2_MombasaBridge.jpg?c0229",
+    "path": "/tmp/halo-refs-1827faf/metropolis_h2.jpg",
+    "bytes": 766926,
+    "width": 1600,
+    "height": 1200,
+    "mode": "RGB",
+    "sha256": "734aa9d0c6c27cbdac0b55eb221c8bfdf647177cf64c39d5e7055b2f60c0def0"
+  },
+  {
+    "key": "cairo_h2",
+    "page_url": "https://www.halopedia.org/File:HTMCC-H2_Cairo_Habitat.jpg",
+    "image_url": "https://www.halopedia.org/images/e/e8/HTMCC-H2_Cairo_Habitat.jpg?57ceb",
+    "path": "/tmp/halo-refs-1827faf/cairo_h2.jpg",
+    "bytes": 219339,
+    "width": 1920,
+    "height": 1080,
+    "mode": "RGB",
+    "sha256": "1d62da4d8bbce8efcae080942a0fd7d80981fcf3ca15e10732e39e91349b5308"
+  },
+  {
+    "key": "cairo_h2_support",
+    "page_url": "https://www.halopedia.org/File:HTMCC-H2_Cairo_Moving.jpg",
+    "image_url": "https://www.halopedia.org/images/7/7d/HTMCC-H2_Cairo_Moving.jpg?bb204",
+    "path": "/tmp/halo-refs-1827faf/cairo_h2_support.jpg",
+    "bytes": 108299,
+    "width": 1920,
+    "height": 1080,
+    "mode": "RGB",
+    "sha256": "6977ecdb5b38202fb2fb49f04cf567cb517e8e7790791a11e03668cdeba78a67"
+  },
+  {
+    "key": "library_ce_support",
+    "page_url": "https://www.halopedia.org/File:HCE_Library_Moa_Statue3.png",
+    "image_url": "https://www.halopedia.org/images/3/39/HCE_Library_Moa_Statue3.png?98122",
+    "path": "/tmp/halo-refs-1827faf/library_ce_support.png",
+    "bytes": 1371838,
+    "width": 1792,
+    "height": 1008,
+    "mode": "RGBA",
+    "sha256": "ea15ab02ed1c709566684bc02f73d1116de39d105bd45500286f47eab6e4222f"
+  },
+  {
+    "key": "library_ce_floor",
+    "page_url": "https://www.halopedia.org/File:Libraryon04.jpg",
+    "image_url": "https://www.halopedia.org/images/6/67/Libraryon04.jpg?65588",
+    "path": "/tmp/halo-refs-1827faf/library_ce_floor.jpg",
+    "bytes": 1520010,
+    "width": 1910,
+    "height": 1080,
+    "mode": "RGB",
+    "sha256": "92d148d022ff765ec2a1d0598064aa17d60b04c32627e29c0a265962adbbd8b0"
+  },
+  {
+    "key": "library_ce_bottom",
+    "page_url": "https://www.halopedia.org/File:LibraryonAlphaHalo.jpg",
+    "image_url": "https://www.halopedia.org/images/a/ad/LibraryonAlphaHalo.jpg?83a00",
+    "path": "/tmp/halo-refs-1827faf/library_ce_bottom.jpg",
+    "bytes": 141884,
+    "width": 640,
+    "height": 480,
+    "mode": "RGB",
+    "sha256": "f1ab4240fb3c503557074c53560cfecd7dcb5a88628ad9e2c7518b2a1f2b2326"
+  },
+  {
+    "key": "library_ce_corridor",
+    "page_url": "https://www.halopedia.org/File:HCE_LibraryFight.jpg",
+    "image_url": "https://www.halopedia.org/images/4/40/HCE_LibraryFight.jpg?2db7b",
+    "path": "/tmp/halo-refs-1827faf/library_ce_corridor.jpg",
+    "bytes": 55758,
+    "width": 640,
+    "height": 480,
+    "mode": "RGB",
+    "sha256": "f5c4508e171ca9fff069559fd7805029ffe1fb862e58276bc9563342ca930413"
+  }
+]

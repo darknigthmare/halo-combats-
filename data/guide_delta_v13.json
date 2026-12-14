@@ -1,0 +1,85 @@
+{
+  "version": 13,
+  "updated_on": "2026-12-14",
+  "base_coverage": "data/combat_guide_coverage_v10.json",
+  "requirements_retained": 311,
+  "sections_retained": 68,
+  "status": "partial_implementation_supplement",
+  "runtime": "prototype/projectiles_v13/rules.js",
+  "browser_validation": "blocked_not_claimed",
+  "scope": "Five-equipment isolated projectile laboratory; no complete duel integration, final animation or online simulation.",
+  "requirements": [
+    {
+      "id": "HC-G-05-02",
+      "delivered_subset": "Identifiants, source, récupération, collision, dégâts et ressource pour les cinq équipements du stand.",
+      "remaining": "Kits individuels, phases d’animation et commandes propres à chaque combattant.",
+      "status": "partial_v13_node_and_dom_verified",
+      "evidence": [
+        "prototype/projectiles_v13/rules.js",
+        "prototype/qa_v13/projectiles.test.cjs",
+        "prototype/qa_v13/projectiles_dom_results.json"
+      ],
+      "complete_requirement": false
+    },
+    {
+      "id": "HC-G-05-05",
+      "delivered_subset": "Stocks finis, dépense, réserve, recharge, épuisement et reset du stand.",
+      "remaining": "Toutes les ressources propres aux autres armes et combattants du roster.",
+      "status": "partial_v13_node_and_dom_verified",
+      "evidence": [
+        "prototype/projectiles_v13/rules.js",
+        "prototype/qa_v13/projectiles.test.cjs",
+        "prototype/qa_v13/projectiles_dom_results.json"
+      ],
+      "complete_requirement": false
+    },
+    {
+      "id": "HC-G-16-03",
+      "delivered_subset": "Source, propriétaire, trajectoire, portée, durée et collisions spatiales de cinq équipements et leurs sous-entités.",
+      "remaining": "Autres projectiles du catalogue, graphismes et effets de production.",
+      "status": "partial_v13_node_and_dom_verified",
+      "evidence": [
+        "prototype/projectiles_v13/rules.js",
+        "prototype/qa_v13/projectiles.test.cjs",
+        "prototype/qa_v13/projectiles_dom_results.json"
+      ],
+      "complete_requirement": false
+    },
+    {
+      "id": "HC-G-20-03",
+      "delivered_subset": "Cible fixe/mobile, catégorie de cible, couvert, position, stocks et nouvel exercice.",
+      "remaining": "Enregistrement de mannequin, partenaires complets, scénarios avancés et entraînement de tous les kits.",
+      "status": "partial_v13_node_and_dom_verified",
+      "evidence": [
+        "prototype/projectiles_v13/rules.js",
+        "prototype/qa_v13/projectiles.test.cjs",
+        "prototype/qa_v13/projectiles_dom_results.json"
+      ],
+      "complete_requirement": false
+    },
+    {
+      "id": "HC-G-23-02",
+      "delivered_subset": "État JSON sérialisable, pas fixe et reprise déterministe des règles du stand.",
+      "remaining": "Réseau, rollback, protocole d’autorité et sérialisation du jeu complet.",
+      "status": "partial_v13_node_and_dom_verified",
+      "evidence": [
+        "prototype/projectiles_v13/rules.js",
+        "prototype/qa_v13/projectiles.test.cjs",
+        "prototype/qa_v13/projectiles_dom_results.json"
+      ],
+      "complete_requirement": false
+    },
+    {
+      "id": "HC-E1-36-05",
+      "delivered_subset": "Propriétaire immuable après changement d’émetteur ou KO ; cristaux Needler séparés par source.",
+      "remaining": "Raccord effectif aux entrées/sorties des combattants du duel et transitions d’équipe.",
+      "status": "partial_v13_node_and_dom_verified",
+      "evidence": [
+        "prototype/projectiles_v13/rules.js",
+        "prototype/qa_v13/projectiles.test.cjs",
+        "prototype/qa_v13/projectiles_dom_results.json"
+      ],
+      "complete_requirement": false
+    }
+  ]
+}

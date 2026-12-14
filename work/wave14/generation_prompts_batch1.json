@@ -1,0 +1,22 @@
+[
+  {
+    "key": "esparza_infinite_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/esparza_infinite.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG sprite for the Halo Combats character catalogue. Use the supplied official Halo Infinite render as the visual reference for Fernando Esparza. Recreate this exact incarnation, faithful face and beard, dark swept hair, slate blue flight suit with rolled sleeves, weathered olive segmented vest, padded life-preserver collar, asymmetrical pockets and harness straps, boots, and the pilot helmet held in his anatomical RIGHT hand (viewer left). Keep the source's full standing pose and three-quarter orientation. Draw a crisp polished realistic game sprite with clear material details, matching the reference's proportions and every visible seam and equipment shape closely. Entire head, boots, fingers and helmet visible, all parts contained with at least 7% empty margin around silhouette. One figure only, no extra objects, no floor, no shadow plane, no caption, no border. Background genuinely transparent with native alpha. Do not copy the black preview background. Do not add weapons or armour plates absent from reference."
+    }
+  },
+  {
+    "key": "palmer_h4_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/palmer_h4.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG sprite for Halo Combats. Recreate Sarah Palmer specifically as depicted in the supplied Halo 4 reference, faithfully preserving her face, tied-back brown hair, uncovered head, silver-grey Scout armour, dark textured undersuit, paired cyan chest lights and small red markings. Keep the same three-quarter standing pose with M6H magnum raised in her anatomical LEFT hand (viewer right); right hand relaxed at side. Preserve the distinctive chest plates, angular shoulders, round outer thigh armour fixtures, knee geometry, long shin plates and boot proportions. Clean crisp realistic game-sprite finish, remove the scan texture and white background but retain the canonical design. One complete figure only with head, firearm, fingers and boots all visible and at least 7% empty margin. Genuine transparent alpha background, no floor or cast shadow, no text, no watermark, no frame. Do not redesign using Halo 5 armour, do not add a helmet or a second gun."
+    }
+  }
+]

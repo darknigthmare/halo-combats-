@@ -1,0 +1,280 @@
+{
+  "project": "Halo Combats",
+  "date": "2026-12-14",
+  "scope": "Lecture et références uniquement. Aucun asset généré, aucune édition du dépôt.",
+  "method": "Les fichiers téléchargés sont conservés sans retouche. Chaque candidat listé a été inspecté visuellement. Les JPEG inspection sont des aperçus réduits de lecture, pas des masters.",
+  "continuity_sources": [
+    {
+      "url": "https://www.halowaypoint.com/news/fracture-tenrai-event-launch",
+      "web_ref": "turn476731198view0",
+      "authority": "official",
+      "finding": "Fractures désigne des univers et chronologies divergents ; Tenrai n’est pas à fusionner avec la continuité principale."
+    },
+    {
+      "url": "https://www.halowaypoint.com/news/fracture-entrenched-event",
+      "web_ref": "turn476731198view1",
+      "authority": "official",
+      "finding": "Eaglestrike appartient à Entrenched, univers Fracture alternatif à esthétique dieselpunk."
+    }
+  ],
+  "fracture_candidates": [
+    {
+      "catalog_id": "yoroi_tenrai",
+      "catalog_name": "YOROI — configuration Tenrai de base",
+      "continuity": "fracture_tenrai",
+      "visual_lock": "Configuration cosmétique anonyme ; ce n’est pas un personnage canonique nommé.",
+      "page_url": "https://www.halopedia.org/File:HINF_-_Event_-_Tenrai_-_Hikeshi_focus.png",
+      "direct_url": "https://www.halopedia.org/images/8/8b/HINF_-_Event_-_Tenrai_-_Hikeshi_focus.png?fba53",
+      "path": "/tmp/halo-refs-1827faf/yoroi_hikeshi_tenrai.png",
+      "dimensions": [
+        2160,
+        3840
+      ],
+      "web_ref": "turn785321546view0",
+      "source_class": "official_presskit_artwork_mirrored_on_halopedia",
+      "official_source": "https://www.halowaypoint.com/news/fracture-tenrai-event-launch",
+      "original_filename": "Halo_Infinite_Fracture_Tenrai_VisID_Social_2160x3840.png",
+      "full_body_visible": false,
+      "base_configuration_verified": false,
+      "decision": "reject_as_full_body_default_master",
+      "visible": [
+        "Casque Hikeshi à crête centrale et protège-nuque, visière orange dorée.",
+        "Plaques rouge sombre et or, épaulière évasée, bras croisés devant le torse, arme coupée à gauche.",
+        "Deux poignées de sabres sur hanche, jupe de plaques laquées, cuisses et partie des tibias."
+      ],
+      "limitations": [
+        "Pieds et bas des jambes absents ; illustration promotionnelle, pas vue neutre du modèle en jeu.",
+        "Reproduction de la configuration de base non prouvée : revêtement rouge-or et accessoires de sabres visibles.",
+        "Ne pas reconstruire les parties invisibles ni appeler cette combinaison la base Tenrai."
+      ],
+      "helmet_crosscheck": {
+        "url": "https://www.halopedia.org/Armor_customization_(Halo_Infinite)/Yoroi/Helmet",
+        "web_ref": "turn476731198view2",
+        "finding": "HIKESHI est indiqué comme casque de base ; cela ne vérifie pas le reste des composants de cette illustration."
+      }
+    },
+    {
+      "catalog_id": "eaglestrike_entrenched",
+      "catalog_name": "EAGLESTRIKE — configuration Entrenched de base",
+      "continuity": "fracture_entrenched",
+      "visual_lock": "Configuration cosmétique anonyme d’univers alternatif.",
+      "page_url": "https://www.halopedia.org/File:HINF-Eaglestrike.jpg",
+      "direct_url": "https://www.halopedia.org/images/d/d7/HINF-Eaglestrike.jpg?23572",
+      "path": "/tmp/halo-refs-1827faf/eaglestrike_entrenched.jpg",
+      "dimensions": [
+        2048,
+        1152
+      ],
+      "web_ref": "turn785321546view1",
+      "source_class": "official_presskit_screenshot_mirrored_on_halopedia",
+      "official_source": "https://www.facebook.com/Halo/photos/a.137195553028391/5241610729253489",
+      "full_body_visible": false,
+      "base_configuration_verified": false,
+      "decision": "reject_as_full_body_default_master",
+      "visible": [
+        "Casque arrondi gris-blanc à visière jaune étroite et partie respirateur/mâchoire.",
+        "Plaques gris-blanc usées et rivetées, larges épaulières, harnais brun à poches de poitrine.",
+        "Abdomen sombre côtelé et pochettes aux cuisses, fond Catalyst."
+      ],
+      "limitations": [
+        "Cadre coupé au-dessus des genoux : jambes inférieures et pieds absents.",
+        "La source ne documente pas les noms et la liste complète des composants ; la configuration de base entière ne peut pas être certifiée."
+      ],
+      "helmet_crosscheck": {
+        "url": "https://www.halopedia.org/Armor_customization_(Halo_Infinite)/Eaglestrike/Helmet",
+        "web_ref": "turn476731198view3",
+        "finding": "Le casque EAGLESTRIKE est indiqué comme casque de base ; cela ne prouve pas une configuration complète à partir de cette image."
+      }
+    }
+  ],
+  "recommended_alternatives": [
+    {
+      "catalog_id": "costume_lasky_h4",
+      "catalog_name": "Thomas Lasky — officier Halo 4",
+      "continuity": "core",
+      "related_entity_id": "lasky_cadet_fud",
+      "visual_lock": "Adulte Halo 4 lié au cadet déjà catalogué ; vérifier visage, uniforme et état de mission.",
+      "decision": "recommended_for_reference_guided_candidate",
+      "full_body_visible": true,
+      "primary": {
+        "id": "lasky_h4_profile",
+        "page_url": "https://www.halopedia.org/File:H4_profile_-_Lasky.png",
+        "direct_url": "https://www.halopedia.org/images/2/24/H4_profile_-_Lasky.png?4c8b8",
+        "path": "/tmp/halo-refs-1827faf/lasky_h4_profile.png",
+        "dimensions": [
+          440,
+          900
+        ],
+        "bytes": 356799,
+        "sha256": "0b316dc74885a8742eea36cc9604af025a3553d136f58b7cbb216e8c996ce212"
+      },
+      "primary_web_ref": "turn917443129view0",
+      "source_class": "official_Halo4_presskit_render_mirrored_on_halopedia",
+      "official_source": "http://halo.xbox.com/en-us/Universe/Detail/character-enemy-renders/421563ab-3b18-4e29-8487-3dd79b627a70",
+      "original_filename": "2821597-gallery.png",
+      "support": {
+        "id": "lasky_h4_uniform",
+        "page_url": "https://www.halopedia.org/File:H4_-_Uniform_Rank_Commander_Lasky_full.png",
+        "direct_url": "https://www.halopedia.org/images/f/ff/H4_-_Uniform_Rank_Commander_Lasky_full.png?6b4b0",
+        "path": "/tmp/halo-refs-1827faf/lasky_h4_uniform.png",
+        "dimensions": [
+          529,
+          997
+        ],
+        "bytes": 1286022,
+        "sha256": "b5bf7e9eb389feb14e729e3b519925ff1ac86bb66fd106297edc212a5eacd418"
+      },
+      "support_web_ref": "turn917443129view1",
+      "support_class": "secondary_in_game_Halo4_screenshot",
+      "locks": [
+        "Thomas Lasky adulte modèle Halo 4, visage brun aux cheveux courts, sans barbe, incarnation du jeu ; ne pas substituer visage live-action FUD ni Halo 5.",
+        "Uniforme d’officier Commander gris à panneaux noirs, protection de torse souple en sections horizontales, col/épaules renforcés gris sombre.",
+        "Insignes et bandes dorées de manches, patch poitrine à la place montrée, avant-bras droit avec dispositif rigide.",
+        "Pochette à hanche gauche, holster et sangle à cuisse droite, pantalon gris avec panneaux sombres, chaussures noires.",
+        "La page source identifie le pistolet comme M6H magnum ; conserver sa silhouette de la source."
+      ],
+      "limitations": [
+        "Rendu maître 440×900 seulement : ne valide pas les micro-insignes au-delà de sa résolution.",
+        "Corps entier visible de face trois-quarts, dos non documenté ; ne pas promettre un modèle 360° exact.",
+        "La capture complémentaire 529×997 confirme la tenue en jeu mais éclairage orange de Requiem.",
+        "Priorité présentation/scénario du catalogue ; aucun pouvoir de combat spécifique déduit de ces images."
+      ],
+      "prompt": "Thomas Lasky adulte, incarnation Halo 4 uniquement. Reprendre rigoureusement le rendu entier fourni : même visage, coiffure, proportions, uniforme gris et noir, plaques de col et épaules, insignes, appareil avant-bras droit, pochette gauche, holster et sangle cuisse droite, chaussures noires, M6H dans la main droite. Pose debout trois-quarts proche du rendu, intégralité tête et chaussures avec marge. Fond transparent. Ne pas moderniser l’uniforme ni mélanger FUD/Halo 5. Conserver les détails observables sans inventer des micro-insignes ou une vue arrière."
+    },
+    {
+      "catalog_id": "chief_h3_markvi",
+      "catalog_name": "John-117 — Mark VI Halo 3",
+      "continuity": "core",
+      "related_entity_id": "chief_infinite",
+      "visual_lock": "Variante déjà évoquée dans fighters.json ; ne pas la compter comme nouveau personnage.",
+      "decision": "recommended_low_resolution_reference_candidate",
+      "full_body_visible": true,
+      "primary": {
+        "id": "chief_h3_pose",
+        "page_url": "https://www.halopedia.org/File:H3_Master_Chief_pose.png",
+        "direct_url": "https://www.halopedia.org/images/c/c9/H3_Master_Chief_pose.png?6cc03",
+        "path": "/tmp/halo-refs-1827faf/chief_h3_pose.png",
+        "dimensions": [
+          300,
+          459
+        ],
+        "bytes": 170366,
+        "sha256": "1e783bdbc02b38e98813ae2afdf37fd8ba12a0046e0645ddb21197cd2f45f973",
+        "metadata": ""
+      },
+      "primary_web_ref": "turn834489495search0",
+      "source_class": "secondary_Halo3_screenshot_cutout_on_halopedia",
+      "locks": [
+        "John-117 portant le Mark VI de Halo 3. Variante du même personnage, pas nouveau combattant canonique.",
+        "Silhouette de casque Mark VI H3, visière dorée, armure olive usée, grandes plaques poitrine asymétriques en lecture de perspective, sous-combinaison noire visible aux articulations.",
+        "Épaulières, coudières, protège-avant-bras, cuisses, genouillères et bottes segmentées exactement comme le petit fichier.",
+        "MA5C abaissé main droite, main gauche ouverte et écartée, pieds séparés, profil trois-quarts proche frontal."
+      ],
+      "limitations": [
+        "Source 300×459 : définition basse assumée ; géométrie générale lisible mais textures et petits panneaux non certifiables.",
+        "Recadrage très serré autour de la silhouette, pieds complets mais bord d’arme au voisinage gauche.",
+        "Aucune preuve de dos ni turnaround.",
+        "Ne pas prendre la capture officielle prépublication H3_MasterChiefhighres.jpg comme autorité du modèle final."
+      ],
+      "prompt": "John-117, Mark VI Halo 3 uniquement, d’après la capture entière fournie. Conserver silhouette, casque et visière dorée, plaques olive usées, sous-combinaison noire, mains et bottes ainsi que le MA5C abaissé dans la main droite. Pose trois-quarts proche de la référence, pieds entiers avec marge, fond transparent. Ne pas intégrer détails de Halo 2 Anniversary, Halo 4, Halo 5 ou Infinite. La référence est basse résolution : ne pas inventer micro-insignes, textes ou détails supplémentaires et ne pas qualifier le résultat de certification 1:1."
+    }
+  ],
+  "other_candidates_rejected": [
+    {
+      "catalog_id": "costume_cutter_hw2",
+      "visual_lock": "Variante liée au même Cutter ; utiliser les cinématiques Halo Wars 2.",
+      "decision": "defer_full_body_master",
+      "primary": {
+        "id": "cutter_hw2_full",
+        "page_url": "https://www.halopedia.org/File:HW2-CaptainJamesCutter-Render-Fullbody.png",
+        "direct_url": "https://www.halopedia.org/images/4/43/HW2-CaptainJamesCutter-Render-Fullbody.png?6627e",
+        "path": "/tmp/halo-refs-1827faf/cutter_hw2_full.png",
+        "dimensions": [
+          880,
+          1720
+        ],
+        "bytes": 1975118,
+        "sha256": "ffe8815ffe0b85c11618f110eef207cfbf2f38601384fc43f97e3470e0231404"
+      },
+      "web_ref": "turn173352861view0",
+      "source_class": "official_HaloAPI_leader_render_mirrored_and_cropped_on_halopedia",
+      "official_source": "https://developer.haloapi.com/api-details#api=58ace18c21091812784ce8c5&operation=Halo-Wars-2-Leaders",
+      "original_filename": "cutter-4847987df416401a83970ed9dbd9d036.png",
+      "reason": "Malgré Fullbody dans son nom, image coupée aux cuisses. Pas de pieds ou jambes inférieures ; ne pas inventer.",
+      "supporting_inspected": [
+        {
+          "id": "cutter_hw2_promo",
+          "page_url": "https://www.halopedia.org/File:HW2_-_Cutter_promo.png",
+          "direct_url": "https://www.halopedia.org/images/b/bc/HW2_-_Cutter_promo.png?6505a",
+          "path": "/tmp/halo-refs-1827faf/cutter_hw2_promo.png",
+          "dimensions": [
+            1920,
+            1920
+          ],
+          "bytes": 3524893,
+          "sha256": "50870ee1550550b2b981bc7324fff9d80e461d315aacf1770621d983d9624935"
+        },
+        {
+          "id": "cutter_hw2_leaders_1",
+          "page_url": "https://www.halopedia.org/File:HW2_SOF_Leaders_1.png",
+          "direct_url": "https://www.halopedia.org/images/a/a5/HW2_SOF_Leaders_1.png?ef5db",
+          "path": "/tmp/halo-refs-1827faf/cutter_hw2_leaders_1.png",
+          "dimensions": [
+            1920,
+            818
+          ],
+          "bytes": 2335570,
+          "sha256": "3f9fa7b95fc9138f7f12cd713d2fca805a57dbdf46145955338f57c8beb7eb5f"
+        },
+        {
+          "id": "cutter_hw2_leaders_2",
+          "page_url": "https://www.halopedia.org/File:HW2_SOF_Leaders_2.png",
+          "direct_url": "https://www.halopedia.org/images/a/a8/HW2_SOF_Leaders_2.png?7654f",
+          "path": "/tmp/halo-refs-1827faf/cutter_hw2_leaders_2.png",
+          "dimensions": [
+            1920,
+            818
+          ],
+          "bytes": 2156751,
+          "sha256": "bc67f70247b5b4ebcf989f9ff3fbc8624ee141a2b832603667fd51e5b42bf433"
+        },
+        {
+          "id": "cutter_hw2_leaders_3",
+          "page_url": "https://www.halopedia.org/File:HW2_SOF_Leaders_3.png",
+          "direct_url": "https://www.halopedia.org/images/5/5f/HW2_SOF_Leaders_3.png?f08dc",
+          "path": "/tmp/halo-refs-1827faf/cutter_hw2_leaders_3.png",
+          "dimensions": [
+            1920,
+            818
+          ],
+          "bytes": 2060208,
+          "sha256": "26fe4e364e8387d80a78bc1d3550b3b7d9818309d600302bdbfa5f5e48dfab81"
+        }
+      ],
+      "support_result": "La promotion et les 3 captures cinématiques SOF Leaders confirment haut/visage mais aucune ne montre les jambes complètes. Recherche arrêtée sur instruction parent ; choisir Chief H3 à la place."
+    },
+    {
+      "path": "/tmp/halo-refs-1827faf/chief_h3_highres.jpg",
+      "web_ref": "turn163285576view0",
+      "decision": "exclude_from_final_model_master",
+      "reason": "Kit presse officiel mais version prépublication de Crow’s Nest, gros plan du haut ; ne résout pas la référence finale corps entier."
+    },
+    {
+      "path": "/tmp/halo-refs-1827faf/chief_h3_promo1.jpg",
+      "web_ref": "turn163285576view1",
+      "decision": "exclude_from_geometry_master",
+      "reason": "Illustration promotionnelle peinte de Isaac Hannaford, bas coupé, pas modèle final corps entier."
+    }
+  ],
+  "download_manifests": [
+    "fracture_reference_downloads.json",
+    "costume_fallback_downloads.json"
+  ],
+  "browser_readiness": {
+    "playwright": "1.62.1",
+    "browser_executable": "/tmp/chromium",
+    "browser_version": "Chromium 158.0.8127.0",
+    "no_download_needed": true,
+    "status": "Attente du signal build V14 avant réception réelle."
+  }
+}

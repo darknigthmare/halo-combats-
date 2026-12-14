@@ -1,0 +1,290 @@
+[
+  {
+    "id": "palmer_h4_static_v01",
+    "entity_id": "palmer_h4",
+    "path": "assets/characters_wave14/palmer_h4_static_v01.png",
+    "source_version": "Halo 4",
+    "observed_facing": "front_three_quarter",
+    "notes": [
+      "Armure Scout Halo 4, visage découvert, Magnum M6H levé dans la main gauche anatomique ; pose et proportions comparées au rendu source.",
+      "Personnage entier ; visage, emblèmes et microdétails redessinés, marges haut/bas serrées. Dos et animations non documentés."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H4_Palmer_render.png",
+      "https://www.halopedia.org/images/3/31/H4_Palmer_render.png?f4cbd"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts_batch1.json::palmer_h4_static_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V14 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "ava_lang_raven_static_v01",
+    "entity_id": "ava_lang_raven",
+    "path": "assets/characters_wave14/ava_lang_raven_static_v01.png",
+    "source_version": "Halo: Fireteam Raven — ODST/DEMO",
+    "observed_facing": "left_profile_three_quarter",
+    "notes": [
+      "Ava Lang casquée, armure violette/gris métal, MA5B abaissé, équipement et orientation gauche comparés au kit presse Raven.",
+      "Très larges marges latérales ; silhouette complète. Vue latérale seule, détails fins et faces masquées non certifiés."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HFR_AvaLang_Render_Profile.png"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts_batch2.json::ava_lang_raven_static_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V14 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "ethan_graves_raven_static_v01",
+    "entity_id": "ethan_graves_raven",
+    "path": "assets/characters_wave14/ethan_graves_raven_static_v01.png",
+    "source_version": "Halo: Fireteam Raven — ODST/TAC",
+    "observed_facing": "right_three_quarter_aiming",
+    "notes": [
+      "Armure ODST TAC bleue, MA5B et pose cohérents avec la référence.",
+      "Version initiale non préférée : résidu semi-transparent sous le fusil, avec alpha 25/30 aux points contrôlés. Utiliser la V02 corrigée."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HFR_Ethan_Graves_render.png"
+    ],
+    "art_status": "needs_correction",
+    "preferred": false,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts_batch2.json::ethan_graves_raven_static_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V14 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "chief_h2a_blur_static_v01",
+    "entity_id": "chief_h2_anniversary",
+    "path": "assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+    "source_version": "Halo 2: Anniversary — modèle cinématique Blur",
+    "observed_facing": "front_three_quarter",
+    "notes": [
+      "Variante cinématique Blur : Mark VI olive, BR55 et pose du rendu Akin Bilgic, sans mélange avec le modèle classique 2004 ou le modèle de gameplay.",
+      "Silhouette entière mais marges gauche/droite de 6/4 pixels au seuil alpha >16. Élargir avant animation ; usure et détails de l'arme redessinés."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H2A_MC_FullBody_Render.png"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts_batch3.json::chief_h2a_blur_static_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V14 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "arbiter_h2a_blur_static_v01",
+    "entity_id": "arbiter_h2_anniversary",
+    "path": "assets/costumes_wave14/arbiter_h2a_blur_static_v01.png",
+    "source_version": "Halo 2: Anniversary — modèle cinématique Blur",
+    "observed_facing": "front_three_quarter_arms_out",
+    "notes": [
+      "Arbiter Blur, armure argent gravé, avant-bras lamellaires, mains vides et pieds digitigrades comparés à la planche James Ku.",
+      "Première version conservée, non préférée. Le gris du fond de certains aperçus est du RGB sous alpha zéro, pas un fond opaque. V02 choisie pour la réduction des faibles résidus périphériques."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H2A-ArbiterThelVadam-Render.jpg"
+    ],
+    "art_status": "candidate",
+    "preferred": false,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts_batch3.json::arbiter_h2a_blur_static_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V14 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "library_ce_master_v01",
+    "entity_id": "st_library_ce",
+    "path": "assets/stages_wave14/library_ce_master_v01.png",
+    "source_version": "Halo: Combat Evolved classique — palier supérieur de la Bibliothèque",
+    "observed_facing": "front_perspective_stage_master",
+    "notes": [
+      "Chambre de l'Index : cadres polygonaux bleu-violet, colonne cyan, disque et bornes inclinées conservés d'après la capture du palier.",
+      "Premier plan éclairci/dégagé et motifs redessinés. Master opaque aplati avec perspective ; aucun calque de parallaxe séparé ni géométrie jouable livrés."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:Libraryon04.jpg",
+      "https://www.halopedia.org/images/6/67/Libraryon04.jpg?65588"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": null,
+    "render_role": "stage_master_flattened",
+    "prompt_key": "generation_prompts_batch4.json::library_ce_master_v01",
+    "implementation_status": "Master de décor intégré au catalogue V14 ; calques de parallaxe et raccord au duel encore à produire."
+  },
+  {
+    "id": "control_room_ce_master_v01",
+    "entity_id": "st_control_room_ce",
+    "path": "assets/stages_wave14/control_room_ce_master_v01.png",
+    "source_version": "Halo: Combat Evolved classique — vallée de la salle de contrôle",
+    "observed_facing": "front_perspective_stage_master",
+    "notes": [
+      "Pont rocheux devant la pyramide métallique à gradins, rampe centrale distincte, colonne cyan, canyon et neige conservés.",
+      "Caméra abaissée, arbres rééchelonnés et entrée du ravin simplifiée pour la bande de combat ; adaptations visibles, pas reconstruction 1:1 globale. Décor maître aplati."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:Controlroom.jpg",
+      "https://www.halopedia.org/images/a/a0/Controlroom.jpg?7d266"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": null,
+    "render_role": "stage_master_flattened",
+    "prompt_key": "generation_prompts_batch4.json::control_room_ce_master_v01",
+    "implementation_status": "Master de décor intégré au catalogue V14 ; calques de parallaxe et raccord au duel encore à produire."
+  },
+  {
+    "id": "metropolis_h2_master_v01",
+    "entity_id": "st_metropolis_h2",
+    "path": "assets/stages_wave14/metropolis_h2_master_v01.png",
+    "source_version": "Halo 2 classique — pont 105 East de New Mombasa",
+    "observed_facing": "front_perspective_stage_master",
+    "notes": [
+      "Arche, haubans, glissières, skyline de New Mombasa, ascenseur spatial et croiseur lointain conservés ; personnages/véhicules ponctuels retirés.",
+      "Cadrage 16:9 plus frontal et sol dégagé. Les façades et détails du croiseur sont redessinés ; master aplati, pas de vue latérale orthographique certifiée."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H2_MombasaBridge.jpg",
+      "https://www.halopedia.org/images/e/ee/H2_MombasaBridge.jpg?c0229"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": null,
+    "render_role": "stage_master_flattened",
+    "prompt_key": "generation_prompts_batch4.json::metropolis_h2_master_v01",
+    "implementation_status": "Master de décor intégré au catalogue V14 ; calques de parallaxe et raccord au duel encore à produire."
+  },
+  {
+    "id": "cairo_h2_commons_master_v01",
+    "entity_id": "st_cairo_h2",
+    "path": "assets/stages_wave14/cairo_h2_commons_master_v01.png",
+    "source_version": "Halo 2 classique — station Le Caire, Commons R-01",
+    "observed_facing": "front_three_quarter_stage_master",
+    "notes": [
+      "Commons R-01 : murs à panneaux, piliers, bacs d'arbres, coursive vitrée à renforts en X et verrière étoilée comparés au press kit MCC classique.",
+      "Bande de sol dégagée et végétation redessinée. Cette zone ne représente pas un hangar ; master opaque aplati sans calques indépendants."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HTMCC-H2_Cairo_Habitat.jpg",
+      "https://www.halopedia.org/images/e/e8/HTMCC-H2_Cairo_Habitat.jpg?57ceb"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": null,
+    "render_role": "stage_master_flattened",
+    "prompt_key": "generation_prompts_batch4.json::cairo_h2_commons_master_v01",
+    "implementation_status": "Master de décor intégré au catalogue V14 ; calques de parallaxe et raccord au duel encore à produire."
+  },
+  {
+    "id": "ethan_graves_raven_clean_v02",
+    "entity_id": "ethan_graves_raven",
+    "path": "assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+    "source_version": "Halo: Fireteam Raven — ODST/TAC",
+    "observed_facing": "right_three_quarter_aiming",
+    "notes": [
+      "Correction par génération de la transparence sous le MA5B : les points (800,315) et (830,340) et leurs zones de 9×9 pixels passent à alpha zéro.",
+      "Armure, pose, latéralité de l'équipement et arme préservées à la revue. Version préférée ; détails fins non certifiés."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HFR_Ethan_Graves_render.png"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts_batch5.json::ethan_graves_raven_clean_v02",
+    "implementation_status": "Pose fixe intégrée au catalogue V14 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "arbiter_h2a_blur_clean_v02",
+    "entity_id": "arbiter_h2_anniversary",
+    "path": "assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+    "source_version": "Halo 2: Anniversary — modèle cinématique Blur",
+    "observed_facing": "front_three_quarter_arms_out",
+    "notes": [
+      "Version préférée : alpha périphérique réduit, fond transparent vérifié après composition sur plusieurs couleurs ; le RGB gris caché ne constitue pas un fond visible.",
+      "Armure argent gravé, mains vides et pieds digitigrades conservés ; gravures fines réinterprétées, aucune animation."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H2A-ArbiterThelVadam-Render.jpg"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts_batch5.json::arbiter_h2a_blur_clean_v02",
+    "implementation_status": "Pose fixe intégrée au catalogue V14 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "marcus_hudson_raven_static_v01",
+    "entity_id": "marcus_hudson_raven",
+    "path": "assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+    "source_version": "Halo: Fireteam Raven — ODST/COMM",
+    "observed_facing": "right_three_quarter_aiming",
+    "notes": [
+      "Hudson ODST COMM cuivre/orange, matériel de communication sur son côté source, MA5B, poches et proportions comparés au kit presse Raven.",
+      "Silhouette complète mais marges verticales 4/8 pixels ; prévoir de la place supplémentaire avant animation. Marques et micro-usure redessinées."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HFR_Hudson_Render.png",
+      "https://www.halopedia.org/images/3/3d/HFR_Hudson_Render.png?db7c4"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts_batch5.json::marcus_hudson_raven_static_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V14 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "victor_ramos_raven_static_v01",
+    "entity_id": "victor_ramos_raven",
+    "path": "assets/characters_wave14/victor_ramos_raven_static_v01.png",
+    "source_version": "Halo: Fireteam Raven — ODST/HVY",
+    "observed_facing": "right_three_quarter_low_ready",
+    "notes": [
+      "Ramos ODST HVY vert/gris, bandes vertes du casque, plastron et poches lourdes, MA5B et côté des équipements comparés au kit presse Raven.",
+      "Personnage entier. Les pixels RGB périphériques à faible alpha ont été distingués des résidus visibles ; aucun fond opaque. Détails et faces masquées non certifiés."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HFR_Ramos_Render.png",
+      "https://www.halopedia.org/images/1/1f/HFR_Ramos_Render.png?e0931"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts_batch5.json::victor_ramos_raven_static_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V14 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "lasky_h4_officer_static_v01",
+    "entity_id": "costume_lasky_h4",
+    "path": "assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+    "source_version": "Halo 4 — Thomas Lasky adulte, uniforme de Commander",
+    "observed_facing": "front_three_quarter",
+    "notes": [
+      "Lasky adulte Halo 4, uniforme gris/noir, plaques de col/épaule, bandes dorées, pochette gauche, holster droit et M6H abaissé dans la main droite anatomique.",
+      "Rendu source 440×900 ; visage et micro-insignes reconstruits, dos non documenté. Variante du personnage Lasky, pas nouvelle identité."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H4_profile_-_Lasky.png",
+      "https://www.halopedia.org/images/2/24/H4_profile_-_Lasky.png?4c8b8"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts_batch6.json::lasky_h4_officer_static_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V14 ; animations et movesets encore à produire."
+  }
+]

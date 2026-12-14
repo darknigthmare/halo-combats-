@@ -1,0 +1,1162 @@
+{
+  "schema_version": 1,
+  "wave": 13,
+  "reviewed_on": "2026-12-14",
+  "reviewer": "audit_halo independent sub-agent",
+  "method": "Reference images and generated PNGs opened individually with view_image; comparative visual review; dimensions, SHA-256, native alpha and targeted pixels measured read-only with Pillow. No image modification or generated replacement.",
+  "scope": "Static candidate review for the files named here only; not a certification of hidden surfaces, animations, hitboxes or final gameplay.",
+  "assets": [
+    {
+      "entity_id": "agryna_infinite",
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-429a801a-b48d-4c9e-9909-2682525706a0.png",
+      "reference_path": "work/wave13/references/agryna_infinite.jpg",
+      "status": "candidate",
+      "observed_pose": "Frontale debout, tête très légèrement tournée ; bras croisés ; deux bottes entières.",
+      "matches": [
+        "Armure ivoire/crème et gris sauge, grande visière bleue, sous-combinaison noire et usure conservées.",
+        "Module caméra à deux optiques situé à droite anatomique du casque, donc à gauche de cette image frontale.",
+        "Emblèmes jaunes du thorax et du bassin conservés dans leur position générale.",
+        "Pose bras croisés et deux membres inférieurs cohérents avec la capture de référence."
+      ],
+      "reservations": [
+        "Le casque et les bottes restent entiers mais les marges haute (14 px) et basse (28 px) sont courtes.",
+        "Marquages fins, éclats de peinture, assemblages et contour de certaines plaques sont redessinés ; pas de certification exacte 1:1.",
+        "Cette vue ne documente pas le dos, les bras décroisés ni un profil strict de combat.",
+        "Présence de pixels résiduels alpha 1–16 autour de la silhouette ; aucune retouche de pixels effectuée."
+      ],
+      "sha256": "fc24b2689157bd19a0048068b9b4218b201564b7e80186100a22a3ccc7975910",
+      "bytes": 1418750,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox_gt16": [
+        149,
+        14,
+        767,
+        1746
+      ],
+      "margins_gt16": {
+        "left": 149,
+        "top": 14,
+        "right": 120,
+        "bottom": 28
+      },
+      "alpha_histogram_ranges": {
+        "0": 936449,
+        "1_16": 23222,
+        "17_127": 5223,
+        "128_239": 5858,
+        "240_254": 602276,
+        "255": 510
+      },
+      "sampled_pixels": [
+        {
+          "xy": [
+            527,
+            78
+          ],
+          "rgba": [
+            255,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "xy": [
+            178,
+            324
+          ],
+          "rgba": [
+            255,
+            255,
+            0,
+            1
+          ]
+        },
+        {
+          "xy": [
+            686,
+            1177
+          ],
+          "rgba": [
+            255,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "xy": [
+            500,
+            10
+          ],
+          "rgba": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "xy": [
+            100,
+            500
+          ],
+          "rgba": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "fidelity_1_to_1_certified": false,
+      "full_body_visible": true,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only",
+      "reference_sha256": "887f1eaa995b818f0e9acb69217a9617d13d48703dd050b1e9615bbfeda1949d"
+    },
+    {
+      "entity_id": "let_volir_hw2",
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-c678eb68-bab9-4f03-9a87-3514a9b01475.png",
+      "reference_path": "work/wave13/references/let_volir_hw2.jpg",
+      "status": "candidate",
+      "observed_pose": "Trois-quarts avant ; tête à droite de l’image, mains vides ouvertes et légèrement abaissées ; deux pieds fendus entiers.",
+      "matches": [
+        "Armure rouge sombre/argent, peau noire et sous-combinaison noire correspondant au modèle Blur de Halo Wars 2.",
+        "Haute crête bifide rouge bordée d’argent et grand col ovale conservés.",
+        "Avant-bras argent, cuisses noires bordées d’argent, longues jambières et pieds fendus présents.",
+        "Quatre doigts visibles par main, mandibules et protections de mandibules lisibles ; aucune arme ou accessoire étranger ajouté."
+      ],
+      "reservations": [
+        "Pose des bras et doigts légèrement redessinée, détails de dents, rivets, peinture et assemblages non certifiés.",
+        "Alpha maximal 254 : le fichier conserve la légère transparence native fournie par le service.",
+        "Marges haut 22 px et bas 38 px courtes ; pas de profil strict ni de vue arrière.",
+        "Un halo coloré visible dans un aperçu RGB ne prouve pas un fond visible après composition alpha. Les points hors corps échantillonnés ont tous alpha 0.",
+        "Présence de pixels résiduels alpha 1–16 ; aucune retouche de pixels effectuée."
+      ],
+      "sha256": "b64f58494b8ff1f007ca1e647ec98f322fc594b9b1c60d50d04bd91ee46bfd70",
+      "bytes": 2029919,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox_gt16": [
+        61,
+        22,
+        966,
+        1498
+      ],
+      "margins_gt16": {
+        "left": 61,
+        "top": 22,
+        "right": 58,
+        "bottom": 38
+      },
+      "alpha_histogram_ranges": {
+        "0": 1042619,
+        "1_16": 25944,
+        "17_127": 5701,
+        "128_239": 6606,
+        "240_254": 491994,
+        "255": 0
+      },
+      "sampled_pixels": [
+        {
+          "xy": [
+            500,
+            10
+          ],
+          "rgba": [
+            129,
+            108,
+            106,
+            0
+          ]
+        },
+        {
+          "xy": [
+            430,
+            100
+          ],
+          "rgba": [
+            78,
+            51,
+            51,
+            0
+          ]
+        },
+        {
+          "xy": [
+            340,
+            200
+          ],
+          "rgba": [
+            40,
+            30,
+            29,
+            0
+          ]
+        },
+        {
+          "xy": [
+            250,
+            300
+          ],
+          "rgba": [
+            44,
+            21,
+            20,
+            0
+          ]
+        },
+        {
+          "xy": [
+            200,
+            420
+          ],
+          "rgba": [
+            73,
+            38,
+            37,
+            0
+          ]
+        },
+        {
+          "xy": [
+            100,
+            550
+          ],
+          "rgba": [
+            35,
+            31,
+            30,
+            0
+          ]
+        },
+        {
+          "xy": [
+            830,
+            500
+          ],
+          "rgba": [
+            23,
+            19,
+            18,
+            0
+          ]
+        },
+        {
+          "xy": [
+            900,
+            700
+          ],
+          "rgba": [
+            84,
+            84,
+            84,
+            0
+          ]
+        },
+        {
+          "xy": [
+            420,
+            1150
+          ],
+          "rgba": [
+            46,
+            45,
+            44,
+            0
+          ]
+        },
+        {
+          "xy": [
+            480,
+            1350
+          ],
+          "rgba": [
+            38,
+            37,
+            37,
+            0
+          ]
+        },
+        {
+          "xy": [
+            50,
+            1000
+          ],
+          "rgba": [
+            3,
+            3,
+            3,
+            0
+          ]
+        },
+        {
+          "xy": [
+            600,
+            1520
+          ],
+          "rgba": [
+            21,
+            21,
+            21,
+            0
+          ]
+        }
+      ],
+      "fidelity_1_to_1_certified": false,
+      "full_body_visible": true,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only",
+      "reference_sha256": "6020607a90a87d903289ba27e50dceadc8d1355eb0f8b9f9714e18baa5f0f0bb"
+    },
+    {
+      "entity_id": "knight_h4",
+      "reference_path": "work/wave13/references/knight_h4.png",
+      "status": "needs_correction",
+      "observed_pose": "Debout trois-quarts, canon à droite anatomique et lame à gauche anatomique ; pointe dirigée vers la droite de l’image.",
+      "matches": [
+        "Carapace large, tête basse à masque crânien, jambes minces et petites mains internes cohérents avec le Chevalier standard Halo4.",
+        "Répartition générale métal gris/noir et éclairages orange conservée.",
+        "Canon et lame restent attachés aux bons côtés anatomiques."
+      ],
+      "reservations": [
+        "La pose source Standard retenue pointe la lame vers la gauche de l’image en travers du torse ; le résultat la dirige vers la droite. Correction requise pour reproduire cette pose précise.",
+        "Ce défaut ne constitue pas un bras inversé ni une anatomie impossible : le render officiel E3 montre une autre pose avec la lame vers la droite.",
+        "Détails fins et surfaces cachées non certifiés ; marges haut/bas courtes."
+      ],
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-f88dcc28-d6ac-44e3-bca6-455e95436acc.png",
+      "sha256": "e51f6dbd18a32dd4543dc1d242942355c20ca5c3580bcbb07560447a0ee82e72",
+      "bytes": 1576343,
+      "dimensions": [
+        1360,
+        1156
+      ],
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox_gt16": [
+        35,
+        29,
+        1302,
+        1133
+      ],
+      "margins_gt16": {
+        "left": 35,
+        "top": 29,
+        "right": 58,
+        "bottom": 23
+      },
+      "alpha_histogram_ranges": {
+        "0": 929441,
+        "1_16": 50956,
+        "17_127": 7761,
+        "128_239": 9165,
+        "240_254": 574190,
+        "255": 647
+      },
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_sha256": "0eede0295ec260c0e6212dafcdc2751d33d4a2ec58f453d8699cede7256b2c0f",
+      "fidelity_1_to_1_certified": false,
+      "full_body_visible": true,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only"
+    },
+    {
+      "entity_id": "grunt_heavy_reach",
+      "reference_path": "work/wave13/references/grunt_heavy_reach.png",
+      "status": "candidate",
+      "observed_pose": "Debout trapu trois-quarts ; Fuel Rod Gun tenu à droite anatomique, main gauche libre ; deux pieds entiers.",
+      "matches": [
+        "Armure Heavy Reach verte et réservoir bombé, énorme masque à deux oculaires cyan horizontaux et respirateur rond conservés.",
+        "Fuel Rod Gun ocre/or anguleux et cartouches vertes placés du côté droit anatomique, comme dans la référence E3.",
+        "Peau ridée gris-brun, bras hérissés, proportions trapues et grands pieds griffus cohérents."
+      ],
+      "reservations": [
+        "Texture de peau, usure de peinture, griffes et assemblages redessinés ; aucune certification exacte1:1.",
+        "Une seule vue ; dos et membres occultés non validés.",
+        "Pixels résiduels alpha faible aux bords ; alpha natif conservé sans traitement."
+      ],
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-bc8701de-0aeb-47fd-8ff2-6d48e7bd8615.png",
+      "sha256": "ab21be52a37495ce396d93aa5ff9092ae32e880a535aa5d3df9df0c11e3b881c",
+      "bytes": 1734035,
+      "dimensions": [
+        1215,
+        1295
+      ],
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox_gt16": [
+        45,
+        42,
+        1172,
+        1251
+      ],
+      "margins_gt16": {
+        "left": 45,
+        "top": 42,
+        "right": 43,
+        "bottom": 44
+      },
+      "alpha_histogram_ranges": {
+        "0": 860636,
+        "1_16": 27358,
+        "17_127": 5549,
+        "128_239": 6378,
+        "240_254": 673084,
+        "255": 420
+      },
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_sha256": "e887764edae040cd74972d70814f36066982a529ff5f4ffd5c8b3215b27b6cfe",
+      "fidelity_1_to_1_certified": false,
+      "full_body_visible": true,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only"
+    },
+    {
+      "entity_id": "dinh_infinite",
+      "reference_path": "work/wave13/references/dinh_model.png",
+      "status": "candidate",
+      "observed_pose": "Garde debout trois-quarts vers la droite de l’image, poings levés et deux bottes entières.",
+      "matches": [
+        "Correction ciblée des deux grosses poches bleues : à gauche anatomique, donc à droite de cette image, sous le côté radio.",
+        "Grande épaule rouge à droite anatomique ; radio à gauche ; casque doré et optiques, visière rouge à dents blanches, plastron rouge/noir à dents présents.",
+        "Poches moins volumineuses du côté opposé et protections bleu-gris/ocre/rouge cohérentes avec la vue de modèle."
+      ],
+      "reservations": [
+        "Correction de latéralité validée ; la pose de garde diffère de la pose source bras abaissés.",
+        "Marquages, usure, volumes de certaines plaques et proportions restent redessinés.",
+        "La référence de modèle est coupée sous les cuisses : cette revue ne certifie pas les pieds à partir de cette seule image.",
+        "Alpha maximal254 ; le grand halo RGB visible dans l’aperçu est transparent aux huit points échantillonnés alpha0. Pas de suppression de pixels justifiée par cet aperçu seul."
+      ],
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-bbb3acb8-ed70-4e9e-905d-b87f8f490066.png",
+      "sha256": "9690fff945639529ada57cd911a21dfeae6a66090eb62d4b3708177096cb5222",
+      "bytes": 2151469,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox_gt16": [
+        143,
+        37,
+        873,
+        1506
+      ],
+      "margins_gt16": {
+        "left": 143,
+        "top": 37,
+        "right": 151,
+        "bottom": 30
+      },
+      "alpha_histogram_ranges": {
+        "0": 1009615,
+        "1_16": 24010,
+        "17_127": 4974,
+        "128_239": 5891,
+        "240_254": 528374,
+        "255": 0
+      },
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_sha256": "afa1b4c426ec551dd3b51e6051a3f3631fd8f365e72a921e8912d53d7e599daf",
+      "fidelity_1_to_1_certified": false,
+      "full_body_visible": true,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only",
+      "sampled_pixels": [
+        {
+          "xy": [
+            512,
+            10
+          ],
+          "rgba": [
+            90,
+            81,
+            70,
+            0
+          ]
+        },
+        {
+          "xy": [
+            380,
+            80
+          ],
+          "rgba": [
+            73,
+            58,
+            51,
+            0
+          ]
+        },
+        {
+          "xy": [
+            180,
+            290
+          ],
+          "rgba": [
+            80,
+            44,
+            41,
+            0
+          ]
+        },
+        {
+          "xy": [
+            120,
+            600
+          ],
+          "rgba": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "xy": [
+            900,
+            700
+          ],
+          "rgba": [
+            4,
+            3,
+            2,
+            0
+          ]
+        },
+        {
+          "xy": [
+            60,
+            1100
+          ],
+          "rgba": [
+            11,
+            11,
+            11,
+            0
+          ]
+        },
+        {
+          "xy": [
+            550,
+            1000
+          ],
+          "rgba": [
+            54,
+            49,
+            46,
+            0
+          ]
+        },
+        {
+          "xy": [
+            950,
+            1500
+          ],
+          "rgba": [
+            8,
+            7,
+            5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "entity_id": "boss_mammoth_h4",
+      "reference_path": "work/wave13/references/mammoth_h4.jpg",
+      "status": "candidate",
+      "observed_pose": "Véhicule entier en trois-quarts avant gauche, canon dirigé vers la gauche de l’image.",
+      "matches": [
+        "Grand volume beige/olive du M510, cabine vitrée verte et panneau latéral UNSC/orange proches du render source.",
+        "Trois roues du côté proche, roue avant éloignée partiellement visible, tourelle supérieure, conduites, passerelles, escalier et baies latérales conservés.",
+        "Antennes et canon entiers ; marges visibles autour du véhicule."
+      ],
+      "reservations": [
+        "Les pneus, moyeux, textes fins, joints et proportions locales restent redessinés ; fidélité globale améliorée mais pas certification exacte.",
+        "Le côté éloigné est majoritairement caché ; son nombre de roues ne peut pas être validé par simple comptage des roues visibles.",
+        "Marge basse28px courte ; pixels alpha faible aux contours, aucune retouche effectuée."
+      ],
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-ea2ca6d8-8574-4b71-b4c5-e564e8610fde.png",
+      "sha256": "f758f5cee037df0d75751a24a91600164c111cb1d255939d03683c6b1ae9ed7a",
+      "bytes": 1931600,
+      "dimensions": [
+        1774,
+        887
+      ],
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox_gt16": [
+        67,
+        57,
+        1702,
+        859
+      ],
+      "margins_gt16": {
+        "left": 67,
+        "top": 57,
+        "right": 72,
+        "bottom": 28
+      },
+      "alpha_histogram_ranges": {
+        "0": 693153,
+        "1_16": 25479,
+        "17_127": 6029,
+        "128_239": 7650,
+        "240_254": 840632,
+        "255": 595
+      },
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_sha256": "3ac800beee8b3c5a56dbdb3737436e32c97e1bf6f5db8332b97a868adecb2674",
+      "fidelity_1_to_1_certified": false,
+      "full_body_visible": true,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only"
+    },
+    {
+      "entity_id": "boss_mantis_h4",
+      "reference_path": "work/wave13/references/mantis_h4.jpg",
+      "status": "candidate",
+      "observed_pose": "Marcheur entier en trois-quarts frontal, deux patins visibles et armes dirigées vers l’avant.",
+      "matches": [
+        "Cockpit cuboïde gris-vert, taille mécanique étroite et longues jambes segmentées fidèles à la silhouette du render officiel.",
+        "Mitrailleuse côté droit anatomique/image gauche et cinq tubes lance-roquettes côté gauche anatomique/image droite.",
+        "Disque clair près du haut du cockpit, plaque centrale de bassin allongée, articulations et patins doubles conservés."
+      ],
+      "reservations": [
+        "Pièces, traces d’usure et rivets redessinés ; le render de départ occupe une petite partie d’une image1280×720.",
+        "Aucune preuve des faces arrière ou du dessous des pieds ; candidat statique, pas animation.",
+        "Alpha natif et ses résidus aux bords conservés ; la couleur d’un aperçu RGB doit être évaluée avec son alpha."
+      ],
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-92ea21e1-3dc3-4900-833a-9d44067d9bb6.png",
+      "sha256": "9ecd872a38ec5214a858437d4f6d249e6bc56950bcabd6753c902db874a72a62",
+      "bytes": 1257920,
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox_gt16": [
+        191,
+        83,
+        1091,
+        1267
+      ],
+      "margins_gt16": {
+        "left": 191,
+        "top": 83,
+        "right": 108,
+        "bottom": 45
+      },
+      "alpha_histogram_ranges": {
+        "0": 1060198,
+        "1_16": 49229,
+        "17_127": 8362,
+        "128_239": 9806,
+        "240_254": 445182,
+        "255": 311
+      },
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_sha256": "95a9a35e5b5a2de4ce4d86215187e2fc6193076c5444bf4a89b20a099eb710fd",
+      "fidelity_1_to_1_certified": false,
+      "full_body_visible": true,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only",
+      "edge_color_check": {
+        "criterion": "g>120 and g>1.5*(r+1) and g>1.5*(b+1)",
+        "saturated_green_pixels": 320,
+        "alpha_counts": {
+          "1": 267,
+          "2": 14,
+          "3": 23,
+          "4": 15,
+          "5": 1
+        },
+        "conclusion": "Visible saturated-green preview fringe is only alpha1–5 under this measured color criterion, not opaque green background."
+      }
+    },
+    {
+      "entity_id": "proj_dynamo_infinite",
+      "reference_path": "work/wave13/references/dynamo_infinite.png",
+      "status": "candidate",
+      "observed_pose": "Une grenade entière verticale, de la couronne au pommeau, sans nuage électrique.",
+      "matches": [
+        "Tête cylindrique métal sombre avec deux rangées de pastilles circulaires, deux ailettes montantes et couronne supérieure crénelée conservées.",
+        "Long manche brun gainé en spirale, anneaux lumineux jaunes tête/pommeau et petite diode cyan présents.",
+        "Silhouette et répartition de matières proches de la capture de référence."
+      ],
+      "reservations": [
+        "Gros plan source technical preview septembre2021. Comparaison additionnelle avec une capture campagne retail via sa vignette serveur1600×900 : silhouette globale et éléments majeurs concordent, détails fins non certifiés.",
+        "Texture de métal et gainage redessinés ; un objet statique ne prouve ni rotation, ni FX shock, ni comportement gameplay.",
+        "Aucune certification1:1 des faces non visibles."
+      ],
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-76bd7730-7cd6-4321-8f77-430dff2e15ab.png",
+      "sha256": "6e3d92ee42279c9c0a450d6de440fa7983e370a8175ef19f79ed566ca1bb2130",
+      "bytes": 1351577,
+      "dimensions": [
+        974,
+        1615
+      ],
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox_gt16": [
+        71,
+        39,
+        888,
+        1581
+      ],
+      "margins_gt16": {
+        "left": 71,
+        "top": 39,
+        "right": 86,
+        "bottom": 34
+      },
+      "alpha_histogram_ranges": {
+        "0": 1031284,
+        "1_16": 14525,
+        "17_127": 3875,
+        "128_239": 4532,
+        "240_254": 517838,
+        "255": 956
+      },
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_sha256": "85eb390d582db8ce32ce3efe832c5b97575ae3af11fb1affc67ef975777396ba",
+      "fidelity_1_to_1_certified": false,
+      "full_body_visible": true,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only",
+      "full_object_visible": true,
+      "supplemental_reference_path": "work/wave13/references/dynamo_campaign_preview.png"
+    },
+    {
+      "entity_id": "st_guardian_h3",
+      "reference_path": "work/wave13/references/guardian_h3_env4.jpg",
+      "status": "candidate",
+      "production_role": "stage_master_only",
+      "observed_pose": "Vue large en plongée correspondant à la composition Env4 : plateforme centrale, troncs, encorbellement droit, passerelles et brume.",
+      "matches": [
+        "Composition et grands volumes de Guardian reconnaissables : immense tronc moussu à gauche, plateforme centrale circulaire en secteurs, passerelles et structure en encorbellement à droite.",
+        "Palette vert-gris/turquoise et éclairages cyan conservés ; topologie visible proche de la capture.",
+        "Aucun combattant ou interface ajouté."
+      ],
+      "reservations": [
+        "Le feuillage, les textures de pierre/métal et certains tracés de panneaux sont réinterprétés à plus haute résolution.",
+        "Ce master garde une vue en plongée. Il ne prouve pas une arène latérale jouable ni les surfaces cachées.",
+        "Aucune couche de parallaxe indépendante, collision ou géométrie de scène n’est contenue dans ce PNG."
+      ],
+      "full_body_visible": null,
+      "full_frame_scene": true,
+      "independent_parallax_layers": 0,
+      "playable_collision_geometry": false,
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-9e95c853-a4ba-4975-9be7-9f2b3156ebe3.png",
+      "sha256": "ca57b79ca3fe103fc3f0869c3f9ff845811e8ae179639f9ec356836aee432090",
+      "bytes": 2696992,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "reference_sha256": "69eca6e7ee93deb0327a1f9a53c83ae87ac588887e03a54721f810409cf7b7ce",
+      "fidelity_1_to_1_certified": false,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only",
+      "alpha_channel": false
+    },
+    {
+      "entity_id": "proj_skewer_infinite",
+      "reference_path": "work/wave13/references/skewer_projectile.png",
+      "status": "candidate",
+      "observed_pose": "Pic entier en diagonale, pointe vers le haut gauche, base arrondie vers le bas droit.",
+      "matches": [
+        "Long pic noir métallique sans ailettes, pointe conique effilée, large anneau bronze et collier pâle conservés.",
+        "Objet entier ; le décor Academy et la traînée rouge/orange de la capture ne sont pas inclus dans le sprite matériel.",
+        "Silhouette globale et répartition de matières proches de la capture."
+      ],
+      "reservations": [
+        "Lumière, usure et détails de surface redessinés ; aucune certification exacte des faces cachées.",
+        "Alpha maximal254 natif ; l’aperçu présente un halo RGB mais les12 échantillons hors objet ont alpha0.",
+        "Un projectile statique ne prouve aucune animation ni émission/collision dans le jeu."
+      ],
+      "full_body_visible": true,
+      "full_object_visible": true,
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-e3ec0e12-cb89-43be-8505-b1fab3aa9845.png",
+      "sha256": "8dd73996193c154cff1df090949f8c1bc7a40a5e812f4be6dc5ecfec4ba59ce6",
+      "bytes": 998161,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "reference_sha256": "6cd8ae1ce63c160abccf4dcf9de01e8cbe4c9639dcee63b5cffb929d342939c1",
+      "fidelity_1_to_1_certified": false,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only",
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox_gt16": [
+        71,
+        51,
+        1419,
+        989
+      ],
+      "margins_gt16": {
+        "left": 71,
+        "top": 51,
+        "right": 117,
+        "bottom": 35
+      },
+      "alpha_histogram_ranges": {
+        "0": 1385804,
+        "1_16": 6806,
+        "17_127": 1930,
+        "128_239": 2160,
+        "240_254": 176164,
+        "255": 0
+      },
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sampled_outside_pixels": [
+        {
+          "xy": [
+            100,
+            20
+          ],
+          "rgba": [
+            38,
+            39,
+            38,
+            0
+          ]
+        },
+        {
+          "xy": [
+            180,
+            90
+          ],
+          "rgba": [
+            64,
+            64,
+            63,
+            0
+          ]
+        },
+        {
+          "xy": [
+            390,
+            180
+          ],
+          "rgba": [
+            52,
+            50,
+            48,
+            0
+          ]
+        },
+        {
+          "xy": [
+            550,
+            280
+          ],
+          "rgba": [
+            52,
+            55,
+            56,
+            0
+          ]
+        },
+        {
+          "xy": [
+            850,
+            500
+          ],
+          "rgba": [
+            52,
+            55,
+            57,
+            0
+          ]
+        },
+        {
+          "xy": [
+            1100,
+            650
+          ],
+          "rgba": [
+            38,
+            42,
+            43,
+            0
+          ]
+        },
+        {
+          "xy": [
+            1300,
+            800
+          ],
+          "rgba": [
+            43,
+            45,
+            48,
+            0
+          ]
+        },
+        {
+          "xy": [
+            1440,
+            930
+          ],
+          "rgba": [
+            32,
+            33,
+            32,
+            0
+          ]
+        },
+        {
+          "xy": [
+            60,
+            110
+          ],
+          "rgba": [
+            21,
+            21,
+            19,
+            0
+          ]
+        },
+        {
+          "xy": [
+            450,
+            420
+          ],
+          "rgba": [
+            24,
+            26,
+            25,
+            0
+          ]
+        },
+        {
+          "xy": [
+            900,
+            730
+          ],
+          "rgba": [
+            20,
+            21,
+            20,
+            0
+          ]
+        },
+        {
+          "xy": [
+            1520,
+            1000
+          ],
+          "rgba": [
+            5,
+            5,
+            6,
+            0
+          ]
+        }
+      ],
+      "sampled_inside_pixel": {
+        "xy": [
+          700,
+          400
+        ],
+        "rgba": [
+          91,
+          94,
+          98,
+          248
+        ]
+      }
+    },
+    {
+      "entity_id": "knight_h4",
+      "version": "v02",
+      "reference_path": "work/wave13/references/knight_h4.png",
+      "status": "needs_correction",
+      "observed_pose": "Lame au bras gauche anatomique, pointe maintenant dirigée vers la gauche de l’image en travers du torse ; canon à droite anatomique.",
+      "matches": [
+        "Direction de lame corrigée par rapport à V01 : elle traverse désormais le torse vers la gauche de l’image.",
+        "Canon et lame attachés aux bons côtés ; carapace, masque crânien, jambes minces et éclairage orange conservés.",
+        "Personnage entier avec arme et pieds dans le cadre."
+      ],
+      "reservations": [
+        "La correction de direction est réussie, mais la lame est visiblement raccourcie et recentrée par rapport à Standard : sa pointe dépasse moins loin à gauche du masque et l’avant-bras est déplacé.",
+        "Pour une reproduction stricte de la pose source, la longueur relative de lame et son implantation demandent encore correction. Ce constat est distinct d’une erreur anatomique.",
+        "Microdétails redessinés, dos non documenté, marges haut/bas courtes."
+      ],
+      "full_body_visible": true,
+      "correction_of_output": "/workspace/scratch/1999010857be/generated_images/exec-f88dcc28-d6ac-44e3-bca6-455e95436acc.png",
+      "direction_correction_verified": true,
+      "pose_length_correction_complete": false,
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-ba75a9a8-c683-4839-abd3-1ef479610bd2.png",
+      "sha256": "45cd38a1780395554f036e427ffc840f68d485bfe0f1a2253aaeaac9952cad74",
+      "bytes": 1550647,
+      "dimensions": [
+        1360,
+        1156
+      ],
+      "mode": "RGBA",
+      "reference_sha256": "0eede0295ec260c0e6212dafcdc2751d33d4a2ec58f453d8699cede7256b2c0f",
+      "fidelity_1_to_1_certified": false,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox_gt16": [
+        34,
+        26,
+        1304,
+        1134
+      ],
+      "margins_gt16": {
+        "left": 34,
+        "top": 26,
+        "right": 56,
+        "bottom": 22
+      },
+      "alpha_histogram_ranges": {
+        "0": 927292,
+        "1_16": 56392,
+        "17_127": 6962,
+        "128_239": 9266,
+        "240_254": 571897,
+        "255": 351
+      },
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "entity_id": "st_truth_hangar_ce",
+      "output_path": "/workspace/scratch/1999010857be/generated_images/exec-6730e7d6-d645-4ed3-aa0e-0084dcc0a8e5.png",
+      "reference_path": "work/wave13/references/truth_reconciliation_hangar_ce.jpg",
+      "status": "candidate",
+      "production_role": "stage_master_only",
+      "observed_pose": "Vue en plongée du hangar CE classique, Spirit en haut à gauche, coursives et rangées de colonnes autour du sol inférieur.",
+      "matches": [
+        "Disposition générale des coursives, colonnes minces violettes, ouvertures et portes à tracés bleus conservée.",
+        "Spirit à gauche, boucliers déployables mauves sur la coursive et caisses au sol correspondent aux grandes positions visibles dans la capture.",
+        "Palette bleu-violet sombre et volumes simples de CE classique conservés ; personnages et corps ne sont pas repris dans le décor."
+      ],
+      "reservations": [
+        "Gravures, textures de sol, surface du Spirit, détails de caisses et répartition lumineuse redessinés ; pas de certification exacte1:1.",
+        "Cette vue reste en plongée et ne fournit pas un sol de combat latéral validé.",
+        "Le PNG est un master de décor opaque ; aucune couche de parallaxe, collision ou géométrie de scène indépendante livrée."
+      ],
+      "sha256": "06175b738037654ed586ce07e0ed068e8ccddce6b13b0c0cbf87972961b21eb6",
+      "bytes": 1996066,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "alpha_channel": false,
+      "reference_sha256": "1ee5c0f1b746b6f4c57bc493b4cd6f9c2c26ee5297d9caa1d8884cbe9071604a",
+      "fidelity_1_to_1_certified": false,
+      "full_body_visible": null,
+      "full_frame_scene": true,
+      "independent_parallax_layers": 0,
+      "playable_collision_geometry": false,
+      "new_animation_clips": 0,
+      "automatically_mirrored": false,
+      "postprocessing": "none; inspection and read-only measurements only"
+    }
+  ],
+  "review_count": 12,
+  "status_counts": {
+    "candidate": 10,
+    "needs_correction": 2
+  }
+}

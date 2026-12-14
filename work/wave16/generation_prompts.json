@@ -1,0 +1,143 @@
+[
+  {
+    "id": "condor_hw2_reference_v01",
+    "entity_id": "boss_condor_hw2",
+    "prompt": "Use case: precise-object-edit. Asset type: a single static PNG vehicle sprite for Halo Combats. Using the reference model sheet, isolate and faithfully redraw ONLY THE LARGE FRONT THREE-QUARTER CONDOR VIEW ON THE LEFT from Halo Wars 2. Keep the exact existing camera, silhouette, proportions, attachment locations and olive green material scheme. The rear view on the right is supporting design information only, DO NOT include a second aircraft and do not combine silhouettes. Preserve the two separate cockpit windows along the pointed nose, all four engine/nacelle assemblies, cream diagonal wing markings, short olive wings, articulated underside cannons with red orange ring details, and the long blue-lit ventral railgun. Preserve source markings where readable, no invented text. This should look like a detailed clean hand-painted 2D game asset faithful to the source, not a redesign. Output one entire aircraft centered with ample transparent padding at least 8 percent on all sides; nothing clipped, every muzzle, tail fin, wing and engine fully inside the image. Native transparent background, no ground, no cast shadow, no plate, no model-sheet titles, no additional views, no interface, no label. Do not mirror. No animation.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW2_-_Condor_models.jpg"
+    ],
+    "transparent_background": true,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "kinsano_cyclops_reference_v01",
+    "entity_id": "boss_kinsano_cyclops",
+    "prompt": "Use case: precise-object-edit. Asset type: one single static full-body PNG boss sprite for Halo Combats. Isolate and faithfully redraw the COMPLETE KINSANO FLAME CYCLOPS from Halo Wars 2 as shown in the reference screenshot, keeping exactly this elevated front-three-quarter camera, proportions, geometry and pose. Lock the oversized paired cylindrical backpack fuel tanks: black walls, red rims, clearly separated at the top; red and dark charcoal exoskeleton with armor scuffs; small seated pilot visible at center with gold helmet visor; two huge forearm flamethrower housings, black hoses running from tanks; heavy armored legs with two-pronged feet. Preserve all body details from the reference without changing to a generic mech or Mantis. Render a detailed clean hand-painted 2D game asset, faithful to source shapes, no invented equipment. Remove the environment, ground, selection circle, HUD and cast shadow. Remove only weapon muzzle sparks/flames so this is a neutral static asset. Entire machine visible, both feet, both weapons, both tanks, all hoses, with at least 8 percent clear transparent padding on every edge. Output native transparent background, single subject, no text, no logo, no labels, no extra angle, no mirror, no animation.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW2_Kinsanos_standerd_Mech_model.png"
+    ],
+    "transparent_background": true,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "nmpd_odst_reference_v01",
+    "entity_id": "st_nmpd_odst",
+    "prompt": "Use case: style-transfer. Asset type: a single wide 16:9 environment master image for Halo Combats. Faithfully redraw this exact NMPD headquarters rooftop view from Halo 3 ODST as a detailed clean 2D game background. Preserve the existing viewpoint, architectural layout, recognizable NMPD wall badge center-left, horizontal upper bridge, the broad white tiled watchtower with amber trapezoidal windows at center-right, black pipes along parapets, round floodlights, curved lower balconies and dark tiled roofs. Preserve the two tower cranes and taller amber skyscraper in the distance. Keep the warm sunset pink-cloud sky and amber directional lighting. Accuracy of the NMPD rooftop architecture takes priority over embellishment. No new structures, no characters, no weapons, no interface, no poster text or added labels. Render crisp architecture with readable depth planes, a polished hand-painted game environment, one coherent full-bleed scene. This is a flattened master, do not depict a layer diagram or sprite sheet.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HTMCC-H3ODST-NMPD.jpg"
+    ],
+    "transparent_background": false,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "johnson_green_reference_v01",
+    "entity_id": "boss_johnson_green",
+    "prompt": "Use case: precise-object-edit. Asset type: one single static full-body boss PNG sprite for Halo Combats. Faithfully redraw this exact Sergeant Johnson GREEN MACHINE final colored design from Halo Wars 2. Maintain the reference three-quarter front pose and exact original asymmetry without mirroring. Preserve the visible face of adult Johnson under the military cap above the tall olive chest armor; two dark vertical exhaust tubes above his anatomical RIGHT shoulder (image LEFT); the massive olive green and gray exoskeleton with cream shoulder ends; the long cannon on his anatomical RIGHT arm (image LEFT) and rotating multi-barrel cannon on his anatomical LEFT arm (image RIGHT); dark open finger hand detail and large angular split mechanical feet. Preserve the source panel shapes, seam positions, worn olive metal, small red foot markings, equipment placement and proportions. Render as a detailed hand-painted 2D game sprite with clear edges, not a redesign. Native transparent background; discard all rectangular black matte artifacts of the source. Entire body, both exhaust tubes, all barrels, both feet fully visible with at least 8 percent clear empty padding around the silhouette. No ground, no shadow, no glow, no UI, no added text, no duplicate views, no animation.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW2_-_Mark_I(J)_clear.png"
+    ],
+    "transparent_background": true,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "eaglestrike_reference_v01",
+    "entity_id": "eaglestrike_entrenched",
+    "prompt": "Use case: precise-object-edit. Asset type: one static full-body costume PNG sprite for Halo Combats. Isolate and faithfully redraw the exact EAGLESTRIKE armor configuration in this official Halo Infinite Season 2 promotional reference. Keep original three-quarter frontal pose and orientation, whole body and both boots. Exact design locks: weathered blue steel riveted armor, off-white heavy shoulder plates with upturned metal rims, cream fabric underlayers, thin yellow visor with red side lights, round side earpieces, dark breathing hose around neck, leather brown pouches across chest and belt, asymmetrical canister on anatomical LEFT hip (image RIGHT). The red and gray pistol is upright at image LEFT and gripped with both gloved hands just as the reference. Reproduce this configuration and material pattern, do not add insignia, alternate helmet, more equipment or swap colors. Clean detailed hand-painted 2D fighting game sprite grounded in the reference geometry, not a generic armor. Native fully transparent background. Remove promotional frame and background only. At least 8 percent empty padding on each side so pistol, helmet, shoulder rims, canister and boots are fully inside image. No floor, no shadow, no glowing outline, no title, no logo, no labels, no mirror, no animation.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_inspection/1920x1080_S2_EaglestrikeCore_AST_V2.jpg"
+    ],
+    "transparent_background": true,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "yoroi_reference_v01",
+    "entity_id": "yoroi_tenrai",
+    "prompt": "Use case: precise-object-edit. Asset type: one static full-body costume PNG sprite for Halo Combats. Isolate and faithfully redraw the precise promotional YOROI HIKESHI configuration shown in the Halo Infinite reference, including its equipped sword belt. Preserve original front three-quarter camera, body proportions and handedness. Silver-gray rounded HIKESHI helmet with NO horns, broad dark green visor and small red side details; layered lamellar shoulders and skirt plates over dark fabric, orange-red small armor insets, worn metallic surfaces; thick cream rope belt, two sheathed swords with the hilt placements and silhouette exactly as seen; closed empty hands, both boots complete, distinct upward toe at image LEFT and split toe at image RIGHT. Keep the small worn orange chest emblem. Avoid changing to KABUTO or SAMURAI redesign and avoid inventing unseen items. Clean highly detailed hand-painted 2D game sprite. Native transparent background, entire body and both sword tips fully within frame with generous padding at least 8 percent on all sides. Remove promotional purple background and all title graphics. No floor, no cast shadow, no added text or logo, no glow, no mirror, no animation, one subject only.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_inspection/HINF_-_Yoroi_armor_core.jpg"
+    ],
+    "transparent_background": true,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "penitent_tangent_h2_reference_v01",
+    "entity_id": "penitent_tangent_h2",
+    "prompt": "Use case: precise-object-edit. Asset type: one complete static floating monitor PNG sprite for Halo Combats. Faithfully redraw exactly the 2401 Penitent Tangent classic HALO 2 design in this reference, preserving its original front three-quarter view and geometry. Preserve the spherical tarnished gray shell with broad simple angular panels, deep large open slit across the top, circular muted red glowing eye facing image LEFT, small supporting bottom stalk around the eye, curved lower shell ribs, broad dark recessed cylindrical side opening at image RIGHT and aged corroded metal. The front eye is a simple red luminous orb as shown, not the segmented cyan eye of Halo 3. Preserve the visibly simple original Halo 2 construction; do not upgrade this to Anniversary or use a red recolor of a Halo 3 monitor. Hand-painted 2D game asset with clear edges and faithfully matching macro geometry, no newly invented complex markings. Native transparent background; one entire floating spherical machine, no arms or legs. Keep whole silhouette including top plates and bottom fins comfortably within the canvas with at least 10 percent empty padding at every side. No floor, no shadow, no aura outside the machine, no UI, no lettering, no mirrored version, no animation.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_root/H2-2401PentitentTangent_Render.png"
+    ],
+    "transparent_background": true,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "meridian_station_h5_reference_v01",
+    "entity_id": "st_meridian_h5",
+    "prompt": "Use case: style-transfer. Asset type: a single wide 16:9 environment master for Halo Combats. Faithfully redraw this exact Meridian Station colonial street from Halo 5 in a detailed clean hand-painted 2D game background. Preserve this screenshot's precise composition, camera, architectural arrangement and visual identity: white curved modular industrial structures with yellow trims; large blue-green sign at front LEFT reading SUPPLIES with smaller STATION; left elevated white tank with yellow spine; crossing overhead black utility cables; angled central metal road and rails leading to back RIGHT; the existing white parked utility truck farther down the road; yellow external stairs and railings; small FOOD sign at street level; charcoal vitrified jagged cliffs and overhead cold blue industrial light. This is Meridian Station town, retain its recognizable street rather than any other Halo location. Preserve all major silhouette geometry and positions, signs only as seen in the reference, no invented text. Omit the corner promotional logos and interface; no added people or vehicles. A coherent full-bleed environment, source-faithful material palettes and lighting, no diagram, no animation, no layer sheet. This will be one flattened master image.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H5G_PK_MeridianStation_Screenshot.jpg"
+    ],
+    "transparent_background": false,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "esparza_infinite_reference_v01",
+    "entity_id": "esparza_infinite",
+    "prompt": "Use case: precise-object-edit. Asset type: one full-body static PNG character sprite for Halo Combats. Faithfully redraw Fernando Esparza, the Pilot from Halo Infinite, using the attached complete official character render as the sole visual design reference. Preserve original body proportions, face identity, dark swept hair and thick beard, his neutral worried expression, exact standing front three-quarter pose, bare hands, slate blue-gray flight coveralls with rolled sleeves and large padded knees, worn olive life-support chest harness with its exact pockets and straps, thigh straps, dark lace-up boots. Preserve the hollow olive pilot helmet hanging from his anatomical RIGHT hand on image LEFT; other hand is relaxed. Preserve all equipment placement and asymmetric details. Detailed clean hand-painted 2D game character, not a redesign, no Spartan armor or extra objects. Entire character from hair to soles and complete helmet visible within generous native transparent margins, at least 8 percent empty padding on every edge. Native transparent background, no ground or cast shadow, no aura, no labels, no signature, no extra view, no mirror, no animation.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HINF_Pilot_Render.png"
+    ],
+    "transparent_background": true,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "citadel_h3_rings_reference_v01",
+    "entity_id": "st_citadel_h3",
+    "prompt": "Use case: style-transfer. Asset type: a single wide 16:9 environment master for Halo Combats. Faithfully redraw the Halo 3 Covenant mission CITADEL INTERIOR and its seven holographic Halo rings from this exact screenshot. Keep the low tilted upward camera, the vast angular bronze-gray Forerunner pillars and wall panels, seven luminous floating rings aligned along a corridor receding toward the right background, the very large nearest ring sweeping center-left almost to top and bottom, the second medium ring at center-right, the progressively small distant rings, and their blue base projection emitters. Preserve the architecture, panel groupings, ring positions and luminous cyan-white palette with warm highlights at image LEFT. Retain the screenshot's distinctive hall and angle, not a generic temple and not the multiplayer map named Citadel. Render clear detailed hand-painted 2D game environment, faithful major shapes, no invented runes or legible text, no characters or UI, no logo. The ring glow may stay intense but should not erase the surrounding wall silhouettes. One coherent flattened full-bleed scene, no layer diagram, no animation, no additional elements.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H3_ArkCitadel_HaloRings.jpg"
+    ],
+    "transparent_background": false,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "anders_hw_lab_reference_v01",
+    "entity_id": "anders_hw",
+    "prompt": "Use case: precise-object-edit. Asset type: one complete static character PNG sprite for Halo Combats. Faithfully redraw Professor Ellen Anders in the exact original HALO WARS 2009 Blur cinematic laboratory outfit shown in the attached Sze Jones reference. Preserve her facial identity, brown hair tied back with swept side fringe, neutral attentive expression, white open laboratory coat with red edging and three-quarter sleeves, black high zipped inner collar over muted burnt-orange top, black belt and loose black trousers, dark low shoes. Keep the badge on her anatomical LEFT chest and patch on her anatomical LEFT upper arm (image RIGHT); her LEFT hand rests on her hip (image RIGHT), her RIGHT arm hangs down at image LEFT. Exact source pose, body proportions and configuration, not the Halo Wars 2 version. Detailed clean hand-painted 2D game character from reference. Only the single full body isolated on native transparent background, with at least 8 percent empty padding above hair, below shoes and both sides. Remove the height chart, all frame/title artwork, calibration spheres and the small foot pedestal. No replacement objects, no mirror, no ground or shadow, no aura, no labels, no animation.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW_EllenAnders_LabClothing_Render.jpg"
+    ],
+    "transparent_background": true,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "spark_h3_reference_v01",
+    "entity_id": "spark_h3",
+    "prompt": "Use case: precise-object-edit. Asset type: one complete static floating monitor PNG sprite for Halo Combats. Faithfully redraw 343 Guilty Spark in the exact HALO 3 design and front three-quarter angle shown in the reference. Retain the rounded dark metallic shell with its visibly angular overlapping panels, circular cyan eye at image LEFT with white circular inner center and three segmented lower iris panels, the separated slim cyan illuminated arcs surrounding the eye, the curved lower ribs and small central vertical eye support, and the large recessed blue cylindrical cavity at image RIGHT. All shell geometry must follow this Halo 3 reference, not a Halo 2 recolor or a Halo 4 redesign. Dark blue steel with bright cyan markings and edge wear, no invented markings. Clean detailed hand-painted 2D game asset. Discard ONLY the irregular rectangular background matte surrounding the source object. Entire floating sphere silhouette visible, including the top curved shell and lowest flange, centered with at least 10 percent empty transparent padding on all sides. Native transparent background; no legs, arms, floor, shadow, oversized aura, title, interface, labels, alternate view or animation. Do not mirror.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_inspection/H3-343GuiltySpark.png"
+    ],
+    "transparent_background": true,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "silent_auditorium_intact_reference_v01",
+    "entity_id": "st_silent_auditorium",
+    "prompt": "Use case: style-transfer. Asset type: one wide 16:9 environment master for Halo Combats. Faithfully redraw this exact intact CENTRAL CHAMBER of the Silent Auditorium in Halo Infinite from the supplied screenshot. Preserve the frontal nearly symmetric camera and all major architecture: the golden circular oculus high in the center, its nested engraved ceiling rings and downward warm light, the circular floor dais and concentric floor markings, the tall angular bronze-dark Forerunner supports around the dais, the central vertical sculpted monument on the far wall, the long slanted cyan-lit wall galleries on both sides filled with the small existing luminous cylix symbols, towering side structures continuing beyond the top edge, stairs and angular side platforms. The room is intact as shown, not the collapsed final combat state. Keep source proportions, silhouettes, depths, materials and distribution of dark bronze and blue light. Detailed clean hand-painted 2D game background with legible architecture and restrained glow, no redesign, no added ring or statue, no invented text. No characters, weapons, HUD, logo or annotation. Full-bleed coherent environment master, no layer sheet, no animation.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_stage_refs/HINF_SA_Central_Chamber.png"
+    ],
+    "transparent_background": false,
+    "built_in_imagegen": true
+  },
+  {
+    "id": "citadel_h3_rings_reference_v02",
+    "entity_id": "st_citadel_h3",
+    "prompt": "Use case: precise-object-edit. Correct ONLY the distant holographic rings in this Halo 3 Citadel interior master. Keep the existing architecture, exact camera tilt, large nearest ring, medium second ring, materials, lighting, composition and every environment object unchanged. There must be EXACTLY SEVEN floating holographic rings in the whole scene: the existing huge foreground ring is ring 1, the existing large middle ring is ring 2, and ONLY FIVE more progressively smaller rings form the distant row toward image right. Each distant ring must have a single readable circular luminous rim; do not produce doubled circles, extra glowing ring fragments, ghost contours or a chain of more than five distant rings. Clarify the currently crowded far ring contours with restrained bloom and small gaps where needed while preserving the original depth axis. Count 1 foreground + 1 middle + 5 distant = 7 total. Keep the ring base emitters correctly aligned. No other changes; no labels, annotations, text, interface or added objects. Single full-bleed wide 16:9 master stage image.",
+    "referenced_image_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png"
+    ],
+    "transparent_background": false,
+    "built_in_imagegen": true,
+    "revision_of": "citadel_h3_rings_reference_v01"
+  }
+]

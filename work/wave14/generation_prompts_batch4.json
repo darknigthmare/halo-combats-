@@ -1,0 +1,42 @@
+[
+  {
+    "key": "library_ce_master_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/library_ce_floor.jpg"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: precise-object-edit. Asset type: landscape 16:9 master background for a 2D fighting stage, no fighters. Recreate the Library's upper Index chamber from CLASSIC Halo: Combat Evolved using the supplied screenshot as a strict architectural and colour reference. Keep its near-frontal composition: huge dark blue-violet angled polygonal wall frames, dark peripheral galleries, the central cyan vertical energy beam, the circular Index platform with its small inclined black fins and cyan markings, and the narrow approach bridge. Retain the simple angular classic-game geometry, accurate relative scales and cool indigo darkness; no Anniversary or Campaign Evolved additions. Make the existing lower foreground landing an uninterrupted readable horizontal combat surface without adding an invented bridge. Crisp detailed game environment painting with restrained light revealing its actual etched floor patterns. One opaque 16:9 image, desired 1920x1080 landscape. No character, HUD, weapon, camera reticle, text, logo or frame. Keep the beam attached to its original ring, do not move it to a new altar. Single flattened stage master."
+    }
+  },
+  {
+    "key": "control_room_ce_master_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/controlroom_ce.jpg"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: precise-object-edit. Asset type: landscape 16:9 2D fighting-stage master background. Faithfully recreate the exterior snowy Control Room valley in CLASSIC Halo: Combat Evolved from the supplied in-game screenshot. Strict landmarks: steep grey icy canyon, sparse dark pines, NATURAL HORIZONTAL ROCK BRIDGE crossing in front of the metal structure, pale silver stepped pyramid behind it, separate triangular central metal causeway/ramp, and the tall cyan-lit central column. Keep their geometry, order and overall proportions. Remove transient Ghost vehicles and figures. Adapt only the lower viewpoint/framing enough to give a clear snow-covered horizontal fighting strip across the bottom; maintain recognizable original architecture and polygonal material forms, no Anniversary or modern redesign. Polished crisp environment illustration with grey-blue snow light and restrained cyan. One opaque landscape 16:9 image, desired 1920x1080. No combatants, weapons, HUD, logo, words, new buildings, new tower cap or decorative alien vegetation. Do not turn the rock bridge into metal or merge it with the central ramp. Single flattened master."
+    }
+  },
+  {
+    "key": "metropolis_h2_master_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/metropolis_h2.jpg"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: precise-object-edit. Asset type: landscape 16:9 background master for a 2D fighting stage. Recreate the 105 East bridge at the opening of Metropolis in CLASSIC Halo 2, tightly based on supplied screenshot. Preserve the rounded tall grey arch, exact families of taut cable lines, rectangular-panel roadside barriers, dense brutalist brown-grey towers, distant thin space elevator, and the stormy ochre sky. Keep the Solemn Penance cruiser silhouette in the upper-left distance. Use the existing bridge deck as a clear horizontal foreground fighting surface; retain depth toward the arch without inventing a different bridge. Remove vehicles, bodies, dropped weapons, figures and transient effects from the scene. Detailed crisp game-environment illustration retaining Halo 2 classic materials and silhouettes, NOT Halo 2 Anniversary. Opaque landscape 16:9 canvas, desired 1920x1080. No characters, HUD, text, brandmarks, border, foreground obstacles or new landmarks. This is one flattened master stage with an empty combat lane."
+    }
+  },
+  {
+    "key": "cairo_h2_commons_master_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/cairo_h2.jpg"
+      ],
+      "transparent_background": false,
+      "prompt": "Use case: precise-object-edit. Asset type: landscape 16:9 master environment for a 2D fighting stage. Faithfully recreate Commons R-01, the planted habitat/recreation area of Cairo Station from CLASSIC Halo 2, matching supplied screenshot. Keep the brown-grey tall panelled walls, straight steel pillars, dark polygonal tree planters, thin trees and ferns, elevated walkway with glass guardrails, its black X-braced lower panels, white strip lights and overhead star-filled black glazing between dark roof beams. Preserve the room's layout, material simplicity and scale. Compose at fighter height with a clearly readable uninterrupted metal floor strip along the bottom, moving only framing enough for 2D stage use. Crisp detailed realistic game-environment artwork, never convert into a hangar or add Halo 2 Anniversary architecture. One opaque 16:9 landscape image, desired 1920x1080. No people, guns, interface, text, watermark, 343 logo, frame, crates or new machinery. Single flattened background master."
+    }
+  }
+]

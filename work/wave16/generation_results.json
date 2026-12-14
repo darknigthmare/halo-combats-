@@ -1,0 +1,179 @@
+[
+  {
+    "id": "condor_hw2_reference_v01",
+    "entity_id": "boss_condor_hw2",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts.json::condor_hw2_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW2_-_Condor_models.jpg"
+    ],
+    "output_path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-cf45876e-90ab-400a-9708-6745beeeb261.png",
+    "attempt": 1,
+    "journal_group": "root"
+  },
+  {
+    "id": "kinsano_cyclops_reference_v01",
+    "entity_id": "boss_kinsano_cyclops",
+    "status": "rejected",
+    "prompt_key": "generation_prompts.json::kinsano_cyclops_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW2_Kinsanos_standerd_Mech_model.png"
+    ],
+    "output_path": null,
+    "attempt": 1,
+    "journal_group": "root",
+    "error": "Image service rejected the output; moderation_blocked; category other.",
+    "asset_created": false
+  },
+  {
+    "id": "nmpd_odst_reference_v01",
+    "entity_id": "st_nmpd_odst",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts.json::nmpd_odst_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HTMCC-H3ODST-NMPD.jpg"
+    ],
+    "output_path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-c028d295-5efd-489f-a33e-12c81afe878d.png",
+    "attempt": 1,
+    "journal_group": "root"
+  },
+  {
+    "id": "johnson_green_reference_v01",
+    "entity_id": "boss_johnson_green",
+    "status": "rejected",
+    "prompt_key": "generation_prompts.json::johnson_green_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW2_-_Mark_I(J)_clear.png"
+    ],
+    "output_path": null,
+    "attempt": 1,
+    "journal_group": "root",
+    "error": "Image service rejected the output; moderation_blocked; category other.",
+    "asset_created": false
+  },
+  {
+    "id": "eaglestrike_reference_v01",
+    "entity_id": "eaglestrike_entrenched",
+    "status": "rejected",
+    "prompt_key": "generation_prompts.json::eaglestrike_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_inspection/1920x1080_S2_EaglestrikeCore_AST_V2.jpg"
+    ],
+    "output_path": null,
+    "attempt": 1,
+    "journal_group": "root",
+    "error": "Image service rejected the output; moderation_blocked; category other.",
+    "asset_created": false
+  },
+  {
+    "id": "yoroi_reference_v01",
+    "entity_id": "yoroi_tenrai",
+    "status": "rejected",
+    "prompt_key": "generation_prompts.json::yoroi_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_inspection/HINF_-_Yoroi_armor_core.jpg"
+    ],
+    "output_path": null,
+    "attempt": 1,
+    "journal_group": "root",
+    "error": "Image service rejected the output; moderation_blocked; category other.",
+    "asset_created": false
+  },
+  {
+    "id": "penitent_tangent_h2_reference_v01",
+    "entity_id": "penitent_tangent_h2",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts.json::penitent_tangent_h2_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_root/H2-2401PentitentTangent_Render.png"
+    ],
+    "output_path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-de4f02bd-bd62-4059-b472-95bafdc15e0d.png",
+    "attempt": 1,
+    "journal_group": "root"
+  },
+  {
+    "id": "meridian_station_h5_reference_v01",
+    "entity_id": "st_meridian_h5",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts.json::meridian_station_h5_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H5G_PK_MeridianStation_Screenshot.jpg"
+    ],
+    "output_path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-d6a49a62-7ad6-4598-87d5-db9ba34dc090.png",
+    "attempt": 1,
+    "journal_group": "root"
+  },
+  {
+    "id": "esparza_infinite_reference_v01",
+    "entity_id": "esparza_infinite",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts.json::esparza_infinite_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HINF_Pilot_Render.png"
+    ],
+    "output_path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-af841799-9846-4fd6-861d-97773bbdfcba.png",
+    "attempt": 1,
+    "journal_group": "root"
+  },
+  {
+    "id": "citadel_h3_rings_reference_v01",
+    "entity_id": "st_citadel_h3",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts.json::citadel_h3_rings_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H3_ArkCitadel_HaloRings.jpg"
+    ],
+    "output_path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-b2d133f8-779d-43ac-96ad-c6b2a5d45e37.png",
+    "attempt": 1,
+    "journal_group": "root"
+  },
+  {
+    "id": "anders_hw_lab_reference_v01",
+    "entity_id": "anders_hw",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts.json::anders_hw_lab_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW_EllenAnders_LabClothing_Render.jpg"
+    ],
+    "output_path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-a579ca0a-7501-403c-ade3-c353752973a6.png",
+    "attempt": 1,
+    "journal_group": "root"
+  },
+  {
+    "id": "spark_h3_reference_v01",
+    "entity_id": "spark_h3",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts.json::spark_h3_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_reference_inspection/H3-343GuiltySpark.png"
+    ],
+    "output_path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-69be460b-4d28-4c31-9cfa-fc4772861685.png",
+    "attempt": 1,
+    "journal_group": "root"
+  },
+  {
+    "id": "silent_auditorium_intact_reference_v01",
+    "entity_id": "st_silent_auditorium",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts.json::silent_auditorium_intact_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo_stage_refs/HINF_SA_Central_Chamber.png"
+    ],
+    "output_path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-dc6a9e55-93ed-4191-bcae-4f3f6fe8f791.png",
+    "attempt": 1,
+    "journal_group": "root"
+  },
+  {
+    "id": "citadel_h3_rings_reference_v02",
+    "entity_id": "st_citadel_h3",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts.json::citadel_h3_rings_reference_v02",
+    "input_reference_paths": [
+      "/workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png"
+    ],
+    "output_path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-e0269e24-7e0a-4ad8-b5d6-fe6be61d6822.png",
+    "attempt": 2,
+    "journal_group": "root",
+    "revision_of": "citadel_h3_rings_reference_v01"
+  }
+]

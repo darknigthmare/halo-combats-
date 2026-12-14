@@ -1,0 +1,244 @@
+[
+  {
+    "id": "esparza_infinite_static_v01",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID e1dea676-cee1-4f7e-8efb-d56b49a937b2.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "prompt_key": "generation_prompts_batch1.json::esparza_infinite_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/esparza_infinite.png"
+    ],
+    "entity_id": "esparza_infinite",
+    "call_index": 1,
+    "attempt": 1
+  },
+  {
+    "id": "palmer_h4_static_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch1.json::palmer_h4_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/palmer_h4.png"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-9665c328-8eb6-4c01-89d7-f05847105c4a.png",
+    "entity_id": "palmer_h4",
+    "call_index": 2,
+    "attempt": 1,
+    "output_repo_path": "assets/characters_wave14/palmer_h4_static_v01.png"
+  },
+  {
+    "id": "jul_mdama_h4_static_v01",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 6f06a505-b9fd-4eb8-a95d-b8811a2f01bb.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "prompt_key": "generation_prompts_batch2.json::jul_mdama_h4_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/jul_mdama_h4.png"
+    ],
+    "entity_id": "jul_mdama_h4",
+    "call_index": 3,
+    "attempt": 1
+  },
+  {
+    "id": "ava_lang_raven_static_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch2.json::ava_lang_raven_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/ava_lang_profile.png"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-ae9ffb8a-98a7-48e8-8c0e-fa38ffd61948.png",
+    "entity_id": "ava_lang_raven",
+    "call_index": 4,
+    "attempt": 1,
+    "output_repo_path": "assets/characters_wave14/ava_lang_raven_static_v01.png"
+  },
+  {
+    "id": "ethan_graves_raven_static_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch2.json::ethan_graves_raven_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/ethan_graves_raven.png"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-5ec9c2bc-e758-415a-9408-d3bef47e1cd0.png",
+    "entity_id": "ethan_graves_raven",
+    "call_index": 5,
+    "attempt": 1,
+    "output_repo_path": "assets/characters_wave14/ethan_graves_raven_static_v01.png"
+  },
+  {
+    "id": "chief_h2a_blur_static_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch3.json::chief_h2a_blur_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/chief_h2_anniversary.png"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-3e04dc19-0a60-4c6e-98ca-8041a278774c.png",
+    "entity_id": "chief_h2_anniversary",
+    "call_index": 6,
+    "attempt": 1,
+    "output_repo_path": "assets/costumes_wave14/chief_h2a_blur_static_v01.png"
+  },
+  {
+    "id": "arbiter_h2a_blur_static_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch3.json::arbiter_h2a_blur_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/arbiter_h2_anniversary.jpg"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-387bd59c-8b2a-4364-9c3c-61272bcfe4a5.png",
+    "entity_id": "arbiter_h2_anniversary",
+    "call_index": 7,
+    "attempt": 1,
+    "output_repo_path": "assets/costumes_wave14/arbiter_h2a_blur_static_v01.png"
+  },
+  {
+    "id": "chief_ce_markv_static_v01",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 8c5ecbb1-e9ee-46b2-bc63-2d58f01e1e86.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "prompt_key": "generation_prompts_batch3.json::chief_ce_markv_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/costume_chief_ce_mark_v.png"
+    ],
+    "entity_id": "costume_chief_ce_mark_v",
+    "call_index": 8,
+    "attempt": 1
+  },
+  {
+    "id": "chief_h5_markvi_static_v01",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID d5356352-5691-4d75-af05-cef5a903a345.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "prompt_key": "generation_prompts_batch3.json::chief_h5_markvi_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/chief_h5_markvi.png"
+    ],
+    "entity_id": "chief_h5_markvi",
+    "call_index": 9,
+    "attempt": 1
+  },
+  {
+    "id": "library_ce_master_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch4.json::library_ce_master_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/library_ce_floor.jpg"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-b6ae916b-5f91-4d41-ac66-639ae5ebe255.png",
+    "entity_id": "st_library_ce",
+    "call_index": 10,
+    "attempt": 1,
+    "output_repo_path": "assets/stages_wave14/library_ce_master_v01.png"
+  },
+  {
+    "id": "control_room_ce_master_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch4.json::control_room_ce_master_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/controlroom_ce.jpg"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-3c30a566-3c6c-4f60-9e2c-e14b7815c942.png",
+    "entity_id": "st_control_room_ce",
+    "call_index": 11,
+    "attempt": 1,
+    "output_repo_path": "assets/stages_wave14/control_room_ce_master_v01.png"
+  },
+  {
+    "id": "metropolis_h2_master_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch4.json::metropolis_h2_master_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/metropolis_h2.jpg"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-69289d3e-0a10-4463-b0f9-8f02ea13574f.png",
+    "entity_id": "st_metropolis_h2",
+    "call_index": 12,
+    "attempt": 1,
+    "output_repo_path": "assets/stages_wave14/metropolis_h2_master_v01.png"
+  },
+  {
+    "id": "cairo_h2_commons_master_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch4.json::cairo_h2_commons_master_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/cairo_h2.jpg"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-a3bb04d1-ffa9-4478-8b02-087da9f0cdb1.png",
+    "entity_id": "st_cairo_h2",
+    "call_index": 13,
+    "attempt": 1,
+    "output_repo_path": "assets/stages_wave14/cairo_h2_commons_master_v01.png"
+  },
+  {
+    "id": "ethan_graves_raven_clean_v02",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch5.json::ethan_graves_raven_clean_v02",
+    "input_reference_paths": [
+      "/tmp/halo-combats-1827faf/assets/characters_wave14/ethan_graves_raven_static_v01.png"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-97c67346-b0a1-4409-be66-840861672dfc.png",
+    "entity_id": "ethan_graves_raven",
+    "call_index": 14,
+    "attempt": 2,
+    "output_repo_path": "assets/characters_wave14/ethan_graves_raven_clean_v02.png"
+  },
+  {
+    "id": "arbiter_h2a_blur_clean_v02",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch5.json::arbiter_h2a_blur_clean_v02",
+    "input_reference_paths": [
+      "/tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_static_v01.png"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-18227b6b-c3bd-4743-a849-c025ba385605.png",
+    "entity_id": "arbiter_h2_anniversary",
+    "call_index": 15,
+    "attempt": 2,
+    "output_repo_path": "assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png"
+  },
+  {
+    "id": "marcus_hudson_raven_static_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch5.json::marcus_hudson_raven_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/marcus_hudson_raven.png"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-fa813082-2a10-4ae6-82bb-6b3a7bef9a6e.png",
+    "entity_id": "marcus_hudson_raven",
+    "call_index": 16,
+    "attempt": 1,
+    "output_repo_path": "assets/characters_wave14/marcus_hudson_raven_static_v01.png"
+  },
+  {
+    "id": "victor_ramos_raven_static_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch5.json::victor_ramos_raven_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/victor_ramos_raven.png"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-179a21ca-de41-4ee6-8fc8-461355705c7d.png",
+    "entity_id": "victor_ramos_raven",
+    "call_index": 17,
+    "attempt": 1,
+    "output_repo_path": "assets/characters_wave14/victor_ramos_raven_static_v01.png"
+  },
+  {
+    "id": "lasky_h4_officer_static_v01",
+    "status": "fulfilled",
+    "prompt_key": "generation_prompts_batch6.json::lasky_h4_officer_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/lasky_h4_profile.png"
+    ],
+    "output_local_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-8742ec57-abe4-4b31-9946-048e737efabc.png",
+    "entity_id": "costume_lasky_h4",
+    "call_index": 18,
+    "attempt": 1,
+    "output_repo_path": "assets/costumes_wave14/lasky_h4_officer_static_v01.png"
+  },
+  {
+    "id": "chief_h3_markvi_static_v01",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 9b4c697f-2f4e-4d9a-a149-3a5d4c9890d4.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "prompt_key": "generation_prompts_batch6.json::chief_h3_markvi_static_v01",
+    "input_reference_paths": [
+      "/tmp/halo-refs-1827faf/chief_h3_pose.png"
+    ],
+    "entity_id": "chief_h3_markvi",
+    "call_index": 19,
+    "attempt": 1
+  }
+]

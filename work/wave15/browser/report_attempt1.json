@@ -1,0 +1,90 @@
+{
+  "version": 15,
+  "checkedAt": "2026-12-14T14:55:27.485Z",
+  "scope": "Real headless Chromium; catalogue HTTP desktop/mobile and file:// offline. No combat-engine acceptance.",
+  "expected": {
+    "entries": 256,
+    "images": 147,
+    "missing": 142,
+    "latestEntries": 9,
+    "latestAssets": 10
+  },
+  "checks": [
+    {
+      "name": "The latest lot has recorded images",
+      "passed": true
+    },
+    {
+      "name": "Portal opens V15",
+      "passed": true
+    },
+    {
+      "name": "Portal totals reflect the delivered data",
+      "passed": true,
+      "observed": [
+        256,
+        147,
+        10,
+        142
+      ]
+    },
+    {
+      "name": "Desktop portal has no horizontal overflow",
+      "passed": true,
+      "observed": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "width": 1440,
+        "viewport": 1440
+      }
+    },
+    {
+      "name": "Latest anchor selects the V15 lot",
+      "passed": true,
+      "observed": "9 fiches sur 256"
+    },
+    {
+      "name": "Catalogue totals reflect the delivered data",
+      "passed": true,
+      "observed": [
+        256,
+        147,
+        142
+      ]
+    },
+    {
+      "name": "Desktop catalogue has no horizontal overflow",
+      "passed": true,
+      "observed": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "width": 1440,
+        "viewport": 1440
+      }
+    }
+  ],
+  "assets": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "screenshots": [
+    "work/wave15/browser/catalogue-desktop.png"
+  ],
+  "testedFiles": {
+    "index.html": "51c8fc226c394a6c6b95fe98c4e916acf9a6b524ad38b778950458e4a14acb0a",
+    "prototype/portal_v15.js": "f7e18c75fcc4f4c2f9a2326dc552639000b25351ca04a5ef319f3c33695f67c6",
+    "prototype/halo_universe_v15.html": "1ff46ddffca95e30ccf5899cc62d7fcedda77f69a70c4940f4cdad7f14bc8704",
+    "prototype/universe_v15/app.js": "e2c7bacfbdbcdc19e2376c4eaf5394a5ff5b2a90a35d2fa80f259d4bc4f4e1c9",
+    "prototype/universe_v15/catalog.js": "c49e4347d6f627a6eea2d6f0070186ce95d8fe270561e95f2dc72c357ab8991b",
+    "prototype/universe_v15/style.css": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d",
+    "prototype/halo_projectiles_v13.html": "8fae6c4a09311565147b3d47b5bc421f9d8993163ca0f602fbc1a2af403105d5",
+    "prototype/halo_originals_v13.html": "1c52984d531b5095b4353dfc0ed82d3b95cb4d0e7486d4efd0f3d650fe51010b"
+  },
+  "browserVersion": "158.0.8127.0",
+  "executablePath": "/tmp/chromium",
+  "passed": false,
+  "fatalError": {
+    "message": "locator.click: Target crashed \nCall log:\n\u001b[2m  - waiting for locator('[data-entry-id=\"event_karve\"]')\u001b[22m\n",
+    "stack": "locator.click: Target crashed \nCall log:\n\u001b[2m  - waiting for locator('[data-entry-id=\"event_karve\"]')\u001b[22m\n\n    at inspectNewImages (/tmp/halo-combats-09ff880d5fad/prototype/qa_v15/catalog.browser.cjs:72:57)\n    at /tmp/halo-combats-09ff880d5fad/prototype/qa_v15/catalog.browser.cjs:154:9"
+  }
+}
