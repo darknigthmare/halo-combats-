@@ -1,0 +1,15 @@
+✔ la V16 conserve tous les PNG V15, leurs métadonnées et les identités des fiches (655.043607ms)
+✔ les nouvelles images existent et relient une fiche, un record, un manifeste et une provenance (29.622977ms)
+✔ les comptes V16 et par catégorie correspondent aux octets livrés et aux fiches restantes (3.171005ms)
+✔ le filtre du lot V16 trouve seulement les nouvelles fiches et conserve costumes et incarnations (6.54651ms)
+✔ les scripts chargent le catalogue V16 exact hors ligne et le portail affiche ses comptes (27.216214ms)
+✔ les tâches visuelles suivent les assets et les tâches de gameplay V15 restent inchangées (4.076785ms)
+✔ l’accueil et le catalogue V16 ont des liens existants et gardent les activités historiques (1.734297ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 884.109416

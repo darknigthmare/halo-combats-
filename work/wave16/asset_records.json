@@ -1,0 +1,237 @@
+[
+  {
+    "id": "condor_hw2_reference_v01",
+    "entity_id": "boss_condor_hw2",
+    "path": "assets/bosses_wave16/condor_hw2_reference_v01.png",
+    "type": "vehicle_pose",
+    "source_version": "Halo Wars 2 — modèle Condor de Kai Du, vue avant trois-quarts du dossier artiste",
+    "observed_facing": "front_three_quarter_nose_left",
+    "whole_object_visible": true,
+    "notes": [
+      "La vue avant gauche de la planche artiste est reprise seule : double vitrage du nez, nacelles, ailes courtes, canons ventraux et railgun bleu. Silhouette entière, sans miroir ni fusion avec la vue arrière.",
+      "PNG RGBA natif ; marges de 151/39/176/26 pixels au seuil alpha > 16. Alpha maximal 254 et faibles résidus périphériques : ne pas annoncer un détourage parfait. Micro-panneaux et usure réinterprétés.",
+      "Visuel de catalogue pour une rencontre proposée ; aucun nouveau boss jouable, aucune animation ni collision du Condor n'est livré."
+    ],
+    "reference_urls": [
+      "https://www.artstation.com/artwork/l45bO",
+      "https://www.halopedia.org/File:HW2_-_Condor_models.jpg",
+      "https://www.halopedia.org/images/a/ac/HW2_-_Condor_models.jpg"
+    ],
+    "visual_lock": "Condor armé Halo Wars 2, configuration du modèle artiste Kai Du ; une seule vue avant trois-quarts, pas un Pelican.",
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts.json::condor_hw2_reference_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V16 ; animations et intégration de gameplay encore à produire."
+  },
+  {
+    "id": "penitent_tangent_h2_reference_v01",
+    "entity_id": "penitent_tangent_h2",
+    "path": "assets/characters_wave16/penitent_tangent_h2_reference_v01.png",
+    "type": "monitor_pose",
+    "source_version": "Halo 2 classique — 2401 Penitent Tangent, coque dégradée et œil rouge",
+    "observed_facing": "front_three_quarter_eye_left",
+    "whole_object_visible": true,
+    "full_body_visible": true,
+    "notes": [
+      "Coque dégradée, ouverture sommitale, œil rouge, cavité latérale droite et nervures basses comparés aux captures Halo 2 de 2025 et 2013. Ce modèle est distinct de Guilty Spark Halo 3 ; aucun simple changement de couleur.",
+      "Source principale communautaire : la description actuelle indique Halo 2, mais son premier commentaire de téléversement mentionnait Halo Infinite, attribution contradictoire avec la description actuelle. Morphologie corroborée par la capture de 2013 ; provenance non assimilée à un kit presse.",
+      "Objet complet avec marges natives. Corrosion, microtexture et reflets reconstruits, faibles résidus alpha périphériques. Pose fixe sans animation."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H2-2401PentitentTangent_Render.png",
+      "https://www.halopedia.org/images/1/12/H2-2401PentitentTangent_Render.png",
+      "https://www.halopedia.org/File:H2-2401PenitentTangent.png",
+      "https://www.halopedia.org/images/a/a2/H2-2401PenitentTangent.png"
+    ],
+    "visual_lock": "Coque de Halo 2 classique avec œil rouge, corroborée par deux captures distinctes ; ne pas substituer la coque de Spark Halo 3.",
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts.json::penitent_tangent_h2_reference_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V16 ; animations et intégration de gameplay encore à produire."
+  },
+  {
+    "id": "spark_h3_reference_v01",
+    "entity_id": "spark_h3",
+    "path": "assets/characters_wave16/spark_h3_reference_v01.png",
+    "type": "monitor_pose",
+    "source_version": "Halo 3 — 343 Guilty Spark, coque sombre et iris cyan segmenté",
+    "observed_facing": "front_three_quarter_eye_left",
+    "whole_object_visible": true,
+    "full_body_visible": true,
+    "notes": [
+      "Coque complète, œil cyan segmenté, arcs lumineux frontaux, nervures basses et cavité latérale droite comparés à la capture Halo 3. Fond rectangulaire résiduel de la référence omis.",
+      "Capture communautaire de 2013, pas un render officiel de kit presse. L'usure, la finesse des panneaux et l'intensité lumineuse sont réinterprétées. Pas de vue opposée ni d'animation."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H3-343GuiltySpark.png",
+      "https://www.halopedia.org/images/3/33/H3-343GuiltySpark.png",
+      "https://www.halopedia.org/File:343_Guilty_Spark.png"
+    ],
+    "visual_lock": "Incarnation Halo 3, coque sombre à iris cyan segmenté et arcs fins ; ne pas mélanger avec les moniteurs Halo 2.",
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts.json::spark_h3_reference_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V16 ; animations et intégration de gameplay encore à produire."
+  },
+  {
+    "id": "esparza_infinite_reference_v01",
+    "entity_id": "esparza_infinite",
+    "path": "assets/characters_wave16/esparza_infinite_reference_v01.png",
+    "source_version": "Halo Infinite — Fernando Esparza, render promotionnel issu des outils de développement, octobre 2021",
+    "observed_facing": "front_three_quarter",
+    "full_body_visible": true,
+    "notes": [
+      "Combinaison bleu-gris, manches retroussées, gilet et harnais olive, poches, sangles de cuisses et bottes conservés. Casque porté par la main droite anatomique, à gauche de l'image ; visage barbu comparé au render complet.",
+      "La source officielle de 2021 précise une capture du modèle avec les outils de développement ; ce n'est pas une garantie du rendu final en jeu. Visage, coutures et usure réinterprétés.",
+      "Corps et casque entiers ; marges minimales 27 pixels au seuil alpha > 16, inférieures au souhait de 8 % du prompt. Franges colorées fines à vérifier avant animation. Pose statique uniquement."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HINF_Pilot_Render.png",
+      "https://www.halopedia.org/images/c/c6/HINF_Pilot_Render.png",
+      "https://content.halocdn.com/media/Default/BlogPost/InsideInfinite-Oct2021/haloinfinite_pilot-4k-fc16b9d25f8b489bb7b15f10fa5bba47.png"
+    ],
+    "visual_lock": "Fernando Esparza, incarnation promotionnelle Infinite 2021, casque dans la main droite anatomique ; pas d'armure Spartan.",
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts.json::esparza_infinite_reference_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V16 ; animations et intégration de gameplay encore à produire."
+  },
+  {
+    "id": "anders_hw_lab_reference_v01",
+    "entity_id": "anders_hw",
+    "path": "assets/characters_wave16/anders_hw_lab_reference_v01.png",
+    "source_version": "Halo Wars (2009) — Ellen Anders, modèle cinématique Blur de Sze Jones, tenue de laboratoire",
+    "observed_facing": "front_three_quarter",
+    "full_body_visible": true,
+    "notes": [
+      "Blouse blanche bordée rouge, manches trois-quarts, haut brun-orangé, pantalon noir et chaussures conservés. Main gauche anatomique sur la hanche ; badge et écusson côté gauche anatomique. Configuration distincte de Halo Wars 2.",
+      "Référence artiste pleine hauteur ; repères de taille, sphères de calibration et socle omis. Visage, badge illisible et petits plis reconstruits ; alpha natif avec de faibles résidus périphériques. Aucune animation ni capacité de combat canonique attribuée."
+    ],
+    "reference_urls": [
+      "https://www.artstation.com/artwork/L38PbP",
+      "https://www.szejones.com/gallery-cinematic-characters",
+      "https://www.halopedia.org/File:HW_EllenAnders_LabClothing_Render.jpg",
+      "https://www.halopedia.org/images/e/eb/HW_EllenAnders_LabClothing_Render.jpg"
+    ],
+    "visual_lock": "Ellen Anders de Halo Wars 2009, modèle cinématique Blur en blouse de laboratoire ; visage et tenue non remplacés par HW2.",
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "generation_prompts.json::anders_hw_lab_reference_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V16 ; animations et intégration de gameplay encore à produire."
+  },
+  {
+    "id": "nmpd_odst_reference_v01",
+    "entity_id": "st_nmpd_odst",
+    "path": "assets/stages_wave16/nmpd_odst_reference_v01.png",
+    "source_version": "Halo 3: ODST dans The Master Chief Collection — toit du NMPD, capture promotionnelle au coucher du soleil",
+    "observed_facing": "reference_environment_camera",
+    "notes": [
+      "Mur à insigne NMPD, passerelle supérieure, tour aux vitres trapézoïdales ambrées, balcons arrondis, conduites, projecteurs et grues conservés. Cadrage comparé à la capture promotionnelle.",
+      "Lumière orange et contraste rehaussés ; textures et petits panneaux reconstruits. Master RGB aplati 1672 × 941, sans personnages ni HUD. Calques de parallaxe, objets indépendants et collisions non produits."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HTMCC-H3ODST-NMPD.jpg",
+      "https://www.halopedia.org/images/7/7d/HTMCC-H3ODST-NMPD.jpg"
+    ],
+    "visual_lock": "Quartier général NMPD, vue extérieure MCC ODST au coucher du soleil ; conserver tour de contrôle, balcons et passerelle.",
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_stage_master",
+    "prompt_key": "generation_prompts.json::nmpd_odst_reference_v01",
+    "implementation_status": "Master fixe intégré au catalogue V16 ; parallaxe, objets et collisions encore à produire."
+  },
+  {
+    "id": "meridian_station_h5_reference_v01",
+    "entity_id": "st_meridian_h5",
+    "path": "assets/stages_wave16/meridian_station_h5_reference_v01.png",
+    "source_version": "Halo 5: Guardians — rue de Meridian Station, capture promotionnelle du kit presse",
+    "observed_facing": "reference_environment_camera",
+    "notes": [
+      "Rue de Meridian Station identifiée dans le kit presse : modules blancs à bord jaune, enseignes SUPPLIES STATION et FOOD, câbles suspendus, réservoir sur pilotis, véhicule blanc et falaises vitrifiées.",
+      "La référence de Pinnacle Station écartée en V15 n'est pas utilisée. La nouvelle source résout l'ambiguïté du lieu. Micro-marquages, véhicule et usure sont réinterprétés.",
+      "Master RGB aplati 1672 × 941. Aucun calque indépendant ni collision jouable généré."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H5G_PK_MeridianStation_Screenshot.jpg",
+      "https://www.halopedia.org/images/0/0e/H5G_PK_MeridianStation_Screenshot.jpg",
+      "https://web.archive.org/web/20151213052842/https://www.halowaypoint.com/en-us/community/blog-posts/art-showcase"
+    ],
+    "visual_lock": "Rue de Meridian Station, modules coloniaux blanc/jaune et commerces ; pas Pinnacle Station.",
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_stage_master",
+    "prompt_key": "generation_prompts.json::meridian_station_h5_reference_v01",
+    "implementation_status": "Master fixe intégré au catalogue V16 ; parallaxe, objets et collisions encore à produire."
+  },
+  {
+    "id": "citadel_h3_rings_reference_v01",
+    "entity_id": "st_citadel_h3",
+    "path": "assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+    "source_version": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+    "observed_facing": "reference_environment_camera_low_tilted",
+    "notes": [
+      "Vue en contre-plongée de la salle des anneaux de The Covenant, avec piliers et panneaux forerunners bronze/gris, projecteurs cyan et anneaux en profondeur. Capture communautaire JackVibe, pas kit presse.",
+      "Les contours lointains se recouvrent trop pour établir indépendamment un total exact de sept anneaux. Version conservée à corriger ; ni sept contours distincts ni un huitième certain ne sont certifiés.",
+      "Master RGB aplati 1672 × 941. Ce visuel représente la Citadelle de campagne, pas la carte multijoueur Citadel. Aucun calque ou collision produit."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H3_ArkCitadel_HaloRings.jpg",
+      "https://www.halopedia.org/images/b/b0/H3_ArkCitadel_HaloRings.jpg"
+    ],
+    "visual_lock": "Intérieur de la Citadelle de l'Arche dans The Covenant (Halo 3), angle de la salle des hologrammes ; ne pas substituer la carte multijoueur Citadel.",
+    "art_status": "needs_correction",
+    "preferred": false,
+    "render_role": "static_stage_master",
+    "prompt_key": "generation_prompts.json::citadel_h3_rings_reference_v01",
+    "implementation_status": "Master fixe intégré au catalogue V16 ; parallaxe, objets et collisions encore à produire."
+  },
+  {
+    "id": "silent_auditorium_intact_reference_v01",
+    "entity_id": "st_silent_auditorium",
+    "path": "assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+    "source_version": "Halo Infinite — Silent Auditorium, chambre centrale intacte avant effondrement",
+    "observed_facing": "reference_environment_camera_front",
+    "notes": [
+      "Oculus doré, plateau circulaire, supports anguleux, monument axial, galeries latérales aux cylixes cyan et éclairage bronze/bleu conservés. Capture de jeu du contributeur Faber 00-07, publiée en décembre 2021.",
+      "État intact du lieu conservé ; proportions fines, textures, petits signes et luminosité réinterprétés. Pas de certification des glyphes.",
+      "Master RGB aplati 1672 × 941. Calques indépendants, destruction, collisions et éclairage animé encore à produire."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HINF_SA_Central_Chamber.png",
+      "https://www.halopedia.org/images/a/aa/HINF_SA_Central_Chamber.png"
+    ],
+    "visual_lock": "Silent Auditorium, chambre centrale dans son état intact ; ne pas mélanger avec la version effondrée du combat final.",
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_stage_master",
+    "prompt_key": "generation_prompts.json::silent_auditorium_intact_reference_v01",
+    "implementation_status": "Master fixe intégré au catalogue V16 ; parallaxe, objets et collisions encore à produire."
+  },
+  {
+    "id": "citadel_h3_rings_reference_v02",
+    "entity_id": "st_citadel_h3",
+    "path": "assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+    "source_version": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+    "observed_facing": "reference_environment_camera_low_tilted",
+    "notes": [
+      "Vue en contre-plongée de la salle des anneaux de The Covenant, avec piliers et panneaux forerunners bronze/gris, projecteurs cyan et anneaux en profondeur. Capture communautaire JackVibe, pas kit presse.",
+      "Correction ciblée des anneaux lointains : les deux grands et les cinq suivants sont distinguables lors de deux revues, soit sept au total. V02 préférée ; V01 conservée à corriger. Bloom, microformes et matériaux reconstruits, fidélité intégrale non certifiée.",
+      "Master RGB aplati 1672 × 941. Ce visuel représente la Citadelle de campagne, pas la carte multijoueur Citadel. Aucun calque ou collision produit."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H3_ArkCitadel_HaloRings.jpg",
+      "https://www.halopedia.org/images/b/b0/H3_ArkCitadel_HaloRings.jpg"
+    ],
+    "visual_lock": "Intérieur de la Citadelle de l'Arche dans The Covenant (Halo 3), angle de la salle des hologrammes ; ne pas substituer la carte multijoueur Citadel.",
+    "art_status": "candidate",
+    "preferred": true,
+    "render_role": "static_stage_master",
+    "prompt_key": "generation_prompts.json::citadel_h3_rings_reference_v02",
+    "implementation_status": "Master fixe intégré au catalogue V16 ; parallaxe, objets et collisions encore à produire."
+  }
+]

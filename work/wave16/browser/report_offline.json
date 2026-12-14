@@ -1,0 +1,437 @@
+{
+  "version": 16,
+  "checkedAt": "2026-12-14T21:53:56.147Z",
+  "phase": "offline",
+  "executionMode": "Isolated browser phases; each phase uses fresh page contexts. Not a continuous-session endurance test.",
+  "scope": "Real headless Chromium; catalogue HTTP desktop/mobile and file:// offline. No combat-engine acceptance.",
+  "expected": {
+    "entries": 256,
+    "images": 157,
+    "missing": 133,
+    "latestEntries": 9,
+    "latestAssets": 10
+  },
+  "checks": [
+    {
+      "name": "The latest lot has recorded images",
+      "passed": true
+    },
+    {
+      "name": "Portal works with network disabled",
+      "passed": true
+    },
+    {
+      "name": "Embedded catalogue and latest filter work offline",
+      "passed": true
+    },
+    {
+      "name": "offline: preferred image boss_condor_hw2",
+      "passed": true,
+      "observed": "condor_hw2_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image condor_hw2_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "boss_condor_hw2",
+        "assetId": "condor_hw2_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Wars 2 — modèle Condor de Kai Du, vue avant trois-quarts du dossier artiste",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/bosses_wave16/condor_hw2_reference_v01.png",
+        "width": 1536,
+        "height": 1024,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image penitent_tangent_h2",
+      "passed": true,
+      "observed": "penitent_tangent_h2_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image penitent_tangent_h2_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "penitent_tangent_h2",
+        "assetId": "penitent_tangent_h2_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 2 classique — 2401 Penitent Tangent, coque dégradée et œil rouge",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/penitent_tangent_h2_reference_v01.png",
+        "width": 1282,
+        "height": 1227,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image spark_h3",
+      "passed": true,
+      "observed": "spark_h3_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image spark_h3_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "spark_h3",
+        "assetId": "spark_h3_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 3 — 343 Guilty Spark, coque sombre et iris cyan segmenté",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/spark_h3_reference_v01.png",
+        "width": 1297,
+        "height": 1212,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image anders_hw",
+      "passed": true,
+      "observed": "anders_hw_lab_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image anders_hw_lab_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "anders_hw",
+        "assetId": "anders_hw_lab_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Wars (2009) — Ellen Anders, modèle cinématique Blur de Sze Jones, tenue de laboratoire",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/anders_hw_lab_reference_v01.png",
+        "width": 1024,
+        "height": 1536,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image esparza_infinite",
+      "passed": true,
+      "observed": "esparza_infinite_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image esparza_infinite_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "esparza_infinite",
+        "assetId": "esparza_infinite_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Infinite — Fernando Esparza, render promotionnel issu des outils de développement, octobre 2021",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/esparza_infinite_reference_v01.png",
+        "width": 887,
+        "height": 1774,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image st_meridian_h5",
+      "passed": true,
+      "observed": "meridian_station_h5_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image meridian_station_h5_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "st_meridian_h5",
+        "assetId": "meridian_station_h5_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 5: Guardians — rue de Meridian Station, capture promotionnelle du kit presse",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/meridian_station_h5_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image st_silent_auditorium",
+      "passed": true,
+      "observed": "silent_auditorium_intact_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image silent_auditorium_intact_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "st_silent_auditorium",
+        "assetId": "silent_auditorium_intact_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Infinite — Silent Auditorium, chambre centrale intacte avant effondrement",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image st_citadel_h3",
+      "passed": true,
+      "observed": "citadel_h3_rings_reference_v02"
+    },
+    {
+      "name": "offline: complete unmirrored image citadel_h3_rings_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "st_citadel_h3",
+        "assetId": "citadel_h3_rings_reference_v01",
+        "badge": "À corriger",
+        "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: complete unmirrored image citadel_h3_rings_reference_v02",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "st_citadel_h3",
+        "assetId": "citadel_h3_rings_reference_v02",
+        "badge": "Candidat",
+        "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: preferred image st_nmpd_odst",
+      "passed": true,
+      "observed": "nmpd_odst_reference_v01"
+    },
+    {
+      "name": "offline: complete unmirrored image nmpd_odst_reference_v01",
+      "passed": true,
+      "observed": {
+        "mode": "offline",
+        "entryId": "st_nmpd_odst",
+        "assetId": "nmpd_odst_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 3: ODST dans The Master Chief Collection — toit du NMPD, capture promotionnelle au coucher du soleil",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/nmpd_odst_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    },
+    {
+      "name": "offline: no runtime exceptions",
+      "passed": true,
+      "observed": []
+    },
+    {
+      "name": "offline: no renderer crashes",
+      "passed": true,
+      "observed": {
+        "pageCrashes": [],
+        "targetCrashes": []
+      }
+    },
+    {
+      "name": "offline: no failed resource requests",
+      "passed": true,
+      "observed": []
+    },
+    {
+      "name": "offline: no HTTP errors on visited pages",
+      "passed": true,
+      "observed": []
+    }
+  ],
+  "assets": [
+    {
+      "mode": "offline",
+      "entryId": "boss_condor_hw2",
+      "assetId": "condor_hw2_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo Wars 2 — modèle Condor de Kai Du, vue avant trois-quarts du dossier artiste",
+      "incarnationShown": true,
+      "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/bosses_wave16/condor_hw2_reference_v01.png",
+      "width": 1536,
+      "height": 1024,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "penitent_tangent_h2",
+      "assetId": "penitent_tangent_h2_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo 2 classique — 2401 Penitent Tangent, coque dégradée et œil rouge",
+      "incarnationShown": true,
+      "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/penitent_tangent_h2_reference_v01.png",
+      "width": 1282,
+      "height": 1227,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "spark_h3",
+      "assetId": "spark_h3_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo 3 — 343 Guilty Spark, coque sombre et iris cyan segmenté",
+      "incarnationShown": true,
+      "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/spark_h3_reference_v01.png",
+      "width": 1297,
+      "height": 1212,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "anders_hw",
+      "assetId": "anders_hw_lab_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo Wars (2009) — Ellen Anders, modèle cinématique Blur de Sze Jones, tenue de laboratoire",
+      "incarnationShown": true,
+      "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/anders_hw_lab_reference_v01.png",
+      "width": 1024,
+      "height": 1536,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "esparza_infinite",
+      "assetId": "esparza_infinite_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo Infinite — Fernando Esparza, render promotionnel issu des outils de développement, octobre 2021",
+      "incarnationShown": true,
+      "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/esparza_infinite_reference_v01.png",
+      "width": 887,
+      "height": 1774,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "st_meridian_h5",
+      "assetId": "meridian_station_h5_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo 5: Guardians — rue de Meridian Station, capture promotionnelle du kit presse",
+      "incarnationShown": true,
+      "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/meridian_station_h5_reference_v01.png",
+      "width": 1672,
+      "height": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "st_silent_auditorium",
+      "assetId": "silent_auditorium_intact_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo Infinite — Silent Auditorium, chambre centrale intacte avant effondrement",
+      "incarnationShown": true,
+      "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+      "width": 1672,
+      "height": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "st_citadel_h3",
+      "assetId": "citadel_h3_rings_reference_v01",
+      "badge": "À corriger",
+      "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+      "incarnationShown": true,
+      "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+      "width": 1672,
+      "height": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "st_citadel_h3",
+      "assetId": "citadel_h3_rings_reference_v02",
+      "badge": "Candidat",
+      "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+      "incarnationShown": true,
+      "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+      "width": 1672,
+      "height": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    },
+    {
+      "mode": "offline",
+      "entryId": "st_nmpd_odst",
+      "assetId": "nmpd_odst_reference_v01",
+      "badge": "Candidat",
+      "incarnation": "Halo 3: ODST dans The Master Chief Collection — toit du NMPD, capture promotionnelle au coucher du soleil",
+      "incarnationShown": true,
+      "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/nmpd_odst_reference_v01.png",
+      "width": 1672,
+      "height": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "contained": true
+    }
+  ],
+  "pageErrors": [],
+  "pageCrashes": [],
+  "targetCrashes": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "screenshots": [],
+  "testedFiles": {
+    "index.html": "0990aec5ecc68b4e74066793a3b8044c77d3a6be5cfba76ca76e6873a9b8eba2",
+    "prototype/portal_v16.js": "50f6077fd1eb636a9f26c3d096853080a8509e269b11b96b247d288a0d4806b4",
+    "prototype/halo_universe_v16.html": "e32521c9e4eea82f96db9cc19533a66772c353eb8f608d228403e8ddd9571467",
+    "prototype/universe_v16/app.js": "b2b2186eaf22a073fbd04762bfc3cdfe80b8380f594080b4c4236a8f60672d66",
+    "prototype/universe_v16/catalog.js": "73af0a2e6a427657bdb677372eac1d1a54bf287a9ab2c1e66036d8caa529c67d",
+    "prototype/universe_v16/style.css": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d",
+    "prototype/halo_projectiles_v13.html": "f0d86e6550d2394c0d3337c49ec8932817ca9aec0b467188547d05e8dc8d25f8",
+    "prototype/halo_originals_v13.html": "32a3e966e3004652d0ed3cc470ea6f7f249d96367851501d7dbc78ac4fe62532"
+  },
+  "browserVersion": "158.0.8127.0",
+  "executablePath": "/tmp/chromium",
+  "passed": true
+}

@@ -1,0 +1,1730 @@
+{
+  "date": "2026-12-14",
+  "scope": "Independent reference and visual QA for ten V16 static outputs across nine entities, including the targeted Citadel V02 correction. No image bytes or repository files modified by reviewers.",
+  "base_v15_commit": "6eb117247fd254b188a6f290ee9aaa8602b23d6f",
+  "reviewed_outputs": 10,
+  "verdict_counts": {
+    "candidate": 9,
+    "needs_correction": 1
+  },
+  "new_generation_refusals_no_output": [
+    {
+      "entity_id": "boss_kinsano_cyclops",
+      "reason": "Generation service rejected output (moderation category other); no image produced and no retry."
+    },
+    {
+      "entity_id": "boss_johnson_green",
+      "reason": "Generation service rejected output (moderation category other); no image produced and no retry."
+    },
+    {
+      "entity_id": "eaglestrike_entrenched",
+      "reason": "Generation service rejected output (moderation category other); no image produced and no retry."
+    },
+    {
+      "entity_id": "yoroi_tenrai",
+      "reason": "Generation service rejected output (moderation category other); no image produced and no retry."
+    }
+  ],
+  "fidelity_1_to_1_certified": false,
+  "method": "Full visual comparisons with downloaded references by three reviewers, metadata-only Pillow/hashlib inspection. No programmatic redrawing, cropping, recoloring or alpha modification.",
+  "general_limits": [
+    "A static candidate is an illustrated catalogue entry, not a fully playable character, boss or stage.",
+    "No reverse views, independent animation frames, hitboxes, parallax layers or collision geometry are delivered by these images.",
+    "Faces, weathering, small glyphs and panel details are reconstructed; source/version and provenance limits remain explicit.",
+    "Very faint peripheral alpha and mostly near-opaque interior alpha are measured, not hidden or silently repaired."
+  ],
+  "results": [
+    {
+      "entity_id": "boss_condor_hw2",
+      "verdict": "candidate",
+      "reviewer": "halo_repo_audit",
+      "output_sha256": "9186e11d7ad71e34121a7b12675ba7209559c6a3e16630ac4682a7cbde192ea6",
+      "technical": {
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "bytes": 1809142,
+        "alpha_range": [
+          0,
+          254
+        ],
+        "alpha_bbox_gt16": [
+          151,
+          39,
+          1360,
+          998
+        ],
+        "margins_gt16_left_top_right_bottom": [
+          151,
+          39,
+          176,
+          26
+        ],
+        "alpha_bbox_gt128": [
+          151,
+          40,
+          1359,
+          998
+        ],
+        "corner_alpha": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "alpha_zero_pixels": 1045362,
+        "alpha_255_pixels": 0
+      },
+      "findings": [
+        "One complete aircraft silhouette, derived from the left-hand reference view without merging the rear view.",
+        "Double cockpit glazing, olive fuselage, short wings, aft nacelles, upper tail fins, ventral articulated weapons with orange-red rings and the long blue-lit railgun remain identifiable.",
+        "Weapons, nose and rear nacelles stay inside the frame; no automatic mirror was observed.",
+        "Panel lines, small insignia and surface wear are reconstructed; this is a coherent static candidate, not pixel-exact certification.",
+        "The image preview shows colored RGB outside the hull, but sampled points there have alpha zero. Very faint alpha residues remain at some periphery pixels."
+      ],
+      "limitations": [
+        "Top and bottom clearances are 39 and 26 pixels at alpha > 16. Adequate for the static catalogue, but not generous motion margins.",
+        "No completely opaque pixel exists: maximum alpha is 254. Do not claim a perfect 0/255 cutout.",
+        "A few alpha values above zero reach the canvas edge; no visible hull clipping is established by that fact alone.",
+        "No reverse view, animation, weapon separation, collision map or combat event is validated here."
+      ],
+      "mandatory_revision": false,
+      "raw_review": {
+        "entity_id": "boss_condor_hw2",
+        "file": "/workspace/scratch/2198b6f1f47c/generated_images/exec-cf45876e-90ab-400a-9708-6745beeeb261.png",
+        "sha256": "9186e11d7ad71e34121a7b12675ba7209559c6a3e16630ac4682a7cbde192ea6",
+        "reference": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW2_-_Condor_models.jpg",
+        "reference_urls": [
+          "https://www.halopedia.org/File:HW2_-_Condor_models.jpg",
+          "https://www.halopedia.org/images/a/ac/HW2_-_Condor_models.jpg",
+          "https://www.artstation.com/artwork/l45bO"
+        ],
+        "decision": "candidate",
+        "structural_revision_required": false,
+        "observed_facing": "front-left three-quarter view; nose points toward lower-left as in left reference view",
+        "observations": [
+          "One complete aircraft silhouette, derived from the left-hand reference view without merging the rear view.",
+          "Double cockpit glazing, olive fuselage, short wings, aft nacelles, upper tail fins, ventral articulated weapons with orange-red rings and the long blue-lit railgun remain identifiable.",
+          "Weapons, nose and rear nacelles stay inside the frame; no automatic mirror was observed.",
+          "Panel lines, small insignia and surface wear are reconstructed; this is a coherent static candidate, not pixel-exact certification.",
+          "The image preview shows colored RGB outside the hull, but sampled points there have alpha zero. Very faint alpha residues remain at some periphery pixels."
+        ],
+        "technical": {
+          "size": [
+            1536,
+            1024
+          ],
+          "mode": "RGBA",
+          "bytes": 1809142,
+          "alpha_range": [
+            0,
+            254
+          ],
+          "alpha_bbox_gt16": [
+            151,
+            39,
+            1360,
+            998
+          ],
+          "margins_gt16_left_top_right_bottom": [
+            151,
+            39,
+            176,
+            26
+          ],
+          "alpha_bbox_gt128": [
+            151,
+            40,
+            1359,
+            998
+          ],
+          "corner_alpha": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "alpha_zero_pixels": 1045362,
+          "alpha_255_pixels": 0
+        },
+        "limitations": [
+          "Top and bottom clearances are 39 and 26 pixels at alpha > 16. Adequate for the static catalogue, but not generous motion margins.",
+          "No completely opaque pixel exists: maximum alpha is 254. Do not claim a perfect 0/255 cutout.",
+          "A few alpha values above zero reach the canvas edge; no visible hull clipping is established by that fact alone.",
+          "No reverse view, animation, weapon separation, collision map or combat event is validated here."
+        ]
+      },
+      "asset_id": "condor_hw2_reference_v01",
+      "repository_path": "assets/bosses_wave16/condor_hw2_reference_v01.png",
+      "reference": {
+        "entity_id": "boss_condor_hw2",
+        "source_version": "Halo Wars 2 G81 Condor Gunship, colored artist model sheet, left front three-quarter view",
+        "source_type": "credited_artist_render_rehosted",
+        "page_url": "https://www.halopedia.org/File:HW2_-_Condor_models.jpg",
+        "image_url": "https://www.halopedia.org/images/a/ac/HW2_-_Condor_models.jpg",
+        "attributed_primary_url": "https://www.artstation.com/artwork/l45bO",
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW2_-_Condor_models.jpg",
+        "visual_anchors": [
+          "Olive elongated fuselage and paired cockpit glazing",
+          "Four engine nacelles, short wings and white stripes",
+          "Articulated ventral turrets with orange-red rings and elongated blue railgun"
+        ],
+        "provenance_limits": [
+          "Kai Du and Microsoft/343 credits visible on sheet; original portfolio page did not load in reader.",
+          "Two complete views on source sheet; output selected only the larger left-hand front view."
+        ],
+        "reference_dimensions": [
+          1920,
+          1080
+        ],
+        "reference_bytes": 210710,
+        "reference_sha256": "2729f4ef3cefae1fd9e97baef36760fd5a8fedece58da92f0f9a85ae4995fe08",
+        "reference_visually_inspected": true
+      },
+      "repository_bytes_match_reviewed_output": true,
+      "repository_sha256": "9186e11d7ad71e34121a7b12675ba7209559c6a3e16630ac4682a7cbde192ea6",
+      "fidelity_1_to_1_certified": false,
+      "runtime_or_gameplay_validation_in_scope": false,
+      "preferred_recommendation": true
+    },
+    {
+      "entity_id": "penitent_tangent_h2",
+      "verdict": "candidate",
+      "reviewer": "halo_repo_audit",
+      "output_sha256": "07c6cd6c80e224e9eb2b496c49dbadde3e097b43569bcb24ebd2046943ad2a9d",
+      "technical": {
+        "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-de4f02bd-bd62-4059-b472-95bafdc15e0d.png",
+        "dimensions": [
+          1282,
+          1227
+        ],
+        "mode": "RGBA",
+        "bytes": 1626710,
+        "sha256": "07c6cd6c80e224e9eb2b496c49dbadde3e097b43569bcb24ebd2046943ad2a9d",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "alpha_zero_pixels": 780867,
+        "alpha_255_pixels": 437,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alpha_bounding_boxes": {
+          "0": {
+            "bbox": [
+              123,
+              124,
+              1164,
+              1227
+            ],
+            "margins_ltrb": [
+              123,
+              124,
+              118,
+              0
+            ]
+          },
+          "16": {
+            "bbox": [
+              133,
+              128,
+              1130,
+              1116
+            ],
+            "margins_ltrb": [
+              133,
+              128,
+              152,
+              111
+            ]
+          },
+          "128": {
+            "bbox": [
+              134,
+              129,
+              1129,
+              1115
+            ],
+            "margins_ltrb": [
+              134,
+              129,
+              153,
+              112
+            ]
+          },
+          "250": {
+            "bbox": [
+              135,
+              130,
+              1128,
+              1114
+            ],
+            "margins_ltrb": [
+              135,
+              130,
+              154,
+              113
+            ]
+          }
+        }
+      },
+      "findings": [
+        "Complete spherical shell in same three-quarter view",
+        "Red front lens, pale heavily worn metal and reddish illumination",
+        "Open upper socket and deep right lateral cavity",
+        "Angular shell plates and lower front braces; no invented limbs or Flood tentacles",
+        "Broad outline and shell construction closely track the selected source.",
+        "Texture, weathering and red glow are reconstructed.",
+        "Transparent corners are real; very low alpha residues reach bottom edge, whereas alpha greater than 16 leaves at least 111 pixels of margin.",
+        "Mostly near-opaque alpha rather than a completely opaque shell: only 437 pixels equal 255. This is measured, not a blocking visual defect."
+      ],
+      "limitations": [
+        "Single view; back surface and other rotations are not established.",
+        "Hover animation, lens attack effects, hitboxes and runtime behavior are not tested.",
+        "Do not label as a press-kit reference or as unqualified official Halo 2 source verification."
+      ],
+      "mandatory_revision": false,
+      "raw_review": {
+        "id": "penitent_tangent_h2",
+        "measurement": {
+          "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-de4f02bd-bd62-4059-b472-95bafdc15e0d.png",
+          "dimensions": [
+            1282,
+            1227
+          ],
+          "mode": "RGBA",
+          "bytes": 1626710,
+          "sha256": "07c6cd6c80e224e9eb2b496c49dbadde3e097b43569bcb24ebd2046943ad2a9d",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "alpha_zero_pixels": 780867,
+          "alpha_255_pixels": 437,
+          "corners": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "alpha_bounding_boxes": {
+            "0": {
+              "bbox": [
+                123,
+                124,
+                1164,
+                1227
+              ],
+              "margins_ltrb": [
+                123,
+                124,
+                118,
+                0
+              ]
+            },
+            "16": {
+              "bbox": [
+                133,
+                128,
+                1130,
+                1116
+              ],
+              "margins_ltrb": [
+                133,
+                128,
+                152,
+                111
+              ]
+            },
+            "128": {
+              "bbox": [
+                134,
+                129,
+                1129,
+                1115
+              ],
+              "margins_ltrb": [
+                134,
+                129,
+                153,
+                112
+              ]
+            },
+            "250": {
+              "bbox": [
+                135,
+                130,
+                1128,
+                1114
+              ],
+              "margins_ltrb": [
+                135,
+                130,
+                154,
+                113
+              ]
+            }
+          }
+        },
+        "source": {
+          "page": "https://www.halopedia.org/File:H2-2401PentitentTangent_Render.png",
+          "image": "https://www.halopedia.org/images/1/12/H2-2401PentitentTangent_Render.png",
+          "local": "/workspace/scratch/2198b6f1f47c/halo_reference_root/H2-2401PentitentTangent_Render.png",
+          "crosscheck_local": "/workspace/scratch/2198b6f1f47c/halo_reference_root/H2-2401PenitentTangent.png",
+          "crosscheck_page": "https://www.halopedia.org/File:H2-2401PenitentTangent.png",
+          "provenance": "Community screenshot uploaded by Guardian117 on 2025-03-14. Current page/categorization identify Halo 2; historical upload comment says Halo Infinite. This conflict remains disclosed.",
+          "crosscheck": "Independent visual comparison with the 2013 Halo 2 image agrees on shell design, lens, apertures and angular braces. This supports morphological consistency; it does not erase the metadata contradiction or establish primary-source provenance."
+        },
+        "preserved": [
+          "Complete spherical shell in same three-quarter view",
+          "Red front lens, pale heavily worn metal and reddish illumination",
+          "Open upper socket and deep right lateral cavity",
+          "Angular shell plates and lower front braces; no invented limbs or Flood tentacles"
+        ],
+        "observations": [
+          "Broad outline and shell construction closely track the selected source.",
+          "Texture, weathering and red glow are reconstructed.",
+          "Transparent corners are real; very low alpha residues reach bottom edge, whereas alpha greater than 16 leaves at least 111 pixels of margin.",
+          "Mostly near-opaque alpha rather than a completely opaque shell: only 437 pixels equal 255. This is measured, not a blocking visual defect."
+        ],
+        "status": "candidate_static_view_with_provenance_note",
+        "correction_required": false,
+        "limits": [
+          "Single view; back surface and other rotations are not established.",
+          "Hover animation, lens attack effects, hitboxes and runtime behavior are not tested.",
+          "Do not label as a press-kit reference or as unqualified official Halo 2 source verification."
+        ]
+      },
+      "asset_id": "penitent_tangent_h2_reference_v01",
+      "repository_path": "assets/characters_wave16/penitent_tangent_h2_reference_v01.png",
+      "reference": {
+        "entity_id": "penitent_tangent_h2",
+        "source_version": "Halo 2 classic 2401 Penitent Tangent, according to current archive description",
+        "source_type": "community_gameplay_screenshot_crop",
+        "page_url": "https://www.halopedia.org/File:H2-2401PentitentTangent_Render.png",
+        "image_url": "https://www.halopedia.org/images/1/12/H2-2401PentitentTangent_Render.png?89bfa",
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_root/H2-2401PentitentTangent_Render.png",
+        "visual_anchors": [
+          "Whole unoccluded monitor visible, no Gravemind tentacle. Weathered pale grey shell, red circular eye, large open top aperture and image-right cavity, angular front prongs, red illumination. Shape differs from the H3 Spark shell."
+        ],
+        "provenance_limits": [
+          "Contributor screenshot created by Guardian117, uploaded 2025-03-14 20:34. Current description/category says Halo 2. Initial file-history comment has an apparent Halo Infinite template attribution mismatch, unresolved.",
+          "Provenance mismatch needs confirmation before calling this exact Halo 2 reference. Do not simply recolor Spark. Earlier 2401_Penitent_Tangent_Render.png is obscured by tentacles and rejected for clean isolated-object production.",
+          "Parent and independent auditor compared the 2025 image with a 2013 Halo 2 screenshot and found the same shell morphology. This does not erase the contradictory historical Infinite tag or establish primary-source provenance."
+        ],
+        "crosscheck_reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_root/H2-2401PenitentTangent.png",
+        "reference_dimensions": [
+          1128,
+          1080
+        ],
+        "reference_bytes": 1629202,
+        "reference_sha256": "aaef9aba2a9bbd5e3489ba8cada27d7c84609e1a79c2ad49f499d7a9bbc0fd79",
+        "reference_visually_inspected": true
+      },
+      "repository_bytes_match_reviewed_output": true,
+      "repository_sha256": "07c6cd6c80e224e9eb2b496c49dbadde3e097b43569bcb24ebd2046943ad2a9d",
+      "fidelity_1_to_1_certified": false,
+      "runtime_or_gameplay_validation_in_scope": false,
+      "preferred_recommendation": true
+    },
+    {
+      "entity_id": "spark_h3",
+      "verdict": "candidate",
+      "reviewer": "halo_repo_audit",
+      "output_sha256": "f7b6022e536439747ddea985feba11268ec04988d6db9a932793f87e2ab0f723",
+      "technical": {
+        "dimensions": [
+          1297,
+          1212
+        ],
+        "mode": "RGBA",
+        "bytes": 1751933,
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "alpha_zero_pixels": 606077,
+        "alpha_255_pixels": 254,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alpha_bounding_boxes": {
+          "0": {
+            "bbox": [
+              0,
+              6,
+              1283,
+              1212
+            ],
+            "margins_ltrb": [
+              0,
+              6,
+              14,
+              0
+            ]
+          },
+          "16": {
+            "bbox": [
+              88,
+              72,
+              1209,
+              1144
+            ],
+            "margins_ltrb": [
+              88,
+              72,
+              88,
+              68
+            ]
+          },
+          "128": {
+            "bbox": [
+              88,
+              73,
+              1208,
+              1143
+            ],
+            "margins_ltrb": [
+              88,
+              73,
+              89,
+              69
+            ]
+          },
+          "250": {
+            "bbox": [
+              90,
+              74,
+              1207,
+              1142
+            ],
+            "margins_ltrb": [
+              90,
+              74,
+              90,
+              70
+            ]
+          }
+        }
+      },
+      "findings": [
+        "Full generated shell independently compared with full 1220x1140 reference. Complete three-quarter silhouette, cyan lens with segmented lower face and near-white center, cyan segmented shell seams, angular dark metal plates, upper socket, deep right lateral cavity and lower shell braces all preserved. Rectangular scraps of source background have been omitted.",
+        "Metal wear and tiny surface markings are reconstructed.",
+        "No invented limbs: lower radial braces belong to the floating shell.",
+        "Both source and output show one view only; rear geometry is not established.",
+        "All four corners are fully transparent, but very low alpha residues touch the left and bottom edges. Alpha greater than 16 leaves margins of 88/72/88/68 pixels; the visible shell is complete."
+      ],
+      "limitations": [
+        "No certified 1:1 match, animation, attack effect, rotation sheet or gameplay hitbox from this single image.",
+        "Screenshot crop provenance should remain explicit."
+      ],
+      "mandatory_revision": false,
+      "raw_review": {
+        "id": "spark_h3",
+        "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-69be460b-4d28-4c31-9cfa-fc4772861685.png",
+        "dimensions": [
+          1297,
+          1212
+        ],
+        "mode": "RGBA",
+        "bytes": 1751933,
+        "sha256": "f7b6022e536439747ddea985feba11268ec04988d6db9a932793f87e2ab0f723",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "alpha_zero_pixels": 606077,
+        "alpha_255_pixels": 254,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "alpha_bounding_boxes": {
+          "0": {
+            "bbox": [
+              0,
+              6,
+              1283,
+              1212
+            ],
+            "margins_ltrb": [
+              0,
+              6,
+              14,
+              0
+            ]
+          },
+          "16": {
+            "bbox": [
+              88,
+              72,
+              1209,
+              1144
+            ],
+            "margins_ltrb": [
+              88,
+              72,
+              88,
+              68
+            ]
+          },
+          "128": {
+            "bbox": [
+              88,
+              73,
+              1208,
+              1143
+            ],
+            "margins_ltrb": [
+              88,
+              73,
+              89,
+              69
+            ]
+          },
+          "250": {
+            "bbox": [
+              90,
+              74,
+              1207,
+              1142
+            ],
+            "margins_ltrb": [
+              90,
+              74,
+              90,
+              70
+            ]
+          }
+        },
+        "source": {
+          "page": "https://www.halopedia.org/File:H3-343GuiltySpark.png",
+          "image": "https://www.halopedia.org/images/3/33/H3-343GuiltySpark.png",
+          "local": "/workspace/scratch/2198b6f1f47c/halo_reference_inspection/H3-343GuiltySpark.png",
+          "provenance": "Community gameplay screenshot recropped by Shazamikaze on 2013-10-10. Original screenshot attribution incompletely documented; not a press kit."
+        },
+        "visual_comparison": "Full generated shell independently compared with full 1220x1140 reference. Complete three-quarter silhouette, cyan lens with segmented lower face and near-white center, cyan segmented shell seams, angular dark metal plates, upper socket, deep right lateral cavity and lower shell braces all preserved. Rectangular scraps of source background have been omitted.",
+        "observations": [
+          "Metal wear and tiny surface markings are reconstructed.",
+          "No invented limbs: lower radial braces belong to the floating shell.",
+          "Both source and output show one view only; rear geometry is not established.",
+          "All four corners are fully transparent, but very low alpha residues touch the left and bottom edges. Alpha greater than 16 leaves margins of 88/72/88/68 pixels; the visible shell is complete."
+        ],
+        "status": "candidate_static_view",
+        "correction_required": false,
+        "limits": [
+          "No certified 1:1 match, animation, attack effect, rotation sheet or gameplay hitbox from this single image.",
+          "Screenshot crop provenance should remain explicit."
+        ]
+      },
+      "asset_id": "spark_h3_reference_v01",
+      "repository_path": "assets/characters_wave16/spark_h3_reference_v01.png",
+      "reference": {
+        "entity_id": "spark_h3",
+        "source_version": "Halo 3, neutral blue 343 Guilty Spark, contributor screenshot crop",
+        "source_type": "community_gameplay_screenshot_crop",
+        "page_url": "https://www.halopedia.org/File:H3-343GuiltySpark.png",
+        "image_url": "https://www.halopedia.org/images/3/33/H3-343GuiltySpark.png?cfe06",
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_inspection/H3-343GuiltySpark.png",
+        "visual_anchors": [
+          "Object silhouette is complete. Dark silver rounded cuboid/spherical shell, forward cyan eye with white center and dark divisions, cyan segmented grooves around the eye, radial angular struts, large dark-blue recess on the image-right side, lower central metal spine. Eye points toward image-left in three-quarter view."
+        ],
+        "provenance_limits": [
+          "Halopedia screenshot category Halo 3. Current image recropped by Shazamikaze 2013-10-10 20:15; no original presskit attribution. Source metadata marked incomplete.",
+          "Community screenshot, not official render or approved model extraction. Rough rectangular background remains around silhouette. No claim about unseen back; do not copy background fragments or replace blue state with red rampancy."
+        ],
+        "reference_dimensions": [
+          1220,
+          1140
+        ],
+        "reference_bytes": 934852,
+        "reference_sha256": "4b76abfafb81456a84324c61e5eceae6c345e93e91b6076ef8fd084caaf0fd3d",
+        "reference_visually_inspected": true
+      },
+      "repository_bytes_match_reviewed_output": true,
+      "repository_sha256": "f7b6022e536439747ddea985feba11268ec04988d6db9a932793f87e2ab0f723",
+      "fidelity_1_to_1_certified": false,
+      "runtime_or_gameplay_validation_in_scope": false,
+      "preferred_recommendation": true
+    },
+    {
+      "entity_id": "esparza_infinite",
+      "verdict": "candidate",
+      "reviewer": "full_body_refs",
+      "output_sha256": "ab2673029f16f9f0207cd3450704241edf36302a765ce7ddf078347f70b2d3cc",
+      "technical": {
+        "path": "/workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/esparza_infinite_reference_v01.png",
+        "dimensions": [
+          887,
+          1774
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bytes": 1612889,
+        "sha256": "ab2673029f16f9f0207cd3450704241edf36302a765ce7ddf078347f70b2d3cc",
+        "alpha": {
+          "extrema": [
+            0,
+            255
+          ],
+          "bbox_by_threshold_strictly_greater": {
+            "0": [
+              0,
+              27,
+              853,
+              1758
+            ],
+            "16": [
+              29,
+              30,
+              845,
+              1747
+            ],
+            "128": [
+              29,
+              32,
+              844,
+              1747
+            ]
+          },
+          "margins_ltrb_by_threshold": {
+            "0": [
+              0,
+              27,
+              34,
+              16
+            ],
+            "16": [
+              29,
+              30,
+              42,
+              27
+            ],
+            "128": [
+              29,
+              32,
+              43,
+              27
+            ]
+          },
+          "corner_values_tl_tr_bl_br": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pixel_count_by_band": {
+            "0-0": 856978,
+            "1-16": 29119,
+            "17-127": 8102,
+            "128-239": 7900,
+            "240-253": 669086,
+            "254-254": 946,
+            "255-255": 1407
+          },
+          "edge_values": {
+            "left": {
+              "nonzero_pixel_count": 14,
+              "max": 1
+            },
+            "right": {
+              "nonzero_pixel_count": 0,
+              "max": 0
+            },
+            "top": {
+              "nonzero_pixel_count": 0,
+              "max": 0
+            },
+            "bottom": {
+              "nonzero_pixel_count": 0,
+              "max": 0
+            }
+          }
+        }
+      },
+      "findings": [
+        "Hair and full beard, olive padded life-preserver collar and chest vest, blue-grey flight suit and rolled cuffs remain coherent with the reference.",
+        "Helmet is in anatomical right hand, at image left; anatomical left hand is empty. No weapon added.",
+        "Asymmetric vest pockets, paper/photo-like insert in middle pouch, red pull-tab at image-right collar, thigh harness and leg pockets retain the supplied layout.",
+        "Complete head, hands, helmet, both trouser legs and both boots. Similar standing three-quarter orientation."
+      ],
+      "limitations": [
+        "Facial expression and skin detail are interpreted: eyebrows, wrinkles and mouth differ modestly from the promotional source. Do not mark as a certified exact reproduction.",
+        "Some seams, straps and fine fasteners are approximated.",
+        "Faint stray transparency at extreme left: 14 pixels with alpha 1. This is not clipping of the body: alpha>16 bbox leaves 29 px left, 30 top, 42 right, 27 bottom.",
+        "Most interior alpha is 252-253 rather than 255; no opaque background. Raw preview has colored edge residues that should be judged through correct RGBA compositing before claiming a severe outline defect."
+      ],
+      "mandatory_revision": false,
+      "raw_review": {
+        "id": "esparza_infinite",
+        "reference_key": "esparza_ref",
+        "output_key": "esparza_output",
+        "source_version_as_provided": "Halo Infinite, Pilot promotional render, devtools 2021. Does not certify final-game appearance.",
+        "verdict": "candidate",
+        "qualification": "avec réserves légères",
+        "mandatory_revision": false,
+        "full_body": true,
+        "clipped_body_or_prop": false,
+        "left_right_reversal": false,
+        "passed_visual_anchors": [
+          "Hair and full beard, olive padded life-preserver collar and chest vest, blue-grey flight suit and rolled cuffs remain coherent with the reference.",
+          "Helmet is in anatomical right hand, at image left; anatomical left hand is empty. No weapon added.",
+          "Asymmetric vest pockets, paper/photo-like insert in middle pouch, red pull-tab at image-right collar, thigh harness and leg pockets retain the supplied layout.",
+          "Complete head, hands, helmet, both trouser legs and both boots. Similar standing three-quarter orientation."
+        ],
+        "reservations": [
+          "Facial expression and skin detail are interpreted: eyebrows, wrinkles and mouth differ modestly from the promotional source. Do not mark as a certified exact reproduction.",
+          "Some seams, straps and fine fasteners are approximated.",
+          "Faint stray transparency at extreme left: 14 pixels with alpha 1. This is not clipping of the body: alpha>16 bbox leaves 29 px left, 30 top, 42 right, 27 bottom.",
+          "Most interior alpha is 252-253 rather than 255; no opaque background. Raw preview has colored edge residues that should be judged through correct RGBA compositing before claiming a severe outline defect."
+        ],
+        "recommended_metadata": "Record the promotional devtools-2021 source version and candidate status; preserve generated bytes. No mandatory geometric rerender identified by this QA."
+      },
+      "asset_id": "esparza_infinite_reference_v01",
+      "repository_path": "assets/characters_wave16/esparza_infinite_reference_v01.png",
+      "reference": {
+        "entity_id": "esparza_infinite",
+        "source_version": "Halo Infinite 2021 official promotional Pilot source-model render",
+        "source_type": "official_promotional_development_render_rehosted",
+        "page_url": "https://www.halopedia.org/File:HINF_Pilot_Render.png",
+        "image_url": "https://www.halopedia.org/images/c/c6/HINF_Pilot_Render.png",
+        "attributed_primary_url": "https://www.halowaypoint.com/news/inside-infinite-october-2021",
+        "primary_image_url": "https://content.halocdn.com/media/Default/BlogPost/InsideInfinite-Oct2021/haloinfinite_pilot-4k-fc16b9d25f8b489bb7b15f10fa5bba47.png",
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HINF_Pilot_Render.png",
+        "visual_anchors": [
+          "Brown hair and beard, uncovered head",
+          "Blue-grey flight suit, worn olive flotation vest and harness",
+          "Hollow flight helmet held by anatomical right hand, image-left",
+          "Thigh straps, large knee pockets and grey boots"
+        ],
+        "provenance_limits": [
+          "Official article states these high-resolution source-model captures use development tools and may not represent exact in-game appearance.",
+          "Describe this precise promotional source version, not certified final gameplay likeness."
+        ],
+        "reference_dimensions": [
+          1920,
+          3840
+        ],
+        "reference_bytes": 5723708,
+        "reference_sha256": "e864b3c1a53a9a9b6d75635d871015c936e32e4809db45ee1faecde93a3db740",
+        "reference_visually_inspected": true
+      },
+      "repository_bytes_match_reviewed_output": true,
+      "repository_sha256": "ab2673029f16f9f0207cd3450704241edf36302a765ce7ddf078347f70b2d3cc",
+      "fidelity_1_to_1_certified": false,
+      "runtime_or_gameplay_validation_in_scope": false,
+      "preferred_recommendation": true
+    },
+    {
+      "entity_id": "anders_hw",
+      "verdict": "candidate",
+      "reviewer": "full_body_refs",
+      "output_sha256": "e8fbfc7241097030bd55dab8ed242b2681a434a25e7c9569b8b9546bfd9c0ecc",
+      "technical": {
+        "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-a579ca0a-7501-403c-ade3-c353752973a6.png",
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bytes": 1459762,
+        "sha256": "e8fbfc7241097030bd55dab8ed242b2681a434a25e7c9569b8b9546bfd9c0ecc",
+        "alpha": {
+          "extrema": [
+            0,
+            254
+          ],
+          "bbox_by_threshold_strictly_greater": {
+            "0": [
+              81,
+              49,
+              936,
+              1506
+            ],
+            "16": [
+              299,
+              111,
+              754,
+              1503
+            ],
+            "128": [
+              299,
+              112,
+              753,
+              1502
+            ]
+          },
+          "margins_ltrb_by_threshold": {
+            "0": [
+              81,
+              49,
+              88,
+              30
+            ],
+            "16": [
+              299,
+              111,
+              270,
+              33
+            ],
+            "128": [
+              299,
+              112,
+              271,
+              34
+            ]
+          },
+          "corner_values_tl_tr_bl_br": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "pixel_count_by_band": {
+            "0-0": 1204921,
+            "1-16": 16334,
+            "17-127": 3690,
+            "128-239": 4001,
+            "240-253": 328103,
+            "254-254": 15815,
+            "255-255": 0
+          },
+          "edge_values": {
+            "left": {
+              "nonzero_pixel_count": 0,
+              "max": 0
+            },
+            "right": {
+              "nonzero_pixel_count": 0,
+              "max": 0
+            },
+            "top": {
+              "nonzero_pixel_count": 0,
+              "max": 0
+            },
+            "bottom": {
+              "nonzero_pixel_count": 0,
+              "max": 0
+            }
+          }
+        }
+      },
+      "findings": [
+        "White laboratory coat with red edging and raised red collar; rust-orange torso garment and black ribbed undercollar, black belt and loose trousers, dark shoes.",
+        "Anatomical left hand on hip at image right, right arm down at image left. Bracelets remain on anatomical right wrist.",
+        "ID badge and colored sleeve patch remain on image right. Coat length, large lower pockets and three-quarter sleeves match the supplied costume.",
+        "Brown side-parted hair, complete head, hands and both shoes. Height chart, presentation frame, studio spheres and foot display block from source are absent."
+      ],
+      "limitations": [
+        "Face and cloth details are a modernized interpretation of the supplied cinematic render; face, hairline, badge marks and precise fabric wrinkles are not exact copies.",
+        "Raw preview appears to show a broad colored halo. Inspected sample pixels in that halo have alpha 0, so their latent RGB values are transparent in correct compositing. Do not classify the preview as an opaque-background failure.",
+        "There are 16334 pixels with alpha 1-16; alpha>16 bbox is [299,111,754,1503], with safe margins [299,111,270,33]. The widest nonzero-alpha bbox is [81,49,936,1506].",
+        "Alpha max is 254, and most interior is 253. This is near-opaque character content, not a fully opaque RGB background."
+      ],
+      "mandatory_revision": false,
+      "raw_review": {
+        "id": "anders_hw",
+        "reference_key": "anders_ref",
+        "output_key": "anders_output",
+        "id_note": "Catalog ID anders_hw confirmed in data/universe_catalog_v16.json. This QA covers Ellen Anders in Halo Wars (2009) cinematic lab clothing, not Halo Wars 2.",
+        "source_version_as_provided": "Halo Wars (2009), cinematic costume, white coat with red trim.",
+        "verdict": "candidate",
+        "qualification": "avec réserves légères",
+        "mandatory_revision": false,
+        "full_body": true,
+        "clipped_body_or_prop": false,
+        "left_right_reversal": false,
+        "passed_visual_anchors": [
+          "White laboratory coat with red edging and raised red collar; rust-orange torso garment and black ribbed undercollar, black belt and loose trousers, dark shoes.",
+          "Anatomical left hand on hip at image right, right arm down at image left. Bracelets remain on anatomical right wrist.",
+          "ID badge and colored sleeve patch remain on image right. Coat length, large lower pockets and three-quarter sleeves match the supplied costume.",
+          "Brown side-parted hair, complete head, hands and both shoes. Height chart, presentation frame, studio spheres and foot display block from source are absent."
+        ],
+        "reservations": [
+          "Face and cloth details are a modernized interpretation of the supplied cinematic render; face, hairline, badge marks and precise fabric wrinkles are not exact copies.",
+          "Raw preview appears to show a broad colored halo. Inspected sample pixels in that halo have alpha 0, so their latent RGB values are transparent in correct compositing. Do not classify the preview as an opaque-background failure.",
+          "There are 16334 pixels with alpha 1-16; alpha>16 bbox is [299,111,754,1503], with safe margins [299,111,270,33]. The widest nonzero-alpha bbox is [81,49,936,1506].",
+          "Alpha max is 254, and most interior is 253. This is near-opaque character content, not a fully opaque RGB background."
+        ],
+        "halo_sample_rgba": {
+          "200,500": [
+            11,
+            10,
+            9,
+            0
+          ],
+          "250,500": [
+            31,
+            28,
+            26,
+            0
+          ],
+          "275,500": [
+            46,
+            41,
+            39,
+            0
+          ],
+          "300,500": [
+            65,
+            58,
+            55,
+            0
+          ],
+          "800,500": [
+            57,
+            56,
+            59,
+            0
+          ],
+          "500,50": [
+            36,
+            27,
+            23,
+            0
+          ],
+          "300,1200": [
+            7,
+            5,
+            4,
+            0
+          ]
+        },
+        "recommended_metadata": "Explicitly retain Halo Wars 2009 cinematic costume source/version and candidate status. No mandatory silhouette or asymmetry correction identified by this QA."
+      },
+      "asset_id": "anders_hw_lab_reference_v01",
+      "repository_path": "assets/characters_wave16/anders_hw_lab_reference_v01.png",
+      "reference": {
+        "entity_id": "anders_hw",
+        "source_version": "Halo Wars 2009 cinematic Professor Ellen Anders, laboratory clothing portfolio render",
+        "source_type": "cinematic_character_artist_portfolio_render_rehosted",
+        "page_url": "https://www.halopedia.org/File:HW_EllenAnders_LabClothing_Render.jpg",
+        "image_url": "https://www.halopedia.org/images/e/eb/HW_EllenAnders_LabClothing_Render.jpg",
+        "attributed_primary_url": "https://www.artstation.com/artwork/L38PbP",
+        "artist_url": "https://www.szejones.com/gallery-cinematic-characters",
+        "artist_resume_url": "https://szejones.artstation.com/resume",
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW_EllenAnders_LabClothing_Render.jpg",
+        "visual_anchors": [
+          "Tied brown hair, open white labcoat with red piping and three-quarter sleeves",
+          "Badge on anatomical left chest/image-right and patch on left upper arm",
+          "Brown-orange top, black zipped collar, black belt and loose black trousers",
+          "Left hand on hip, right arm down, both dark shoes visible"
+        ],
+        "provenance_limits": [
+          "Sze Jones portfolio attribution for Blur cinematic character; not a Halo Wars 2 model.",
+          "Calibration spheres, height wall and small foot pedestal are studio presentation aids, not costume elements."
+        ],
+        "reference_dimensions": [
+          1250,
+          1531
+        ],
+        "reference_bytes": 421022,
+        "reference_sha256": "e3a2cf7e4a5ec9d150d1fa4757490f127763fbb6fdd4a49350d2d14e3df1fb0f",
+        "reference_visually_inspected": true
+      },
+      "repository_bytes_match_reviewed_output": true,
+      "repository_sha256": "e8fbfc7241097030bd55dab8ed242b2681a434a25e7c9569b8b9546bfd9c0ecc",
+      "fidelity_1_to_1_certified": false,
+      "runtime_or_gameplay_validation_in_scope": false,
+      "preferred_recommendation": true
+    },
+    {
+      "entity_id": "st_nmpd_odst",
+      "verdict": "candidate",
+      "reviewer": "halo_repo_audit",
+      "output_sha256": "cd1d761ea88ae2366d56d1583d0e508a117bd438eb6b5768a19ee821ef626173",
+      "technical": {
+        "size": [
+          1672,
+          941
+        ],
+        "mode": "RGB",
+        "bytes": 2490051,
+        "alpha": false
+      },
+      "findings": [
+        "The specific location is preserved: white walls with blue stripe, central-left NMPD seal, upper horizontal walkway, central-right control tower with trapezoidal amber glazing, lower rounded balconies and rear construction cranes.",
+        "Doors, black facade conduits, circular spotlights and the major building masses remain coherent with the reference.",
+        "No figures or HUD obscure the location.",
+        "The result intensifies the orange sunset, cloud color and architectural contrast. Tiny panels, railings, weathering and emblem strokes are reconstructed.",
+        "This is the exterior establishing rooftop view, not the later crashed-Pelican rooftop encounter."
+      ],
+      "limitations": [
+        "Single flattened master. No independently moving crane, cloud layer, parallax plane, collision surface or playable arena is produced by this image.",
+        "Perspective matches the scene reference; it is not an orthographic lateral arena.",
+        "Brighter colors and reconstructed microdetails preclude pixel-exact certification."
+      ],
+      "mandatory_revision": false,
+      "raw_review": {
+        "entity_id": "st_nmpd_odst",
+        "file": "/workspace/scratch/2198b6f1f47c/generated_images/exec-c028d295-5efd-489f-a33e-12c81afe878d.png",
+        "sha256": "cd1d761ea88ae2366d56d1583d0e508a117bd438eb6b5768a19ee821ef626173",
+        "reference": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HTMCC-H3ODST-NMPD.jpg",
+        "reference_urls": [
+          "https://www.halopedia.org/File:HTMCC-H3ODST-NMPD.jpg",
+          "https://www.halopedia.org/images/7/7d/HTMCC-H3ODST-NMPD.jpg",
+          "https://web.archive.org/web/20150818053132/https://www.halowaypoint.com/en-us/games/halo-the-master-chief-collection"
+        ],
+        "decision": "candidate",
+        "structural_revision_required": false,
+        "observed_facing": "same oblique establishing view of the NMPD rooftop complex as the MCC ODST press-kit reference",
+        "observations": [
+          "The specific location is preserved: white walls with blue stripe, central-left NMPD seal, upper horizontal walkway, central-right control tower with trapezoidal amber glazing, lower rounded balconies and rear construction cranes.",
+          "Doors, black facade conduits, circular spotlights and the major building masses remain coherent with the reference.",
+          "No figures or HUD obscure the location.",
+          "The result intensifies the orange sunset, cloud color and architectural contrast. Tiny panels, railings, weathering and emblem strokes are reconstructed.",
+          "This is the exterior establishing rooftop view, not the later crashed-Pelican rooftop encounter."
+        ],
+        "technical": {
+          "size": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "bytes": 2490051,
+          "alpha": false
+        },
+        "limitations": [
+          "Single flattened master. No independently moving crane, cloud layer, parallax plane, collision surface or playable arena is produced by this image.",
+          "Perspective matches the scene reference; it is not an orthographic lateral arena.",
+          "Brighter colors and reconstructed microdetails preclude pixel-exact certification."
+        ]
+      },
+      "asset_id": "nmpd_odst_reference_v01",
+      "repository_path": "assets/stages_wave16/nmpd_odst_reference_v01.png",
+      "reference": {
+        "entity_id": "st_nmpd_odst",
+        "source_version": "Halo 3 ODST as shown in The Master Chief Collection promotional establishing view",
+        "source_type": "official_press_kit_rehosted",
+        "page_url": "https://www.halopedia.org/File:HTMCC-H3ODST-NMPD.jpg",
+        "image_url": "https://www.halopedia.org/images/7/7d/HTMCC-H3ODST-NMPD.jpg",
+        "attributed_primary_url": "https://web.archive.org/web/20150818053132/https://www.halowaypoint.com/en-us/games/halo-the-master-chief-collection",
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HTMCC-H3ODST-NMPD.jpg",
+        "visual_anchors": [
+          "White-blue facade, NMPD seal, horizontal walkway",
+          "Amber trapezoidal control-tower windows and rounded lower balconies",
+          "Black pipes, circular spotlights and cranes"
+        ],
+        "provenance_limits": [
+          "Exact exterior establishing location, not the later crashed-Pelican rooftop encounter."
+        ],
+        "reference_dimensions": [
+          1920,
+          1080
+        ],
+        "reference_bytes": 1232294,
+        "reference_sha256": "330cb6a4a4929d60bc24bb42e8941af7ded52399696e216066d95d738e8f42f9",
+        "reference_visually_inspected": true
+      },
+      "repository_bytes_match_reviewed_output": true,
+      "repository_sha256": "cd1d761ea88ae2366d56d1583d0e508a117bd438eb6b5768a19ee821ef626173",
+      "fidelity_1_to_1_certified": false,
+      "runtime_or_gameplay_validation_in_scope": false,
+      "preferred_recommendation": true
+    },
+    {
+      "entity_id": "st_meridian_h5",
+      "verdict": "candidate",
+      "reviewer": "halo_repo_audit",
+      "output_sha256": "38c6245fedd92b0190d3c8cd2a4d7046a37e96863958dd1ad83be80df92b3e58",
+      "technical": {
+        "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-d6a49a62-7ad6-4598-87d5-db9ba34dc090.png",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "mode": "RGB",
+        "bytes": 2912356,
+        "sha256": "38c6245fedd92b0190d3c8cd2a4d7046a37e96863958dd1ad83be80df92b3e58"
+      },
+      "findings": [
+        "Elevated diagonal street view with white and yellow modular buildings",
+        "Large SUPPLIES panel at front-left and smaller FOOD panel near center",
+        "Dark mountains, overhead cables, central stair and service lane",
+        "Right-hand dark sloped structure, overhead industrial structure and cool cyan light",
+        "Output is brighter with stronger painted edges than screenshot.",
+        "Van body/markings, tiny signs, emblems, rails and fine damage are reconstructed; do not claim exact microdetail match.",
+        "No HUD, characters or original promotional corner logos are reproduced."
+      ],
+      "limitations": [
+        "Flattened oblique background, no separate parallax layers.",
+        "Collision geometry, arena bounds and runtime behavior are not tested by this review."
+      ],
+      "mandatory_revision": false,
+      "raw_review": {
+        "id": "st_meridian_h5",
+        "measurement": {
+          "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-d6a49a62-7ad6-4598-87d5-db9ba34dc090.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "bytes": 2912356,
+          "sha256": "38c6245fedd92b0190d3c8cd2a4d7046a37e96863958dd1ad83be80df92b3e58"
+        },
+        "source": {
+          "page": "https://www.halopedia.org/File:H5G_PK_MeridianStation_Screenshot.jpg",
+          "image": "https://www.halopedia.org/images/0/0e/H5G_PK_MeridianStation_Screenshot.jpg",
+          "local": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H5G_PK_MeridianStation_Screenshot.jpg",
+          "provenance": "Halo 5 promotional/press-kit screenshot rehosted by Halopedia",
+          "view": "Meridian Station street, not Pinnacle Station"
+        },
+        "preserved": [
+          "Elevated diagonal street view with white and yellow modular buildings",
+          "Large SUPPLIES panel at front-left and smaller FOOD panel near center",
+          "Dark mountains, overhead cables, central stair and service lane",
+          "Right-hand dark sloped structure, overhead industrial structure and cool cyan light"
+        ],
+        "observations": [
+          "Output is brighter with stronger painted edges than screenshot.",
+          "Van body/markings, tiny signs, emblems, rails and fine damage are reconstructed; do not claim exact microdetail match.",
+          "No HUD, characters or original promotional corner logos are reproduced."
+        ],
+        "status": "candidate_static_master",
+        "correction_required": false,
+        "limits": [
+          "Flattened oblique background, no separate parallax layers.",
+          "Collision geometry, arena bounds and runtime behavior are not tested by this review."
+        ]
+      },
+      "asset_id": "meridian_station_h5_reference_v01",
+      "repository_path": "assets/stages_wave16/meridian_station_h5_reference_v01.png",
+      "reference": {
+        "entity_id": "st_meridian_h5",
+        "source_version": "Halo 5 Guardians Meridian Station main street, official promotional screenshot",
+        "source_type": "official_press_kit_rehosted",
+        "page_url": "https://www.halopedia.org/File:H5G_PK_MeridianStation_Screenshot.jpg",
+        "image_url": "https://www.halopedia.org/images/0/0e/H5G_PK_MeridianStation_Screenshot.jpg",
+        "attributed_primary_url": "https://web.archive.org/web/20151213052842/https://www.halowaypoint.com/en-us/community/blog-posts/art-showcase",
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H5G_PK_MeridianStation_Screenshot.jpg",
+        "visual_anchors": [
+          "White rounded modular buildings with yellow trim",
+          "Teal SUPPLIES STATION sign left foreground and red FOOD sign below center-left",
+          "Yellow metal stairs around mid-frame",
+          "White elevated tank left",
+          "Suspended overhead cables",
+          "White truck on road mid-right",
+          "Glassed dark cliffs behind; cold blue industrial light"
+        ],
+        "provenance_limits": [
+          "Two promotional corner logos are not environmental features",
+          "Flattened scenic master only; no gameplay collision or parallax certification"
+        ],
+        "contributor": null,
+        "upload_date": null,
+        "reference_dimensions": [
+          1920,
+          1080
+        ],
+        "reference_bytes": 458770,
+        "reference_sha256": "b7e2ce38b57cd70baa250135e885876e9d9ddd54e694cb1790f76ec7ba59219d",
+        "reference_visually_inspected": true
+      },
+      "repository_bytes_match_reviewed_output": true,
+      "repository_sha256": "38c6245fedd92b0190d3c8cd2a4d7046a37e96863958dd1ad83be80df92b3e58",
+      "fidelity_1_to_1_certified": false,
+      "runtime_or_gameplay_validation_in_scope": false,
+      "preferred_recommendation": true
+    },
+    {
+      "entity_id": "st_citadel_h3",
+      "verdict": "needs_correction",
+      "reviewer": "stage_refs; Citadel also cross-checked by halo_repo_audit",
+      "output_sha256": "6e7eacb6ac105d3dc19348cecc34a733cfe7e613a6876c4bd223b7d3ae9cc7e9",
+      "technical": {
+        "path": "/workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "bytes": 2594885,
+        "sha256": "6e7eacb6ac105d3dc19348cecc34a733cfe7e613a6876c4bd223b7d3ae9cc7e9"
+      },
+      "findings": [
+        {
+          "criterion": "Camera and framing",
+          "result": "pass",
+          "observation": "Upward tilted perspective, dominant front-left ring, second ring mid-right and vanishing point far right match reference."
+        },
+        {
+          "criterion": "Architecture",
+          "result": "pass_with_reservation",
+          "observation": "Tall bronze-grey angled wall panels, columns, right walkway and blue projector bases match global structure. Fine panel engravings are reconstructed."
+        },
+        {
+          "criterion": "Ring disposition",
+          "result": "pass_with_reservation",
+          "observation": "Two large foreground rings and a receding group follow the same depth axis and scale progression."
+        },
+        {
+          "criterion": "Exactly seven distinct rings",
+          "result": "not_verified",
+          "expected": 7,
+          "independently_certified_count": null,
+          "observation": "Sept cohérents mais non dénombrables sans ambiguïté ; les derniers contours sont trop serrés et se chevauchent. Aucun compte exact indépendant ne peut être garanti à partir de cette inspection."
+        },
+        {
+          "criterion": "Bloom and hidden details",
+          "result": "reservation",
+          "observation": "Bloom is narrower than source, exposing reconstructed fine marks; the source itself masks substantial first-ring detail."
+        },
+        {
+          "criterion": "Color and scene cleanup",
+          "result": "reservation",
+          "observation": "More saturated amber/yellow than reference; clean stage without the small ground clutter visible in source."
+        }
+      ],
+      "limitations": [
+        "Exact ring count is ambiguous. Explicit project QA threshold requires exactly seven independently distinguishable silhouettes before scene fidelity approval."
+      ],
+      "mandatory_revision": true,
+      "raw_review": {
+        "entity_id": "st_citadel_h3",
+        "verdict": "needs_correction",
+        "verdict_fr": "Révision ou revue dédiée nécessaire sur le décompte des anneaux",
+        "output": {
+          "path": "/workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "format": "PNG",
+          "bytes": 2594885,
+          "sha256": "6e7eacb6ac105d3dc19348cecc34a733cfe7e613a6876c4bd223b7d3ae9cc7e9"
+        },
+        "reference": {
+          "path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H3_ArkCitadel_HaloRings.jpg",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "mode": "RGB",
+          "format": "JPEG",
+          "bytes": 340096,
+          "sha256": "e28910a4d07fb0cd4eab893619ff4f8142ca4bce87cb7fc013e83a262b8e06c5"
+        },
+        "reference_url": "https://www.halopedia.org/File:H3_ArkCitadel_HaloRings.jpg",
+        "scene": "Halo 3, The Covenant campaign Citadel interior, seven-ring walkway; not multiplayer Citadel",
+        "checks": [
+          {
+            "criterion": "Camera and framing",
+            "result": "pass",
+            "observation": "Upward tilted perspective, dominant front-left ring, second ring mid-right and vanishing point far right match reference."
+          },
+          {
+            "criterion": "Architecture",
+            "result": "pass_with_reservation",
+            "observation": "Tall bronze-grey angled wall panels, columns, right walkway and blue projector bases match global structure. Fine panel engravings are reconstructed."
+          },
+          {
+            "criterion": "Ring disposition",
+            "result": "pass_with_reservation",
+            "observation": "Two large foreground rings and a receding group follow the same depth axis and scale progression."
+          },
+          {
+            "criterion": "Exactly seven distinct rings",
+            "result": "not_verified",
+            "expected": 7,
+            "independently_certified_count": null,
+            "observation": "Sept cohérents mais non dénombrables sans ambiguïté ; les derniers contours sont trop serrés et se chevauchent. Aucun compte exact indépendant ne peut être garanti à partir de cette inspection."
+          },
+          {
+            "criterion": "Bloom and hidden details",
+            "result": "reservation",
+            "observation": "Bloom is narrower than source, exposing reconstructed fine marks; the source itself masks substantial first-ring detail."
+          },
+          {
+            "criterion": "Color and scene cleanup",
+            "result": "reservation",
+            "observation": "More saturated amber/yellow than reference; clean stage without the small ground clutter visible in source."
+          }
+        ],
+        "blocking_issue": "Exact ring count is ambiguous. Explicit project QA threshold requires exactly seven independently distinguishable silhouettes before scene fidelity approval.",
+        "required_followup": "Correction/revue dédiée nécessaire avant fidélité scène validée : montrer sans ambiguïté exactement sept anneaux aux tailles et positions de la référence, sans anneau supplémentaire. Préserver la sortie actuelle et son hash.",
+        "preserve_output": true,
+        "one_to_one_certified": false,
+        "gameplay_geometry_certified": false
+      },
+      "asset_id": "citadel_h3_rings_reference_v01",
+      "repository_path": "assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+      "reference": {
+        "entity_id": "st_citadel_h3",
+        "source_version": "Halo 3 campaign The Covenant Citadel, seven holographic rings interior",
+        "source_type": "attributed_game_screenshot",
+        "page_url": "https://www.halopedia.org/File:H3_ArkCitadel_HaloRings.jpg",
+        "image_url": "https://www.halopedia.org/images/b/b0/H3_ArkCitadel_HaloRings.jpg",
+        "attributed_primary_url": null,
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H3_ArkCitadel_HaloRings.jpg",
+        "visual_anchors": [
+          "Large white/cyan luminous ring at front left",
+          "Smaller ring holograms receding rightwards in depth",
+          "Blue projection beams at pedestals",
+          "Bronze-grey Forerunner pillars and angled panels",
+          "Low-angle tilted perspective along walkway"
+        ],
+        "provenance_limits": [
+          "Large foreground ring is strongly blown out, obscuring exact surface detail",
+          "Tiny clutter or bodies at far lower right may need removal for clean stage",
+          "Only this photographed view is documented; no orthographic or playable geometry certification"
+        ],
+        "contributor": "JackVibe",
+        "upload_date": "2020-08-24",
+        "reference_dimensions": [
+          1920,
+          1080
+        ],
+        "reference_bytes": 340096,
+        "reference_sha256": "e28910a4d07fb0cd4eab893619ff4f8142ca4bce87cb7fc013e83a262b8e06c5",
+        "reference_visually_inspected": true
+      },
+      "repository_bytes_match_reviewed_output": true,
+      "repository_sha256": "6e7eacb6ac105d3dc19348cecc34a733cfe7e613a6876c4bd223b7d3ae9cc7e9",
+      "fidelity_1_to_1_certified": false,
+      "runtime_or_gameplay_validation_in_scope": false,
+      "preferred_recommendation": false,
+      "preserved_historical_verdict": "needs_correction",
+      "superseded_by_candidate": "citadel_h3_rings_reference_v02"
+    },
+    {
+      "entity_id": "st_citadel_h3",
+      "asset_id": "citadel_h3_rings_reference_v02",
+      "version": "v02",
+      "verdict": "candidate",
+      "reviewer": "stage_refs independent count, corroborated by halo_repo_audit visual review",
+      "output_sha256": "9ad43fc26e1fb09f2d262b9a9d1bff721e71ae345eb765649aa33938e6b9a6f9",
+      "technical": {
+        "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-e0269e24-7e0a-4ad8-b5d6-fe6be61d6822.png",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "bytes": 2256656,
+        "sha256": "9ad43fc26e1fb09f2d262b9a9d1bff721e71ae345eb765649aa33938e6b9a6f9"
+      },
+      "findings": [
+        {
+          "criterion": "Exactly seven distinct rings",
+          "result": "pass",
+          "expected": 7,
+          "observed": 7,
+          "detail": "Two large foreground rings and five separately traceable progressively smaller rear circles; no extra ring observed.",
+          "approximate_rear_left_edges_px": [
+            1116,
+            1178,
+            1233,
+            1262,
+            1278
+          ]
+        },
+        {
+          "criterion": "Camera and architecture",
+          "result": "pass",
+          "detail": "Tilted upward perspective, tall bronze/grey paneled structure, right-hand walkway, scale progression and blue projector bases remain consistent with reference composition."
+        }
+      ],
+      "limitations": [
+        "Seven rings are distinguishable, but exact glyphs and markings obscured by source bloom are not certified.",
+        "Output is warmer amber and has less broad bloom than source.",
+        "The flattened scene master does not validate hidden geometry, collision or playable parallax."
+      ],
+      "mandatory_revision": false,
+      "raw_review": {
+        "entity_id": "st_citadel_h3",
+        "version": "v02",
+        "reviewer": "stage_refs independent visual reviewer",
+        "verdict": "candidate",
+        "output": {
+          "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-e0269e24-7e0a-4ad8-b5d6-fe6be61d6822.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "format": "PNG",
+          "bytes": 2256656,
+          "sha256": "9ad43fc26e1fb09f2d262b9a9d1bff721e71ae345eb765649aa33938e6b9a6f9"
+        },
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H3_ArkCitadel_HaloRings.jpg",
+        "reference_url": "https://www.halopedia.org/File:H3_ArkCitadel_HaloRings.jpg",
+        "observed_ring_count": 7,
+        "expected_ring_count": 7,
+        "count_method": "Manual independent contour tracing on displayed native frame: two large foreground rings, followed by five separate progressively smaller circles. No additional ring observed.",
+        "ring_observations": [
+          {
+            "index": 1,
+            "position": "Giant front-left ring"
+          },
+          {
+            "index": 2,
+            "position": "Large middle ring, lower and right of first"
+          },
+          {
+            "index": 3,
+            "position": "First small rear ring; approximate left edge x1116"
+          },
+          {
+            "index": 4,
+            "position": "Second small rear ring; approximate left edge x1178"
+          },
+          {
+            "index": 5,
+            "position": "Third small rear ring; approximate left edge x1233"
+          },
+          {
+            "index": 6,
+            "position": "Fourth small rear ring; approximate left edge x1262"
+          },
+          {
+            "index": 7,
+            "position": "Fifth and final small rear ring; approximate left edge x1278"
+          }
+        ],
+        "coordinate_note": "Approximate visual coordinates in the 1672px-wide output, not measured segmentation.",
+        "camera_architecture": "Tilted upward perspective, tall bronze/grey paneled structure, right-hand walkway, scale progression and blue projector bases remain consistent with reference composition.",
+        "remaining_reservations": [
+          "Seven rings are distinguishable, but exact glyphs and markings obscured by source bloom are not certified.",
+          "Output is warmer amber and has less broad bloom than source.",
+          "The flattened scene master does not validate hidden geometry, collision or playable parallax."
+        ],
+        "previous_v01_verdict": "needs_correction",
+        "previous_v01_preserved": true,
+        "one_to_one_certified": false,
+        "repository_or_pixels_modified": false
+      },
+      "repository_path": "assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+      "reference": {
+        "entity_id": "st_citadel_h3",
+        "source_version": "Halo 3 campaign The Covenant Citadel, seven holographic rings interior",
+        "source_type": "attributed_game_screenshot",
+        "page_url": "https://www.halopedia.org/File:H3_ArkCitadel_HaloRings.jpg",
+        "image_url": "https://www.halopedia.org/images/b/b0/H3_ArkCitadel_HaloRings.jpg",
+        "attributed_primary_url": null,
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/H3_ArkCitadel_HaloRings.jpg",
+        "visual_anchors": [
+          "Large white/cyan luminous ring at front left",
+          "Smaller ring holograms receding rightwards in depth",
+          "Blue projection beams at pedestals",
+          "Bronze-grey Forerunner pillars and angled panels",
+          "Low-angle tilted perspective along walkway"
+        ],
+        "provenance_limits": [
+          "Large foreground ring is strongly blown out, obscuring exact surface detail",
+          "Tiny clutter or bodies at far lower right may need removal for clean stage",
+          "Only this photographed view is documented; no orthographic or playable geometry certification"
+        ],
+        "contributor": "JackVibe",
+        "upload_date": "2020-08-24",
+        "reference_dimensions": [
+          1920,
+          1080
+        ],
+        "reference_bytes": 340096,
+        "reference_sha256": "e28910a4d07fb0cd4eab893619ff4f8142ca4bce87cb7fc013e83a262b8e06c5",
+        "reference_visually_inspected": true
+      },
+      "repository_bytes_match_reviewed_output": true,
+      "repository_sha256": "9ad43fc26e1fb09f2d262b9a9d1bff721e71ae345eb765649aa33938e6b9a6f9",
+      "fidelity_1_to_1_certified": false,
+      "runtime_or_gameplay_validation_in_scope": false,
+      "preferred_recommendation": true,
+      "revision_of": "citadel_h3_rings_reference_v01",
+      "generation_edit_input": {
+        "path": "assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+        "sha256": "6e7eacb6ac105d3dc19348cecc34a733cfe7e613a6876c4bd223b7d3ae9cc7e9"
+      },
+      "review_scope": "Targeted correction verification only: ring count/distinctness and preservation of architecture/camera."
+    },
+    {
+      "entity_id": "st_silent_auditorium",
+      "verdict": "candidate",
+      "reviewer": "stage_refs; Citadel also cross-checked by halo_repo_audit",
+      "output_sha256": "582a7cc3e92dc93d5ace3529f7cc249f435acfc23576d4c162360c603c131ecc",
+      "technical": {
+        "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-dc6a9e55-93ed-4191-bcae-4f3f6fe8f791.png",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "bytes": 2388990,
+        "sha256": "582a7cc3e92dc93d5ace3529f7cc249f435acfc23576d4c162360c603c131ecc"
+      },
+      "findings": [
+        {
+          "criterion": "State and camera",
+          "result": "pass",
+          "observation": "Intact chamber, frontal near-symmetrical viewpoint and same vertical alignment; no erroneous collapsed-arena state."
+        },
+        {
+          "criterion": "Primary architecture",
+          "result": "pass",
+          "observation": "Golden central ceiling aperture, far vertical monument, flanking large wall structures, round floor platform and angular pillars preserved in corresponding positions."
+        },
+        {
+          "criterion": "Cylix windows",
+          "result": "pass_with_reservation",
+          "observation": "Slanted cyan-lit side windows and main bands preserved. Exact small glyph shapes and counts are not independently certified."
+        },
+        {
+          "criterion": "Floor and small props",
+          "result": "pass_with_reservation",
+          "observation": "Circular floor engraving, side ramps, blue doorways and paired violet props retained. Fine relief shapes differ slightly."
+        },
+        {
+          "criterion": "Light and finish",
+          "result": "reservation",
+          "observation": "Overall warmer amber and sharper/darker outline treatment than the source. Central ceiling light remains the main warm source with cyan side accents."
+        },
+        {
+          "criterion": "Clean scenic frame",
+          "result": "pass",
+          "observation": "No HUD, intrusive character or logo observed."
+        }
+      ],
+      "limitations": [
+        "Flattened scenic master only",
+        "Exact microglyphs, engraving patterns and hidden geometry are not certified",
+        "Not a completed playable stage and not a one-to-one certification"
+      ],
+      "mandatory_revision": false,
+      "raw_review": {
+        "entity_id": "st_silent_auditorium",
+        "verdict": "candidate",
+        "verdict_fr": "Candidat de master aplati, avec réserves de microdétails",
+        "output": {
+          "path": "/workspace/scratch/2198b6f1f47c/generated_images/exec-dc6a9e55-93ed-4191-bcae-4f3f6fe8f791.png",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "mode": "RGB",
+          "format": "PNG",
+          "bytes": 2388990,
+          "sha256": "582a7cc3e92dc93d5ace3529f7cc249f435acfc23576d4c162360c603c131ecc"
+        },
+        "reference": {
+          "path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/HINF_SA_Central_Chamber.png",
+          "dimensions": [
+            2560,
+            1440
+          ],
+          "mode": "RGBA",
+          "format": "PNG",
+          "bytes": 6145670,
+          "sha256": "c9de83e587024b77947488e60a43e0b89125f6f4b9ed098f6e943b59aa65e483"
+        },
+        "reference_url": "https://www.halopedia.org/File:HINF_SA_Central_Chamber.png",
+        "scene": "Halo Infinite, Silent Auditorium central chamber, intact state, frontal composition",
+        "checks": [
+          {
+            "criterion": "State and camera",
+            "result": "pass",
+            "observation": "Intact chamber, frontal near-symmetrical viewpoint and same vertical alignment; no erroneous collapsed-arena state."
+          },
+          {
+            "criterion": "Primary architecture",
+            "result": "pass",
+            "observation": "Golden central ceiling aperture, far vertical monument, flanking large wall structures, round floor platform and angular pillars preserved in corresponding positions."
+          },
+          {
+            "criterion": "Cylix windows",
+            "result": "pass_with_reservation",
+            "observation": "Slanted cyan-lit side windows and main bands preserved. Exact small glyph shapes and counts are not independently certified."
+          },
+          {
+            "criterion": "Floor and small props",
+            "result": "pass_with_reservation",
+            "observation": "Circular floor engraving, side ramps, blue doorways and paired violet props retained. Fine relief shapes differ slightly."
+          },
+          {
+            "criterion": "Light and finish",
+            "result": "reservation",
+            "observation": "Overall warmer amber and sharper/darker outline treatment than the source. Central ceiling light remains the main warm source with cyan side accents."
+          },
+          {
+            "criterion": "Clean scenic frame",
+            "result": "pass",
+            "observation": "No HUD, intrusive character or logo observed."
+          }
+        ],
+        "blocking_issue": null,
+        "limitations": [
+          "Flattened scenic master only",
+          "Exact microglyphs, engraving patterns and hidden geometry are not certified",
+          "Not a completed playable stage and not a one-to-one certification"
+        ],
+        "preserve_output": true,
+        "one_to_one_certified": false,
+        "gameplay_geometry_certified": false
+      },
+      "asset_id": "silent_auditorium_intact_reference_v01",
+      "repository_path": "assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+      "reference": {
+        "entity_id": "st_silent_auditorium",
+        "source_version": "Halo Infinite Silent Auditorium central chamber, intact state",
+        "source_type": "attributed_game_screenshot",
+        "page_url": "https://www.halopedia.org/File:HINF_SA_Central_Chamber.png",
+        "image_url": "https://www.halopedia.org/images/a/aa/HINF_SA_Central_Chamber.png",
+        "attributed_primary_url": null,
+        "reference_path": "/workspace/scratch/2198b6f1f47c/halo_stage_refs/HINF_SA_Central_Chamber.png",
+        "visual_anchors": [
+          "Dark bronze round chamber",
+          "Golden circular ceiling aperture on center axis",
+          "Round engraved central floor platform",
+          "Angular pillars surrounding floor circle",
+          "Long vertical monument on far wall",
+          "Slanted side windows with rows of luminous cyan cylix glyphs",
+          "Large upper side monuments partly out of frame"
+        ],
+        "provenance_limits": [
+          "This is the intact chamber, not collapsed Harbinger boss arena state",
+          "Flattened scenic master only; no hidden-side geometry or gameplay validation"
+        ],
+        "contributor": "Faber 00-07",
+        "upload_date": "2021-12-14",
+        "reference_dimensions": [
+          2560,
+          1440
+        ],
+        "reference_bytes": 6145670,
+        "reference_sha256": "c9de83e587024b77947488e60a43e0b89125f6f4b9ed098f6e943b59aa65e483",
+        "reference_visually_inspected": true
+      },
+      "repository_bytes_match_reviewed_output": true,
+      "repository_sha256": "582a7cc3e92dc93d5ace3529f7cc249f435acfc23576d4c162360c603c131ecc",
+      "fidelity_1_to_1_certified": false,
+      "runtime_or_gameplay_validation_in_scope": false,
+      "preferred_recommendation": true
+    }
+  ],
+  "reviewed_entities": 9,
+  "all_reviewed_repository_copies_match_reviewed_bytes": true,
+  "repository_copy_count_verified": 10,
+  "citadel_revision_resolution": {
+    "v01": "needs_correction, preserved unchanged, not preferred",
+    "v02": "candidate, preferred recommendation",
+    "observed_ring_count_v02": 7,
+    "remaining_issue_for_v01": "Exact rear ring count could not be independently distinguished.",
+    "correction_result": "V02 has exactly seven traceable ring silhouettes while preserving camera and architecture.",
+    "one_to_one_certified": false
+  }
+}

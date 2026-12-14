@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-14",
+  "reviewer": "halo_repo_audit",
+  "scope": "Independent visual comparison of two generated static candidates against downloaded, inspected references; no pixels changed.",
+  "fidelity_1_to_1_certified": false,
+  "results": [
+    {
+      "entity_id": "boss_condor_hw2",
+      "file": "/workspace/scratch/2198b6f1f47c/generated_images/exec-cf45876e-90ab-400a-9708-6745beeeb261.png",
+      "sha256": "9186e11d7ad71e34121a7b12675ba7209559c6a3e16630ac4682a7cbde192ea6",
+      "reference": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HW2_-_Condor_models.jpg",
+      "reference_urls": [
+        "https://www.halopedia.org/File:HW2_-_Condor_models.jpg",
+        "https://www.halopedia.org/images/a/ac/HW2_-_Condor_models.jpg",
+        "https://www.artstation.com/artwork/l45bO"
+      ],
+      "decision": "candidate",
+      "structural_revision_required": false,
+      "observed_facing": "front-left three-quarter view; nose points toward lower-left as in left reference view",
+      "observations": [
+        "One complete aircraft silhouette, derived from the left-hand reference view without merging the rear view.",
+        "Double cockpit glazing, olive fuselage, short wings, aft nacelles, upper tail fins, ventral articulated weapons with orange-red rings and the long blue-lit railgun remain identifiable.",
+        "Weapons, nose and rear nacelles stay inside the frame; no automatic mirror was observed.",
+        "Panel lines, small insignia and surface wear are reconstructed; this is a coherent static candidate, not pixel-exact certification.",
+        "The image preview shows colored RGB outside the hull, but sampled points there have alpha zero. Very faint alpha residues remain at some periphery pixels."
+      ],
+      "technical": {
+        "size": [1536, 1024],
+        "mode": "RGBA",
+        "bytes": 1809142,
+        "alpha_range": [0, 254],
+        "alpha_bbox_gt16": [151, 39, 1360, 998],
+        "margins_gt16_left_top_right_bottom": [151, 39, 176, 26],
+        "alpha_bbox_gt128": [151, 40, 1359, 998],
+        "corner_alpha": [0, 0, 1, 0],
+        "alpha_zero_pixels": 1045362,
+        "alpha_255_pixels": 0
+      },
+      "limitations": [
+        "Top and bottom clearances are 39 and 26 pixels at alpha > 16. Adequate for the static catalogue, but not generous motion margins.",
+        "No completely opaque pixel exists: maximum alpha is 254. Do not claim a perfect 0/255 cutout.",
+        "A few alpha values above zero reach the canvas edge; no visible hull clipping is established by that fact alone.",
+        "No reverse view, animation, weapon separation, collision map or combat event is validated here."
+      ]
+    },
+    {
+      "entity_id": "st_nmpd_odst",
+      "file": "/workspace/scratch/2198b6f1f47c/generated_images/exec-c028d295-5efd-489f-a33e-12c81afe878d.png",
+      "sha256": "cd1d761ea88ae2366d56d1583d0e508a117bd438eb6b5768a19ee821ef626173",
+      "reference": "/workspace/scratch/2198b6f1f47c/halo_reference_audit/HTMCC-H3ODST-NMPD.jpg",
+      "reference_urls": [
+        "https://www.halopedia.org/File:HTMCC-H3ODST-NMPD.jpg",
+        "https://www.halopedia.org/images/7/7d/HTMCC-H3ODST-NMPD.jpg",
+        "https://web.archive.org/web/20150818053132/https://www.halowaypoint.com/en-us/games/halo-the-master-chief-collection"
+      ],
+      "decision": "candidate",
+      "structural_revision_required": false,
+      "observed_facing": "same oblique establishing view of the NMPD rooftop complex as the MCC ODST press-kit reference",
+      "observations": [
+        "The specific location is preserved: white walls with blue stripe, central-left NMPD seal, upper horizontal walkway, central-right control tower with trapezoidal amber glazing, lower rounded balconies and rear construction cranes.",
+        "Doors, black facade conduits, circular spotlights and the major building masses remain coherent with the reference.",
+        "No figures or HUD obscure the location.",
+        "The result intensifies the orange sunset, cloud color and architectural contrast. Tiny panels, railings, weathering and emblem strokes are reconstructed.",
+        "This is the exterior establishing rooftop view, not the later crashed-Pelican rooftop encounter."
+      ],
+      "technical": {
+        "size": [1672, 941],
+        "mode": "RGB",
+        "bytes": 2490051,
+        "alpha": false
+      },
+      "limitations": [
+        "Single flattened master. No independently moving crane, cloud layer, parallax plane, collision surface or playable arena is produced by this image.",
+        "Perspective matches the scene reference; it is not an orthographic lateral arena.",
+        "Brighter colors and reconstructed microdetails preclude pixel-exact certification."
+      ]
+    }
+  ]
+}

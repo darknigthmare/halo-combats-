@@ -1,0 +1,154 @@
+# Halo Combats — Bible active V16
+
+État du **14 décembre 2026**. Cette révision prolonge la [V15](HALO_COMBATS_BIBLE_V15.md) et les [trois guides de conception](HALO_COMBATS_GUIDE_INTEGRATION_V10.md). Elle documente dix PNG, leurs références précises, leur raccord au catalogue et les manquants ouverts.
+
+## 1. Résultat et base de reprise
+
+La V16 part du commit V15 **6eb117247fd254b188a6f290ee9aaa8602b23d6f**, sur la branche `content/halo-v13-reprise-assets-gameplay` de la [PR nº 9](https://github.com/darknigthmare/halo-combats-/pull/9). Ses **147 PNG**, leurs empreintes SHA-256 et leurs métadonnées historiques sont conservés. Le [README V15](../README_V15.md) reste disponible.
+
+Le nouveau lot contient **10 PNG pour 9 fiches nouvellement illustrées** : quatre personnages ou moniteurs, quatre stages et un Condor classé parmi les boss/événements. La Citadelle possède deux versions ; V02 est préférée, V01 conserve son statut « À corriger ».
+
+| Mesure | V15 | V16 |
+|---|---:|---:|
+| Fiches du catalogue | 256 | 256 |
+| PNG distincts | 147 | 157 |
+| Fiches possédant au moins un visuel | 114 | 123 |
+| Fiches sans visuel | 142 | 133 |
+| Nouveaux clips animés | — | 0 |
+| Nouveaux calques de parallaxe indépendants | — | 0 |
+| Nouveaux fichiers certifiés 1:1 | — | 0 |
+
+Les dix nouveaux PNG représentent **20 903 374 octets**. La PR complète, comparée à sa base V10, ajoute désormais **46 PNG et 39 fiches nouvellement illustrées**. Une fiche illustrée mesure la présence d’une image ; elle ne signifie pas un personnage animé ou une arène jouable terminée.
+
+## 2. Personnages et moniteurs
+
+| Fiche | Incarnation verrouillée | Référence et contrôles |
+|---|---|---|
+| Fernando Esparza | Halo Infinite, rendu promotionnel du modèle source de 2021 | Combinaison bleu-gris, manches retroussées, harnais olive, barbe, bottes et casque tenu dans la main droite anatomique, à gauche de l’image. Le texte de publication distingue le modèle source de son apparence dans le jeu final. |
+| Ellen Anders | Halo Wars 2009, modèle cinématique Blur et tenue de laboratoire | Blouse blanche à liserés rouges, haut brun/orange, pantalon et chaussures noirs, main gauche sur la hanche, badge et écusson côté gauche anatomique. La graduation, le socle et les sphères de calibration de la présentation artiste sont omis. |
+| 2401 Penitent Tangent | Halo 2 classique | Coque grise dégradée, ouverture sommitale, œil rouge, cavité latérale et nervures basses comparés à deux captures. Cette coque reste distincte de celle de Spark H3. |
+| 343 Guilty Spark | Halo 3 | Coque métallique sombre, iris cyan segmenté, arcs lumineux, panneaux radiaux et cavité latérale. Les fragments rectangulaires du fond de la référence sont omis. |
+
+Les quatre PNG ont une transparence native et des silhouettes entières. Ils conservent leurs asymétries, sans miroir automatique. EAGLESTRIKE et YOROI n’ont pas produit de PNG ; aucune tenue nouvelle n’est comptée dans la V16.
+
+### Transparence et réserves de contour
+
+Le constructeur mesure les limites visibles au seuil **alpha > 16**, sans modifier les images. Les valeurs sont conservées dans le [manifeste](../data/asset_manifest_v16.json) et la [revue indépendante](../work/wave16/independent_review_v16.json).
+
+- **Esparza :** marges de 29 / 30 / 42 / 27 px à gauche, en haut, à droite et en bas. Quatorze pixels d’alpha 1 atteignent le bord gauche ; la silhouette significative reste entière. Visage, coutures et petites attaches sont reconstruits.
+- **Anders :** silhouette complète et alpha maximal 254. Le halo coloré apparent dans certains aperçus correspond à du RGB sous alpha nul aux points contrôlés ; aucun fond opaque n’a été constaté. Le visage et les petits insignes restent interprétés.
+- **Spark et Tangent :** coques entières, avec quelques résidus de faible alpha périphériques. Les matériaux, patines et microtextures sont reconstruits.
+
+Ces contrôles évitent de classer à tort une silhouette comme coupée ou opaque. Ils ne constituent pas une certification de contour parfait à toute opacité ni une validation d’animation.
+
+### Attribution particulière de Tangent
+
+La description actuelle de la référence principale attribue le rendu à Halo 2, tandis que le premier commentaire de téléversement mentionnait Halo Infinite. La morphologie est corroborée par la capture de 2013. Cette comparaison ne résout pas formellement la contradiction d’attribution ; elle est conservée dans les métadonnées. La source reste communautaire, sans assimilation à un kit presse officiel.
+
+## 3. Stages
+
+Les cinq fichiers correspondant aux quatre lieux sont des **masters RGB aplatis de 1672 × 941 px**. Ils reprennent les caméras documentées. Les arènes latérales, les calques, accessoires indépendants, collisions et zones de déplacement restent à produire.
+
+| Stage | Lieu précis | Éléments contrôlés et adaptations |
+|---|---|---|
+| NMPD HQ | Extérieur de Halo 3: ODST | Immeubles blanc/bleu, badge NMPD, tour aux vitres ambrées, passerelle, conduites, balcons courbes et grues. Éclairage et contraste plus chauds ; petits panneaux reconstruits. |
+| Meridian Station | Rue de la station coloniale, Halo 5 | Modules blanc/jaune, enseignes Supplies Station et Food, câbles suspendus, réservoir, véhicule blanc et falaises vitrifiées. La référence est bien celle de Meridian ; Pinnacle Station reste un lieu distinct. |
+| Citadelle de l’Arche | Salle des anneaux dans The Covenant, Halo 3 | Piliers et murs bronze/gris, projecteurs cyan et anneaux holographiques en profondeur, dans la contre-plongée inclinée de la capture. Il s’agit du lieu de campagne ; la carte multijoueur Citadel n’est pas substituée à cette scène. |
+| Silent Auditorium | Chambre centrale intacte, Halo Infinite | Oculus doré, plateau circulaire, supports bronze, monument axial et baies cyan. État intact de la capture retenue ; microglyphes et éclairage reconstruits. |
+
+### Citadelle : correction et conservation des versions
+
+La première sortie présente des anneaux lointains trop recouverts pour établir indépendamment un total exact de sept. Elle reste **`needs_correction`**. La revue ne prétend pas prouver la présence d’un huitième anneau : son défaut est l’ambiguïté du décompte.
+
+Une correction ciblée par le générateur a produit V02. Les deux grands anneaux et les cinq suivants sont distinguables lors de deux revues, soit **sept au total**. La contre-plongée, l’inclinaison, les murs, la coursive et les projecteurs sont conservés. **V02 est `candidate` et préférée** ; sa première version reste sélectionnable avec son propre statut. Bloom, microformes et matériaux demeurent réinterprétés.
+
+Les deux PNG sont conservés octet pour octet. Cette correction n’est ni une nouvelle fiche, ni un nouveau stage, ni un nouveau calque de parallaxe.
+
+## 4. Condor de Halo Wars 2
+
+Le PNG utilise exclusivement la grande vue avant trois-quarts de la planche artiste de **Kai Du**. La vue arrière de la même planche sert de contexte, sans produire un second appareil ou fusionner les silhouettes.
+
+Le nez à deux vitrages, les nacelles, ailes courtes, marquages clairs, canons ventraux articulés et railgun bleu sont conservés. Le fichier est **RGBA de 1536 × 1024 px**, entier et isolé. Ses marges au seuil alpha > 16 sont de **151 / 39 / 176 / 26 px**. L’alpha maximal est 254 ; de faibles résidus périphériques et des micro-panneaux réinterprétés restent signalés.
+
+La fiche `boss_condor_hw2` appartient à la catégorie historique boss/événement du catalogue. Ce visuel accompagne la rencontre proposée ; aucun boss jouable, déplacement du vaisseau, tir animé ou collision n’est livré dans cette vague.
+
+## 5. Raccord au catalogue
+
+L’[accueil](../index.html) ouvre le [catalogue V16](../prototype/halo_universe_v16.html). Le lien [nouveautés](../prototype/halo_universe_v16.html#nouveautes) filtre les neuf fiches contenant une image `generation_wave = 16`. Les compteurs et les tâches visuelles sont reconstruits depuis les records et le manifeste.
+
+Le détail conserve l’image entière, le sélecteur de variantes, les sources et les réserves. Sa légende affiche l’incarnation du visuel sélectionné (`asset.source_version`) et son propre statut. Les identités historiques du catalogue et les métadonnées des anciens assets restent conservées.
+
+Les données sont embarquées pour une ouverture locale sans serveur. Le stand de tir V13 et Dernier Signal possèdent un retour vers V16. Les versions antérieures du catalogue et leurs données restent présentes.
+
+Le [stand de tir](../prototype/halo_projectiles_v13.html), le [duel V8](../prototype/halo_combats_lab_v8.html), les [équipes V10](../prototype/halo_extensions_v10.html) et l’[extension originale Dernier Signal](HALO_COMBATS_ORIGINAL_EXPANSION_V13.md) conservent leur état fonctionnel documenté. Les 290 PNG et quatre fichiers audio prévus pour Dernier Signal restent planifiés.
+
+## 6. Références, revues et refus
+
+L’[inventaire des sources](../work/wave16/reference_inventory_v16.json) et l’[audit lisible](../work/wave16/reference_audit_v16.md) précisent les URL, incarnations, auteurs ou contributeurs, dimensions et limites. La [revue indépendante](../work/wave16/independent_review_v16.md) et son [rapport détaillé](../work/wave16/independent_review_v16.json) couvrent les sorties produites. Les fichiers sources restent hors des assets du jeu.
+
+Les principales références comprennent les modèles artistes du Condor et d’Anders, un rendu promotionnel du modèle source d’Esparza, les captures de kits presse réhébergées pour NMPD et Meridian, et des captures communautaires pour les moniteurs, la Citadelle et le Silent Auditorium. Les sources communautaires ne sont pas présentées comme des références officielles originales.
+
+Les [prompts complets](../work/wave16/generation_prompts.json) utilisent le générateur d’images intégré, une requête par sujet ou correction. Le [journal](../work/wave16/generation_results.json) contient **14 appels : 10 sorties et 4 refus**.
+
+| Tentative sans PNG | Réponse du service | État conservé |
+|---|---|---|
+| Kinsano Cyclops | Contrôle de sortie `moderation_blocked`, catégorie `other` | Fiche boss manquante |
+| Johnson Green Machine | Contrôle de sortie `moderation_blocked`, catégorie `other` | Fiche boss manquante |
+| EAGLESTRIKE | Contrôle de sortie `moderation_blocked`, catégorie `other` | Costume manquant |
+| YOROI | Contrôle de sortie `moderation_blocked`, catégorie `other` | Costume manquant |
+
+Ces réponses sont enregistrées sans attribution d’un PNG aux tentatives refusées. Elles ne constituent pas des jugements de fidélité. Aucun nouvel essai du Didact, du Major H4 ou de Cortana H4 n’a été effectué dans cette vague.
+
+Les références insuffisantes restent écartées : Keyes CE en buste, Halsey Reach au scan insuffisamment attribué, Cutter HW2 coupé aux cuisses malgré le nom « Fullbody », et Ivanoff masqué ou trop ébloui. Leurs fiches ne passent pas artificiellement à l’état illustré.
+
+## 7. Manquants actuels
+
+| Catégorie | Fiches | Illustrées | Sans visuel |
+|---|---:|---:|---:|
+| Personnages | 128 | 67 | 61 |
+| Costumes | 24 | 7 | 17 |
+| Stages | 46 | 19 | 27 |
+| Boss et événements | 34 | 24 | 10 |
+| Projectiles | 19 | 6 | 13 |
+| VFX | 5 | 0 | 5 |
+| **Total** | **256** | **123** | **133** |
+
+Le registre conserve **112 œuvres ou composants**, dont **50 ont des fiches détaillées**. Les 133 fiches sans visuel décrivent le catalogue courant ; elles ne forment pas un inventaire exhaustif de toutes les apparitions de Halo. Les statuts bibliographiques hérités ne constituent pas une nouvelle vérification des publications en V16.
+
+La suite comprend les silhouettes encore sans image, les costumes disposant de références complètes, les profils adaptés au duel, les vues opposées redessinées lorsque les asymétries l’exigent, et les éléments indépendants des décors. Les candidats et corrections historiques restent visibles dans les filtres.
+
+## 8. Réception reproductible
+
+Le [constructeur V16](../scripts/build_wave16.py) lit les records, mesure les PNG, contrôle les identifiants et chemins historiques, refuse les PNG V16 non enregistrés et reconstruit catalogue, manifeste, tâches et données embarquées. Il ne modifie aucun pixel. Pour une silhouette candidate, il exige une transparence réelle et des marges positives sur les quatre côtés au seuil alpha > 16.
+
+```sh
+python3 scripts/build_wave16.py
+node --test prototype/qa_v16/catalog.test.cjs
+node prototype/qa_v16/catalog.dom.cjs
+node prototype/qa_v16/catalog.browser.cjs
+```
+
+Le constructeur utilise Python 3 avec Pillow. Les contrôles Node et DOM emploient les modules standards de Node.js ; la réception navigateur utilise Playwright et Chromium. `HALO_CHROMIUM_PATH` permet de choisir le binaire, `HALO_V16_QA_OUTPUT` le dossier de sortie et `HALO_V16_QA_PHASE` une phase séparée (`http`, `mobile`, `offline`, `variants`). Le [guide de réception](../prototype/qa_v16/README.md) détaille les commandes.
+
+Les résultats effectivement exécutés, empreintes et éventuelles limites sont consignés dans la [synthèse de réception](../work/wave16/qa_summary.json). Les réceptions V13, V14 et V15 demeurent des résultats historiques distincts ; elles ne remplacent pas la réception V16.
+
+| Réception V16 | Résultat |
+|---|---:|
+| Tests Node | 7 / 7 |
+| Contrôles DOM simulé | 11 / 11 |
+| Chromium HTTP, bureau 1440 × 1000 | 36 / 36 |
+| Chromium mobile simulé 390 × 844 | 11 / 11 |
+| Chromium hors ligne, réseau désactivé | 26 / 26 |
+| Chromium variantes historiques, HTTP et hors ligne | 9 / 9 |
+
+Les quatre processus Chromium séparés produisent **82 résultats d’exécution, soit 79 contrôles distincts** après retrait des trois répétitions du contrôle initial du lot. Les dix PNG sont contrôlés en HTTP et en ouverture locale hors ligne. Les deux variantes Citadelle affichent les bons badges et l’incarnation Halo 3 / The Covenant ; V02 est préférée. Le parcours historique Ethan V02 → V01 → V02 conserve lui aussi ses statuts.
+
+Les quatre phases passent dès le premier lancement, sans erreur JavaScript, requête échouée, erreur HTTP ou plantage observé. Les fichiers produit ont les mêmes empreintes entre les phases. Les captures bureau et mobile simulé ont été relues ; l’image Meridian apparaît dans la modale avec un cadrage entier et aucune largeur débordante.
+
+L’exécution utilise Node 24.24.0, Playwright 1.62.1 et Chromium 158.0.8127.0. Le Chromium attendu localement était absent et son téléchargement Playwright a renvoyé 403 ; un binaire portable a été préparé hors dépôt, puis vérifié avant les contrôles. Cette préparation du runtime n’a modifié aucun fichier produit.
+
+Le parcours vise l’accueil, les neuf fiches récentes, les dix nouveaux PNG, les compteurs, filtres, variantes, sources et retours de navigation, en HTTP et en ouverture locale hors ligne. Le contrôle mobile simule une fenêtre de téléphone ; il ne constitue pas un test sur appareil physique. Les essais ciblés ne certifient pas la fidélité artistique, la stabilité d’une session prolongée ou toute la mécanique du combat.
+
+Les [données V16](../data/universe_catalog_v16.json), le [manifeste](../data/asset_manifest_v16.json), les [tâches](../data/production_tasks_v16.json), les [records](../work/wave16/asset_records.json) et la [réconciliation](../work/wave16/reconciliation.json) constituent l’état courant. **Neuf fichiers sont candidats et une version est à corriger ; aucune fidélité intégrale 1:1 n’est certifiée.**
+
+Projet de fan non officiel. La fidélité 1:1 demeure l’objectif de production, évalué sur les références identifiées, sujet par sujet.

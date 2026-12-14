@@ -1,14 +1,13 @@
 {
-  "version": 10,
-  "scope": "Halo Combats V10: catalogue de production, PNG statiques et références; fidélité 1:1 non certifiée.",
-  "catalogue": "data/universe_catalog_v10.json",
+  "version": 16,
+  "scope": "Halo Combats V16: catalogue de production, PNG statiques et références; fidélité 1:1 non certifiée.",
+  "catalogue": "data/universe_catalog_v16.json",
   "coverage": {
     "entries": 256,
-    "legacy_entries": 232,
-    "new_entries": 24,
+    "legacy_entries": 256,
+    "new_entries": 0,
     "titles": 112,
     "titles_with_entries": 50,
-    "announced_titles": 1,
     "by_category": {
       "boss": 34,
       "character": 128,
@@ -17,25 +16,60 @@
       "stage": 46,
       "vfx": 5
     },
-    "new_by_category": {
-      "projectile": 19,
-      "vfx": 5
+    "new_by_category": {},
+    "coverage_by_category": {
+      "boss": {
+        "entries": 34,
+        "illustrated": 24,
+        "missing": 10
+      },
+      "character": {
+        "entries": 128,
+        "illustrated": 67,
+        "missing": 61
+      },
+      "costume": {
+        "entries": 24,
+        "illustrated": 7,
+        "missing": 17
+      },
+      "projectile": {
+        "entries": 19,
+        "illustrated": 6,
+        "missing": 13
+      },
+      "stage": {
+        "entries": 46,
+        "illustrated": 19,
+        "missing": 27
+      },
+      "vfx": {
+        "entries": 5,
+        "illustrated": 0,
+        "missing": 5
+      }
     },
-    "unique_png_assets": 111,
-    "legacy_png_assets": 104,
-    "new_png_assets": 7,
-    "illustrated_entries": 84,
-    "missing_images": 172,
-    "legacy_cohort_missing_before": 155,
-    "legacy_cohort_missing_after": 152,
-    "new_cohort_missing": 20,
-    "generation_calls": 13,
-    "generation_successes": 7,
-    "generation_rejections": 5,
-    "generation_technical_errors": 1,
+    "unique_png_assets": 157,
+    "legacy_png_assets": 147,
+    "new_png_assets": 10,
+    "new_png_by_category": {
+      "boss": 1,
+      "character": 4,
+      "stage": 5
+    },
+    "illustrated_entries": 123,
+    "missing_images": 133,
+    "missing_images_before": 142,
+    "newly_illustrated_entries": 9,
+    "enriched_existing_entries": 0,
+    "corrected_existing_entries": 0,
+    "generation_calls": 14,
+    "generation_successes": 10,
+    "generation_rejections": 4,
     "certified_1_to_1_assets": 0,
     "new_animation_clips": 0,
-    "independent_parallax_layers": 0
+    "independent_parallax_layers": 0,
+    "original_expansion_counted_separately": true
   },
   "legacy_v8_coverage": {
     "fighters_illustrated": 24,
@@ -123,55 +157,1731 @@
   },
   "historical_source_checkpoint_inventory_sha256": "0f324e59a91640df6fd4ffed15c661b22ef9f89fd0302181deedfb7dd7beed5b",
   "browser_validation": {
-    "version": 10,
-    "status": "passed",
-    "date": "2026-11-27",
-    "total_assertions": 38,
-    "javascript_errors": 0,
-    "catalogue": {
-      "report": "prototype/qa_v10/catalog_browser_results.json",
-      "assertions": 12,
-      "viewports": [
-        {
-          "width": 1365,
-          "height": 900
-        },
-        {
-          "width": 390,
-          "height": 844
-        }
-      ],
-      "tested_files_sha256": {
-        "prototype/halo_universe_v10.html": "35f609f808789a59a25e5e884b9938ff6c0c389ff06358de62f2732bab352b4d",
-        "prototype/universe_v10/app.js": "088d07948192edd047885f4b359f0f3489dfff1c60e62b26bb16d7f56e8b9260",
-        "prototype/universe_v10/catalog.js": "cd399d356ffa8403c88baeaec5f7e780435be806d8bd7c3365f295df83886c37",
-        "prototype/universe_v10/style.css": "afd3939f99505662e6280864b614a0937933d270facbe60bf7e8b8068af305fc",
-        "data/universe_catalog_v10.json": "e02c53b3daf91dd3f016b0e383d6403ea1e590453d5f15bf491532073f30b085",
-        "prototype/qa_v10/catalog.browser.cjs": "0201446392e652d2998d2a0e73cac48c6ef34cac9f9348b68413d16600e1fe0f"
+    "version": 16,
+    "recorded_at_utc": "2026-12-14T21:55:59.311491+00:00",
+    "passed": true,
+    "scope": "Catalogue and its PNG previews in actual headless Chromium; no combat-engine, animation or artistic 1:1 certification.",
+    "browser_version": "158.0.8127.0",
+    "browser_distribution": "@sparticuz/chromium@158.0.1",
+    "playwright_version": "1.62.1",
+    "node_version": "24.24.0",
+    "executable_path": "/tmp/chromium",
+    "execution": "Four separate Chromium processes, one per phase; fresh contexts within phases.",
+    "continuous_session_validated": false,
+    "passed_execution_results": 82,
+    "distinct_checks": 79,
+    "deduplication": "Exact check names across the four final reports; three repeated initial-lot checks removed. All actual executions remain in the phase reports.",
+    "repeated_checks": [
+      {
+        "name": "The latest lot has recorded images",
+        "executions": 4
+      }
+    ],
+    "phases": {
+      "http": {
+        "passed": true,
+        "passed_checks": 36,
+        "total_checks": 36,
+        "new_images_verified": 10,
+        "checked_at": "2026-12-14T21:53:25.570Z",
+        "report": "work/wave16/browser/report_http.json",
+        "runtime_log": "work/wave16/browser/runtime_http.log"
+      },
+      "mobile": {
+        "passed": true,
+        "passed_checks": 11,
+        "total_checks": 11,
+        "new_images_verified": 0,
+        "checked_at": "2026-12-14T21:53:43.681Z",
+        "report": "work/wave16/browser/report_mobile.json",
+        "runtime_log": "work/wave16/browser/runtime_mobile.log"
+      },
+      "offline": {
+        "passed": true,
+        "passed_checks": 26,
+        "total_checks": 26,
+        "new_images_verified": 10,
+        "checked_at": "2026-12-14T21:53:56.147Z",
+        "report": "work/wave16/browser/report_offline.json",
+        "runtime_log": "work/wave16/browser/runtime_offline.log"
+      },
+      "variants": {
+        "passed": true,
+        "passed_checks": 9,
+        "total_checks": 9,
+        "new_images_verified": 0,
+        "checked_at": "2026-12-14T21:54:09.153Z",
+        "report": "work/wave16/browser/report_variants.json",
+        "runtime_log": "work/wave16/browser/runtime_variants.log"
       }
     },
-    "extensions": {
-      "report": "prototype/qa_v10/extensions_browser_results.json",
-      "assertions": 26,
-      "viewports": [
-        {
-          "width": 1365,
-          "height": 1000
-        },
-        {
-          "width": 390,
-          "height": 844
-        }
-      ]
+    "expected": {
+      "entries": 256,
+      "images": 157,
+      "missing": 133,
+      "latestEntries": 9,
+      "latestAssets": 10
     },
-    "visual_review": "Desktop and mobile screenshots inspected. Static candidate images; no visual 1:1 certification.",
-    "limitations": [
-      "Chromium only",
-      "No collision gameplay, animated clips, gamepad, multiplayer or production subscription service tested"
+    "errors": {
+      "pageErrors": 0,
+      "pageCrashes": 0,
+      "targetCrashes": 0,
+      "failedRequests": 0,
+      "httpErrors": 0
+    },
+    "assets": [
+      {
+        "mode": "HTTP",
+        "entryId": "boss_condor_hw2",
+        "assetId": "condor_hw2_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Wars 2 — modèle Condor de Kai Du, vue avant trois-quarts du dossier artiste",
+        "incarnationShown": true,
+        "src": "http://127.0.0.1:35431/assets/bosses_wave16/condor_hw2_reference_v01.png",
+        "width": 1536,
+        "height": 1024,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "HTTP",
+        "entryId": "penitent_tangent_h2",
+        "assetId": "penitent_tangent_h2_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 2 classique — 2401 Penitent Tangent, coque dégradée et œil rouge",
+        "incarnationShown": true,
+        "src": "http://127.0.0.1:35431/assets/characters_wave16/penitent_tangent_h2_reference_v01.png",
+        "width": 1282,
+        "height": 1227,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "HTTP",
+        "entryId": "spark_h3",
+        "assetId": "spark_h3_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 3 — 343 Guilty Spark, coque sombre et iris cyan segmenté",
+        "incarnationShown": true,
+        "src": "http://127.0.0.1:35431/assets/characters_wave16/spark_h3_reference_v01.png",
+        "width": 1297,
+        "height": 1212,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "HTTP",
+        "entryId": "anders_hw",
+        "assetId": "anders_hw_lab_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Wars (2009) — Ellen Anders, modèle cinématique Blur de Sze Jones, tenue de laboratoire",
+        "incarnationShown": true,
+        "src": "http://127.0.0.1:35431/assets/characters_wave16/anders_hw_lab_reference_v01.png",
+        "width": 1024,
+        "height": 1536,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "HTTP",
+        "entryId": "esparza_infinite",
+        "assetId": "esparza_infinite_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Infinite — Fernando Esparza, render promotionnel issu des outils de développement, octobre 2021",
+        "incarnationShown": true,
+        "src": "http://127.0.0.1:35431/assets/characters_wave16/esparza_infinite_reference_v01.png",
+        "width": 887,
+        "height": 1774,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "HTTP",
+        "entryId": "st_meridian_h5",
+        "assetId": "meridian_station_h5_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 5: Guardians — rue de Meridian Station, capture promotionnelle du kit presse",
+        "incarnationShown": true,
+        "src": "http://127.0.0.1:35431/assets/stages_wave16/meridian_station_h5_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "HTTP",
+        "entryId": "st_silent_auditorium",
+        "assetId": "silent_auditorium_intact_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Infinite — Silent Auditorium, chambre centrale intacte avant effondrement",
+        "incarnationShown": true,
+        "src": "http://127.0.0.1:35431/assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "HTTP",
+        "entryId": "st_citadel_h3",
+        "assetId": "citadel_h3_rings_reference_v01",
+        "badge": "À corriger",
+        "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+        "incarnationShown": true,
+        "src": "http://127.0.0.1:35431/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "HTTP",
+        "entryId": "st_citadel_h3",
+        "assetId": "citadel_h3_rings_reference_v02",
+        "badge": "Candidat",
+        "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+        "incarnationShown": true,
+        "src": "http://127.0.0.1:35431/assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "HTTP",
+        "entryId": "st_nmpd_odst",
+        "assetId": "nmpd_odst_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 3: ODST dans The Master Chief Collection — toit du NMPD, capture promotionnelle au coucher du soleil",
+        "incarnationShown": true,
+        "src": "http://127.0.0.1:35431/assets/stages_wave16/nmpd_odst_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "offline",
+        "entryId": "boss_condor_hw2",
+        "assetId": "condor_hw2_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Wars 2 — modèle Condor de Kai Du, vue avant trois-quarts du dossier artiste",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/bosses_wave16/condor_hw2_reference_v01.png",
+        "width": 1536,
+        "height": 1024,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "offline",
+        "entryId": "penitent_tangent_h2",
+        "assetId": "penitent_tangent_h2_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 2 classique — 2401 Penitent Tangent, coque dégradée et œil rouge",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/penitent_tangent_h2_reference_v01.png",
+        "width": 1282,
+        "height": 1227,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "offline",
+        "entryId": "spark_h3",
+        "assetId": "spark_h3_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 3 — 343 Guilty Spark, coque sombre et iris cyan segmenté",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/spark_h3_reference_v01.png",
+        "width": 1297,
+        "height": 1212,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "offline",
+        "entryId": "anders_hw",
+        "assetId": "anders_hw_lab_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Wars (2009) — Ellen Anders, modèle cinématique Blur de Sze Jones, tenue de laboratoire",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/anders_hw_lab_reference_v01.png",
+        "width": 1024,
+        "height": 1536,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "offline",
+        "entryId": "esparza_infinite",
+        "assetId": "esparza_infinite_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Infinite — Fernando Esparza, render promotionnel issu des outils de développement, octobre 2021",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/esparza_infinite_reference_v01.png",
+        "width": 887,
+        "height": 1774,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "offline",
+        "entryId": "st_meridian_h5",
+        "assetId": "meridian_station_h5_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 5: Guardians — rue de Meridian Station, capture promotionnelle du kit presse",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/meridian_station_h5_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "offline",
+        "entryId": "st_silent_auditorium",
+        "assetId": "silent_auditorium_intact_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo Infinite — Silent Auditorium, chambre centrale intacte avant effondrement",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "offline",
+        "entryId": "st_citadel_h3",
+        "assetId": "citadel_h3_rings_reference_v01",
+        "badge": "À corriger",
+        "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "offline",
+        "entryId": "st_citadel_h3",
+        "assetId": "citadel_h3_rings_reference_v02",
+        "badge": "Candidat",
+        "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      },
+      {
+        "mode": "offline",
+        "entryId": "st_nmpd_odst",
+        "assetId": "nmpd_odst_reference_v01",
+        "badge": "Candidat",
+        "incarnation": "Halo 3: ODST dans The Master Chief Collection — toit du NMPD, capture promotionnelle au coucher du soleil",
+        "incarnationShown": true,
+        "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/nmpd_odst_reference_v01.png",
+        "width": 1672,
+        "height": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "contained": true
+      }
+    ],
+    "citadel": {
+      "entry_id": "st_citadel_h3",
+      "preferred_asset_id": "citadel_h3_rings_reference_v02",
+      "observed_preferred_by_mode": {
+        "http": "citadel_h3_rings_reference_v02",
+        "offline": "citadel_h3_rings_reference_v02"
+      },
+      "assets_by_mode": {
+        "http": [
+          {
+            "mode": "HTTP",
+            "entryId": "st_citadel_h3",
+            "assetId": "citadel_h3_rings_reference_v01",
+            "badge": "À corriger",
+            "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+            "incarnationShown": true,
+            "src": "http://127.0.0.1:35431/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+            "width": 1672,
+            "height": 941,
+            "objectFit": "contain",
+            "transform": "none",
+            "contained": true
+          },
+          {
+            "mode": "HTTP",
+            "entryId": "st_citadel_h3",
+            "assetId": "citadel_h3_rings_reference_v02",
+            "badge": "Candidat",
+            "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+            "incarnationShown": true,
+            "src": "http://127.0.0.1:35431/assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+            "width": 1672,
+            "height": 941,
+            "objectFit": "contain",
+            "transform": "none",
+            "contained": true
+          }
+        ],
+        "offline": [
+          {
+            "mode": "offline",
+            "entryId": "st_citadel_h3",
+            "assetId": "citadel_h3_rings_reference_v01",
+            "badge": "À corriger",
+            "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+            "incarnationShown": true,
+            "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+            "width": 1672,
+            "height": 941,
+            "objectFit": "contain",
+            "transform": "none",
+            "contained": true
+          },
+          {
+            "mode": "offline",
+            "entryId": "st_citadel_h3",
+            "assetId": "citadel_h3_rings_reference_v02",
+            "badge": "Candidat",
+            "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+            "incarnationShown": true,
+            "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+            "width": 1672,
+            "height": 941,
+            "objectFit": "contain",
+            "transform": "none",
+            "contained": true
+          }
+        ]
+      }
+    },
+    "captures": [
+      "work/wave16/browser/catalogue-desktop.png",
+      "work/wave16/browser/catalogue-mobile.png",
+      "work/wave16/browser/detail-mobile.png"
+    ],
+    "capture_review": {
+      "reviewed_by": "halo_v16_integration",
+      "reviewed_at_utc": "2026-12-14T21:55:59.311491+00:00",
+      "desktop": "The nine new entry cards and their images are visible; counts show 256 entries, 157 PNGs and 133 missing images.",
+      "mobile_catalogue": "The 390 × 844 viewport shows readable wrapped text and totals without horizontal overflow.",
+      "mobile_detail": "The Meridian PNG is visibly painted and fully contained; the caption identifies Halo 5: Guardians / Meridian Station. The modal uses vertical scrolling.",
+      "artistic_fidelity_certified": false
+    },
+    "same_product_files_across_final_segments": true,
+    "tested_product_sha256": {
+      "index.html": "0990aec5ecc68b4e74066793a3b8044c77d3a6be5cfba76ca76e6873a9b8eba2",
+      "prototype/portal_v16.js": "50f6077fd1eb636a9f26c3d096853080a8509e269b11b96b247d288a0d4806b4",
+      "prototype/halo_universe_v16.html": "e32521c9e4eea82f96db9cc19533a66772c353eb8f608d228403e8ddd9571467",
+      "prototype/universe_v16/app.js": "b2b2186eaf22a073fbd04762bfc3cdfe80b8380f594080b4c4236a8f60672d66",
+      "prototype/universe_v16/catalog.js": "73af0a2e6a427657bdb677372eac1d1a54bf287a9ab2c1e66036d8caa529c67d",
+      "prototype/universe_v16/style.css": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d",
+      "prototype/halo_projectiles_v13.html": "f0d86e6550d2394c0d3337c49ec8932817ca9aec0b467188547d05e8dc8d25f8",
+      "prototype/halo_originals_v13.html": "32a3e966e3004652d0ed3cc470ea6f7f249d96367851501d7dbc78ac4fe62532"
+    },
+    "report_sha256": {
+      "work/wave16/browser/report_http.json": "ad5e436dfb03d80516d937edce435aee42aa86f44796358eb9a3204f753781c2",
+      "work/wave16/browser/report_mobile.json": "80d39450e4e2156f2da342118b018f86e0f9cd5b0d9ab2d370b109732d5af2a3",
+      "work/wave16/browser/report_offline.json": "54e56319d1f73c87aecd6492a45eb38b4aafb3aa139665414da83298775afe9a",
+      "work/wave16/browser/report_variants.json": "7b64db0bd09105f19ed753de36581644382b8d44541ac366e2bc43e471e42b4d"
+    },
+    "capture_sha256": {
+      "work/wave16/browser/catalogue-desktop.png": "3b20b3c0dd883b226a869b8bb5a483afa999ad1f165f45b5cc25c884fe15d64e",
+      "work/wave16/browser/catalogue-mobile.png": "fa042c433cdc5b2aa81a8f3a6a152f71c62fae407b0fa3d4b392cf930ffa77cd",
+      "work/wave16/browser/detail-mobile.png": "2675506f45014ffe3b215a13b0b5528f5f4c89d2a1808675291d936f42c001a2"
+    },
+    "checks": [
+      {
+        "name": "The latest lot has recorded images",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": null
+          },
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": null
+          },
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": null
+          },
+          {
+            "phase": "variants",
+            "passed": true,
+            "observed": null
+          }
+        ]
+      },
+      {
+        "name": "Portal opens V16",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": null
+          }
+        ]
+      },
+      {
+        "name": "Portal totals reflect the delivered data",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": [
+              256,
+              157,
+              10,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Desktop portal has no horizontal overflow",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "scrollWidth": 1440,
+              "clientWidth": 1440,
+              "width": 1440,
+              "viewport": 1440
+            }
+          }
+        ]
+      },
+      {
+        "name": "Latest anchor selects the V16 lot",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "9 fiches sur 256"
+          }
+        ]
+      },
+      {
+        "name": "Catalogue totals reflect the delivered data",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": [
+              256,
+              157,
+              133
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Desktop catalogue has no horizontal overflow",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "scrollWidth": 1440,
+              "clientWidth": 1440,
+              "width": 1440,
+              "viewport": 1440
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: preferred image boss_condor_hw2",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "condor_hw2_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "HTTP: complete unmirrored image condor_hw2_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "mode": "HTTP",
+              "entryId": "boss_condor_hw2",
+              "assetId": "condor_hw2_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo Wars 2 — modèle Condor de Kai Du, vue avant trois-quarts du dossier artiste",
+              "incarnationShown": true,
+              "src": "http://127.0.0.1:35431/assets/bosses_wave16/condor_hw2_reference_v01.png",
+              "width": 1536,
+              "height": 1024,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: preferred image penitent_tangent_h2",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "penitent_tangent_h2_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "HTTP: complete unmirrored image penitent_tangent_h2_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "mode": "HTTP",
+              "entryId": "penitent_tangent_h2",
+              "assetId": "penitent_tangent_h2_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo 2 classique — 2401 Penitent Tangent, coque dégradée et œil rouge",
+              "incarnationShown": true,
+              "src": "http://127.0.0.1:35431/assets/characters_wave16/penitent_tangent_h2_reference_v01.png",
+              "width": 1282,
+              "height": 1227,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: preferred image spark_h3",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "spark_h3_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "HTTP: complete unmirrored image spark_h3_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "mode": "HTTP",
+              "entryId": "spark_h3",
+              "assetId": "spark_h3_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo 3 — 343 Guilty Spark, coque sombre et iris cyan segmenté",
+              "incarnationShown": true,
+              "src": "http://127.0.0.1:35431/assets/characters_wave16/spark_h3_reference_v01.png",
+              "width": 1297,
+              "height": 1212,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: preferred image anders_hw",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "anders_hw_lab_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "HTTP: complete unmirrored image anders_hw_lab_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "mode": "HTTP",
+              "entryId": "anders_hw",
+              "assetId": "anders_hw_lab_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo Wars (2009) — Ellen Anders, modèle cinématique Blur de Sze Jones, tenue de laboratoire",
+              "incarnationShown": true,
+              "src": "http://127.0.0.1:35431/assets/characters_wave16/anders_hw_lab_reference_v01.png",
+              "width": 1024,
+              "height": 1536,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: preferred image esparza_infinite",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "esparza_infinite_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "HTTP: complete unmirrored image esparza_infinite_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "mode": "HTTP",
+              "entryId": "esparza_infinite",
+              "assetId": "esparza_infinite_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo Infinite — Fernando Esparza, render promotionnel issu des outils de développement, octobre 2021",
+              "incarnationShown": true,
+              "src": "http://127.0.0.1:35431/assets/characters_wave16/esparza_infinite_reference_v01.png",
+              "width": 887,
+              "height": 1774,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: preferred image st_meridian_h5",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "meridian_station_h5_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "HTTP: complete unmirrored image meridian_station_h5_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "mode": "HTTP",
+              "entryId": "st_meridian_h5",
+              "assetId": "meridian_station_h5_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo 5: Guardians — rue de Meridian Station, capture promotionnelle du kit presse",
+              "incarnationShown": true,
+              "src": "http://127.0.0.1:35431/assets/stages_wave16/meridian_station_h5_reference_v01.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: preferred image st_silent_auditorium",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "silent_auditorium_intact_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "HTTP: complete unmirrored image silent_auditorium_intact_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "mode": "HTTP",
+              "entryId": "st_silent_auditorium",
+              "assetId": "silent_auditorium_intact_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo Infinite — Silent Auditorium, chambre centrale intacte avant effondrement",
+              "incarnationShown": true,
+              "src": "http://127.0.0.1:35431/assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: preferred image st_citadel_h3",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "citadel_h3_rings_reference_v02"
+          }
+        ]
+      },
+      {
+        "name": "HTTP: complete unmirrored image citadel_h3_rings_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "mode": "HTTP",
+              "entryId": "st_citadel_h3",
+              "assetId": "citadel_h3_rings_reference_v01",
+              "badge": "À corriger",
+              "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+              "incarnationShown": true,
+              "src": "http://127.0.0.1:35431/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: complete unmirrored image citadel_h3_rings_reference_v02",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "mode": "HTTP",
+              "entryId": "st_citadel_h3",
+              "assetId": "citadel_h3_rings_reference_v02",
+              "badge": "Candidat",
+              "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+              "incarnationShown": true,
+              "src": "http://127.0.0.1:35431/assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: preferred image st_nmpd_odst",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "nmpd_odst_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "HTTP: complete unmirrored image nmpd_odst_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "mode": "HTTP",
+              "entryId": "st_nmpd_odst",
+              "assetId": "nmpd_odst_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo 3: ODST dans The Master Chief Collection — toit du NMPD, capture promotionnelle au coucher du soleil",
+              "incarnationShown": true,
+              "src": "http://127.0.0.1:35431/assets/stages_wave16/nmpd_odst_reference_v01.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "Latest category filter: character",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "4 fiches sur 256"
+          }
+        ]
+      },
+      {
+        "name": "Latest category filter: costume",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "0 fiche sur 256"
+          }
+        ]
+      },
+      {
+        "name": "Latest category filter: stage",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "4 fiches sur 256"
+          }
+        ]
+      },
+      {
+        "name": "Latest category filter: boss",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": "1 fiche sur 256"
+          }
+        ]
+      },
+      {
+        "name": "Search finds an exact new identity",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": null
+          }
+        ]
+      },
+      {
+        "name": "Missing filter retains the truthful backlog",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": null
+          }
+        ]
+      },
+      {
+        "name": "http: no runtime exceptions",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "http: no renderer crashes",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": {
+              "pageCrashes": [],
+              "targetCrashes": []
+            }
+          }
+        ]
+      },
+      {
+        "name": "http: no failed resource requests",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "http: no HTTP errors on visited pages",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "http",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "Mobile portal has no horizontal overflow",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": {
+              "scrollWidth": 390,
+              "clientWidth": 390,
+              "width": 390,
+              "viewport": 390
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile catalogue has no horizontal overflow",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": {
+              "scrollWidth": 390,
+              "clientWidth": 390,
+              "width": 390,
+              "viewport": 390
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile detail has no horizontal overflow",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": {
+              "scrollWidth": 370,
+              "clientWidth": 370,
+              "width": 372,
+              "viewport": 390
+            }
+          }
+        ]
+      },
+      {
+        "name": "Mobile detail preserves the complete native orientation",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": {
+              "src": "http://127.0.0.1:42265/assets/stages_wave16/meridian_station_h5_reference_v01.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "Historical module returns to the active catalogue: halo_projectiles_v13.html",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": null
+          }
+        ]
+      },
+      {
+        "name": "Historical module returns to the active catalogue: halo_originals_v13.html",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": null
+          }
+        ]
+      },
+      {
+        "name": "mobile: no runtime exceptions",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "mobile: no renderer crashes",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": {
+              "pageCrashes": [],
+              "targetCrashes": []
+            }
+          }
+        ]
+      },
+      {
+        "name": "mobile: no failed resource requests",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "mobile: no HTTP errors on visited pages",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "mobile",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "Portal works with network disabled",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": null
+          }
+        ]
+      },
+      {
+        "name": "Embedded catalogue and latest filter work offline",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": null
+          }
+        ]
+      },
+      {
+        "name": "offline: preferred image boss_condor_hw2",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": "condor_hw2_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "offline: complete unmirrored image condor_hw2_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "mode": "offline",
+              "entryId": "boss_condor_hw2",
+              "assetId": "condor_hw2_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo Wars 2 — modèle Condor de Kai Du, vue avant trois-quarts du dossier artiste",
+              "incarnationShown": true,
+              "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/bosses_wave16/condor_hw2_reference_v01.png",
+              "width": 1536,
+              "height": 1024,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: preferred image penitent_tangent_h2",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": "penitent_tangent_h2_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "offline: complete unmirrored image penitent_tangent_h2_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "mode": "offline",
+              "entryId": "penitent_tangent_h2",
+              "assetId": "penitent_tangent_h2_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo 2 classique — 2401 Penitent Tangent, coque dégradée et œil rouge",
+              "incarnationShown": true,
+              "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/penitent_tangent_h2_reference_v01.png",
+              "width": 1282,
+              "height": 1227,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: preferred image spark_h3",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": "spark_h3_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "offline: complete unmirrored image spark_h3_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "mode": "offline",
+              "entryId": "spark_h3",
+              "assetId": "spark_h3_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo 3 — 343 Guilty Spark, coque sombre et iris cyan segmenté",
+              "incarnationShown": true,
+              "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/spark_h3_reference_v01.png",
+              "width": 1297,
+              "height": 1212,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: preferred image anders_hw",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": "anders_hw_lab_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "offline: complete unmirrored image anders_hw_lab_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "mode": "offline",
+              "entryId": "anders_hw",
+              "assetId": "anders_hw_lab_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo Wars (2009) — Ellen Anders, modèle cinématique Blur de Sze Jones, tenue de laboratoire",
+              "incarnationShown": true,
+              "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/anders_hw_lab_reference_v01.png",
+              "width": 1024,
+              "height": 1536,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: preferred image esparza_infinite",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": "esparza_infinite_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "offline: complete unmirrored image esparza_infinite_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "mode": "offline",
+              "entryId": "esparza_infinite",
+              "assetId": "esparza_infinite_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo Infinite — Fernando Esparza, render promotionnel issu des outils de développement, octobre 2021",
+              "incarnationShown": true,
+              "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/characters_wave16/esparza_infinite_reference_v01.png",
+              "width": 887,
+              "height": 1774,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: preferred image st_meridian_h5",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": "meridian_station_h5_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "offline: complete unmirrored image meridian_station_h5_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "mode": "offline",
+              "entryId": "st_meridian_h5",
+              "assetId": "meridian_station_h5_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo 5: Guardians — rue de Meridian Station, capture promotionnelle du kit presse",
+              "incarnationShown": true,
+              "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/meridian_station_h5_reference_v01.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: preferred image st_silent_auditorium",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": "silent_auditorium_intact_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "offline: complete unmirrored image silent_auditorium_intact_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "mode": "offline",
+              "entryId": "st_silent_auditorium",
+              "assetId": "silent_auditorium_intact_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo Infinite — Silent Auditorium, chambre centrale intacte avant effondrement",
+              "incarnationShown": true,
+              "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: preferred image st_citadel_h3",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": "citadel_h3_rings_reference_v02"
+          }
+        ]
+      },
+      {
+        "name": "offline: complete unmirrored image citadel_h3_rings_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "mode": "offline",
+              "entryId": "st_citadel_h3",
+              "assetId": "citadel_h3_rings_reference_v01",
+              "badge": "À corriger",
+              "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+              "incarnationShown": true,
+              "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: complete unmirrored image citadel_h3_rings_reference_v02",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "mode": "offline",
+              "entryId": "st_citadel_h3",
+              "assetId": "citadel_h3_rings_reference_v02",
+              "badge": "Candidat",
+              "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+              "incarnationShown": true,
+              "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: preferred image st_nmpd_odst",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": "nmpd_odst_reference_v01"
+          }
+        ]
+      },
+      {
+        "name": "offline: complete unmirrored image nmpd_odst_reference_v01",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "mode": "offline",
+              "entryId": "st_nmpd_odst",
+              "assetId": "nmpd_odst_reference_v01",
+              "badge": "Candidat",
+              "incarnation": "Halo 3: ODST dans The Master Chief Collection — toit du NMPD, capture promotionnelle au coucher du soleil",
+              "incarnationShown": true,
+              "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/nmpd_odst_reference_v01.png",
+              "width": 1672,
+              "height": 941,
+              "objectFit": "contain",
+              "transform": "none",
+              "contained": true
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: no runtime exceptions",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "offline: no renderer crashes",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": {
+              "pageCrashes": [],
+              "targetCrashes": []
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: no failed resource requests",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "offline: no HTTP errors on visited pages",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "offline",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "HTTP: historical variants remain available",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "variants",
+            "passed": true,
+            "observed": {
+              "first": 0,
+              "clean": 1
+            }
+          }
+        ]
+      },
+      {
+        "name": "HTTP: historical correction badge follows the selected image",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "variants",
+            "passed": true,
+            "observed": [
+              "Candidat",
+              "À corriger",
+              "Candidat"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "offline: historical variants remain available",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "variants",
+            "passed": true,
+            "observed": {
+              "first": 0,
+              "clean": 1
+            }
+          }
+        ]
+      },
+      {
+        "name": "offline: historical correction badge follows the selected image",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "variants",
+            "passed": true,
+            "observed": [
+              "Candidat",
+              "À corriger",
+              "Candidat"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "variants: no runtime exceptions",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "variants",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "variants: no renderer crashes",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "variants",
+            "passed": true,
+            "observed": {
+              "pageCrashes": [],
+              "targetCrashes": []
+            }
+          }
+        ]
+      },
+      {
+        "name": "variants: no failed resource requests",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "variants",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      },
+      {
+        "name": "variants: no HTTP errors on visited pages",
+        "passed": true,
+        "executions": [
+          {
+            "phase": "variants",
+            "passed": true,
+            "observed": []
+          }
+        ]
+      }
     ]
   },
   "checksum_policy": "SHA-256 of Git-visible deliverable files, excluding this inventory and SHA256SUMS.txt to avoid recursion.",
   "files": [
+    {
+      "path": ".agents/skills/3dviz-pro-max/SKILL.md",
+      "bytes": 768,
+      "sha256": "b913006a0b9dcfde5c0449d4e75daf04b08fd8436884ef832f5c3e00f4128d3f"
+    },
+    {
+      "path": ".agents/skills/audio-design/SKILL.md",
+      "bytes": 794,
+      "sha256": "747628fdce4a3d4ca595f1be8bfe1b80700dbcc70c160218830e95d8145be667"
+    },
+    {
+      "path": ".agents/skills/codegraph/SKILL.md",
+      "bytes": 2694,
+      "sha256": "2a82ade99baa4d26146de2cf6ffc0bc76c75092eaf684ac468e13d2b0b3aa450"
+    },
+    {
+      "path": ".agents/skills/create-game-assets/SKILL.md",
+      "bytes": 818,
+      "sha256": "c6b3a980871b68e03b302b7eaf2a06f15dc46e1358b492fc0eb29e1c0bd3744c"
+    },
+    {
+      "path": ".agents/skills/game-ai/SKILL.md",
+      "bytes": 774,
+      "sha256": "92aaf787d1f5c16cbf38808856396b1fae5529a8854816cd7a25572c724fbc88"
+    },
+    {
+      "path": ".agents/skills/game-feel/SKILL.md",
+      "bytes": 782,
+      "sha256": "471d60a01176f1b5b06f3a21d14530a0ab5b34d64e6e61b83db95a88922b28b8"
+    },
+    {
+      "path": ".agents/skills/game-ui-ux/SKILL.md",
+      "bytes": 786,
+      "sha256": "ae533b0d8e8a671916354eaf3b743c1bbc3f9aacf499ad9c9239b23043150b7e"
+    },
+    {
+      "path": ".agents/skills/gamedev-router/SKILL.md",
+      "bytes": 2138,
+      "sha256": "59bc59bb4505117fe82c97c57f87bc971b8aacc270a58aeb1fb2a4ba2c18bc1e"
+    },
+    {
+      "path": ".agents/skills/input-systems/SKILL.md",
+      "bytes": 798,
+      "sha256": "c26a950ebd904af640a9395968f17701a94455dc33ae9b5f0017e9a9b424ad39"
+    },
+    {
+      "path": ".agents/skills/level-design/SKILL.md",
+      "bytes": 794,
+      "sha256": "d14ad94e04136b65b921aca81e7cce28f60095691d46d96512508b272a578007"
+    },
     {
       "path": ".agents/skills/obscura/LICENSE",
       "bytes": 11324,
@@ -183,14 +1893,69 @@
       "sha256": "2ab71d43ffa87c4d0fa0efcd895258a7319592f4949bf18a2294a9953ad9a065"
     },
     {
+      "path": ".agents/skills/performance-optimization/SKILL.md",
+      "bytes": 842,
+      "sha256": "00e7df77ea2bd0dbb0081d4d63b37c23ae5bb6191482fe8b21d5ff81d13f8094"
+    },
+    {
+      "path": ".agents/skills/physics-tuning/SKILL.md",
+      "bytes": 802,
+      "sha256": "2e6a14a7b817335c08b3027fc3da6dd28195236eb8088d165b566902ec894e2b"
+    },
+    {
+      "path": ".agents/skills/router/SKILL.md",
+      "bytes": 751,
+      "sha256": "370d611ad88781cac23dd47f2dc677885e12d7fe906081d2a28b175586deee4e"
+    },
+    {
+      "path": ".agents/skills/sand3d/SKILL.md",
+      "bytes": 3344,
+      "sha256": "ea2a0689667178cb8bd735139cc3e94a008ecf88230405dd379c45129eb85674"
+    },
+    {
+      "path": ".agents/skills/save-systems/SKILL.md",
+      "bytes": 794,
+      "sha256": "674337e7d02c500ccf0686bbffee16d3d524f8dfa3f9fd0842d5e15f77c2d7a3"
+    },
+    {
+      "path": ".agents/skills/speckit-router/SKILL.md",
+      "bytes": 1636,
+      "sha256": "7fc77da62aa67001570fa86f37ae60d0728d6f77425339b83d94bc785657bd81"
+    },
+    {
+      "path": ".agents/skills/speckit-workflow/SKILL.md",
+      "bytes": 717,
+      "sha256": "ce6febc8d2a46bf1ce67c49d8dbfb04d43afb70d941751ab8eee68c689e7db32"
+    },
+    {
+      "path": ".agents/skills/spritecast/SKILL.md",
+      "bytes": 4628,
+      "sha256": "61d636d69674e712e1e0e66f7080410808c20f4d3d32cb947e8f7c2f46f07767"
+    },
+    {
+      "path": ".agents/skills/tower-defense/SKILL.md",
+      "bytes": 793,
+      "sha256": "f5aa0a58c298a6f0afad02630358d6e524b43ec01ad52d136da2cee9f9371f19"
+    },
+    {
       "path": ".ai-tools/.gitignore",
       "bytes": 23,
       "sha256": "6feaded4e28ea86e001a6751b4e3d960e8b7c31b9616ff9936b79297086e809b"
     },
     {
+      "path": ".ai-tools/3dviz-pro-max/README.md",
+      "bytes": 433,
+      "sha256": "6e149e43bc08dc88790ea2f20db1c5630345f338ff40c0e5c57880aff0123dac"
+    },
+    {
       "path": ".ai-tools/README.md",
       "bytes": 12174,
       "sha256": "518ee93aab27bb8c9ad58478a14ff5db6b24bfbcf0c1346dbd7e5b4fefd0176e"
+    },
+    {
+      "path": ".ai-tools/SHARED_SKILLS.md",
+      "bytes": 2114,
+      "sha256": "87f95d6df68b322a94934a8dc17875f43118f7c235d0615c3f12cb09444e5496"
     },
     {
       "path": ".ai-tools/obscura/README.md",
@@ -208,6 +1973,11 @@
       "sha256": "968ba2b95144071ec237eb1cf1253ea14292bf47255f506ef28083cd737eb2ca"
     },
     {
+      "path": ".ai-tools/skill-unification/README.md",
+      "bytes": 1117,
+      "sha256": "9d4f8b21b93e52e70b9fddeaa4d032fa5c870eff6dca0b8320d1ec6cec1d73be"
+    },
+    {
       "path": ".ai-tools/sources.json",
       "bytes": 2526,
       "sha256": "1ec97f618019ad4d9fdc655ae647817d22466c35ade391ff3f5681331f86ccb5"
@@ -216,6 +1986,56 @@
       "path": ".ai-tools/tests/test_setup.py",
       "bytes": 9407,
       "sha256": "fae354f034e04c63747eff525376fdd6e174e87851e73f6ad2101367c7037b75"
+    },
+    {
+      "path": ".claude/skills/3dviz-pro-max/SKILL.md",
+      "bytes": 768,
+      "sha256": "b913006a0b9dcfde5c0449d4e75daf04b08fd8436884ef832f5c3e00f4128d3f"
+    },
+    {
+      "path": ".claude/skills/audio-design/SKILL.md",
+      "bytes": 794,
+      "sha256": "747628fdce4a3d4ca595f1be8bfe1b80700dbcc70c160218830e95d8145be667"
+    },
+    {
+      "path": ".claude/skills/codegraph/SKILL.md",
+      "bytes": 359,
+      "sha256": "cb702cdeb36aa6a897612dc3bdcbbf45f3dcddff90470d4c139f4539b89755b0"
+    },
+    {
+      "path": ".claude/skills/create-game-assets/SKILL.md",
+      "bytes": 818,
+      "sha256": "c6b3a980871b68e03b302b7eaf2a06f15dc46e1358b492fc0eb29e1c0bd3744c"
+    },
+    {
+      "path": ".claude/skills/game-ai/SKILL.md",
+      "bytes": 774,
+      "sha256": "92aaf787d1f5c16cbf38808856396b1fae5529a8854816cd7a25572c724fbc88"
+    },
+    {
+      "path": ".claude/skills/game-feel/SKILL.md",
+      "bytes": 782,
+      "sha256": "471d60a01176f1b5b06f3a21d14530a0ab5b34d64e6e61b83db95a88922b28b8"
+    },
+    {
+      "path": ".claude/skills/game-ui-ux/SKILL.md",
+      "bytes": 786,
+      "sha256": "ae533b0d8e8a671916354eaf3b743c1bbc3f9aacf499ad9c9239b23043150b7e"
+    },
+    {
+      "path": ".claude/skills/gamedev-router/SKILL.md",
+      "bytes": 540,
+      "sha256": "bb25f00ff2c38e9fe64a963598921cf0a504e833509741daf16a7b6afb9a42b3"
+    },
+    {
+      "path": ".claude/skills/input-systems/SKILL.md",
+      "bytes": 798,
+      "sha256": "c26a950ebd904af640a9395968f17701a94455dc33ae9b5f0017e9a9b424ad39"
+    },
+    {
+      "path": ".claude/skills/level-design/SKILL.md",
+      "bytes": 794,
+      "sha256": "d14ad94e04136b65b921aca81e7cce28f60095691d46d96512508b272a578007"
     },
     {
       "path": ".claude/skills/obscura/LICENSE",
@@ -228,9 +2048,64 @@
       "sha256": "2ab71d43ffa87c4d0fa0efcd895258a7319592f4949bf18a2294a9953ad9a065"
     },
     {
+      "path": ".claude/skills/performance-optimization/SKILL.md",
+      "bytes": 842,
+      "sha256": "00e7df77ea2bd0dbb0081d4d63b37c23ae5bb6191482fe8b21d5ff81d13f8094"
+    },
+    {
+      "path": ".claude/skills/physics-tuning/SKILL.md",
+      "bytes": 802,
+      "sha256": "2e6a14a7b817335c08b3027fc3da6dd28195236eb8088d165b566902ec894e2b"
+    },
+    {
+      "path": ".claude/skills/router/SKILL.md",
+      "bytes": 751,
+      "sha256": "370d611ad88781cac23dd47f2dc677885e12d7fe906081d2a28b175586deee4e"
+    },
+    {
+      "path": ".claude/skills/sand3d/SKILL.md",
+      "bytes": 3344,
+      "sha256": "ea2a0689667178cb8bd735139cc3e94a008ecf88230405dd379c45129eb85674"
+    },
+    {
+      "path": ".claude/skills/save-systems/SKILL.md",
+      "bytes": 794,
+      "sha256": "674337e7d02c500ccf0686bbffee16d3d524f8dfa3f9fd0842d5e15f77c2d7a3"
+    },
+    {
+      "path": ".claude/skills/speckit-router/SKILL.md",
+      "bytes": 505,
+      "sha256": "cd3d6991beeea1879bb6e45c4fc8f127d5882500b5a7bd092bb892ae0f0d1568"
+    },
+    {
+      "path": ".claude/skills/speckit-workflow/SKILL.md",
+      "bytes": 717,
+      "sha256": "ce6febc8d2a46bf1ce67c49d8dbfb04d43afb70d941751ab8eee68c689e7db32"
+    },
+    {
+      "path": ".claude/skills/spritecast/SKILL.md",
+      "bytes": 4628,
+      "sha256": "61d636d69674e712e1e0e66f7080410808c20f4d3d32cb947e8f7c2f46f07767"
+    },
+    {
+      "path": ".claude/skills/tower-defense/SKILL.md",
+      "bytes": 793,
+      "sha256": "f5aa0a58c298a6f0afad02630358d6e524b43ec01ad52d136da2cee9f9371f19"
+    },
+    {
+      "path": ".external-sources/README.md",
+      "bytes": 1204,
+      "sha256": "49e5c88597782da1986f46c6c2d432a8214bd54191db5e50ca2748eb93322cf4"
+    },
+    {
       "path": ".gitignore",
-      "bytes": 240,
-      "sha256": "e9e06ca50462974d64989ca6f7c4951c52c47c8dbd0501960770370909b3f9e3"
+      "bytes": 284,
+      "sha256": "8fe2d334d673afdd4bcac46ff5cee91778797eb5cb84cab6230974fe72e46b21"
+    },
+    {
+      "path": ".gitmodules",
+      "bytes": 880,
+      "sha256": "c1ffef1bc9a4752aea41668e147959b20c167197412a0431223237b758db5e58"
     },
     {
       "path": "AGENTS.md",
@@ -244,8 +2119,28 @@
     },
     {
       "path": "README.md",
+      "bytes": 6865,
+      "sha256": "ab03b6dbf5e1509610f3624f007109dbfc9e707095ce6b553830d3a4071f5f38"
+    },
+    {
+      "path": "README_V10.md",
       "bytes": 5597,
       "sha256": "4cd0d025f5f95d82f4fbfcf085c9453f82d90a557ddbc84959aa39b016dc6b39"
+    },
+    {
+      "path": "README_V13.md",
+      "bytes": 5331,
+      "sha256": "135867f070399a0034cd4c1da2eda4c60b50b3ab73d7d23b7528a2bd34290201"
+    },
+    {
+      "path": "README_V14.md",
+      "bytes": 6990,
+      "sha256": "8549929cd6e44e872d35571bfcf25ebfebeefccd0b43fd7a79562139bd4000d5"
+    },
+    {
+      "path": "README_V15.md",
+      "bytes": 6295,
+      "sha256": "3f90c5e65f77273be91bc6ae460b58fa676aae0ac79c5a97f70d75b828d80575"
     },
     {
       "path": "README_V2.md",
@@ -286,6 +2181,26 @@
       "path": "README_V9.md",
       "bytes": 6085,
       "sha256": "4cd688aa637ee0e2a12e05bf47d0d827950acdd08fb066860946eb6d4e21e718"
+    },
+    {
+      "path": "assets/bosses_wave13/mammoth_h4_corrected_v02.png",
+      "bytes": 1931600,
+      "sha256": "f758f5cee037df0d75751a24a91600164c111cb1d255939d03683c6b1ae9ed7a"
+    },
+    {
+      "path": "assets/bosses_wave13/mantis_h4_static_v01.png",
+      "bytes": 1257920,
+      "sha256": "9ecd872a38ec5214a858437d4f6d249e6bc56950bcabd6753c902db874a72a62"
+    },
+    {
+      "path": "assets/bosses_wave15/karve_profile_reference_v01.png",
+      "bytes": 1339710,
+      "sha256": "240aaecc0ae7bb83dbb4153506c1932fdd5345428f1dba61cc00357c08df8e37"
+    },
+    {
+      "path": "assets/bosses_wave16/condor_hw2_reference_v01.png",
+      "bytes": 1809142,
+      "sha256": "9186e11d7ad71e34121a7b12675ba7209559c6a3e16630ac4682a7cbde192ea6"
     },
     {
       "path": "assets/bosses_wave5/boss_abomination_hw2_profile_v01.png",
@@ -416,6 +2331,106 @@
       "path": "assets/characters_wave10/pavium_hw2_initial_right_v01.png",
       "bytes": 2554816,
       "sha256": "74ee1fefbac36abe29414f6551a84af075137cf7573713f14eec7ec390b18b45"
+    },
+    {
+      "path": "assets/characters_wave13/agryna_infinite_static_v01.png",
+      "bytes": 1418750,
+      "sha256": "fc24b2689157bd19a0048068b9b4218b201564b7e80186100a22a3ccc7975910"
+    },
+    {
+      "path": "assets/characters_wave13/dinh_infinite_corrected_v02.png",
+      "bytes": 2151469,
+      "sha256": "9690fff945639529ada57cd911a21dfeae6a66090eb62d4b3708177096cb5222"
+    },
+    {
+      "path": "assets/characters_wave13/grunt_heavy_reach_static_v01.png",
+      "bytes": 1734035,
+      "sha256": "ab21be52a37495ce396d93aa5ff9092ae32e880a535aa5d3df9df0c11e3b881c"
+    },
+    {
+      "path": "assets/characters_wave13/knight_h4_corrected_v02.png",
+      "bytes": 1550647,
+      "sha256": "45cd38a1780395554f036e427ffc840f68d485bfe0f1a2253aaeaac9952cad74"
+    },
+    {
+      "path": "assets/characters_wave13/knight_h4_static_v01.png",
+      "bytes": 1576343,
+      "sha256": "e51f6dbd18a32dd4543dc1d242942355c20ca5c3580bcbb07560447a0ee82e72"
+    },
+    {
+      "path": "assets/characters_wave13/let_volir_hw2_static_v01.png",
+      "bytes": 2029919,
+      "sha256": "b64f58494b8ff1f007ca1e647ec98f322fc594b9b1c60d50d04bd91ee46bfd70"
+    },
+    {
+      "path": "assets/characters_wave14/ava_lang_raven_static_v01.png",
+      "bytes": 820845,
+      "sha256": "4e7ec83f2250222befb5f9edf8e00aab99db6f09e3fb58b0e9335b3911db6ba8"
+    },
+    {
+      "path": "assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+      "bytes": 1112163,
+      "sha256": "b6e86e5d56b79cb616664208b114d0c53e52de211edff34fa242720f9ee0bc82"
+    },
+    {
+      "path": "assets/characters_wave14/ethan_graves_raven_static_v01.png",
+      "bytes": 1248172,
+      "sha256": "75ce92c8ba15c25ce8ce5f3dd69950f018b4e3dd6267a52b2c1742fc5b5ed990"
+    },
+    {
+      "path": "assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+      "bytes": 1624445,
+      "sha256": "9b5e567f309969d9d46236d85e8800f1487fd5f5960160100e4cec418df04ca5"
+    },
+    {
+      "path": "assets/characters_wave14/palmer_h4_static_v01.png",
+      "bytes": 1748385,
+      "sha256": "892e3b622da0c6fa85341c7f895c84eb2127db9c8d28f94916d544c301ffe31d"
+    },
+    {
+      "path": "assets/characters_wave14/victor_ramos_raven_static_v01.png",
+      "bytes": 1764766,
+      "sha256": "b1b6bcd1e30b913aa2e96b72b837906aed403357fe10258f47a91e3a42b09117"
+    },
+    {
+      "path": "assets/characters_wave15/gretchen_spartan_reference_v01.png",
+      "bytes": 1127544,
+      "sha256": "15b00a0de22d815de5476bf951419bfdde301459b8000579cee7ed55a3832aea"
+    },
+    {
+      "path": "assets/characters_wave15/kelly_h5_reference_v01.png",
+      "bytes": 1526743,
+      "sha256": "85c568a610a09d8d5ec2987d3ca69c915cf6d7a30e5385199b7a60a67b736cd6"
+    },
+    {
+      "path": "assets/characters_wave15/romeo_odst_reference_v01.png",
+      "bytes": 1319996,
+      "sha256": "d1f6f115debf7e023d8545dbff77f92ebe7720f51023ea9d2a2a2ef5e1ca5695"
+    },
+    {
+      "path": "assets/characters_wave15/romeo_odst_reference_v02.png",
+      "bytes": 1092662,
+      "sha256": "9203979529dc1bfd6cc2a28d14ea9a6e36eaf293eb54bebdde70523301c24480"
+    },
+    {
+      "path": "assets/characters_wave16/anders_hw_lab_reference_v01.png",
+      "bytes": 1459762,
+      "sha256": "e8fbfc7241097030bd55dab8ed242b2681a434a25e7c9569b8b9546bfd9c0ecc"
+    },
+    {
+      "path": "assets/characters_wave16/esparza_infinite_reference_v01.png",
+      "bytes": 1612889,
+      "sha256": "ab2673029f16f9f0207cd3450704241edf36302a765ce7ddf078347f70b2d3cc"
+    },
+    {
+      "path": "assets/characters_wave16/penitent_tangent_h2_reference_v01.png",
+      "bytes": 1626710,
+      "sha256": "07c6cd6c80e224e9eb2b496c49dbadde3e097b43569bcb24ebd2046943ad2a9d"
+    },
+    {
+      "path": "assets/characters_wave16/spark_h3_reference_v01.png",
+      "bytes": 1751933,
+      "sha256": "f7b6022e536439747ddea985feba11268ec04988d6db9a932793f87e2ab0f723"
     },
     {
       "path": "assets/characters_wave2/atriox_hw2_neutral_right_v01.png",
@@ -793,6 +2808,36 @@
       "sha256": "5111b31fa3fbb307ad0bcccd3cb80a07901665bf9e7de38555b754b966fb9fc1"
     },
     {
+      "path": "assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+      "bytes": 2218429,
+      "sha256": "424cdddda36dae477cf104601f009054e52930e22e1473a5deb672dd9401ae9b"
+    },
+    {
+      "path": "assets/costumes_wave14/arbiter_h2a_blur_static_v01.png",
+      "bytes": 2239129,
+      "sha256": "6c14d5840f12b620314e006797257a2579d227c3edd58e5c66426119616c63d2"
+    },
+    {
+      "path": "assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+      "bytes": 1997666,
+      "sha256": "91acdff4bbc8fa914118acdf5978e6b2eb66df87d1526fc872b97f615ccfda1b"
+    },
+    {
+      "path": "assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+      "bytes": 1446623,
+      "sha256": "5bdc94c18bcf7e37a42db113e1d5de1a49109e2a23df12425e336e6544653a9e"
+    },
+    {
+      "path": "assets/costumes_wave15/chimera_firewall_reference_v01.png",
+      "bytes": 1901056,
+      "sha256": "90e95f8694d9b7477cfc1b916639eaa71b9c7a1fcb8aed1afb8bd1b896363d3d"
+    },
+    {
+      "path": "assets/costumes_wave15/johnson_ce_reference_v01.png",
+      "bytes": 1150125,
+      "sha256": "eba9ef90a65eea3ee3fac6815dcef4e997f36750f39cecfaa1fac5c8c9d96146"
+    },
+    {
       "path": "assets/costumes_wave9/arbiter_h5_kaidon_initial_right_v01.png",
       "bytes": 2228163,
       "sha256": "15a89b2e1d6c3ed7b62adaf90adfba26e0cb00fc951581d1f86187bdb047707a"
@@ -823,6 +2868,16 @@
       "sha256": "56d9d8703ba5b0d7d1dcacfa7e4d9275578fa8d08e8f3a21a1571054f28b7359"
     },
     {
+      "path": "assets/projectiles_wave13/dynamo_infinite_static_v01.png",
+      "bytes": 1351577,
+      "sha256": "6e3d92ee42279c9c0a450d6de440fa7983e370a8175ef19f79ed566ca1bb2130"
+    },
+    {
+      "path": "assets/projectiles_wave13/skewer_infinite_static_v01.png",
+      "bytes": 998161,
+      "sha256": "8dd73996193c154cff1df090949f8c1bc7a40a5e812f4be6dc5ecfec4ba59ce6"
+    },
+    {
       "path": "assets/stages_wave10/silent_cartographer_ce_master_v01.png",
       "bytes": 2446778,
       "sha256": "f2c836dafe6ed83366c1edf1efd33d3ee77696f06be293e77ba79a2c0f45e3ca"
@@ -831,6 +2886,76 @@
       "path": "assets/stages_wave10/sword_base_reach_master_v01.png",
       "bytes": 2794539,
       "sha256": "24f8c697746ce92773f02daf63ebf829dae95cc0c20812fede3bd3ffbbed7b8c"
+    },
+    {
+      "path": "assets/stages_wave13/guardian_h3_master_v01.png",
+      "bytes": 2696992,
+      "sha256": "ca57b79ca3fe103fc3f0869c3f9ff845811e8ae179639f9ec356836aee432090"
+    },
+    {
+      "path": "assets/stages_wave13/truth_hangar_ce_master_v01.png",
+      "bytes": 1996066,
+      "sha256": "06175b738037654ed586ce07e0ed068e8ccddce6b13b0c0cbf87972961b21eb6"
+    },
+    {
+      "path": "assets/stages_wave14/cairo_h2_commons_master_v01.png",
+      "bytes": 2566888,
+      "sha256": "5e8a1f26bdd405da6e2e1038dd271494c43527498a92a42e45fdcddf8eb5c12d"
+    },
+    {
+      "path": "assets/stages_wave14/control_room_ce_master_v01.png",
+      "bytes": 3129626,
+      "sha256": "97b389b325c20695776bc8c69e4a7ac3f9d7f85d4b3775b264af03a6c98b5fd9"
+    },
+    {
+      "path": "assets/stages_wave14/library_ce_master_v01.png",
+      "bytes": 1879629,
+      "sha256": "71c0a9beccc425b9986332edcbe5679fac4f41d9cc27d93f60045e05d5c2efcf"
+    },
+    {
+      "path": "assets/stages_wave14/metropolis_h2_master_v01.png",
+      "bytes": 2027020,
+      "sha256": "f631e26022ab47b316ab70dd13257c679a00051b468db00dc1c19258743d8892"
+    },
+    {
+      "path": "assets/stages_wave15/boneyard_junkyard_master_v01.png",
+      "bytes": 2688534,
+      "sha256": "69d9aa2206533b1fde5524c0b13ec0df1a2a51548c94c132f28a2eddabe50ca1"
+    },
+    {
+      "path": "assets/stages_wave15/genesis_gateway_master_v01.png",
+      "bytes": 2431714,
+      "sha256": "a6ce69b8eed27f56a889457927c142bfc9ea2d34b48c754ebcf3bd0b783fe29f"
+    },
+    {
+      "path": "assets/stages_wave15/sunaion_powerwalkways_master_v01.png",
+      "bytes": 2686807,
+      "sha256": "cdb4726a740f95acd27baef641ccf6729279e6a3211740d9f6a128c578a43e2d"
+    },
+    {
+      "path": "assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+      "bytes": 2594885,
+      "sha256": "6e7eacb6ac105d3dc19348cecc34a733cfe7e613a6876c4bd223b7d3ae9cc7e9"
+    },
+    {
+      "path": "assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+      "bytes": 2256656,
+      "sha256": "9ad43fc26e1fb09f2d262b9a9d1bff721e71ae345eb765649aa33938e6b9a6f9"
+    },
+    {
+      "path": "assets/stages_wave16/meridian_station_h5_reference_v01.png",
+      "bytes": 2912356,
+      "sha256": "38c6245fedd92b0190d3c8cd2a4d7046a37e96863958dd1ad83be80df92b3e58"
+    },
+    {
+      "path": "assets/stages_wave16/nmpd_odst_reference_v01.png",
+      "bytes": 2490051,
+      "sha256": "cd1d761ea88ae2366d56d1583d0e508a117bd438eb6b5768a19ee821ef626173"
+    },
+    {
+      "path": "assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+      "bytes": 2388990,
+      "sha256": "582a7cc3e92dc93d5ace3529f7cc249f435acfc23576d4c162360c603c131ecc"
     },
     {
       "path": "assets/stages_wave9/blood_gulch_ce_master_v01.png",
@@ -861,6 +2986,26 @@
       "path": "data/asset_manifest_v10.json",
       "bytes": 366404,
       "sha256": "61e980b57937214f6e806121fa1e247df9f364370b4bd96ee4b8e906a91a234a"
+    },
+    {
+      "path": "data/asset_manifest_v13.json",
+      "bytes": 398346,
+      "sha256": "2843a91660f5af6c67a9d7affff5c7d13c170a22f6b81663a4f97612b3bc2e01"
+    },
+    {
+      "path": "data/asset_manifest_v14.json",
+      "bytes": 427642,
+      "sha256": "98b5da2edc6dbe22a2d689a6510658cdbbbe2c7dda361c2dcc4604de398aed20"
+    },
+    {
+      "path": "data/asset_manifest_v15.json",
+      "bytes": 446394,
+      "sha256": "3e8ad3c03b0703060660e4dfcfaf5ffc699011b0f73ae9d62f2ccfe681ef9224"
+    },
+    {
+      "path": "data/asset_manifest_v16.json",
+      "bytes": 470493,
+      "sha256": "b185b167ff27762074b2a92a2e1cea3e63685a4d703069622d74ad7112a29b54"
     },
     {
       "path": "data/asset_manifest_v9.json",
@@ -918,14 +3063,49 @@
       "sha256": "4bb2acb5d2fac586fb3efdfe5d96c5864d80d171237ed20f2c0db11366629c2e"
     },
     {
+      "path": "data/guide_delta_v13.json",
+      "bytes": 3693,
+      "sha256": "9cdc75727b4c0d0e8fb8ed636f348e7da49855414669a8d0c42f5d6a3571766c"
+    },
+    {
+      "path": "data/original_expansion_v13.json",
+      "bytes": 395805,
+      "sha256": "1832be4c7cefef5bc14c2b5d72d4a05d18e586a0b2d7d7c584da81fc211af832"
+    },
+    {
       "path": "data/production_tasks_v10.json",
       "bytes": 181236,
       "sha256": "78fe56019206a503d562bb74ae76c83d728e93b424654916e35d67cc2678f02a"
     },
     {
+      "path": "data/production_tasks_v13.json",
+      "bytes": 184151,
+      "sha256": "68f1175d310a1a4afce71dd88b731b7fdf796b0c3bf4c9b9fd6bfed7a4fbc486"
+    },
+    {
+      "path": "data/production_tasks_v14.json",
+      "bytes": 185161,
+      "sha256": "9c9d5c22eb90fcc458510bbd42f26d7e55070d69e887ababcbfbca953756d8e7"
+    },
+    {
+      "path": "data/production_tasks_v15.json",
+      "bytes": 185890,
+      "sha256": "a70a31c534d31372757badf21344adf020d6de86d6999277d02e6b449d8c1555"
+    },
+    {
+      "path": "data/production_tasks_v16.json",
+      "bytes": 186638,
+      "sha256": "8aaeaeae4382e262054506d5e7360d19d51bb013513b4bdf8c0c014d8476246e"
+    },
+    {
       "path": "data/projectiles_v10.json",
       "bytes": 112819,
       "sha256": "0062cd93093883635b4ad1c813696c78aedf343abe824277875b6ff8dea3db38"
+    },
+    {
+      "path": "data/projectiles_v13.json",
+      "bytes": 122751,
+      "sha256": "e01f648144426f1bc4fd72f4d3dd7c3647d299ee435b8f9a7b339cd2739fd7ba"
     },
     {
       "path": "data/prototype_asset_bindings_v7.json",
@@ -946,6 +3126,26 @@
       "path": "data/universe_catalog_v10.json",
       "bytes": 810835,
       "sha256": "e02c53b3daf91dd3f016b0e383d6403ea1e590453d5f15bf491532073f30b085"
+    },
+    {
+      "path": "data/universe_catalog_v13.json",
+      "bytes": 850882,
+      "sha256": "b8abda1cb3539dbae64ab7a1a3706f90acf4cf69ef7acd47a9d0a45bb94aae60"
+    },
+    {
+      "path": "data/universe_catalog_v14.json",
+      "bytes": 890271,
+      "sha256": "13e29fb271a07d0e013066faf697de897493dd4d00408c87918e95e8f7e65101"
+    },
+    {
+      "path": "data/universe_catalog_v15.json",
+      "bytes": 924862,
+      "sha256": "97a8acfbeec129b276081fbcceb6359a3ffcfa77e6a0a31e2adebf0eae8b36d3"
+    },
+    {
+      "path": "data/universe_catalog_v16.json",
+      "bytes": 960057,
+      "sha256": "9e9101c5a97e3c8d2867668c072fa9084ff73db06b902d389dfb34135f77aff3"
     },
     {
       "path": "data/universe_catalog_v9.json",
@@ -988,9 +3188,34 @@
       "sha256": "8e76ccbf8ee7875f827028d1ac71c801e57c8700a1d5322f55477409ea322cdd"
     },
     {
+      "path": "docs/HALO_COMBATS_BIBLE_V13.md",
+      "bytes": 12472,
+      "sha256": "4b867f4a557eca534d0f6ae703e26aaa6617738f2c8fb61aa92fc34431208847"
+    },
+    {
+      "path": "docs/HALO_COMBATS_BIBLE_V14.md",
+      "bytes": 14522,
+      "sha256": "9d4aeee46e3d2a3b04f3900ff51ae7d9455a03298ec430ebe6244b5560fbbd48"
+    },
+    {
+      "path": "docs/HALO_COMBATS_BIBLE_V15.md",
+      "bytes": 13857,
+      "sha256": "feba853c957c8007d16ebf9e561155fd4cd8125634390a81072ed1f2c74ed1b4"
+    },
+    {
+      "path": "docs/HALO_COMBATS_BIBLE_V16.md",
+      "bytes": 16004,
+      "sha256": "5372579969312f0a68487f255f0e7056a614d0584f33371f0ea3bd5145bf9722"
+    },
+    {
       "path": "docs/HALO_COMBATS_CATALOGUE_V10.md",
       "bytes": 4229,
       "sha256": "e21259eabeeba1c251842d382e64b6670f0e87873ff915757430cfaa75d90b75"
+    },
+    {
+      "path": "docs/HALO_COMBATS_CATALOGUE_V13.md",
+      "bytes": 20571,
+      "sha256": "98147323b8673edabb2961e5db43591ed13e509e0819baa96575d491469b7df1"
     },
     {
       "path": "docs/HALO_COMBATS_CATALOGUE_V9.md",
@@ -1006,6 +3231,11 @@
       "path": "docs/HALO_COMBATS_GUIDE_INTEGRATION_V10.md",
       "bytes": 139994,
       "sha256": "a2d645ede3c01d41e9be1e2896d7b1e7a57cef20e6bc06d52e82decc5c4b3838"
+    },
+    {
+      "path": "docs/HALO_COMBATS_ORIGINAL_EXPANSION_V13.md",
+      "bytes": 82815,
+      "sha256": "6a2784776ce3beac7632d17018e2efbc78f62dc6dbec7cf9f602baf94a78dced"
     },
     {
       "path": "docs/HALO_COMBATS_PERSONNAGES_V2.md",
@@ -1046,6 +3276,11 @@
       "path": "docs/HALO_COMBATS_PRODUCTION_V10.xlsx",
       "bytes": 106503,
       "sha256": "1563f43613bf76d45ba161b7f6bfb27a1c891ea0e4c651e7250260855fc26bac"
+    },
+    {
+      "path": "docs/HALO_COMBATS_PRODUCTION_V13.xlsx",
+      "bytes": 213642,
+      "sha256": "b004d09a0684b7cc72df09969d9a34a82c128f3020a2337c6aceafb3551750ff"
     },
     {
       "path": "docs/HALO_COMBATS_PROJECTILES_V10.md",
@@ -1108,6 +3343,11 @@
       "sha256": "6c440f3f6d4990547947d290e0174173e92616f315e56a923b300b9a794d13ac"
     },
     {
+      "path": "index.html",
+      "bytes": 5233,
+      "sha256": "0990aec5ecc68b4e74066793a3b8044c77d3a6be5cfba76ca76e6873a9b8eba2"
+    },
+    {
       "path": "prototype/README.md",
       "bytes": 4195,
       "sha256": "8f65b6235cbc9b3c9e73693ca5736eaec455bc9dcfca6e2c5fc4b1a4c28ab03e"
@@ -1168,9 +3408,39 @@
       "sha256": "92130a6ae6a7824fd0f9553183acc00c4d3d72feb9625386d7098e9bf89de7e5"
     },
     {
+      "path": "prototype/halo_originals_v13.html",
+      "bytes": 5601,
+      "sha256": "32a3e966e3004652d0ed3cc470ea6f7f249d96367851501d7dbc78ac4fe62532"
+    },
+    {
+      "path": "prototype/halo_projectiles_v13.html",
+      "bytes": 8516,
+      "sha256": "f0d86e6550d2394c0d3337c49ec8932817ca9aec0b467188547d05e8dc8d25f8"
+    },
+    {
       "path": "prototype/halo_universe_v10.html",
       "bytes": 9761,
       "sha256": "35f609f808789a59a25e5e884b9938ff6c0c389ff06358de62f2732bab352b4d"
+    },
+    {
+      "path": "prototype/halo_universe_v13.html",
+      "bytes": 9977,
+      "sha256": "78a7454cebad17f5de3ba0c0306ea94e228e5eeb9aa81172d2a522a67a6b7e52"
+    },
+    {
+      "path": "prototype/halo_universe_v14.html",
+      "bytes": 10048,
+      "sha256": "043405d96287b7ada6fb72a1f8446a776eab532a984ac74989b167a7157c35a9"
+    },
+    {
+      "path": "prototype/halo_universe_v15.html",
+      "bytes": 10048,
+      "sha256": "1ff46ddffca95e30ccf5899cc62d7fcedda77f69a70c4940f4cdad7f14bc8704"
+    },
+    {
+      "path": "prototype/halo_universe_v16.html",
+      "bytes": 10048,
+      "sha256": "e32521c9e4eea82f96db9cc19533a66772c353eb8f608d228403e8ddd9571467"
     },
     {
       "path": "prototype/halo_universe_v9.html",
@@ -1201,6 +3471,71 @@
       "path": "prototype/lab_v8/catalog.js",
       "bytes": 947299,
       "sha256": "5c98b6e3783267dfe1f4ec079e836440dd5967152e5424f795e73c89c19fea18"
+    },
+    {
+      "path": "prototype/originals_v13/app.js",
+      "bytes": 13662,
+      "sha256": "6062e9e32c338abbf0ad57638316e0edc31392a9ccff8076ec20615f97543d72"
+    },
+    {
+      "path": "prototype/originals_v13/data.js",
+      "bytes": 395836,
+      "sha256": "12fbdb05105fb067833d576289a732d4867dcce8bcf892c0d1cdf57ce49941de"
+    },
+    {
+      "path": "prototype/originals_v13/style.css",
+      "bytes": 10133,
+      "sha256": "9f196f339a7e4dcb99346baf8c1eda00cb5dc1b655d2237257a19af982c4661f"
+    },
+    {
+      "path": "prototype/portal_v13.css",
+      "bytes": 5023,
+      "sha256": "2cd04070a6fb1c1b64a01c9ea1689a1586eda48dd4cbd7682e00b023382f710b"
+    },
+    {
+      "path": "prototype/portal_v13.js",
+      "bytes": 343,
+      "sha256": "92b71cd277dee5fc78242628d98e591439e11785bd9be4bd6b32494029eebb11"
+    },
+    {
+      "path": "prototype/portal_v14.js",
+      "bytes": 343,
+      "sha256": "97cefe7fbfbe2d112ff26b7f41d15d94ccfbc40e76b32284095fa3c50e35b1ac"
+    },
+    {
+      "path": "prototype/portal_v15.js",
+      "bytes": 343,
+      "sha256": "f7e18c75fcc4f4c2f9a2326dc552639000b25351ca04a5ef319f3c33695f67c6"
+    },
+    {
+      "path": "prototype/portal_v16.js",
+      "bytes": 343,
+      "sha256": "50f6077fd1eb636a9f26c3d096853080a8509e269b11b96b247d288a0d4806b4"
+    },
+    {
+      "path": "prototype/projectiles_v13/README.md",
+      "bytes": 10082,
+      "sha256": "a406a5068e3243c45f5f01932606c812e91c69947ecba7cadb9d0d924d5cec82"
+    },
+    {
+      "path": "prototype/projectiles_v13/app.js",
+      "bytes": 20203,
+      "sha256": "3242f578b973773c5ba894cc9e1b3a0b8dae6573f5d68e3bb4436c3ebf019790"
+    },
+    {
+      "path": "prototype/projectiles_v13/assets.js",
+      "bytes": 2598,
+      "sha256": "a00e4bd501301e9fe80e9a104eaca724b4be6eb74b27a4d80c285f077a9840ee"
+    },
+    {
+      "path": "prototype/projectiles_v13/rules.js",
+      "bytes": 22277,
+      "sha256": "17b4b61303c44de2a90c6c6521802661a11dce339c58caaa766d409e5cdee6f9"
+    },
+    {
+      "path": "prototype/projectiles_v13/style.css",
+      "bytes": 9564,
+      "sha256": "930720cf23e6a2f0b451ab4e58f299cc6dc12a09cb47699279a8e43a3a15fa6c"
     },
     {
       "path": "prototype/qa/logic.cjs",
@@ -1318,6 +3653,151 @@
       "sha256": "9dff17171af7b2a01f9170cb1623173600f47d528f22823ce8d35c58393a9e40"
     },
     {
+      "path": "prototype/qa_v13/catalog.dom.cjs",
+      "bytes": 11549,
+      "sha256": "7fcd127d204c6063c6bdbb946be08bd5b214b548be4b0daa1f20ecdebec05fd4"
+    },
+    {
+      "path": "prototype/qa_v13/catalog.test.cjs",
+      "bytes": 11947,
+      "sha256": "20ac274ecbbfb467436c09af420ffbe2db9c6b982f451ce999fe39cfff1ee987"
+    },
+    {
+      "path": "prototype/qa_v13/catalog_dom_results.json",
+      "bytes": 2070,
+      "sha256": "b427bb57b6868ec2f201269f02ce26b35510a365c494fcc9f5b3a1c06432215d"
+    },
+    {
+      "path": "prototype/qa_v13/catalog_node_results.tap",
+      "bytes": 2712,
+      "sha256": "6fca94d140a7f04e62bf78aa4e72ba0ae79928bb12a8a47988156798e6a708a2"
+    },
+    {
+      "path": "prototype/qa_v13/projectiles.browser.cjs",
+      "bytes": 10968,
+      "sha256": "3621bbf62354d7c17640b9eda97accfedd4ce687541fb79a6015fb974b7c88b7"
+    },
+    {
+      "path": "prototype/qa_v13/projectiles.dom.cjs",
+      "bytes": 9470,
+      "sha256": "96c6628ea367157f77f629911902211e4f757281fb0f96a00419f6328f749c3d"
+    },
+    {
+      "path": "prototype/qa_v13/projectiles.test.cjs",
+      "bytes": 16260,
+      "sha256": "f8860447299375e1e318ba7790d81c555a604ef1a685bebf186495b038c92cee"
+    },
+    {
+      "path": "prototype/qa_v13/projectiles_browser_results.json",
+      "bytes": 1682,
+      "sha256": "46a6986db6887d27bc12765aed5c977950eabdd81f59871ba7aac76264885c31"
+    },
+    {
+      "path": "prototype/qa_v13/projectiles_canvas.png",
+      "bytes": 43314,
+      "sha256": "bad0d1b5f304ec5a485eeb3fdd2ffbfae186c0c651445eb808a0f541e16864ef"
+    },
+    {
+      "path": "prototype/qa_v13/projectiles_dom_results.json",
+      "bytes": 2133,
+      "sha256": "fcbafaeeb8d5b60577fd8655f4d3622b16f03d9652bdf48c1582d9a209d8c261"
+    },
+    {
+      "path": "prototype/qa_v13/projectiles_dynamo_canvas.png",
+      "bytes": 52603,
+      "sha256": "0128197db2d9f2be2d7a5f9061e004cebba155d8904cc8baccd40813f6a063e6"
+    },
+    {
+      "path": "prototype/qa_v13/projectiles_node_results.tap",
+      "bytes": 7366,
+      "sha256": "d8def8c8d1d3ccd14a61f69cb6fc50e2d5cdd68fc147eeea317416a47f0ff9b7"
+    },
+    {
+      "path": "prototype/qa_v14/catalog.dom.cjs",
+      "bytes": 13341,
+      "sha256": "2cecf7a628ba848ae24b8601b1d36f337a194c8c32517245a3dd06db1f43adf7"
+    },
+    {
+      "path": "prototype/qa_v14/catalog.test.cjs",
+      "bytes": 10726,
+      "sha256": "d6b7f4fbbda06d10096a548e7b6aca544152a93d223cb7a8a715dabe066319d1"
+    },
+    {
+      "path": "prototype/qa_v14/catalog_dom_results.json",
+      "bytes": 2235,
+      "sha256": "4decdab6166fb7d75b541472d35cb496da336d0831103efd595593d9640bd37b"
+    },
+    {
+      "path": "prototype/qa_v14/catalog_node_results.tap",
+      "bytes": 1885,
+      "sha256": "3b8cb47d942113c01fcd90ad485a8b6038ce98e7276a501cc60f9518fe74a96b"
+    },
+    {
+      "path": "prototype/qa_v15/README.md",
+      "bytes": 4202,
+      "sha256": "53b134b766469ebc52f00bffc591fe2ac4df6c29a087e8390dc2d70c02a0f000"
+    },
+    {
+      "path": "prototype/qa_v15/catalog.browser.cjs",
+      "bytes": 16724,
+      "sha256": "42a60977d590d1975fc875327bab6fa029951ccb4027a1b6d06015af9e497dd6"
+    },
+    {
+      "path": "prototype/qa_v15/catalog.dom.cjs",
+      "bytes": 13501,
+      "sha256": "467ba47fbbace691b6fabe25da39e2ff53f6b0e45a6f17a1636cba5e0bf9a3e1"
+    },
+    {
+      "path": "prototype/qa_v15/catalog.test.cjs",
+      "bytes": 10658,
+      "sha256": "d36a02ca56ae03513db095bb77e08626ba4d391f6edbe68cf6e60fd13945d552"
+    },
+    {
+      "path": "prototype/qa_v15/catalog_dom_results.json",
+      "bytes": 2258,
+      "sha256": "abb0423f627206135182d63ca44aa1d5683d15191560ffe09692d221bb92816f"
+    },
+    {
+      "path": "prototype/qa_v15/catalog_node_results.txt",
+      "bytes": 875,
+      "sha256": "5231364f2b10b5f9b731cb24b08ce2a3e02d5603e1a4960f0643b534339eaf5f"
+    },
+    {
+      "path": "prototype/qa_v16/README.md",
+      "bytes": 3030,
+      "sha256": "e48568bda2e21fd355225389c62bcd36bcb6f630015591c6c2a28b8229e589d7"
+    },
+    {
+      "path": "prototype/qa_v16/browser_results.json",
+      "bytes": 50559,
+      "sha256": "8faa384cd3053b45717bb71d7f4bc5bd8eca5064fae932db7d20a4774f73224c"
+    },
+    {
+      "path": "prototype/qa_v16/catalog.browser.cjs",
+      "bytes": 16724,
+      "sha256": "cad9ae76a9919fd035e4257ac1ae385d3a9261df9d3e504810d085641cb90615"
+    },
+    {
+      "path": "prototype/qa_v16/catalog.dom.cjs",
+      "bytes": 13501,
+      "sha256": "0a77b80a6a3c4d037ccb8af15b6164ce8104acfb69862ae56949020988c9541f"
+    },
+    {
+      "path": "prototype/qa_v16/catalog.test.cjs",
+      "bytes": 10913,
+      "sha256": "a81942f7a30ab1c36004b23e8dfca109583f20b37edd36fc5421514c5fe4cbf9"
+    },
+    {
+      "path": "prototype/qa_v16/catalog_dom_results.json",
+      "bytes": 2258,
+      "sha256": "94e36d14f39d9bad741b38222fd5ba210e5ac8b8e1d8e4738843eb2e1969c233"
+    },
+    {
+      "path": "prototype/qa_v16/catalog_node_results.txt",
+      "bytes": 876,
+      "sha256": "6eedea3b4b7642500cec55629cebcaa8242fba509dbe23344c576fea68254446"
+    },
+    {
       "path": "prototype/qa_v7/browser_block.json",
       "bytes": 815,
       "sha256": "6943bfb415111943f85e96f5f202914285cfbe1980aa54e94b30e1e75454a79d"
@@ -1376,6 +3856,66 @@
       "path": "prototype/universe_v10/style.css",
       "bytes": 20141,
       "sha256": "afd3939f99505662e6280864b614a0937933d270facbe60bf7e8b8068af305fc"
+    },
+    {
+      "path": "prototype/universe_v13/app.js",
+      "bytes": 24690,
+      "sha256": "94dc48d66aa088d1ca0d0ada399a6e3f72bd4a043944b45b927d227cecb9b12c"
+    },
+    {
+      "path": "prototype/universe_v13/catalog.js",
+      "bytes": 721695,
+      "sha256": "d32667c75bae66cef23f7cb52fa0925af5782410cb2033d3c3d474ab340cb522"
+    },
+    {
+      "path": "prototype/universe_v13/style.css",
+      "bytes": 20495,
+      "sha256": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d"
+    },
+    {
+      "path": "prototype/universe_v14/app.js",
+      "bytes": 24795,
+      "sha256": "84c31fb1e1290fdcd15eae81a5795cfbd198eef7cba71ddcb42e935258486c50"
+    },
+    {
+      "path": "prototype/universe_v14/catalog.js",
+      "bytes": 750734,
+      "sha256": "e1c8dc77a878447ded7b298ad81d456a353e00b5a0067269b47a0631a51ee5d3"
+    },
+    {
+      "path": "prototype/universe_v14/style.css",
+      "bytes": 20495,
+      "sha256": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d"
+    },
+    {
+      "path": "prototype/universe_v15/app.js",
+      "bytes": 24896,
+      "sha256": "e2c7bacfbdbcdc19e2376c4eaf5394a5ff5b2a90a35d2fa80f259d4bc4f4e1c9"
+    },
+    {
+      "path": "prototype/universe_v15/catalog.js",
+      "bytes": 778009,
+      "sha256": "c49e4347d6f627a6eea2d6f0070186ce95d8fe270561e95f2dc72c357ab8991b"
+    },
+    {
+      "path": "prototype/universe_v15/style.css",
+      "bytes": 20495,
+      "sha256": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d"
+    },
+    {
+      "path": "prototype/universe_v16/app.js",
+      "bytes": 24896,
+      "sha256": "b2b2186eaf22a073fbd04762bfc3cdfe80b8380f594080b4c4236a8f60672d66"
+    },
+    {
+      "path": "prototype/universe_v16/catalog.js",
+      "bytes": 805869,
+      "sha256": "73af0a2e6a427657bdb677372eac1d1a54bf287a9ab2c1e66036d8caa529c67d"
+    },
+    {
+      "path": "prototype/universe_v16/style.css",
+      "bytes": 20495,
+      "sha256": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d"
     },
     {
       "path": "prototype/universe_v9/app.js",
@@ -1446,6 +3986,26 @@
       "path": "releases/v2/reassemble_archive.py",
       "bytes": 1022,
       "sha256": "1359a3230bd4230b40ecaed520d561322728b24b28c95ee6e6de4e1158b6a6f3"
+    },
+    {
+      "path": "scripts/build_wave13.py",
+      "bytes": 16951,
+      "sha256": "b7a0c32d67c86106a63d0834560673d52f3cdc92f2d8fd6e8cacf1a7c81a3639"
+    },
+    {
+      "path": "scripts/build_wave14.py",
+      "bytes": 12920,
+      "sha256": "dd4efe93eef4e9329de2d2cc6fb3f5d756aa29a33c954c939caaf57b2b55b528"
+    },
+    {
+      "path": "scripts/build_wave15.py",
+      "bytes": 12969,
+      "sha256": "db565839a9013d7f130a35549e3493907c017a9a70657a68bf320f6221b084c6"
+    },
+    {
+      "path": "scripts/build_wave16.py",
+      "bytes": 13205,
+      "sha256": "b5f9d2e52653979a08bde52f186b1e7987db1399085bbee49990ad4dfa8300e8"
     },
     {
       "path": "scripts/package_delivery.py",
@@ -1611,6 +4171,696 @@
       "path": "work/wave10/workbook_receipt.json",
       "bytes": 1674,
       "sha256": "8e11ecbf582666a90dba1fd3c3738fc3cfe03d14754a4176f16b5dfcac92d523"
+    },
+    {
+      "path": "work/wave13/PR_BODY.md",
+      "bytes": 3220,
+      "sha256": "20e9cbd4c42def8bc95985933e288839909a88a2b4db5be0e109baf83842dfca"
+    },
+    {
+      "path": "work/wave13/asset_records.json",
+      "bytes": 11333,
+      "sha256": "0073692e98b2c3d59b358c121e376da61a7ebae213c669c9f60853537bae6e78"
+    },
+    {
+      "path": "work/wave13/generation_prompts_batch1.json",
+      "bytes": 4020,
+      "sha256": "c34540028b1957ef5a19335743999cae378e079314f2c836cc811071fdadd7e2"
+    },
+    {
+      "path": "work/wave13/generation_prompts_batch2.json",
+      "bytes": 5277,
+      "sha256": "02047b5f537bc8587557b1af1d1a53f2017a3f8144341916acd5c0c669e56b00"
+    },
+    {
+      "path": "work/wave13/generation_prompts_batch3.json",
+      "bytes": 3817,
+      "sha256": "7ab23591c4bf5a2203418d3759b5fd7a8742e94e0a4ffccf48ac432b1e36f056"
+    },
+    {
+      "path": "work/wave13/generation_prompts_batch4.json",
+      "bytes": 4563,
+      "sha256": "033c7ee718d0d87df9e99a905d347977aa72671dc643fc9e19455cf5b600d742"
+    },
+    {
+      "path": "work/wave13/generation_prompts_batch5.json",
+      "bytes": 4817,
+      "sha256": "8264eddbd7607d7d05cccadaf12e3a70d6a46c5434eefab1f384ad6e5c242ee2"
+    },
+    {
+      "path": "work/wave13/generation_prompts_corrections.json",
+      "bytes": 4379,
+      "sha256": "c77fcd3244b885da8f9da5b2c47f8fe5c52281bd9992114deaa36c4e48bc9949"
+    },
+    {
+      "path": "work/wave13/generation_prompts_retry3.json",
+      "bytes": 2618,
+      "sha256": "891aae0d79e683dbfb02fa69762a5a624d0eb33263828e3f679391d098427e86"
+    },
+    {
+      "path": "work/wave13/generation_results.json",
+      "bytes": 26498,
+      "sha256": "2df8cea5b02b95c389048d0e5fa735de6ae08bf4742bc731714d7554cbbe3dd6"
+    },
+    {
+      "path": "work/wave13/independent_asset_review.json",
+      "bytes": 35011,
+      "sha256": "18f48801c359b8a77f50d530973d79692c8f0ef64027626249cf0bbe32657d5d"
+    },
+    {
+      "path": "work/wave13/node_all_results.tap",
+      "bytes": 20056,
+      "sha256": "4557ea983aa4dec9f3b5fb4c4e8b27eb5b8ea5dbd083fc5f02236801d51df0ad"
+    },
+    {
+      "path": "work/wave13/node_baseline_and_projectiles.tap",
+      "bytes": 7383,
+      "sha256": "78e25d6d2ef1f3f302142bd7fba1d3c575e738b367d002e191b998be3660fe75"
+    },
+    {
+      "path": "work/wave13/original_design_validation.json",
+      "bytes": 2455,
+      "sha256": "52d67320dd854906a1eefe2efab51e791c7a6f312b8495cc36d9cd8cd644d942"
+    },
+    {
+      "path": "work/wave13/original_dom_check.cjs",
+      "bytes": 5468,
+      "sha256": "0bf887518fadcd48dceb2411da8ec2639b94425568196e256fe6cb711172de0a"
+    },
+    {
+      "path": "work/wave13/original_dom_validation.json",
+      "bytes": 1060,
+      "sha256": "ba1083ffa7296173df26c422886bbbc7429de18a7ae8897908138c47a4c58ad2"
+    },
+    {
+      "path": "work/wave13/original_validate.py",
+      "bytes": 8644,
+      "sha256": "992628e1485f608d4312e266fab55f3c1e0f12fbdc53b2e1073faf834c3f647c"
+    },
+    {
+      "path": "work/wave13/qa_summary.json",
+      "bytes": 2975,
+      "sha256": "ff8a37342dae9c27ea99cffeb2fa13d14c86a727304614cff8b7660c3caf2dcd"
+    },
+    {
+      "path": "work/wave13/reconciliation.json",
+      "bytes": 24282,
+      "sha256": "6f2c03699a6c80851103f45f8307381055d8d9a0f6ac4f325b333a3408de28a1"
+    },
+    {
+      "path": "work/wave13/reference_audit.json",
+      "bytes": 38079,
+      "sha256": "c533e80943f7b403baa26b5a31d016e8a29049d8f8d4386a05a669594a217f41"
+    },
+    {
+      "path": "work/wave13/reference_audit.md",
+      "bytes": 27392,
+      "sha256": "a395101cc48e74ea3ce4e0c8a85e626475437a46036189392375395f3d698de7"
+    },
+    {
+      "path": "work/wave13/workbook_validation.json",
+      "bytes": 11333,
+      "sha256": "fcbb144ed6d2e5bf8b3f98baff95f73e38cd6b191d2d7e925db619a2969ea42b"
+    },
+    {
+      "path": "work/wave14/PR_BODY.md",
+      "bytes": 3967,
+      "sha256": "a440f0e29c90390ec5b98ab480b33ef5a61034d744f1ef6e4c651719b1ceef89"
+    },
+    {
+      "path": "work/wave14/asset_records.json",
+      "bytes": 15072,
+      "sha256": "34b19cd0c2fbaf7a4209facd789331ad89955d59b9bf7cd748a0ecf5319f89f0"
+    },
+    {
+      "path": "work/wave14/browser/README.md",
+      "bytes": 2394,
+      "sha256": "7f7a1aadfd3a800b16b6a3dbc12d659ba8457f76cd3b755561eddbb7225c06ab"
+    },
+    {
+      "path": "work/wave14/browser/capture.cjs",
+      "bytes": 4790,
+      "sha256": "418c31415cc5b72405dbf45e41ad432317a8d4f6766c430ca50ed78cdfc1c368"
+    },
+    {
+      "path": "work/wave14/browser/capture_report.json",
+      "bytes": 6374,
+      "sha256": "8d3e372c2e64066f60476367a9ae3c26fd67a744dd80bf97a798c2b2786c9c31"
+    },
+    {
+      "path": "work/wave14/browser/catalog-latest-desktop.png",
+      "bytes": 1313228,
+      "sha256": "a4344ac556450d41cafee8e25c212416d771d047f5ee94f9d7d1d5ac6a5dc68b"
+    },
+    {
+      "path": "work/wave14/browser/catalog-mobile-top.png",
+      "bytes": 166004,
+      "sha256": "50205a2315d9b531581933fef3da0bd1bd470435aefd0d1fb71938c1cc8dc414"
+    },
+    {
+      "path": "work/wave14/browser/catalog-stages-mobile.png",
+      "bytes": 164533,
+      "sha256": "059851375652c145f8d98e8661addb74a6a93aecd4426bbe3e247202723575d2"
+    },
+    {
+      "path": "work/wave14/browser/detail-cairo-mobile.png",
+      "bytes": 202932,
+      "sha256": "7882cb355165359af0b5c6b7709153b6f0a4b14bf0fc9325bbf660f186ab7931"
+    },
+    {
+      "path": "work/wave14/browser/detail-costume_lasky_h4-desktop.png",
+      "bytes": 495628,
+      "sha256": "173d90b910e8b7e067a20b7ad5037dc55792a011315c781901ed37c0255075c0"
+    },
+    {
+      "path": "work/wave14/browser/detail-ethan-v02-desktop.png",
+      "bytes": 484540,
+      "sha256": "52f23595002bc0ec76b27f386261963b7c1888a2dc44a6a07862abdf7e40e3eb"
+    },
+    {
+      "path": "work/wave14/browser/detail-st_cairo_h2-desktop.png",
+      "bytes": 543464,
+      "sha256": "1d14bd8cee0f85e685931ead6bf39d7f79dfb0ec145d9b8ffc74f730cd0993da"
+    },
+    {
+      "path": "work/wave14/browser/detail-st_control_room_ce-desktop.png",
+      "bytes": 593037,
+      "sha256": "3e03b3effe5f806d675adb64eb14d335c68d6bec9778838cb18e5f1edbd4932c"
+    },
+    {
+      "path": "work/wave14/browser/detail-st_library_ce-desktop.png",
+      "bytes": 454305,
+      "sha256": "7e72f842dd249a27dfab12527771982c928db0685e8455b4e49a3c3e21c277b5"
+    },
+    {
+      "path": "work/wave14/browser/detail-st_metropolis_h2-desktop.png",
+      "bytes": 502830,
+      "sha256": "2766972043a0da48f40d17ce9391608cddbe11836e632da950f96fd60dfd63ca"
+    },
+    {
+      "path": "work/wave14/browser/file-offline-catalog.png",
+      "bytes": 1313228,
+      "sha256": "a4344ac556450d41cafee8e25c212416d771d047f5ee94f9d7d1d5ac6a5dc68b"
+    },
+    {
+      "path": "work/wave14/browser/file-offline-ethan-v01.png",
+      "bytes": 335684,
+      "sha256": "7a0049677c759c2fe50f0d572361c7d707c462afa4152ae25e6b35af5700390f"
+    },
+    {
+      "path": "work/wave14/browser/offline.cjs",
+      "bytes": 4411,
+      "sha256": "c56754338cb77b354a53323b3a0d456548d93ff8963d75e86daf66ce37e3e470"
+    },
+    {
+      "path": "work/wave14/browser/offline_report.json",
+      "bytes": 8448,
+      "sha256": "d2f59b02c3ac9ddcc4370ada79e054d4b6cc4ea9f8e69649f30d6854c22fac33"
+    },
+    {
+      "path": "work/wave14/browser/portal-desktop.png",
+      "bytes": 1415604,
+      "sha256": "ea483960a695aee214b43c2bda5d6f53e0129ca667a2d19c4a563a7a7496ee83"
+    },
+    {
+      "path": "work/wave14/browser/portal-mobile.png",
+      "bytes": 298552,
+      "sha256": "c44f74a83fc251a42746203e944b61e6b97c8a957f980fc592a7bee0b334665e"
+    },
+    {
+      "path": "work/wave14/browser/report.json",
+      "bytes": 27090,
+      "sha256": "2881c01fb7814f1dbfd0b41fd9e86071b2c21126dcb0803440d57982aa5bd59d"
+    },
+    {
+      "path": "work/wave14/browser/review.cjs",
+      "bytes": 11967,
+      "sha256": "d8523448646f51b6901d4f2c5db11ee5e30a5660da54920168f2c15d6365210d"
+    },
+    {
+      "path": "work/wave14/browser/summary.json",
+      "bytes": 7096,
+      "sha256": "128e5ccb837d23a50ba5f940c0f570c80accc599b29f77d0c3329ac1c1df5fc5"
+    },
+    {
+      "path": "work/wave14/catalogue_build_counts.json",
+      "bytes": 1421,
+      "sha256": "f9ea513ccef1487a979bdd03014315591d3bad105cbb7de5fccc40167c2e27ec"
+    },
+    {
+      "path": "work/wave14/generation_prompts_batch1.json",
+      "bytes": 2582,
+      "sha256": "b5581251e9abb9f2b0ad86d4a9f177fc288821c7e399a35b23d6c7834fca9c16"
+    },
+    {
+      "path": "work/wave14/generation_prompts_batch2.json",
+      "bytes": 3538,
+      "sha256": "ea801bded455222ec4bb08c438187f52e4b3b91741d957a8b8b7cb177bac2151"
+    },
+    {
+      "path": "work/wave14/generation_prompts_batch3.json",
+      "bytes": 4913,
+      "sha256": "288373f62a0875736c1f7d69d69ef9fbabb02301c37f13d1636cc76aff765f27"
+    },
+    {
+      "path": "work/wave14/generation_prompts_batch4.json",
+      "bytes": 5222,
+      "sha256": "aed3889761bd91df44dda730397849dbaa50726e7879ea05b8d7ac5ce91610a6"
+    },
+    {
+      "path": "work/wave14/generation_prompts_batch5.json",
+      "bytes": 4695,
+      "sha256": "02abeaf4ef21bc33c17aad56bab30f6a9d165d522290494d7c09fc3fe3477ef4"
+    },
+    {
+      "path": "work/wave14/generation_prompts_batch6.json",
+      "bytes": 2518,
+      "sha256": "84942b19a111043b5068f4a40b776c891f0a235d36c0ea76392025b0d151c5d2"
+    },
+    {
+      "path": "work/wave14/generation_results.json",
+      "bytes": 12066,
+      "sha256": "72584bd97b1babbb6b4d3f7639a1dbd44b9b40242686b5057f12ebeff6f3b664"
+    },
+    {
+      "path": "work/wave14/independent_characters_review.json",
+      "bytes": 13516,
+      "sha256": "6b0cb8fbe399ace7393073bafdfdbb8d8a4c030f230c0962ff5cf0440cf12849"
+    },
+    {
+      "path": "work/wave14/independent_followup_review.json",
+      "bytes": 30081,
+      "sha256": "67adc8e598ccad1e52960ae13ee3bfe99813ade17a6a2d2abff1680ea48f819b"
+    },
+    {
+      "path": "work/wave14/independent_lasky_review.json",
+      "bytes": 5566,
+      "sha256": "8dce00bd29cc1e9f2c2ef42731b95ed48d728279613b774815cbc326f0e23431"
+    },
+    {
+      "path": "work/wave14/independent_stages_review.json",
+      "bytes": 12119,
+      "sha256": "0d8f36731521b1309ccc4e10b2871cf7b647c8da150971e0baca4ce6d2a7dbbc"
+    },
+    {
+      "path": "work/wave14/qa_summary.json",
+      "bytes": 4922,
+      "sha256": "8bcf574f5413ddc8a1275c48b222d1b84e4291bd57770e9280a29f17fa24d7d6"
+    },
+    {
+      "path": "work/wave14/reconciliation.json",
+      "bytes": 27569,
+      "sha256": "24e9241927a36bf8f4826e7abac03dbbd1d15166ba50765d60e811003aba9733"
+    },
+    {
+      "path": "work/wave14/reference_audit.md",
+      "bytes": 6322,
+      "sha256": "8828ad4991d4ca3e63f3a8555c1dddc7e1a029c1c332426411eef4cce8dbd87d"
+    },
+    {
+      "path": "work/wave14/reference_audits/continuity_reference_downloads.json",
+      "bytes": 1268,
+      "sha256": "97b1c929f2ceae96eb49d2237ed3ec32fd3db9ede48ae533d026b0ab33933a18"
+    },
+    {
+      "path": "work/wave14/reference_audits/continuity_reference_notes.json",
+      "bytes": 5430,
+      "sha256": "dbfb7a8cf331bf73635ff35b4b73c1198f6e777683b6b9355874991f7e220c0b"
+    },
+    {
+      "path": "work/wave14/reference_audits/costume_fallback_downloads.json",
+      "bytes": 6601,
+      "sha256": "2eee90a176d6816b31cba6ae7ae685626f39add0e3285672c28f9dee323fbc41"
+    },
+    {
+      "path": "work/wave14/reference_audits/costume_reference_downloads.json",
+      "bytes": 2101,
+      "sha256": "331affa5932ff6fe985e1a51a98af6f1cff55fbc838c12fc29abc2825a421632"
+    },
+    {
+      "path": "work/wave14/reference_audits/costume_reference_notes.json",
+      "bytes": 7978,
+      "sha256": "42a18770da65aa4acdbf1227355a1c80f433ed9f7b6af4193c3be86c2c4e4304"
+    },
+    {
+      "path": "work/wave14/reference_audits/fracture_reference_downloads.json",
+      "bytes": 898,
+      "sha256": "05b9dcba8c5b32d3f75d69927e49162b3f9f1689e3c49c172d37b7a9fef8a08f"
+    },
+    {
+      "path": "work/wave14/reference_audits/fracture_reference_notes.json",
+      "bytes": 15438,
+      "sha256": "5ce186005d54a20f0c83f3373d4678b32e55df6636a83168cea24482a7845bb4"
+    },
+    {
+      "path": "work/wave14/reference_audits/raven_remaining_reference_downloads.json",
+      "bytes": 2104,
+      "sha256": "05792413f30c0a187c0a6f30baac783ac5b0cd0bb3432e9ad7c77161a46c2bbd"
+    },
+    {
+      "path": "work/wave14/reference_audits/raven_remaining_reference_notes.json",
+      "bytes": 12851,
+      "sha256": "393c16a6598fb36cbf0d6cf027032b0d2a5a376b9f7ab92a93cff10d45028932"
+    },
+    {
+      "path": "work/wave14/reference_audits/root-references.json",
+      "bytes": 894,
+      "sha256": "a8d57ff5c053e628296b0625ab5207cdac84779adc0ef51a3239779ff552a890"
+    },
+    {
+      "path": "work/wave14/reference_audits/stage_reference_downloads.json",
+      "bytes": 3761,
+      "sha256": "843e876a0e65ef5a4c632cbac3647530321f846b0d3b32492d947f56b008e2c2"
+    },
+    {
+      "path": "work/wave14/reference_audits/stage_reference_notes.json",
+      "bytes": 12541,
+      "sha256": "951b0824dfe33de7aecb29e53f23ae24d0c12c4d1d931c0d5c5eeca4a792b867"
+    },
+    {
+      "path": "work/wave15/PR_BODY.md",
+      "bytes": 5019,
+      "sha256": "890fad81657ef055f21501379d63274dd0e646c911e4e7f999a97aecc64190ad"
+    },
+    {
+      "path": "work/wave15/additional_costume_asset_records.json",
+      "bytes": 4113,
+      "sha256": "3c1c55fc13b82bb633159a2cd9f441fb8dc918c4d35aea807eb57c3a2983cef1"
+    },
+    {
+      "path": "work/wave15/additional_costume_generation_results.json",
+      "bytes": 1144,
+      "sha256": "feca4ffeda210e003f0805d9e0c7fb7fe53f57246b396d858a36c73b48b97d29"
+    },
+    {
+      "path": "work/wave15/additional_costume_image_measurements.json",
+      "bytes": 1157,
+      "sha256": "88c307ad23c6867d068623ee61a17ad70595582ca49d955ec87acc91d8168a64"
+    },
+    {
+      "path": "work/wave15/additional_costume_prompts.json",
+      "bytes": 2943,
+      "sha256": "8f6f541c5f3715085c7f71d873ddf8e6057ebae81b341d9ae44b527e8464acb9"
+    },
+    {
+      "path": "work/wave15/additional_costume_reference_audit.json",
+      "bytes": 4679,
+      "sha256": "0b8eddd749614afc15b5097758f86e0a759376d12f4ec59cfc8521edde5295b3"
+    },
+    {
+      "path": "work/wave15/asset_records.json",
+      "bytes": 15858,
+      "sha256": "efd52937a41cf638adb9e5cbe47accc6b76d293fa237540bfab9ed0607f28969"
+    },
+    {
+      "path": "work/wave15/browser/catalogue-desktop.png",
+      "bytes": 1112673,
+      "sha256": "b13bd643165e762faa1f2c30b275380eda571111838192889b8f2135c0fd9516"
+    },
+    {
+      "path": "work/wave15/browser/catalogue-mobile.png",
+      "bytes": 165666,
+      "sha256": "17e5992ab608011563c63435f4e56d2220b846541fb1d98841e5eeabe2df59a8"
+    },
+    {
+      "path": "work/wave15/browser/continuous_attempts.cjs",
+      "bytes": 14462,
+      "sha256": "a9c877ee3e019574c1c692c60c601185a8e7a76431ca69fff065e277759bc335"
+    },
+    {
+      "path": "work/wave15/browser/detail-mobile-attempt1.png",
+      "bytes": 141134,
+      "sha256": "fa9c799b89e4dd54b3ddfec60bd981ec1f3e8a7acbcafcd4b61e2ed0d55503fb"
+    },
+    {
+      "path": "work/wave15/browser/detail-mobile.png",
+      "bytes": 227190,
+      "sha256": "41307e0f60b24d73afc9f7b314979551f7072180e839339eb423afbc8e4924ef"
+    },
+    {
+      "path": "work/wave15/browser/report_attempt1.json",
+      "bytes": 2982,
+      "sha256": "1637dbb53e00a41e341f348686631c1a4940b3658433cdf48613c8ce057238ca"
+    },
+    {
+      "path": "work/wave15/browser/report_attempt2.json",
+      "bytes": 16352,
+      "sha256": "dc9d588610f590642b9da940f6ce6eb1ba4b88e3f31a3c0ccc69935ada97a932"
+    },
+    {
+      "path": "work/wave15/browser/report_http.json",
+      "bytes": 16433,
+      "sha256": "67bf6a2684a7f75bda86576ae0ae6832ac5963e6bc52e145bfc2f78b41ea30a8"
+    },
+    {
+      "path": "work/wave15/browser/report_mobile.json",
+      "bytes": 3523,
+      "sha256": "ae3a3e8132d44e2fccc26fdab1a3c176f9702a924fb41167857abebd0e43850c"
+    },
+    {
+      "path": "work/wave15/browser/report_mobile_attempt1.json",
+      "bytes": 3523,
+      "sha256": "1e3447ac1bc9db718e9ccb7ebc4b8510e5e15d7add6bb375a427d696dfc8f111"
+    },
+    {
+      "path": "work/wave15/browser/report_offline.json",
+      "bytes": 15357,
+      "sha256": "8e9ff0edb05df432e0685881ef93d8dd5c8dfb70cc8dea3df907519ea37beaad"
+    },
+    {
+      "path": "work/wave15/browser/report_variants.json",
+      "bytes": 2886,
+      "sha256": "28cbeb0b23fbb8677940ee9873bf594c6c3694b16c7d7b764740284ad790af9c"
+    },
+    {
+      "path": "work/wave15/browser/runtime_attempt2.log",
+      "bytes": 2612,
+      "sha256": "3cd89ec6406e553053fbb0353f9e68840f007a93b85c9f4b3d9fc8cc55c50335"
+    },
+    {
+      "path": "work/wave15/browser/runtime_http.log",
+      "bytes": 2612,
+      "sha256": "d50da418c07380af868288893b2ec64fcb10a96917eb2adcf0340646496bcb2c"
+    },
+    {
+      "path": "work/wave15/browser/runtime_mobile.log",
+      "bytes": 2612,
+      "sha256": "85b9a63a322b1cc7482f1a096dc7e6723e28b8387155e5de13da1f1cf898b1f5"
+    },
+    {
+      "path": "work/wave15/browser/runtime_mobile_final.log",
+      "bytes": 2612,
+      "sha256": "0164231056d0ff2a275cf6d1c45243eddf7a3d2338316e67d8e6c0168bb92c2a"
+    },
+    {
+      "path": "work/wave15/browser/runtime_offline.log",
+      "bytes": 2612,
+      "sha256": "df7789f5db7d6537876f8e8744fc15174cc9ae5625e30f29eba114e1cded486b"
+    },
+    {
+      "path": "work/wave15/browser/runtime_variants.log",
+      "bytes": 2612,
+      "sha256": "174eaa484e91e9a1639f939336680549997f5fbc3fdcc89d537d4381799577f5"
+    },
+    {
+      "path": "work/wave15/catalogue_build_counts.json",
+      "bytes": 1435,
+      "sha256": "2871616a72db1cbef2e01444d4b8d98749fcbab39ab15546efb96fe0b69ec732"
+    },
+    {
+      "path": "work/wave15/character_asset_records.json",
+      "bytes": 4435,
+      "sha256": "a9e9f068115c4f8d9ab05bfd4cedd07a8ea6047cd661f345bfc8e7a1229578ef"
+    },
+    {
+      "path": "work/wave15/character_generation_results.json",
+      "bytes": 2534,
+      "sha256": "2e669a6aa6c2da42423b660fe6d1c4417767901240bc29dee458abc50863ebdb"
+    },
+    {
+      "path": "work/wave15/character_image_measurements.json",
+      "bytes": 1632,
+      "sha256": "4ae724a7412b519dd6575effe7453ae3a51954ef9f09aab5317eeb9271a57e86"
+    },
+    {
+      "path": "work/wave15/character_prompts.json",
+      "bytes": 4734,
+      "sha256": "caa88dd97c62367df068ed862c3946cfea7aca357cc59477a967aabddcbb2c79"
+    },
+    {
+      "path": "work/wave15/character_reference_audit.json",
+      "bytes": 3923,
+      "sha256": "861080267c53f2249b55ca185da228c5b4f1180b3c5e2a57be0c0541e5075bb0"
+    },
+    {
+      "path": "work/wave15/delivery_integrity.json",
+      "bytes": 2830,
+      "sha256": "b0bcc1f13605ffb02320a652386cc7e9f670f6800fc2b22c73af4d10a64c12a4"
+    },
+    {
+      "path": "work/wave15/generation_results.json",
+      "bytes": 8088,
+      "sha256": "e959ab5a50ad89ffc64d36b89458265e1f416f7ffdb1437c411962e0005e5f91"
+    },
+    {
+      "path": "work/wave15/independent_costumes_review.json",
+      "bytes": 6410,
+      "sha256": "397343ab4ee075fd14dac8d28be9d14cba9aea711af8bc79261f98a27ee27979"
+    },
+    {
+      "path": "work/wave15/independent_initial_review.json",
+      "bytes": 9182,
+      "sha256": "4e2279745a4909a10773503a6fbad697f937ad5bc1e9d5dbfc793a3265b30415"
+    },
+    {
+      "path": "work/wave15/qa_summary.json",
+      "bytes": 8081,
+      "sha256": "36d710e2493848cb6138059f8376ed4868af6eca97c29b35f0c23b0c5fab502e"
+    },
+    {
+      "path": "work/wave15/reconciliation.json",
+      "bytes": 29764,
+      "sha256": "95ff4c81bcd6830bb9dc4eb2cdfccb1cae1d8441083d0e80bf5c470dea987a46"
+    },
+    {
+      "path": "work/wave15/reference_audit.md",
+      "bytes": 14843,
+      "sha256": "f4a525089913f13f86cd1f3f3450d5ef5221f4df19aa2e42346b19cc0c44a922"
+    },
+    {
+      "path": "work/wave15/root_asset_records.json",
+      "bytes": 7316,
+      "sha256": "f2ffbbdcb9da76a33dcd44d21e866491e80672838140484fad19599debb39036"
+    },
+    {
+      "path": "work/wave15/root_generation_results.json",
+      "bytes": 3309,
+      "sha256": "b56cb482e19ad6373d3b3077723f7e28162808546b2ee9a918350ff13d61be7b"
+    },
+    {
+      "path": "work/wave15/root_prompts.json",
+      "bytes": 10173,
+      "sha256": "730a1e3560845f26b10a7c1e1ca6ef975eadbc87e56c6f009e48ff16a5317379"
+    },
+    {
+      "path": "work/wave16/asset_records.json",
+      "bytes": 16162,
+      "sha256": "5e81bb6feebabbace881c0809face32c3a5483a92beeb3ac3e2a1c0c9701eb35"
+    },
+    {
+      "path": "work/wave16/browser/catalogue-desktop.png",
+      "bytes": 1231769,
+      "sha256": "3b20b3c0dd883b226a869b8bb5a483afa999ad1f165f45b5cc25c884fe15d64e"
+    },
+    {
+      "path": "work/wave16/browser/catalogue-mobile.png",
+      "bytes": 166204,
+      "sha256": "fa042c433cdc5b2aa81a8f3a6a152f71c62fae407b0fa3d4b392cf930ffa77cd"
+    },
+    {
+      "path": "work/wave16/browser/detail-mobile.png",
+      "bytes": 245249,
+      "sha256": "2675506f45014ffe3b215a13b0b5528f5f4c89d2a1808675291d936f42c001a2"
+    },
+    {
+      "path": "work/wave16/browser/report_http.json",
+      "bytes": 16804,
+      "sha256": "ad5e436dfb03d80516d937edce435aee42aa86f44796358eb9a3204f753781c2"
+    },
+    {
+      "path": "work/wave16/browser/report_mobile.json",
+      "bytes": 3530,
+      "sha256": "80d39450e4e2156f2da342118b018f86e0f9cd5b0d9ab2d370b109732d5af2a3"
+    },
+    {
+      "path": "work/wave16/browser/report_offline.json",
+      "bytes": 16009,
+      "sha256": "54e56319d1f73c87aecd6492a45eb38b4aafb3aa139665414da83298775afe9a"
+    },
+    {
+      "path": "work/wave16/browser/report_variants.json",
+      "bytes": 2886,
+      "sha256": "7b64db0bd09105f19ed753de36581644382b8d44541ac366e2bc43e471e42b4d"
+    },
+    {
+      "path": "work/wave16/browser/runtime_http.log",
+      "bytes": 149,
+      "sha256": "a73a104bdacbcda2bf83142a167911067e0b0681b1c035a3ae221e38dddc9b5b"
+    },
+    {
+      "path": "work/wave16/browser/runtime_mobile.log",
+      "bytes": 150,
+      "sha256": "ee6f9c78d251d6f15d9ae7c13d85fdab8c229a5b6b2b6e83be55a19f0baabfd8"
+    },
+    {
+      "path": "work/wave16/browser/runtime_offline.log",
+      "bytes": 152,
+      "sha256": "6d5d94b20f4b317c67cfab2fef16d211d75eb3d412b438f74c15e9139454f463"
+    },
+    {
+      "path": "work/wave16/browser/runtime_variants.log",
+      "bytes": 151,
+      "sha256": "98dcfe8d41d83a684efa67b98e5289baa47b082f99fa41acaca89f0e2ffe903f"
+    },
+    {
+      "path": "work/wave16/citadel_correction_request.json",
+      "bytes": 1309,
+      "sha256": "8c23becbd59383d152fb72d2a51b214440a5b863f6f4c140d0cd4f362191ed6a"
+    },
+    {
+      "path": "work/wave16/citadel_v02_independent_qa.json",
+      "bytes": 2391,
+      "sha256": "a8a87f2068cf4486c24c44d9246bc9c36817391a9b4661c10c3e0cfe8fc968cd"
+    },
+    {
+      "path": "work/wave16/generation_prompts.json",
+      "bytes": 21216,
+      "sha256": "9a2b7fc773fcf5cce6578f44956d51d3a05ff6909a3f1cdfa506d8e497a2edb3"
+    },
+    {
+      "path": "work/wave16/generation_results.json",
+      "bytes": 6890,
+      "sha256": "7d54aa26026a82edd6ac3f6ea02a5bde0c974a24ceedc10788c4537d79fe4529"
+    },
+    {
+      "path": "work/wave16/independent_initial_review_v16.json",
+      "bytes": 4763,
+      "sha256": "aebd1ab4b16e199d3baa4e38b59ed9cff2b0eaab4df7ef2ecaaaea89004e7c11"
+    },
+    {
+      "path": "work/wave16/independent_review_v16.json",
+      "bytes": 76341,
+      "sha256": "676a2b2fb4364eed093c77120ebe394d084bb50c6492402307b02aa7aab49855"
+    },
+    {
+      "path": "work/wave16/independent_review_v16.md",
+      "bytes": 6217,
+      "sha256": "6ec5dc6a55c94cfba46db47c1fd0367b852de459e63f93b13ad163ef5334882d"
+    },
+    {
+      "path": "work/wave16/initial_output_measurements.json",
+      "bytes": 1476,
+      "sha256": "6afab298df1663af794e9bd6e5f36412b96f071b2d10cdaea5145236be92c051"
+    },
+    {
+      "path": "work/wave16/qa_summary.json",
+      "bytes": 11708,
+      "sha256": "7f2d79744c895940f245a138804a97ecf7c3c6b1f8838e7b567e99da698d620b"
+    },
+    {
+      "path": "work/wave16/reconciliation.json",
+      "bytes": 31690,
+      "sha256": "402163f8862568e1449073bc663655f84178570da11efb7f1d9d7edbaae83f95"
+    },
+    {
+      "path": "work/wave16/reference_audit_v16.md",
+      "bytes": 18323,
+      "sha256": "11c16e6bcb1bdd75715251b127f7300225364c08c5e4183bb8e61d131fb44575"
+    },
+    {
+      "path": "work/wave16/reference_inventory_v16.json",
+      "bytes": 15755,
+      "sha256": "feadbc763c17861a37b4e22fa41ad476b1853d2041083096f8eeffe1019b2c6f"
     },
     {
       "path": "work/wave2/README_V1_before_wave2.md",
