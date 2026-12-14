@@ -1,0 +1,29 @@
+[
+  {
+    "id": "guardian_h3",
+    "entity_id": "st_guardian_h3",
+    "refs": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/guardian_h3_env4.jpg"
+    ],
+    "transparent": false,
+    "prompt": "Produce one complete landscape 16:9 game environment background of Guardian from original Halo 3. Use the supplied actual Guardian screenshot as the strict composition and architecture reference. Faithfully reproduce the SAME elevated camera and recognisable layout: central small circular platform with radial pale petal panels, four small light pylons, angular narrow bridges crossing the teal fog abyss, a colossal moss-covered tree trunk dominating the left edge, another forked trunk beneath the platform, and the large dark Forerunner canopy with stepped engraved geometric edges on the right, with its exact columns, blue glowing side details and golden-lit doorway at far right. Dense green foliage and vines attach to the same visible locations; deep desaturated turquoise fog hides the distant void. Keep the 2007 Halo 3 design vocabulary and restrained green/grey/cyan palette. High clarity faithful game art, do not redesign as generic sci-fi ruins. Empty environment: no fighters, no HUD, no words, no logo. Continuous full-frame background to every edge, no border, no collage. This deliverable is ONE flat environment master, not separated parallax layers. Preserve landmark sizes and camera perspective from the reference; do not insert an invented 2D floor into the original layout."
+  },
+  {
+    "id": "skewer_infinite",
+    "entity_id": "proj_skewer_infinite",
+    "refs": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/skewer_projectile.png"
+    ],
+    "transparent": true,
+    "prompt": "Create ONE individual game sprite of the physical Skewer projectile from Halo Infinite, strictly matching the large projectile visible in the supplied actual game screenshot. Isolate ONLY the complete dark metallic projectile, on genuine transparent RGBA background. Keep the same upper-left pointed tip to lower-right rounded rear orientation and proportions. It has a very long sharp conical charcoal point, a broad bronze/copper collar behind the cone, a short widened black cylindrical shoulder, a thin pale-gold annular seam at the next joint, then a long smooth charcoal shaft ending in a gently rounded rear. Faithfully preserve each visible step, taper and band; it is a solid alien kinetic spike, no fins or extra mechanical parts. Metallic highlights and subtle wear consistent with the screenshot. Whole projectile fully inside frame with generous transparent padding at BOTH tip and tail, no cropping. Do not copy the academy buildings, mountain landscape or red-orange firing trail: the trail is a separate effect, not part of this physical prop. No words, no UI, no logo, no shadow plane, no people. High resolution single isolated sprite suitable for a Halo 2D game catalogue."
+  },
+  {
+    "id": "chief_h5",
+    "entity_id": "chief_h5_markvi",
+    "refs": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/chief_h5.png"
+    ],
+    "transparent": true,
+    "prompt": "Create ONE full-body individual static character sprite of John-117 / Master Chief in his EXACT Halo 5 Guardians Mark VI GEN2 incarnation, based strictly on the supplied Halo 5 press render. Genuine transparent RGBA background. Reproduce this specific full-body pose: torso turned slightly toward image-left, head tilted left, MA5D assault rifle held diagonally across the torso with muzzle downward toward image-right, anatomical right hand at trigger image-left and left hand supporting the fore-end image-right. Both boots and helmet completely visible with 8% transparent safety margin. Faithfully match the matte olive fragmented rounded chest armour, black segmented under-suit, rectangular segmented shoulder plates, amber-gold honeycomb visor, Halo 5 helmet geometry with two upper forehead blocks, detailed forearms, asymmetric scuffs, thigh/cod armour, kneepads and large boots from this image. Maintain the long-limbed thick armoured adult Spartan proportions. Do not substitute Halo 3 Mark VI or Infinite armour, and do not invent a white 117 chest marking absent from this reference. Preserve gun silhouette and all major joints. High clarity faithful original game rendered appearance, no background, no floor, no shadow plane, no text, no sheet, no duplicate views, no cartoon or pixel stylisation. Exact visible construction takes priority over decorative additions."
+  }
+]

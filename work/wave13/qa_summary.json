@@ -1,0 +1,74 @@
+{
+  "version": 13,
+  "reviewed_on": "2026-12-14",
+  "reports": {
+    "node_all": {
+      "path": "work/wave13/node_all_results.tap",
+      "passed": 88,
+      "failed": 0,
+      "sha256": "4557ea983aa4dec9f3b5fb4c4e8b27eb5b8ea5dbd083fc5f02236801d51df0ad"
+    },
+    "catalog_dom": {
+      "path": "prototype/qa_v13/catalog_dom_results.json",
+      "passed": 10,
+      "failed": 0,
+      "sha256": "b427bb57b6868ec2f201269f02ce26b35510a365c494fcc9f5b3a1c06432215d"
+    },
+    "projectile_dom": {
+      "path": "prototype/qa_v13/projectiles_dom_results.json",
+      "passed": 13,
+      "failed": 0,
+      "sha256": "fcbafaeeb8d5b60577fd8655f4d3622b16f03d9652bdf48c1582d9a209d8c261"
+    },
+    "original_dom": {
+      "path": "work/wave13/original_dom_validation.json",
+      "passed": 16,
+      "failed": 0,
+      "sha256": "ba1083ffa7296173df26c422886bbbc7429de18a7ae8897908138c47a4c58ad2"
+    },
+    "original_data": {
+      "path": "work/wave13/original_design_validation.json",
+      "passed": 31,
+      "failed": 0,
+      "sha256": "52d67320dd854906a1eefe2efab51e791c7a6f312b8495cc36d9cd8cd644d942"
+    }
+  },
+  "node_total": 88,
+  "dom_simulation_total": 39,
+  "original_design_checks": 31,
+  "browser": {
+    "status": "blocked",
+    "passed_checks": 0,
+    "reason": "Chromium executable unavailable; standard Playwright CDN installation returned HTTP 403. DOM simulation and native Canvas are not browser rendering checks.",
+    "report": "prototype/qa_v13/projectiles_browser_results.json"
+  },
+  "legacy_png_preservation": {
+    "count": 111,
+    "byte_identical": true,
+    "report": "work/wave13/reconciliation.json"
+  },
+  "workbook_report": "work/wave13/workbook_validation.json",
+  "tested_file_sha256": {
+    "data/universe_catalog_v13.json": "b8abda1cb3539dbae64ab7a1a3706f90acf4cf69ef7acd47a9d0a45bb94aae60",
+    "data/asset_manifest_v13.json": "2843a91660f5af6c67a9d7affff5c7d13c170a22f6b81663a4f97612b3bc2e01",
+    "data/projectiles_v13.json": "e01f648144426f1bc4fd72f4d3dd7c3647d299ee435b8f9a7b339cd2739fd7ba",
+    "data/original_expansion_v13.json": "1832be4c7cefef5bc14c2b5d72d4a05d18e586a0b2d7d7c584da81fc211af832",
+    "data/guide_delta_v13.json": "9cdc75727b4c0d0e8fb8ed636f348e7da49855414669a8d0c42f5d6a3571766c",
+    "prototype/projectiles_v13/rules.js": "17b4b61303c44de2a90c6c6521802661a11dce339c58caaa766d409e5cdee6f9",
+    "prototype/universe_v13/app.js": "94dc48d66aa088d1ca0d0ada399a6e3f72bd4a043944b45b927d227cecb9b12c",
+    "prototype/originals_v13/app.js": "6062e9e32c338abbf0ad57638316e0edc31392a9ccff8076ec20615f97543d72"
+  },
+  "local_links": {
+    "checked": 89,
+    "missing": []
+  },
+  "workbook_sha256": "b004d09a0684b7cc72df09969d9a34a82c128f3020a2337c6aceafb3551750ff",
+  "workbook": {
+    "report": "work/wave13/workbook_validation.json",
+    "sha256": "b004d09a0684b7cc72df09969d9a34a82c128f3020a2337c6aceafb3551750ff",
+    "sheets": 10,
+    "saved_formulas": 93,
+    "formula_errors": 0,
+    "native_excel_tested": false
+  }
+}

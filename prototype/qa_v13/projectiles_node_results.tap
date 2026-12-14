@@ -1,0 +1,202 @@
+TAP version 13
+# Subtest: all displayed PNG bindings resolve; the authored sources and projectile IDs remain explicit
+ok 1 - all displayed PNG bindings resolve; the authored sources and projectile IDs remain explicit
+  ---
+  duration_ms: 2.696602
+  type: 'test'
+  ...
+# Subtest: swept collision catches a fast crystal crossing a thin target in one frame
+ok 2 - swept collision catches a fast crystal crossing a thin target in one frame
+  ---
+  duration_ms: 2.133796
+  type: 'test'
+  ...
+# Subtest: the first wall blocks a fast shot before a target behind it
+ok 3 - the first wall blocks a fast shot before a target behind it
+  ---
+  duration_ms: 0.459421
+  type: 'test'
+  ...
+# Subtest: invalid input, cooldown and an exhausted grenade stock never spend extra ammunition
+ok 4 - invalid input, cooldown and an exhausted grenade stock never spend extra ammunition
+  ---
+  duration_ms: 3.00116
+  type: 'test'
+  ...
+# Subtest: reload waits for the full duration, transfers only the remaining reserve and refuses concurrent fire
+ok 5 - reload waits for the full duration, transfers only the remaining reserve and refuses concurrent fire
+  ---
+  duration_ms: 0.456456
+  type: 'test'
+  ...
+# Subtest: M9 detonates once at the fuse deadline and retains no damaging body afterward
+ok 6 - M9 detonates once at the fuse deadline and retains no damaging body afterward
+  ---
+  duration_ms: 2.232825
+  type: 'test'
+  ...
+# Subtest: M9 resolves a ground rebound without sinking through the collision plane
+ok 7 - M9 resolves a ground rebound without sinking through the collision plane
+  ---
+  duration_ms: 1.528787
+  type: 'test'
+  ...
+# Subtest: a launched grenade keeps its source and damage credit across a tag
+ok 8 - a launched grenade keeps its source and damage credit across a tag
+  ---
+  duration_ms: 0.414333
+  type: 'test'
+  ...
+# Subtest: an emitted grenade survives owner KO without allowing its owner to fire or resurrect
+ok 9 - an emitted grenade survives owner KO without allowing its owner to fire or resurrect
+  ---
+  duration_ms: 0.434573
+  type: 'test'
+  ...
+# Subtest: pause and cinematic freeze all timers, positions, ammo and damage
+ok 10 - pause and cinematic freeze all timers, positions, ammo and damage
+  ---
+  duration_ms: 1.49711
+  type: 'test'
+  ...
+# Subtest: CU32 spike fuse never starts in flight and lifetime expiry does not invent an airburst
+ok 11 - CU32 spike fuse never starts in flight and lifetime expiry does not invent an airburst
+  ---
+  duration_ms: 0.192589
+  type: 'test'
+  ...
+# Subtest: spike receives a full 72-frame fuse at contact and emits one group of twelve fragments
+ok 12 - spike receives a full 72-frame fuse at contact and emits one group of twelve fragments
+  ---
+  duration_ms: 4.692291
+  type: 'test'
+  ...
+# Subtest: a late spike contact completes its fuse even if its flight lifetime is then exceeded
+ok 13 - a late spike contact completes its fuse even if its flight lifetime is then exceeded
+  ---
+  duration_ms: 0.255835
+  type: 'test'
+  ...
+# Subtest: plasma follows the actual target offset and drops at its last location when the target disappears
+ok 14 - plasma follows the actual target offset and drops at its last location when the target disappears
+  ---
+  duration_ms: 0.173781
+  type: 'test'
+  ...
+# Subtest: plasma sticks to a vehicle target but bounces off a structural surface
+ok 15 - plasma sticks to a vehicle target but bounces off a structural surface
+  ---
+  duration_ms: 0.167732
+  type: 'test'
+  ...
+# Subtest: Needler consumes exactly one seven-crystal stack and does not repeat its supercombine
+ok 16 - Needler consumes exactly one seven-crystal stack and does not repeat its supercombine
+  ---
+  duration_ms: 0.562926
+  type: 'test'
+  ...
+# Subtest: Needler counters are separated by source and cannot combine across two teammates
+ok 17 - Needler counters are separated by source and cannot combine across two teammates
+  ---
+  duration_ms: 0.473952
+  type: 'test'
+  ...
+# Subtest: individual crystals expire on their own deadline; another hit cannot refresh the old stack
+ok 18 - individual crystals expire on their own deadline; another hit cannot refresh the old stack
+  ---
+  duration_ms: 0.555865
+  type: 'test'
+  ...
+# Subtest: crystals never stick, home or accumulate on vehicle and structure targets
+ok 19 - crystals never stick, home or accumulate on vehicle and structure targets
+  ---
+  duration_ms: 0.209585
+  type: 'test'
+  ...
+# Subtest: friendly targets are excluded from homing, attachment and damage
+ok 20 - friendly targets are excluded from homing, attachment and damage
+  ---
+  duration_ms: 0.238459
+  type: 'test'
+  ...
+# Subtest: target KO clears accumulated crystals and prevents posthumous supercombines
+ok 21 - target KO clears accumulated crystals and prevents posthumous supercombines
+  ---
+  duration_ms: 0.274152
+  type: 'test'
+  ...
+# Subtest: spike burst and fragments share one bounded per-target damage budget
+ok 22 - spike burst and fragments share one bounded per-target damage budget
+  ---
+  duration_ms: 0.259279
+  type: 'test'
+  ...
+# Subtest: solid cover blocks radial damage as well as a direct projectile
+ok 23 - solid cover blocks radial damage as well as a direct projectile
+  ---
+  duration_ms: 0.182645
+  type: 'test'
+  ...
+# Subtest: homing is bounded and disappears when its living target is removed
+ok 24 - homing is bounded and disappears when its living target is removed
+  ---
+  duration_ms: 0.164207
+  type: 'test'
+  ...
+# Subtest: step grouping is deterministic and state can be resumed from a plain JSON snapshot
+ok 25 - step grouping is deterministic and state can be resumed from a plain JSON snapshot
+  ---
+  duration_ms: 7.929796
+  type: 'test'
+  ...
+# Subtest: round end clears every live entity and stack; a restart gets fresh IDs and supplies
+ok 26 - round end clears every live entity and stack; a restart gets fresh IDs and supplies
+  ---
+  duration_ms: 0.374373
+  type: 'test'
+  ...
+# Subtest: a tag cancels an unfinished reload without consuming reserve or filling a magazine
+ok 27 - a tag cancels an unfinished reload without consuming reserve or filling a magazine
+  ---
+  duration_ms: 0.216586
+  type: 'test'
+  ...
+# Subtest: the controllable emitter cannot walk through the range cover
+ok 28 - the controllable emitter cannot walk through the range cover
+  ---
+  duration_ms: 0.58579
+  type: 'test'
+  ...
+# Subtest: Dynamo arms on contact, waits twelve frames and damages only at thirty-frame intervals
+ok 29 - Dynamo arms on contact, waits twelve frames and damages only at thirty-frame intervals
+  ---
+  duration_ms: 0.321703
+  type: 'test'
+  ...
+# Subtest: Dynamo expiry and pause bound its area damage and prevent a perpetual field
+ok 30 - Dynamo expiry and pause bound its area damage and prevent a perpetual field
+  ---
+  duration_ms: 0.747653
+  type: 'test'
+  ...
+# Subtest: Dynamo field respects a solid obstruction and friendly-fire exclusion
+ok 31 - Dynamo field respects a solid obstruction and friendly-fire exclusion
+  ---
+  duration_ms: 1.363309
+  type: 'test'
+  ...
+# Subtest: Dynamo does not acquire an unsourced EMP status or detonate while still in flight
+ok 32 - Dynamo does not acquire an unsourced EMP status or detonate while still in flight
+  ---
+  duration_ms: 0.185319
+  type: 'test'
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 158.571508

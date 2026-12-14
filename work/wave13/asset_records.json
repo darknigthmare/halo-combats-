@@ -1,0 +1,217 @@
+[
+  {
+    "id": "agryna_infinite_static_v01",
+    "entity_id": "agryna_infinite",
+    "path": "assets/characters_wave13/agryna_infinite_static_v01.png",
+    "prompt_key": "generation_prompts_batch1.json::agryna_infinite",
+    "art_status": "candidate",
+    "observed_facing": "front_three_quarter_arms_crossed",
+    "full_body_visible": true,
+    "notes": [
+      "Armure ivoire/gris sauge, visière bleue, caméra du côté droit anatomique, bras croisés et bottes comparés à la référence Academy.",
+      "Pose entière ; marges haut/bas courtes (14 et 28 pixels), microdétails et emblèmes redessinés ; dos non documenté.",
+      "Alpha natif conservé sans traitement ; pixels de bord colorés à alpha 1 identifiés séparément de la silhouette."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/images/a/a1/HINF_Commander_Agryna_armor.jpg?6d856"
+    ]
+  },
+  {
+    "id": "let_volir_hw2_static_v01",
+    "entity_id": "let_volir_hw2",
+    "path": "assets/characters_wave13/let_volir_hw2_static_v01.png",
+    "prompt_key": "generation_prompts_batch2.json::let_volir_hw2",
+    "art_status": "candidate",
+    "observed_facing": "right_three_quarter_front_dominant",
+    "full_body_visible": true,
+    "notes": [
+      "Crête rouge bifide, col ovale, distribution rouge/argent, peau noire, mains vides et pieds fendus comparés au modèle Blur HW2.",
+      "Alpha natif 0–254 préservé ; la couleur RGB hors silhouette est transparente (alpha nul), pas un décor opaque.",
+      "Marges haut/bas courtes, gravures et micro-usure réinterprétées ; dos et volumes masqués non certifiés."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/images/2/28/HW2_LetVolir_Render_1.jpg?8ab29"
+    ]
+  },
+  {
+    "id": "knight_h4_static_v01",
+    "entity_id": "knight_h4",
+    "path": "assets/characters_wave13/knight_h4_static_v01.png",
+    "prompt_key": "generation_prompts_batch2.json::knight_h4",
+    "art_status": "needs_correction",
+    "preferred": false,
+    "observed_facing": "front_three_quarter",
+    "full_body_visible": true,
+    "notes": [
+      "Carapace Halo 4, visage avancé, canon au bras droit et petits bras internes conservés dans les grandes formes.",
+      "La lame pointe vers la droite image, au lieu de traverser le torse vers la gauche comme la pose Standard retenue : correction de pose requise. Une autre pose E3 existe avec la lame vers la droite ; ce n’est pas une inversion anatomique.",
+      "Version initiale conservée pour traçabilité ; ne pas la présenter comme frame validée."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/images/8/88/H4-Knight-Standard.png?c1c92",
+      "https://www.halopedia.org/images/d/d5/H4-Knight.png?4acee"
+    ]
+  },
+  {
+    "id": "grunt_heavy_reach_static_v01",
+    "entity_id": "grunt_heavy_reach",
+    "path": "assets/characters_wave13/grunt_heavy_reach_static_v01.png",
+    "prompt_key": "generation_prompts_batch2.json::grunt_heavy_reach",
+    "art_status": "candidate",
+    "observed_facing": "front_three_quarter",
+    "full_body_visible": true,
+    "notes": [
+      "Variante Heavy de Reach : armure olive, masque à deux grands oculaires et respirateur central, canon à combustible doré dans la main droite anatomique comparés au render E3.",
+      "Pose entière et marges suffisantes ; détails de masque, doigts et surface redessinés ; pas de profil arrière ni animation."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/images/4/42/HReach_-_Heavy_Unggoy.png?eed48"
+    ]
+  },
+  {
+    "id": "dinh_infinite_corrected_v02",
+    "entity_id": "dinh_infinite",
+    "path": "assets/characters_wave13/dinh_infinite_corrected_v02.png",
+    "prompt_key": "generation_prompts_corrections.json::dinh_infinite_corrected",
+    "art_status": "candidate",
+    "observed_facing": "right_three_quarter_front_dominant",
+    "full_body_visible": true,
+    "corrects_historical_asset": true,
+    "reference_urls": [
+      "https://www.halopedia.org/images/6/6a/HINF_DinhModel.png?d5884"
+    ],
+    "notes": [
+      "Correction vérifiée : grandes poches bleues transférées à gauche anatomique, côté droit de l’image, sous la radio ; grande épaulière rouge toujours à droite anatomique.",
+      "Pose historique conservée ; référence in-game partielle utilisée pour la correction des poches, pas une validation complète des jambes.",
+      "Alpha natif 0–254 conservé ; teintes RGB hors silhouette transparentes. Marges haut/bas courtes."
+    ]
+  },
+  {
+    "id": "mammoth_h4_corrected_v02",
+    "entity_id": "boss_mammoth_h4",
+    "path": "assets/bosses_wave13/mammoth_h4_corrected_v02.png",
+    "prompt_key": "generation_prompts_corrections.json::mammoth_h4_corrected",
+    "art_status": "candidate",
+    "observed_facing": "left_three_quarter_front",
+    "whole_object_visible": true,
+    "corrects_historical_asset": true,
+    "reference_urls": [
+      "https://www.halopedia.org/images/5/57/H4_Mammoth_Render_2.jpg?d0a3f"
+    ],
+    "notes": [
+      "Mammoth Halo 4 comparé au render de référence : trois roues du côté proche, roue avant éloignée, canon supérieur, baies, escaliers et panneaux conservés.",
+      "Objet entier ; cadrage élargi par rapport à la version historique. Géométrie secondaire et inscriptions encore réinterprétées, aucune certification 1:1."
+    ]
+  },
+  {
+    "id": "mantis_h4_static_v01",
+    "entity_id": "boss_mantis_h4",
+    "path": "assets/bosses_wave13/mantis_h4_static_v01.png",
+    "prompt_key": "generation_prompts_batch3.json::mantis_h4",
+    "art_status": "candidate",
+    "observed_facing": "front_three_quarter",
+    "whole_object_visible": true,
+    "notes": [
+      "Mantis Halo 4 : cockpit olive, train bipède, mitrailleuse à droite anatomique et lance-roquettes à cinq tubes à gauche comparés au press kit.",
+      "PNG statique entier ; aucune marche, attaque ou destruction animée. Détails et mécanismes cachés à documenter."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/images/5/51/H4_PK_Mantis_Render.jpg?165f9",
+      "https://www.halopedia.org/images/e/e7/HTMCC-H4_PressKit_Mantis.jpg?48f33"
+    ]
+  },
+  {
+    "id": "dynamo_infinite_static_v01",
+    "entity_id": "proj_dynamo_infinite",
+    "path": "assets/projectiles_wave13/dynamo_infinite_static_v01.png",
+    "prompt_key": "generation_prompts_batch3.json::dynamo_infinite",
+    "art_status": "candidate",
+    "observed_facing": "front_upright",
+    "whole_object_visible": true,
+    "render_role": "catalogue_and_projectile_laboratory_preview",
+    "notes": [
+      "Grenade Dynamo : poignée brune enroulée, tête cylindrique métallique perforée, deux ailettes, bandes jaunes et voyant cyan comparés à la capture modèle Infinite.",
+      "PNG raccordé au laboratoire ; champ électrique et délais sont une adaptation 2D explicitement paramétrée, pas une mesure officielle de Halo Infinite."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/images/1/1a/HINF_DynamoGrenade.png?cc486",
+      "https://www.halopedia.org/images/8/8e/HINF_DynamoGrenades.png?a5b56",
+      "https://www.halopedia.org/images/thumb/8/8e/HINF_DynamoGrenades.png/1600px-HINF_DynamoGrenades.png?20240702184605"
+    ]
+  },
+  {
+    "id": "knight_h4_corrected_v02",
+    "entity_id": "knight_h4",
+    "path": "assets/characters_wave13/knight_h4_corrected_v02.png",
+    "prompt_key": "generation_prompts_corrections.json::knight_h4_corrected",
+    "art_status": "needs_correction",
+    "preferred": true,
+    "observed_facing": "front_three_quarter",
+    "full_body_visible": true,
+    "corrects_wave13_asset": "knight_h4_static_v01",
+    "notes": [
+      "La lame du bras gauche traverse maintenant le corps vers la gauche image comme la pose Standard de référence ; canon au bras droit anatomique conservé.",
+      "Correction partielle : la lame reste trop courte et recentrée, et l’avant-bras a bougé par rapport à la source Standard. Statut à corriger maintenu pour la pose 1:1.",
+      "Cette V02 devient l’aperçu préféré ; V01 conservée et accessible pour la comparaison."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/images/8/88/H4-Knight-Standard.png?c1c92",
+      "https://www.halopedia.org/images/d/d5/H4-Knight.png?4acee"
+    ]
+  },
+  {
+    "id": "skewer_infinite_static_v01",
+    "entity_id": "proj_skewer_infinite",
+    "path": "assets/projectiles_wave13/skewer_infinite_static_v01.png",
+    "prompt_key": "generation_prompts_batch4.json::skewer_infinite",
+    "art_status": "candidate",
+    "observed_facing": "diagonal_tip_upper_left",
+    "whole_object_visible": true,
+    "notes": [
+      "Pointe physique de l’Empaleur Infinite : cône noir, collier bronze, épaulement noir, fine bague pâle et longue tige à arrière arrondi comparés à la capture en jeu.",
+      "Traînée de tir et environnement exclus ; objet entier. Lueur dans l’aperçu RGB vérifiée hors objet à alpha nul, transparence native conservée.",
+      "PNG catalogué ; projectile Empaleur non ajouté au laboratoire V13 à cinq équipements."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/images/2/27/HINF_Skewer_Projectile.png?a288a"
+    ]
+  },
+  {
+    "id": "guardian_h3_master_v01",
+    "entity_id": "st_guardian_h3",
+    "path": "assets/stages_wave13/guardian_h3_master_v01.png",
+    "prompt_key": "generation_prompts_batch4.json::guardian_h3",
+    "art_status": "candidate",
+    "observed_facing": "elevated_diagonal_environment_camera",
+    "render_role": "flat_environment_master",
+    "notes": [
+      "Guardian Halo 3 : plateforme centrale radiale, passerelles, troncs moussus et auvent Forerunner droit comparés au plan Env4.",
+      "Master RGB aplati 1672×941 ; la vue en plongée conserve les grands volumes mais les textures et proportions fines sont réinterprétées.",
+      "Pas de calques de parallaxe indépendants, de sol de duel latéral ou de collisions de stage livrés."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/images/3/3d/H3_MP_Guardian_Env4.jpg?8502d",
+      "https://www.halopedia.org/images/4/41/H3_Guardian_SniperTowerOverlook.jpg?21202",
+      "https://www.halopedia.org/images/b/be/H3_Guardian_YellowLiftOverlook.jpg?9dc5e",
+      "https://www.halopedia.org/images/6/6c/HTMCC-H3-PK-MP-05.jpg?c6318",
+      "https://www.halopedia.org/images/8/85/HTMCC-H3-PK-MP-06.jpg?9919e"
+    ]
+  },
+  {
+    "id": "truth_hangar_ce_master_v01",
+    "entity_id": "st_truth_hangar_ce",
+    "path": "assets/stages_wave13/truth_hangar_ce_master_v01.png",
+    "prompt_key": "generation_prompts_batch5.json::truth_hangar_ce",
+    "art_status": "candidate",
+    "observed_facing": "elevated_diagonal_environment_camera",
+    "render_role": "flat_environment_master",
+    "notes": [
+      "Hangar Truth and Reconciliation, Halo CE classique : piliers, galeries, cour rectangulaire, frise bleue et Spirit sur la galerie gauche comparés à la capture.",
+      "Scène nettoyée des figurants ; caisses, boucliers et Spirit sont inclus dans le master et ne sont pas encore des sprites indépendants.",
+      "Vue en plongée, master RGB aplati ; géométrie fine redessinée, aucun calque de parallaxe ni arène latérale jouable livré."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/images/1/12/Cc_bay3.jpg?12d34"
+    ]
+  }
+]

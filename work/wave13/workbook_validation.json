@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "version": 13,
+  "verified_on": "2026-12-14",
+  "output": "docs/HALO_COMBATS_PRODUCTION_V13.xlsx",
+  "output_bytes": 213642,
+  "output_sha256": "b004d09a0684b7cc72df09969d9a34a82c128f3020a2337c6aceafb3551750ff",
+  "authoring_engine": "@oai/artifact-tool JS, Codex primary runtime",
+  "template": "docs/HALO_COMBATS_PRODUCTION_V10.xlsx",
+  "template_sha256": "1563f43613bf76d45ba161b7f6bfb27a1c891ea0e4c651e7250260855fc26bac",
+  "template_unchanged": true,
+  "source_inputs": [
+    {
+      "file": "data/universe_catalog_v13.json",
+      "sha256": "b8abda1cb3539dbae64ab7a1a3706f90acf4cf69ef7acd47a9d0a45bb94aae60",
+      "bytes": 850882
+    },
+    {
+      "file": "data/asset_manifest_v13.json",
+      "sha256": "2843a91660f5af6c67a9d7affff5c7d13c170a22f6b81663a4f97612b3bc2e01",
+      "bytes": 398346
+    },
+    {
+      "file": "data/production_tasks_v13.json",
+      "sha256": "68f1175d310a1a4afce71dd88b731b7fdf796b0c3bf4c9b9fd6bfed7a4fbc486",
+      "bytes": 184151
+    },
+    {
+      "file": "data/original_expansion_v13.json",
+      "sha256": "1832be4c7cefef5bc14c2b5d72d4a05d18e586a0b2d7d7c584da81fc211af832",
+      "bytes": 395805
+    },
+    {
+      "file": "data/projectiles_v13.json",
+      "sha256": "e01f648144426f1bc4fd72f4d3dd7c3647d299ee435b8f9a7b339cd2739fd7ba",
+      "bytes": 122751
+    },
+    {
+      "file": "data/guide_delta_v13.json",
+      "sha256": "9cdc75727b4c0d0e8fb8ed636f348e7da49855414669a8d0c42f5d6a3571766c",
+      "bytes": 3693
+    },
+    {
+      "file": "data/combat_guide_coverage_v10.json",
+      "sha256": "61094c451bbdfc258c6de0f0ec777b79022b484405302377321927e04161a8cc",
+      "bytes": 602765
+    },
+    {
+      "file": "work/wave13/reference_audit.json",
+      "sha256": "c533e80943f7b403baa26b5a31d016e8a29049d8f8d4386a05a669594a217f41",
+      "bytes": 38079
+    },
+    {
+      "file": "work/wave13/independent_asset_review.json",
+      "sha256": "18f48801c359b8a77f50d530973d79692c8f0ef64027626249cf0bbe32657d5d",
+      "bytes": 35011
+    }
+  ],
+  "reconciled_counts": {
+    "catalogue_entries": 256,
+    "png_total": 123,
+    "png_v13": 12,
+    "illustrated_entries": 93,
+    "missing_visual_entries": 163,
+    "candidate_outputs": 10,
+    "needs_correction_outputs": 2,
+    "historical_corrections": 2,
+    "newly_illustrated_entries": 9,
+    "catalogue_tasks": 818,
+    "original_fighters": 10,
+    "original_stages": 20,
+    "original_enemy_roles": 10,
+    "original_boss_encounters": 10,
+    "original_png_tasks": 290,
+    "original_audio_tasks": 4,
+    "original_images_delivered": 0,
+    "equipment_profiles": 5,
+    "historical_requirements": 311,
+    "historical_sections": 68,
+    "partially_linked_requirements_v13": 6,
+    "certified_1_to_1_png": 0
+  },
+  "category_backlog": {
+    "boss": {
+      "entries": 34,
+      "illustrated": 22,
+      "missing": 12,
+      "png_references": 24
+    },
+    "character": {
+      "entries": 128,
+      "illustrated": 55,
+      "missing": 73,
+      "png_references": 84
+    },
+    "costume": {
+      "entries": 24,
+      "illustrated": 2,
+      "missing": 22,
+      "png_references": 2
+    },
+    "projectile": {
+      "entries": 19,
+      "illustrated": 6,
+      "missing": 13,
+      "png_references": 6
+    },
+    "stage": {
+      "entries": 46,
+      "illustrated": 8,
+      "missing": 38,
+      "png_references": 8
+    },
+    "vfx": {
+      "entries": 5,
+      "illustrated": 0,
+      "missing": 5,
+      "png_references": 0
+    }
+  },
+  "sheet_order": [
+    "Synthèse",
+    "Catalogue",
+    "Exigences",
+    "PNG V13",
+    "Production",
+    "Extension originale",
+    "Tâches originales",
+    "Équipements",
+    "Références",
+    "Sources"
+  ],
+  "native_tables": [
+    {
+      "sheet": "Catalogue",
+      "name": "CatalogueV10",
+      "range": "A6:R262",
+      "filter": "A6:R262",
+      "columns": 18
+    },
+    {
+      "sheet": "Exigences",
+      "name": "ExigencesV10",
+      "range": "A6:P385",
+      "filter": "A6:P385",
+      "columns": 16
+    },
+    {
+      "sheet": "PNG V13",
+      "name": "PngWave13",
+      "range": "A6:O18",
+      "filter": "A6:O18",
+      "columns": 15
+    },
+    {
+      "sheet": "Production",
+      "name": "ProductionV13",
+      "range": "A6:G824",
+      "filter": "A6:G824",
+      "columns": 7
+    },
+    {
+      "sheet": "Extension originale",
+      "name": "OriginalContentV13",
+      "range": "A6:J56",
+      "filter": "A6:J56",
+      "columns": 10
+    },
+    {
+      "sheet": "Tâches originales",
+      "name": "OriginalTasksV13",
+      "range": "A6:J300",
+      "filter": "A6:J300",
+      "columns": 10
+    },
+    {
+      "sheet": "Équipements",
+      "name": "EquipmentV13",
+      "range": "A6:J11",
+      "filter": "A6:J11",
+      "columns": 10
+    },
+    {
+      "sheet": "Équipements",
+      "name": "GuideDeltaV13",
+      "range": "A16:F22",
+      "filter": "A16:F22",
+      "columns": 6
+    },
+    {
+      "sheet": "Références",
+      "name": "ReferencePacketV13",
+      "range": "A6:J32",
+      "filter": "A6:J32",
+      "columns": 10
+    },
+    {
+      "sheet": "Sources",
+      "name": "WorkbookSourcesV13",
+      "range": "A6:F16",
+      "filter": "A6:F16",
+      "columns": 6
+    }
+  ],
+  "frozen_panes": [
+    {
+      "sheet": "Synthèse",
+      "ySplit": "5",
+      "topLeftCell": "A6",
+      "activePane": "bottomLeft",
+      "state": "frozen"
+    },
+    {
+      "sheet": "Catalogue",
+      "xSplit": "3",
+      "ySplit": "6",
+      "topLeftCell": "D7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    {
+      "sheet": "Exigences",
+      "xSplit": "4",
+      "ySplit": "6",
+      "topLeftCell": "E7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    {
+      "sheet": "PNG V13",
+      "xSplit": "2",
+      "ySplit": "6",
+      "topLeftCell": "C7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    {
+      "sheet": "Production",
+      "xSplit": "3",
+      "ySplit": "6",
+      "topLeftCell": "D7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    {
+      "sheet": "Extension originale",
+      "xSplit": "3",
+      "ySplit": "6",
+      "topLeftCell": "D7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    {
+      "sheet": "Tâches originales",
+      "xSplit": "2",
+      "ySplit": "6",
+      "topLeftCell": "C7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    {
+      "sheet": "Équipements",
+      "xSplit": "2",
+      "ySplit": "6",
+      "topLeftCell": "C7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    {
+      "sheet": "Références",
+      "xSplit": "1",
+      "ySplit": "6",
+      "topLeftCell": "B7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    {
+      "sheet": "Sources",
+      "xSplit": "1",
+      "ySplit": "6",
+      "topLeftCell": "B7",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    }
+  ],
+  "native_hyperlinks_checked": 1540,
+  "hyperlink_implementation": "Standard OOXML external relationships inserted after artifact-tool export, in worksheet schema order; every target compared with the source link manifest.",
+  "calculation": {
+    "artifact_tool_recalculation_performed": true,
+    "saved_formula_count": 93,
+    "saved_formula_error_count": 0,
+    "expected_summary_cells": {
+      "B12": 256,
+      "C12": 93,
+      "D12": 163,
+      "E12": 123,
+      "F12": 0,
+      "G12": 0,
+      "B20": 68,
+      "C20": 311,
+      "E20": 71,
+      "B25": 12,
+      "B26": 10,
+      "B27": 2,
+      "B28": 2,
+      "B29": 9,
+      "F25": 10,
+      "F26": 20,
+      "F27": 10,
+      "F28": 10,
+      "F29": 290,
+      "F30": 4,
+      "G29": 0,
+      "G30": 0,
+      "B35": 818,
+      "F35": 5,
+      "F36": 6,
+      "F37": 0
+    },
+    "input_change_checks": [
+      {
+        "name": "Catalogue 0 → 1 PNG",
+        "input": "Catalogue!G7",
+        "observed": 94,
+        "expected": 94
+      },
+      {
+        "name": "Candidat → À corriger",
+        "input": "PNG V13!B7",
+        "observed": [
+          9,
+          3
+        ],
+        "expected": [
+          9,
+          3
+        ]
+      },
+      {
+        "name": "Original PNG livré 0 → 1",
+        "input": "Tâches originales!F7",
+        "observed": 1,
+        "expected": 1
+      }
+    ],
+    "temporary_inputs_restored": true,
+    "settings": {
+      "calcMode": "autoNoTable",
+      "iterate": "1",
+      "iterateCount": "100",
+      "iterateDelta": "0.001"
+    },
+    "native_excel_open_and_recalculation": "Not performed; no claim of native Excel application testing."
+  },
+  "historical_preservation": {
+    "all_exigences_cell_values_identical": true,
+    "all_exigences_formulas_identical": true,
+    "guide_sources_preserved": true,
+    "v10_json_hashes_unchanged": true
+  },
+  "automated_checks": [
+    {
+      "name": "check_formulas.py",
+      "exit_code": 0,
+      "result": "Passed, including three subtotal ranges and two direct links."
+    },
+    {
+      "name": "check_worksheet_order.py",
+      "exit_code": 0,
+      "result": "Passed for all ten worksheet parts; no error-cache violations."
+    },
+    {
+      "name": "check_style.py",
+      "exit_code": 1,
+      "result": "All populated-cell font and body-size checks passed. Generic defaults flag inherited Calibri/Calibri Light theme, Carlito Normal style and absence of title bottom borders. These are explicit template-preservation exceptions; body text uses the supplied Arial 10 style and titles Arial 16. No unrequested global restyling applied."
+    },
+    {
+      "name": "saved_XLSX_readonly_checks",
+      "result": "Passed source hashes, historical cells, all expected cached results, ten filter tables, ten frozen panes, 1540 hyperlink targets and calculation settings."
+    }
+  ],
+  "visual_review": {
+    "source_views_inspected": 3,
+    "final_render_views_inspected": 13,
+    "worksheet_coverage": "All ten worksheets, with additional views for the full summary, remaining PNGs and guide delta. The unchanged historical requirements view was compared to V10.",
+    "adjustments": "Merged title spans fixed observed clipping; equipment delta columns widened; adjacent counts centered.",
+    "render_paths": [
+      "/tmp/halo-v13-workbook-fR8f1D/summary-top.png",
+      "/tmp/halo-v13-workbook-fR8f1D/summary-bottom.png",
+      "/tmp/halo-v13-workbook-fR8f1D/catalogue.png",
+      "/tmp/halo-v13-workbook-fR8f1D/requirements.png",
+      "/tmp/halo-v13-workbook-fR8f1D/png-review.png",
+      "/tmp/halo-v13-workbook-fR8f1D/png-last.png",
+      "/tmp/halo-v13-workbook-fR8f1D/production.png",
+      "/tmp/halo-v13-workbook-fR8f1D/original.png",
+      "/tmp/halo-v13-workbook-fR8f1D/original-tasks.png",
+      "/tmp/halo-v13-workbook-fR8f1D/equipment.png",
+      "/tmp/halo-v13-workbook-fR8f1D/guide-delta.png",
+      "/tmp/halo-v13-workbook-fR8f1D/references.png",
+      "/tmp/halo-v13-workbook-fR8f1D/sources.png"
+    ]
+  },
+  "limitations": [
+    "No final fidelity 1:1 certification.",
+    "No complete gameplay reception, animation or independent parallax layers inferred from PNG presence.",
+    "The original expansion is design-only and excluded from canonical-incarnation catalogue totals.",
+    "Versioned GitHub branch links are intended to resolve after the parent publishes the branch.",
+    "Excel-native application rendering and recalculation were not performed."
+  ]
+}

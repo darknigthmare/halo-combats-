@@ -1,0 +1,16 @@
+[
+  {
+    "id": "knight_h4_corrected",
+    "entity_id": "knight_h4",
+    "refs": [
+      "/workspace/scratch/1999010857be/generated_images/exec-f88dcc28-d6ac-44e3-bca6-455e95436acc.png",
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/knight_h4.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image 1 is the game sprite to correct; image 2 is the authoritative Halo 4 reference. Correct ONLY the large orange hard-light blade on the Knight's anatomical LEFT arm (the arm at image-right). In image 1 the long blade points the wrong way. In the reference image 2, the blade's attachment is at the left-arm wrist at image-right, and its broad long serrated tip extends horizontally toward IMAGE-LEFT across the front of the torso. Make that blade geometry and orientation faithfully match image 2, including the orange cutting edge and dark segmented spine. Keep the gun on the anatomical right arm at image-left exactly as it is. Keep head, carapace, limbs, smaller inner hands, colors, pose, feet and all other details of image 1 unchanged. This is a local blade correction, not a mirrored whole character. Retain the full body and whole weapons; extend transparent canvas if required for 6 percent clear margins. True transparent RGBA background, no scenery, ground shadow, lettering, additional objects or new effects."
+  },
+  {
+    "id": "chief_h2_classic",
+    "file": "chief_h2_classic.png",
+    "prompt": "Use case: identity-preserve. Create ONE full-body independent sprite of John-117 / Master Chief specifically from the ORIGINAL Halo 2 (2004), using the supplied render as the sole exact visual design reference. Preserve this Mark VI armor's broad simple olive-green polished plates, black ribbed undersuit, gold visor with angular etched shapes, original helmet shape and vented chin, original chest and shoulder geometry, thigh/knee/shin/boot shapes. Keep its long black shotgun held at low ready diagonally across the torso, muzzle toward image-right and lower, the right hand on trigger and left supporting. Keep all asymmetries and the reference's native three-quarter pose, tall proportions and both full boots. Re-render clearly as a polished detailed 2D game character cutout while respecting the original polygonal plate design; do not substitute Halo 2 Anniversary, Halo 3, Halo 4 or Halo Infinite armor and do not add modern white 117 marking. Entire character and shotgun in frame with ample 8 percent empty margins. True transparent RGBA canvas, no scene, no floor or shadow, no text, label, border, other character, extra effects or mirrored version."
+  }
+]
