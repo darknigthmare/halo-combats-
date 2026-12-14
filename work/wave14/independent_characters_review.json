@@ -1,0 +1,357 @@
+{
+  "wave": 14,
+  "review_date": "2026-12-14",
+  "reviewer": "halo_continuity — independent of image generation",
+  "scope": "First three delivered characters only: Palmer, Ava, Ethan; no Esparza or Jul image delivered to review.",
+  "method": [
+    "Inspected local references and generated outputs using view_image.",
+    "Measured original PNG alpha with Pillow/NumPy; alpha histograms, bounding boxes and positive margins.",
+    "For Ethan, inspected diagnostic alpha composites to distinguish hidden/low-alpha RGB from visible background contamination."
+  ],
+  "no_image_mutations": true,
+  "notes": "Temporary scaled previews and alpha composites created outside repository only for inspection. No production/source image replaced.",
+  "summary": {
+    "reviewed": 3,
+    "candidate": 2,
+    "needs_correction": 1,
+    "certified_1_to_1": 0
+  },
+  "entries": [
+    {
+      "recommendation": "candidate",
+      "visually_compared_to_reference": true,
+      "observed_facing": "three_quarter_front; pistol raised in anatomical left hand (viewer right)",
+      "whole_subject_visible": true,
+      "observed_matches": [
+        "Silhouette complète avec armure SCOUT Halo 4 grise claire, sous-combinaison noire, deux lumières cyan thoraciques, marquages rouges et proportions proches du scan.",
+        "Pose et côté du pistolet conservés : main anatomique gauche levée, bras droit abaissé ; aucune inversion horizontale observée.",
+        "Casque absent comme dans la référence principale ; cheveux bruns rabattus, visage présent, aucune tête recadrée.",
+        "Volumes des épaules, plaques de cuisse, gros disques latéraux aux mollets et chaussures cohérents avec la référence."
+      ],
+      "reservations": [
+        "Visage reconstruit avec traits plus détaillés que le scan ; ressemblance générale, identité exacte non certifiée.",
+        "Les motifs rouges, minuscules vis et lettres UNSC sont réinterprétés ; géométrie interne du pistolet et de certains joints différente.",
+        "Marge basse seulement 19 px et marge droite 26 px au seuil alpha>16 ; personnage entier mais cadrage serré pour une future animation.",
+        "Quelques faibles pixels de frange colorée au contour ; pas de nappe de fond opaque identifiée."
+      ],
+      "recommended_usage": "Aperçu statique de catalogue ; garder statut candidat et contrôle des détails avant déclinaison/animation.",
+      "correction_required_before_production_animation": true,
+      "correction_summary": "Agrandir les marges si cette pose sert de base animation ; valider visage, emblèmes et pistolet sur références supplémentaires.",
+      "entity_id": "palmer_h4",
+      "output_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-9665c328-8eb6-4c01-89d7-f05847105c4a.png",
+      "output_dimensions": [
+        883,
+        1781
+      ],
+      "output_sha256": "892e3b622da0c6fa85341c7f895c84eb2127db9c8d28f94916d544c301ffe31d",
+      "output_bytes": 1748385,
+      "output_mode": "RGBA",
+      "reference_files": [
+        {
+          "path": "/tmp/halo-refs-1827faf/palmer_h4.png",
+          "dimensions": [
+            1200,
+            2420
+          ],
+          "mode": "RGBA",
+          "sha256": "38ae46ee99548b4cc18f0c84c80494cd30bd9a875b805696f675e71ec39ad368"
+        },
+        {
+          "path": "/tmp/halo-refs-1827faf/palmer_h4_turnaround.png",
+          "dimensions": [
+            1231,
+            692
+          ],
+          "mode": "RGBA",
+          "sha256": "70d0aab3bbbb91838fcb31bbfea7789adf03efa79b7ffbd916004a92f8473fbe"
+        }
+      ],
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zero_pixels": 831226,
+        "full_pixels": 1032,
+        "partial_pixels": 740365,
+        "histogram_bins": {
+          "0-0": 831226,
+          "1-8": 34288,
+          "9-16": 1441,
+          "17-63": 3585,
+          "64-127": 3407,
+          "128-239": 8414,
+          "240-254": 689230,
+          "255-255": 1032
+        },
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bbox_threshold_gt16": [
+          33,
+          24,
+          857,
+          1762
+        ],
+        "margins_threshold_gt16": {
+          "left": 33,
+          "top": 24,
+          "right": 26,
+          "bottom": 19
+        },
+        "bbox_gt0": [
+          31,
+          19,
+          871,
+          1765
+        ],
+        "interpretation": "RGB under alpha=0 is invisible and ignored. alpha=1..8 is low-opacity residue; alpha=240..254 is nearly opaque subject and is not classified as translucent missing body."
+      },
+      "fidelity_1_to_1_certified": false,
+      "animation_status": "static_only"
+    },
+    {
+      "recommendation": "candidate",
+      "visually_compared_to_reference": true,
+      "observed_facing": "left three_quarter_profile; near anatomical left arm; rifle lowered on far/right side",
+      "whole_subject_visible": true,
+      "observed_matches": [
+        "Armure ODST Raven violette et gris métal, sous-combinaison noire, casque DEMO, visière sombre violette et plastron conformes aux grandes formes.",
+        "Pose de profil trois-quarts vers la gauche, côté visible et MA5B abaissé cohérents avec la référence profil ; aucun miroir constaté.",
+        "Deux pochettes antérieures, sangles, appareil d’avant-bras, sac compact et jambes fines ODST conservés.",
+        "Casque porté, sans seconde tête ni casque additionnel ; pieds et canon intégralement visibles."
+      ],
+      "reservations": [
+        "Emblème d’épaule et petits détails de l’arme réinterprétés ; pas de certification pixel à pixel.",
+        "Le corps occupe seulement 377 px de large dans une toile de 1199 px : marges latérales très larges, à gérer avec les bornes alpha lors de l’affichage.",
+        "Traces alpha 1–8 dispersées jusqu’aux bords ; elles ne constituent pas une coupe du personnage, dont le contour significatif garde des marges.",
+        "Liseré coloré fin au bord du plastron ; vérifier lors de l’agrandissement et des déclinaisons."
+      ],
+      "recommended_usage": "Aperçu statique candidat avec bornes alpha pour dimensionnement ; conserver la pose de référence.",
+      "correction_required_before_production_animation": true,
+      "correction_summary": "Vérifier emblème, franges très faibles et petits éléments MA5B avant nouvelle pose/animation.",
+      "entity_id": "ava_lang_raven",
+      "output_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-ae9ffb8a-98a7-48e8-8c0e-fa38ffd61948.png",
+      "output_dimensions": [
+        1199,
+        1312
+      ],
+      "output_sha256": "4e7ec83f2250222befb5f9edf8e00aab99db6f09e3fb58b0e9335b3911db6ba8",
+      "output_bytes": 820845,
+      "output_mode": "RGBA",
+      "reference_files": [
+        {
+          "path": "/tmp/halo-refs-1827faf/ava_lang_raven.png",
+          "dimensions": [
+            1067,
+            2098
+          ],
+          "mode": "RGBA",
+          "sha256": "9a08a8114ba458d30b8f167a5f94a16c9c1007d59a53096ef791b85d61b9b9b7"
+        },
+        {
+          "path": "/tmp/halo-refs-1827faf/ava_lang_profile.png",
+          "dimensions": [
+            4096,
+            4096
+          ],
+          "mode": "RGBA",
+          "sha256": "157cba59629b944e2387fa896fcc67c5a19c40eed82f361ab5bc7f9d01081897"
+        }
+      ],
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zero_pixels": 1262718,
+        "full_pixels": 503,
+        "partial_pixels": 309867,
+        "histogram_bins": {
+          "0-0": 1262718,
+          "1-8": 18124,
+          "9-16": 779,
+          "17-63": 1636,
+          "64-127": 1497,
+          "128-239": 3652,
+          "240-254": 284179,
+          "255-255": 503
+        },
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bbox_threshold_gt16": [
+          424,
+          61,
+          801,
+          1265
+        ],
+        "margins_threshold_gt16": {
+          "left": 424,
+          "top": 61,
+          "right": 398,
+          "bottom": 47
+        },
+        "bbox_gt0": [
+          0,
+          21,
+          1175,
+          1312
+        ],
+        "interpretation": "RGB under alpha=0 is invisible and ignored. alpha=1..8 is low-opacity residue; alpha=240..254 is nearly opaque subject and is not classified as translucent missing body."
+      },
+      "fidelity_1_to_1_certified": false,
+      "animation_status": "static_only"
+    },
+    {
+      "recommendation": "needs_correction",
+      "visually_compared_to_reference": true,
+      "observed_facing": "right three_quarter_front; rifle aiming right; anatomical right forearm knife visible at viewer left",
+      "whole_subject_visible": true,
+      "observed_matches": [
+        "Silhouette ODST Raven bleue/noire, posture accroupie légère, casque et visière bleu sombre cohérents avec le rendu officiel.",
+        "MA5B gris/noir tenu à deux mains et couteau sur l’avant-bras droit visibles ; pas de substitution par une arme d’une autre époque.",
+        "Côtés anatomiques et angle de visée conservés ; pouches, bouclage de ceinture, genoux et bottes restent identifiables.",
+        "Sujet complet avec marges significatives : ni casque, ni canon, ni pied recadrés."
+      ],
+      "reservations": [
+        "Nappe semi-transparente réelle dans le vide sous le MA5B, au-dessus du bras gauche ; elle reste visible sur fonds noir et cyan après composition alpha correcte.",
+        "Grand halo gris/bleu spectaculaire dans l’aperçu RGBA brut majoritairement dû à des pixels d’alpha 1–3 ; ne pas le décrire comme un fond opaque.",
+        "Détails de boucle, pochettes, gravures de carénage MA5B et texture d’usure légèrement reconstruits."
+      ],
+      "alpha_issue_evidence": {
+        "coordinate_system": "pixel x,y in unscaled 1254x1254 source output",
+        "samples": [
+          {
+            "xy": [
+              785,
+              95
+            ],
+            "rgba": [
+              127,
+              127,
+              127,
+              2
+            ],
+            "meaning": "outside near helmet, almost transparent; not opaque background"
+          },
+          {
+            "xy": [
+              950,
+              130
+            ],
+            "rgba": [
+              127,
+              127,
+              127,
+              2
+            ],
+            "meaning": "above rifle, almost transparent"
+          },
+          {
+            "xy": [
+              800,
+              315
+            ],
+            "rgba": [
+              153,
+              163,
+              163,
+              25
+            ],
+            "meaning": "empty space below rifle, residual visible alpha about 9.8 percent"
+          },
+          {
+            "xy": [
+              830,
+              340
+            ],
+            "rgba": [
+              161,
+              170,
+              170,
+              30
+            ],
+            "meaning": "empty space above support arm, residual visible alpha about 11.8 percent"
+          }
+        ],
+        "verified_by": "Pillow Image.alpha_composite on solid black, white and cyan diagnostic backgrounds, then view_image. Original files unmodified."
+      },
+      "recommended_usage": "Conserver comme essai traçable ; préférer une correction du canal alpha avant livraison comme sprite propre.",
+      "correction_required_before_production_animation": true,
+      "correction_summary": "Reprendre uniquement le détourage pour éliminer la nappe entre arme et bras et résidus autour du sujet ; préserver silhouette, couleurs, arme, couteau et pose.",
+      "entity_id": "ethan_graves_raven",
+      "output_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-5ec9c2bc-e758-415a-9408-d3bef47e1cd0.png",
+      "output_dimensions": [
+        1254,
+        1254
+      ],
+      "output_sha256": "75ce92c8ba15c25ce8ce5f3dd69950f018b4e3dd6267a52b2c1742fc5b5ed990",
+      "output_bytes": 1248172,
+      "output_mode": "RGBA",
+      "reference_files": [
+        {
+          "path": "/tmp/halo-refs-1827faf/ethan_graves_raven.png",
+          "dimensions": [
+            4096,
+            4096
+          ],
+          "mode": "RGBA",
+          "sha256": "686dc7d5d51ee06c3e577a6dedf2caac4185594b2ad9a0b051ede0a4f5e95cf6"
+        }
+      ],
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zero_pixels": 1022333,
+        "full_pixels": 578,
+        "partial_pixels": 549605,
+        "histogram_bins": {
+          "0-0": 1022333,
+          "1-8": 130735,
+          "9-16": 3618,
+          "17-63": 11537,
+          "64-127": 2365,
+          "128-239": 5074,
+          "240-254": 396276,
+          "255-255": 578
+        },
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bbox_threshold_gt16": [
+          161,
+          70,
+          1188,
+          1216
+        ],
+        "margins_threshold_gt16": {
+          "left": 161,
+          "top": 70,
+          "right": 66,
+          "bottom": 38
+        },
+        "bbox_gt0": [
+          0,
+          0,
+          1234,
+          1254
+        ],
+        "interpretation": "RGB under alpha=0 is invisible and ignored. alpha=1..8 is low-opacity residue; alpha=240..254 is nearly opaque subject and is not classified as translucent missing body."
+      },
+      "fidelity_1_to_1_certified": false,
+      "animation_status": "static_only"
+    }
+  ]
+}

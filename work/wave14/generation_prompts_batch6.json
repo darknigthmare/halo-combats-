@@ -1,0 +1,22 @@
+[
+  {
+    "key": "lasky_h4_officer_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/lasky_h4_profile.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG costume sprite for Halo Combats. Depict adult Thomas Lasky in his exact Halo 4 UNSC officer uniform from this official render, not the Forward Unto Dawn cadet or Halo 5 model. Preserve the same face and short brown hair, charcoal-grey uniform, segmented front armour vest and shoulder guard, gold rank stripes and small badges, dark belt pouches, straight trousers and black shoes. Keep the standing three-quarter pose, anatomical RIGHT hand holding the silver M6H magnum lowered toward viewer LEFT; other hand relaxed. Faithfully retain all visible shapes, proportions and side-specific gear. Crisp realistic game sprite, improve clarity without changing costume. Entire head, complete pistol, hands and both shoes with at least 7% margin. Genuine transparent alpha background in all exterior and internal gaps; no white or grey backdrop, no floor, no shadow plane, no glow, words, label or frame."
+    }
+  },
+  {
+    "key": "chief_h3_markvi_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/chief_h3_pose.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG costume sprite for Halo Combats. Recreate John-117's classic HALO 3 Mark VI appearance precisely from the supplied whole-body reference. Keep this exact three-quarter ready pose, feet apart, anatomical right hand lowering the long MA5C diagonally toward viewer LEFT, left arm partly out and hand open. Preserve the olive bronze-green scratched Mark VI armour, helmet shape and gold visor, rounded angular shoulders, chest arrangement, exposed black ribbed undersuit, utility belt, thigh plates, broad kneepads and blocky boots. Prioritize the reference silhouette and visible panel layout, avoid inventing tiny decorations that the low-resolution source cannot show. Produce a crisp detailed realistic game sprite while retaining Halo 3 proportions and material colours. Do not import Halo 2 Anniversary, Halo 4, Halo 5 or Infinite armour; no extra white 117. Full figure, gun muzzle and both feet, 8% empty margin. Genuine transparent alpha background, no setting, floor, shadow, label, watermark or frame."
+    }
+  }
+]

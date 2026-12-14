@@ -1,0 +1,42 @@
+[
+  {
+    "key": "ethan_graves_raven_clean_v02",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-combats-1827faf/assets/characters_wave14/ethan_graves_raven_static_v01.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: background-extraction. Edit target is this completed Ethan Graves sprite. Make ONLY a precise transparency correction: remove the unwanted grey/blue cloud outside the character silhouette, especially the translucent triangular patch in the empty space directly below the rifle's light-grey shroud and above the supporting left arm. That space must be truly alpha zero, just like all other background regions, not grey or semi-transparent. Preserve the character, rifle, fingers, armour, pose, orientation, materials and colours exactly. Keep the existing clear margins. No added shadow, glow, floor, black/white backdrop or checkerboard. Return the same entire figure on a genuinely clean transparent alpha background with crisp natural antialiased edges. Do not redraw or alter equipment or anatomy."
+    }
+  },
+  {
+    "key": "arbiter_h2a_blur_clean_v02",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_static_v01.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: background-extraction. Edit target is this finished silver Arbiter Halo 2 Anniversary cinematic costume sprite. Remove ONLY the visible dark grey studio gradient, soft halo and floor/background. Make all spaces outside the full character silhouette genuinely transparent, including the openings between the arms and torso, between fingers and between the legs. Preserve the one complete character, exact pose, all engraved silver armour, head and mandibles, proportions, hands, toes, material colours and lighting on the figure. Keep the entire crest, fingertips and feet with the same margins. True native alpha, with no background colour, no glow, no shadow plane, no text and no checkerboard. Do not redesign any element or add weapons."
+    }
+  },
+  {
+    "key": "marcus_hudson_raven_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/marcus_hudson_raven.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG sprite for Halo Combats. Subject Marcus Hudson, specifically his Halo: Fireteam Raven ODST COMM appearance from the provided official action reference. Preserve its exact pose and anatomy: three-quarter front aimed toward image RIGHT, MA5B in both hands, knees flexed, feet apart. Keep the worn copper/orange-and-steel armour, copper helmet stripe and visor, charcoal undersuit, communication hardware in its actual side, distinct belt pouches, thigh straps, camouflage cloth, kneepads and orange shin plates. Keep the exact silver-shrouded MA5B, with small green light and black lower housing; do not replace it with a sniper. Faithful visible silhouettes, equipment asymmetries and proportions in a crisp realistic game-sprite finish. Entire head, complete weapon, hands and both boots with 7% clear margin. Genuine transparent native-alpha background INCLUDING spaces between gun, arms and torso; absolutely no translucent fog, shadow, floor, outline glow, words or frame. No invented 117 or other labels."
+    }
+  },
+  {
+    "key": "victor_ramos_raven_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/victor_ramos_raven.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG sprite for Halo Combats. Subject Victor Ramos in the exact Halo: Fireteam Raven ODST HVY configuration shown in this official reference. Faithfully preserve the full three-quarter combat stance with the anatomical left foot forward, the MA5B across chest aimed down toward image RIGHT, and both hands gripping it. Keep olive-green/steel armour, paired green helmet bands, green smoked visor, heavy shoulder caps and chest equipment, green abdomen pouches, grey camouflage thigh cloth, kneepads, green and steel shin armour, black boots and side-specific forearm gear. Match actual silhouette, armour geometry and rifle design; this is ODST equipment, not MJOLNIR. Crisp polished realistic game-sprite finish, no change of incarnation. Full helmet, entire gun muzzle, all hands and feet within 7% clear margin. True transparent alpha background including interior empty gaps. No floor, shadow, haze, glow, caption, watermark or border, and no substitution by a heavy weapon."
+    }
+  }
+]

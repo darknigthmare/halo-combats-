@@ -1,12 +1,12 @@
-# Halo Combats — V13 : nouveaux visuels, arsenal et Dernier Signal
+# Halo Combats — V14 : personnages, costumes et stages
 
-La V13 ajoute **12 PNG** issus de références inspectées, un **stand de tir à cinq équipements** et la conception de l’extension originale **Dernier Signal**. Elle reprend la dernière base réellement présente sur GitHub, V10, et conserve ses **111 PNG octet pour octet**.
+La V14 ajoute **14 PNG référencés pour 12 fiches nouvellement illustrées** : **5 personnages, 3 costumes et 4 stages**. Le catalogue atteint **137 PNG**, **105 fiches illustrées** et **151 encore sans visuel**, sur 256 fiches. Les **123 PNG présents en V13 sont conservés octet pour octet**.
 
-Le catalogue compte maintenant **256 fiches**, **123 PNG distincts**, **93 fiches illustrées** et **163 encore sans visuel**. Neuf fiches auparavant vides reçoivent une image ; Dinh et le Mammoth reçoivent des corrections. Deux versions du Chevalier sont conservées et restent à corriger. Une image disponible ne signifie pas un personnage animé terminé.
+Le lot est intégré à la [PR nº 9](https://github.com/darknigthmare/halo-combats-/pull/9), avec la production V13 déjà présente sur cette branche. L’ensemble de la PR ajoute ainsi 26 PNG par rapport à V10. Les anciens fichiers restent accessibles ; les versions les plus propres d’Ethan et de l’Arbiter sont affichées par défaut.
 
 ## Ouvrir le projet
 
-Ouvrir [index.html](index.html) depuis une copie complète du dépôt, ou lancer :
+Ouvrir [index.html](index.html) depuis une copie complète du dépôt. Le catalogue possède des données embarquées et fonctionne aussi sans serveur. Pour une consultation HTTP locale :
 
 ~~~sh
 python3 -m http.server 8080
@@ -16,48 +16,69 @@ Puis visiter [l’accueil local](http://localhost:8080/).
 
 | Entrée | Contenu |
 |---|---|
-| [Nouveautés du catalogue V13](prototype/halo_universe_v13.html#nouveautes) | Images entières, variantes, sources, réserves et filtre du dernier lot. |
-| [Stand de tir V13](prototype/halo_projectiles_v13.html) | M9, plasma, pointes, Needler et Dynamo ; collisions, stocks, recharge et effets de zone. |
-| [Dernier Signal](prototype/halo_originals_v13.html) | 50 fiches originales de conception, recherche et dossiers détaillés. |
-| [Bible active V13](docs/HALO_COMBATS_BIBLE_V13.md) | État livré, règles, suites de production et liens aux trois guides complets. |
-| [Classeur V13](docs/HALO_COMBATS_PRODUCTION_V13.xlsx) | Catalogue, nouveaux PNG, réserves et suivi séparé de l’extension originale. |
+| [Nouveautés du catalogue V14](prototype/halo_universe_v14.html#nouveautes) | Douze fiches, images entières, variantes, sources et réserves. |
+| [Bible active V14](docs/HALO_COMBATS_BIBLE_V14.md) | Incarnations, comptes, décisions de fidélité et travail restant. |
+| [Stand de tir V13](prototype/halo_projectiles_v13.html) | M9, plasma, pointes, Needler et Dynamo ; simulation déjà livrée dans cette PR. |
+| [Dernier Signal](prototype/halo_originals_v13.html) | Cinquante fiches originales de conception, recherche et dossiers détaillés. |
+| [Classeur V13 — état historique](docs/HALO_COMBATS_PRODUCTION_V13.xlsx) | Compteurs et suivi V13 ; le suivi courant V14 est dans les données et la bible ci-dessus. |
 
-## Les images produites
+## Nouveau lot visuel
 
-Agryna, Let ’Volir, Grunt Heavy Reach, Mantis Halo 4, Dynamo, pointe d’Empaleur, Guardian Halo 3 et hangar de Truth and Reconciliation rejoignent le catalogue. Dinh et le Mammoth ont de nouvelles versions. Le Chevalier dispose de deux essais : sa V02 corrige le sens de la lame, mais sa longueur et son placement restent à reprendre.
+| Groupe | Sujets |
+|---|---|
+| Personnages | Sarah Palmer Halo 4 ; Ava Lang, Ethan Graves, Marcus Hudson et Victor Ramos de Fireteam Raven. |
+| Costumes | Major et Arbiter des cinématiques Blur de Halo 2: Anniversary ; Lasky officier de Halo 4. |
+| Stages | Bibliothèque et salle de contrôle de Halo CE classique ; Metropolis et station Le Caire, zone Commons R-01, de Halo 2 classique. |
 
-La revue indépendante retient **10 candidats et 2 images à corriger**, couvrant **11 sujets distincts**. Les deux décors sont des masters aplatis en plongée. Les calques de parallaxe, vues latérales de duel et animations ne sont pas livrés.
+Les personnages et costumes sont des PNG indépendants avec transparence. Les quatre stages sont des **masters aplatis de 1672 × 941 px**, au format proche du 16:9. Les incarnations et les asymétries visibles sont comparées aux références ; les détails reconstruits restent signalés. Aucun nouveau fichier n’est certifié pixel pour pixel.
 
-Le journal conserve les **26 appels de génération**, dont **12 sorties et 14 refus**. Kelly, Romeo, le Didacte et les versions CE, Halo 2 et Halo 5 du Major tentées dans ce lot restent sans nouvelle image. Aucune référence téléchargée n’est comptée comme un sprite produit.
+Les deux fichiers supplémentaires sont les versions avant retouche d’Ethan et de l’Arbiter. Ethan V01 garde le statut **À corriger** à cause d’une zone semi-transparente sous l’arme ; V02 corrige cette zone. La V02 de l’Arbiter améliore les faibles alpha périphériques. Le sélecteur conserve les deux versions de chaque sujet et affiche le statut propre à l’image sélectionnée.
 
-## Arsenal et extension
+La revue retient **13 fichiers candidats et 1 version à corriger**. Les corps et armes des versions retenues sont entiers. Les marges de Hudson et du Major sont serrées et devront être élargies avant animation. Les stages attendent leurs calques de parallaxe, objets indépendants, collisions et adaptation à une caméra de duel.
 
-Le [guide du stand](prototype/projectiles_v13/README.md) décrit les règles exécutées, les commandes et les paramètres propres à l’adaptation 2D. Le stand possède une simulation déterministe à 60 Hz ; il demeure distinct du moteur de duel V8.
+## Fidélité et couverture restante
 
-[Dernier Signal](docs/HALO_COMBATS_ORIGINAL_EXPANSION_V13.md) documente **10 combattants, 20 arènes, 10 rôles ennemis et 10 rencontres de boss**, sur cinq actes et vingt missions. Les kits, relations, phases, déblocages et composants sont spécifiés. **290 PNG et 4 fichiers audio sont planifiés ; aucun visuel, son ou combattant jouable de cette extension n’est produit dans ce lot.**
+Les sources sont documentées dans le [dossier de références](work/wave14/reference_audit.md). Les captures de contributeurs, rendus d’artiste, kits de presse et préversions sont distingués. Une référence téléchargée ne compte jamais comme un sprite produit.
 
-## Validation reproductible
+Le [journal de génération](work/wave14/generation_results.json) contient **19 appels : 14 sorties et 5 refus du service**. Esparza, Jul ’Mdama et les costumes du Major CE, Halo 3 et Halo 5 tentés dans ce lot restent sans nouvelle image. Les références tronquées trouvées pour Yoroi/Tenrai, Eaglestrike et Cutter Halo Wars 2 ont été laissées en attente.
+
+| Catégorie | Illustrées | Sans visuel |
+|---|---:|---:|
+| Personnages | 60 | 68 |
+| Costumes | 5 | 19 |
+| Stages | 12 | 34 |
+| Boss | 22 | 12 |
+| Projectiles | 6 | 13 |
+| VFX | 0 | 5 |
+| **Total** | **105** | **151** |
+
+Le registre compte 112 œuvres ou composants, dont 50 disposent de fiches détaillées. Il ne couvre pas encore exhaustivement toutes les apparitions de Halo. Une fiche illustrée ne signifie pas un combattant animé ou jouable terminé.
+
+## Validation V14
+
+Le constructeur exige **Python 3 et Pillow** ; les tests du catalogue et de DOM utilisent Node.js et ses modules standards :
 
 ~~~sh
-python3 scripts/build_wave13.py
-node --test prototype/qa_v9/catalog.test.cjs prototype/qa_v10/catalog.test.cjs prototype/qa_v10/extensions.test.cjs prototype/qa_v13/projectiles.test.cjs prototype/qa_v13/catalog.test.cjs
-python3 work/wave13/original_validate.py
-node prototype/qa_v13/projectiles.dom.cjs
-node prototype/qa_v13/catalog.dom.cjs
-node work/wave13/original_dom_check.cjs
+python3 scripts/build_wave14.py
+node --test prototype/qa_v14/catalog.test.cjs
+node prototype/qa_v14/catalog.dom.cjs
 ~~~
 
-Les contrôles DOM utilisent un environnement simulé ; le stand ajoute un décodage PNG et une rasterisation Canvas native. Les dépendances de réception sont documentées dans leurs scripts. **Chromium n’a pas pu être lancé : aucun contrôle navigateur V13 n’est déclaré réussi.** Son exécutable manque et le téléchargement standard a retourné HTTP 403. Les résultats V10 archivés ne constituent pas une réception V13.
+La passe ciblée valide **7 tests Node, 11 contrôles DOM et 79 contrôles dans Chromium réel** : 59 en HTTP et 20 en ouverture locale hors ligne. Elle vérifie notamment le passage Ethan V02 → V01 → V02 et le changement de statut correspondant. Les identifiants, fichiers et empreintes des 123 PNG historiques sont vérifiés.
 
-La passe finale valide **88 tests Node**, **39 contrôles DOM simulé** et **31 contrôles des données originales**. Le [reçu Node complet](work/wave13/node_all_results.tap) conserve les 88 résultats ; les autres reçus sont liés depuis les guides de chaque module.
+Les vues bureau 1440 × 1000 et mobile simulée 390 × 844 n’ont présenté aucun débordement horizontal sur les parcours testés. Les quatorze images se chargent en HTTP et hors ligne. Les [rapports et quatorze captures](work/wave14/browser/) ainsi que la [synthèse finale](work/wave14/qa_summary.json) conservent les résultats, limites et empreintes.
 
-## Données et preuves
+Reçus : [tests Node](prototype/qa_v14/catalog_node_results.tap), [contrôles DOM](prototype/qa_v14/catalog_dom_results.json), [réconciliation](work/wave14/reconciliation.json). Les réceptions V13 restent datées et historiques ; elles ne sont pas déclarées réexécutées pour ce lot.
 
-- [Manifeste des PNG](data/asset_manifest_v13.json), [catalogue](data/universe_catalog_v13.json), [tâches](data/production_tasks_v13.json).
-- [Dossier de références](work/wave13/reference_audit.md), [revue indépendante](work/wave13/independent_asset_review.json), [journal de génération](work/wave13/generation_results.json).
-- [Réconciliation et empreintes](work/wave13/reconciliation.json), [contrôles V13](prototype/qa_v13/).
-- [Trois guides, 68 sections et 311 exigences](docs/HALO_COMBATS_GUIDE_INTEGRATION_V10.md), [complément d’implémentation V13](data/guide_delta_v13.json).
+## Arsenal, extension et historique
 
-Historique conservé : [README V10](README_V10.md), [bible V10](docs/HALO_COMBATS_BIBLE_V10.md), [duel V8](prototype/halo_combats_lab_v8.html), [équipes V10](prototype/halo_extensions_v10.html).
+Le [guide du stand](prototype/projectiles_v13/README.md) décrit les cinq équipements, les collisions, stocks, recharges, couverts et règles de simulation V13. Le stand possède une simulation déterministe à 60 Hz ; son raccord complet au duel reste à produire.
 
-Projet de fan non officiel. La fidélité 1:1 reste un objectif vérifié sujet par sujet ; aucun nouveau PNG n’est certifié pixel pour pixel.
+[Dernier Signal](docs/HALO_COMBATS_ORIGINAL_EXPANSION_V13.md) conserve ses **10 combattants, 20 arènes, 10 rôles ennemis et 10 rencontres de boss** en conception, avec 290 PNG et 4 fichiers audio planifiés. Le présent lot n’ajoute pas de sprite ou de mission jouable à cette extension originale.
+
+- [Manifeste V14](data/asset_manifest_v14.json), [catalogue](data/universe_catalog_v14.json), [tâches](data/production_tasks_v14.json).
+- [Références](work/wave14/reference_audit.md), [sorties et décisions](work/wave14/asset_records.json), [journal](work/wave14/generation_results.json).
+- [Bible V13](docs/HALO_COMBATS_BIBLE_V13.md), [README V13](README_V13.md), [README V10](README_V10.md).
+- [Trois guides, 68 sections et 311 exigences](docs/HALO_COMBATS_GUIDE_INTEGRATION_V10.md), [duel V8](prototype/halo_combats_lab_v8.html), [équipes V10](prototype/halo_extensions_v10.html).
+
+Projet de fan non officiel. La fidélité 1:1 reste l’objectif vérifié sujet par sujet sur des références identifiées.

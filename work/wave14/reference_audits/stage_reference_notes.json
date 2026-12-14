@@ -1,0 +1,206 @@
+{
+  "project": "Halo Combats",
+  "date": "2026-12-14",
+  "scope": "Références visuelles seulement ; aucune image de jeu produite",
+  "source_catalog": "data/universe_catalog_v13.json @ 288024afeb509be39692d033d6ec0df62c296f0f",
+  "stages": [
+    {
+      "entity_id": "st_library_ce",
+      "name": "La Bibliothèque — CE classique",
+      "source_version": "Halo: Combat Evolved classique, représentation MCC du mode classique",
+      "chosen_area": "Palier supérieur de la chambre de l’Index",
+      "primary_reference": "library_ce_floor",
+      "supporting_references": [
+        "library_ce",
+        "library_ce_bottom",
+        "library_ce_corridor"
+      ],
+      "source_class": "Captures de contributeurs pour les vues de chambre ; capture du press kit Bungie archivée pour le couloir.",
+      "visual_locks": [
+        "Chambre sombre bleu-violet, architecture anguleuse et larges cadres polygonaux évasés autour des parois.",
+        "Colonne d’énergie cyan verticale au centre, plateforme circulaire à motifs techniques, petites bornes noires inclinées autour du faisceau.",
+        "Palier sombre au premier plan, passerelle vers la plateforme, vide de part et d’autre et coursives périphériques en profondeur."
+      ],
+      "limits": [
+        "La référence principale est frontale avec perspective, pas une orthographie latérale.",
+        "La plateforme haute, son état descendu et le couloir sont des zones/états distincts : ne pas les fusionner.",
+        "Le screenshot du Moa est rejeté comme référence principale : objet MCC ajouté au premier plan et angle peu exploitable."
+      ],
+      "prompt": "Décor de combat 2D horizontal 16:9 de la Bibliothèque de Halo: Combat Evolved classique. Prendre library_ce_floor.jpg comme verrou d’architecture et de palette. Garder la colonne cyan, le disque de l’Index et ses bornes inclinées, la passerelle, les grands encadrements polygonaux et les coursives sombres. Présenter le palier existant comme surface de combat dégagée au bas de l’image, caméra proche de la hauteur des personnages. Conserver les volumes anguleux du jeu classique, sans éléments Anniversary ni Campaign Evolved. Aucun combattant, HUD, logo, texte ou nouvel objet. La vue plongeante sert seulement aux motifs du disque, pas au cadrage.",
+      "web_refs": [
+        "turn915582523view0",
+        "turn504201542view0",
+        "turn915582523view1",
+        "turn915582523view2"
+      ],
+      "references": [
+        {
+          "key": "library_ce_floor",
+          "page_url": "https://www.halopedia.org/File:Libraryon04.jpg",
+          "image_url": "https://www.halopedia.org/images/6/67/Libraryon04.jpg?65588",
+          "path": "/tmp/halo-refs-1827faf/library_ce_floor.jpg",
+          "bytes": 1520010,
+          "width": 1910,
+          "height": 1080,
+          "mode": "RGB",
+          "sha256": "92d148d022ff765ec2a1d0598064aa17d60b04c32627e29c0a265962adbbd8b0"
+        },
+        {
+          "key": "library_ce",
+          "page_url": "https://www.halopedia.org/File:HCE-LibraryIndexChamber-screen3.png",
+          "image_url": "https://www.halopedia.org/images/e/e6/HCE-LibraryIndexChamber-screen3.png?47e40",
+          "path": "/tmp/halo-refs-1827faf/library_ce.png",
+          "bytes": 1080678,
+          "width": 1278,
+          "height": 600,
+          "mode": "RGBA",
+          "sha256": "d6c28b03be33ab2386557757bb7fe0508558801d3eaade6f40d27bd06cc6eb2e"
+        },
+        {
+          "key": "library_ce_bottom",
+          "page_url": "https://www.halopedia.org/File:LibraryonAlphaHalo.jpg",
+          "image_url": "https://www.halopedia.org/images/a/ad/LibraryonAlphaHalo.jpg?83a00",
+          "path": "/tmp/halo-refs-1827faf/library_ce_bottom.jpg",
+          "bytes": 141884,
+          "width": 640,
+          "height": 480,
+          "mode": "RGB",
+          "sha256": "f1ab4240fb3c503557074c53560cfecd7dcb5a88628ad9e2c7518b2a1f2b2326"
+        },
+        {
+          "key": "library_ce_corridor",
+          "page_url": "https://www.halopedia.org/File:HCE_LibraryFight.jpg",
+          "image_url": "https://www.halopedia.org/images/4/40/HCE_LibraryFight.jpg?2db7b",
+          "path": "/tmp/halo-refs-1827faf/library_ce_corridor.jpg",
+          "bytes": 55758,
+          "width": 640,
+          "height": 480,
+          "mode": "RGB",
+          "sha256": "f5c4508e171ca9fff069559fd7805029ffe1fb862e58276bc9563342ca930413"
+        }
+      ],
+      "reference_images_inspected": true,
+      "fidelity_1_to_1_certified": false,
+      "recommended_art_status": "candidate_after_output_review"
+    },
+    {
+      "entity_id": "st_control_room_ce",
+      "name": "Vallée de la salle de contrôle",
+      "source_version": "Halo: Combat Evolved classique",
+      "chosen_area": "Vallée extérieure face à la pyramide de la salle de contrôle",
+      "primary_reference": "controlroom_ce",
+      "supporting_references": [],
+      "source_class": "Capture de contributeur Halopedia, version classique explicitement identifiée.",
+      "visual_locks": [
+        "Parois de canyon abruptes gris froid, sol enneigé et pins sombres clairsemés.",
+        "Pont de roche naturel horizontal devant la structure, distinct de la passerelle métallique centrale inclinée.",
+        "Pyramide métallique claire à plusieurs terrasses, grande nervure centrale triangulaire, colonne verticale supérieure et lueurs cyan."
+      ],
+      "limits": [
+        "Vue en légère plongée ; abaisser la caméra et élargir le sol constitue une adaptation 2D.",
+        "Sommet de la colonne partiellement hors cadre, détails arrière non visibles.",
+        "Ghosts et figurants vus dans la capture ne sont pas des éléments fixes à fusionner au décor livré."
+      ],
+      "prompt": "Décor de combat 2D horizontal 16:9 de la vallée extérieure de la salle de contrôle, Halo: Combat Evolved classique. Reprendre exactement les masses visibles de controlroom_ce.jpg : canyon enneigé, pins, pont rocheux horizontal passant devant la pyramide métallique à gradins, nervure/rampes centrales et colonne cyan. Caméra à hauteur de combat depuis le sol neigeux, avec un premier plan horizontal dégagé, architecture en arrière-plan. Respecter les surfaces simples et teintes gris froid du classique, sans structures Anniversary ni Campaign Evolved, sans nouvelle flèche. Retirer personnages et véhicules mobiles, sans changer l’organisation du site. Aucun HUD, texte ni logo.",
+      "web_refs": [
+        "turn504201542view1"
+      ],
+      "references": [
+        {
+          "key": "controlroom_ce",
+          "page_url": "https://www.halopedia.org/File:Controlroom.jpg",
+          "image_url": "https://www.halopedia.org/images/a/a0/Controlroom.jpg?7d266",
+          "path": "/tmp/halo-refs-1827faf/controlroom_ce.jpg",
+          "bytes": 2333929,
+          "width": 1920,
+          "height": 1080,
+          "mode": "RGB",
+          "sha256": "f3f54ddbeaa4f2e748bad14abdca424df4a1edcc563673b005c6a87425432b08"
+        }
+      ],
+      "reference_images_inspected": true,
+      "fidelity_1_to_1_certified": false,
+      "recommended_art_status": "candidate_after_output_review"
+    },
+    {
+      "entity_id": "st_metropolis_h2",
+      "name": "Pont de New Mombasa",
+      "source_version": "Halo 2 classique",
+      "chosen_area": "Tablier du pont 105 East au début de Metropolis",
+      "primary_reference": "metropolis_h2",
+      "supporting_references": [],
+      "source_class": "Capture de contributeur Halopedia, Halo 2 classique identifié.",
+      "visual_locks": [
+        "Ciel ocre-brun et skyline sombre de New Mombasa ; tour étroite de l’ascenseur spatial en profondeur.",
+        "Pont massif gris-beige, grande arche verticale arrondie, nombreux câbles diagonaux/haubans et glissières à panneaux rectangulaires.",
+        "Solemn Penance visible haut-gauche dans la capture, silhouette et lumière du mode classique."
+      ],
+      "limits": [
+        "Capture orientée dans l’axe du pont, pas de vue latérale de son tablier.",
+        "Une bande horizontale de combat est une composition adaptée ; les cotes, dessous du pont et faces cachées ne sont pas documentés.",
+        "Ne pas reprendre les véhicules, corps et projectiles ponctuels comme éléments permanents."
+      ],
+      "prompt": "Stage de combat 2D 16:9 sur le pont de New Mombasa 105 East de Halo 2 classique, à partir de metropolis_h2.jpg. Conserver l’arche arrondie, les câbles tendus, les glissières à panneaux, les tours massives, l’ascenseur spatial et le ciel ocre orageux. Aménager visuellement le tablier existant en premier plan comme bande de combat horizontale, architecture du pont en profondeur, caméra à hauteur humaine. Garder le style de matériaux et silhouettes du classique ; le cadrage latéral est une adaptation, pas une nouvelle architecture. Sans véhicules, figurants, corps, armes ni HUD. Le croiseur reste en lointain, sans grossissement arbitraire.",
+      "web_refs": [
+        "turn504201542view2"
+      ],
+      "references": [
+        {
+          "key": "metropolis_h2",
+          "page_url": "https://www.halopedia.org/File:H2_MombasaBridge.jpg",
+          "image_url": "https://www.halopedia.org/images/e/ee/H2_MombasaBridge.jpg?c0229",
+          "path": "/tmp/halo-refs-1827faf/metropolis_h2.jpg",
+          "bytes": 766926,
+          "width": 1600,
+          "height": 1200,
+          "mode": "RGB",
+          "sha256": "734aa9d0c6c27cbdac0b55eb221c8bfdf647177cf64c39d5e7055b2f60c0def0"
+        }
+      ],
+      "reference_images_inspected": true,
+      "fidelity_1_to_1_certified": false,
+      "recommended_art_status": "candidate_after_output_review"
+    },
+    {
+      "entity_id": "st_cairo_h2",
+      "name": "Station Le Caire",
+      "source_version": "Halo 2 classique, représentation MCC du mode classique",
+      "chosen_area": "Commons R-01 / aire de récréation arborée",
+      "primary_reference": "cairo_h2",
+      "supporting_references": [],
+      "source_class": "Image officielle du press kit MCC (comparatif E3 2014, mode classique), republiée par Halopedia avec attribution Waypoint archivée.",
+      "official_source_url": "https://web.archive.org/web/20150208062437/https://www.halowaypoint.com/en-us/games/halo-the-master-chief-collection/xbox-one",
+      "visual_locks": [
+        "Grand hall gris-brun à panneaux métalliques et piliers verticaux droits.",
+        "Bacs polygonaux foncés avec arbres fins et fougères ; coursive surélevée à garde-corps vitrés et soubassements à renforts en X.",
+        "Verrière noire étoilée en hauteur entre poutres ; éclairages blancs en bande et petites lampes murales."
+      ],
+      "limits": [
+        "Ce stage représente Commons R-01, pas les hangars ou la salle de commandement du Caire.",
+        "Le plan principal est pris en contre-plongée légère ; abaisser les convergences pour la caméra de combat est une adaptation.",
+        "Ne pas utiliser cairo_h2_support.jpg comme autre face de cette même salle : cette capture montre un autre corridor et des personnages."
+      ],
+      "prompt": "Stage de combat 2D horizontal 16:9 dans Commons R-01 de la station Le Caire, Halo 2 classique. Référence principale cairo_h2.jpg : garder les hauts panneaux gris-brun, piliers, bacs polygonaux d’arbres et fougères, passerelle vitrée aux renforts en X, plafond/verrière étoilée et luminaires blancs. Caméra à hauteur de combat, sol métallique dégagé sur toute la bande inférieure. Garder ces détails dans leurs rapports d’échelle et leur style classique, sans architecture Anniversary ni transformation en hangar. Aucun personnage, arme, interface, texte ou logo. Image entière opaque, décor maître aplati.",
+      "web_refs": [
+        "turn759399485view0"
+      ],
+      "references": [
+        {
+          "key": "cairo_h2",
+          "page_url": "https://www.halopedia.org/File:HTMCC-H2_Cairo_Habitat.jpg",
+          "image_url": "https://www.halopedia.org/images/e/e8/HTMCC-H2_Cairo_Habitat.jpg?57ceb",
+          "path": "/tmp/halo-refs-1827faf/cairo_h2.jpg",
+          "bytes": 219339,
+          "width": 1920,
+          "height": 1080,
+          "mode": "RGB",
+          "sha256": "1d62da4d8bbce8efcae080942a0fd7d80981fcf3ca15e10732e39e91349b5308"
+        }
+      ],
+      "reference_images_inspected": true,
+      "fidelity_1_to_1_certified": false,
+      "recommended_art_status": "candidate_after_output_review"
+    }
+  ],
+  "reference_only_images_not_project_assets": true
+}

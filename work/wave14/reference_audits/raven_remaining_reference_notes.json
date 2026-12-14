@@ -1,0 +1,196 @@
+{
+  "created_utc": "2026-12-14T12:42:06.795176+00:00",
+  "project": "Halo Combats",
+  "scope": "Visual references only for two catalogue entries with no assets in V13. No generated output, production asset or catalogue change is made by this report.",
+  "source_version": "Halo: Fireteam Raven (2018)",
+  "source_provenance_limit": "Kit status and original filenames verified from Halopedia metadata. Historical Waypoint forum locator retained as primary provenance, but not verified live. These are canonical rendered references, not proof of any future generated image being 1:1.",
+  "catalogue_observation": {
+    "source": "/tmp/halo-audit-1827faf/catalog.json",
+    "baseline_sha": "288024afeb509be39692d033d6ec0df62c296f0f",
+    "entries": {
+      "marcus_hudson_raven": {
+        "assets": []
+      },
+      "victor_ramos_raven": {
+        "assets": []
+      }
+    }
+  },
+  "characters": [
+    {
+      "id": "marcus_hudson_raven",
+      "display_name": "Marcus Hudson — Halo: Fireteam Raven",
+      "reference_status": "ready_for_generation",
+      "armor_variant": "ODST/COMM",
+      "weapon_exact": "MA5B assault rifle",
+      "recommended_primary_reference": "/tmp/halo-refs-1827faf/marcus_hudson_raven.png",
+      "recommended_secondary_reference": "/tmp/halo-refs-1827faf/marcus_hudson_front.png",
+      "references": [
+        {
+          "key": "marcus_hudson_raven",
+          "path": "/tmp/halo-refs-1827faf/marcus_hudson_raven.png",
+          "page": "https://www.halopedia.org/File:HFR_Hudson_Render.png",
+          "direct_image": "https://www.halopedia.org/images/3/3d/HFR_Hudson_Render.png?db7c4",
+          "dimensions": [
+            2632,
+            4096
+          ],
+          "mode": "RGBA",
+          "bytes": 7546174,
+          "sha256": "220550cb6fae1e49a36ce0ee7b6db50aaef6830bbad1e90af93c5a90a67066e7",
+          "inspection_preview": "/tmp/halo-refs-1827faf/marcus_hudson_raven_inspection.png",
+          "original_presskit_filename": "FireteamRaven_Render_SpartanHudson_Action.png",
+          "provenance": "Official Halo: Fireteam Raven community content care pack, as attributed by the Halopedia file metadata; mirrored original downloaded unchanged.",
+          "primary_source_locator": "https://www.halowaypoint.com/en-us/forums/92f069f023a1483db48c88ce05eb4ccf/topics/halo-fireteam-raven-community-content-care-pack/f38ead46-d2bd-4813-9ef3-7dd1f8c82ccf/posts",
+          "primary_source_live_checked": false,
+          "visually_inspected": true,
+          "inspection_method": "Original decoded with Pillow; 1200 px diagnostic preview viewed with view_image. Preview resizing is for inspection only; source unchanged.",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "visible_bbox_alpha_gt_0": [
+            82,
+            8,
+            2550,
+            4072
+          ]
+        },
+        {
+          "key": "marcus_hudson_front",
+          "path": "/tmp/halo-refs-1827faf/marcus_hudson_front.png",
+          "page": "https://www.halopedia.org/File:HFR_Hudson_Render_Front.png",
+          "direct_image": "https://www.halopedia.org/images/3/3a/HFR_Hudson_Render_Front.png?e280a",
+          "dimensions": [
+            1518,
+            3424
+          ],
+          "mode": "RGBA",
+          "bytes": 5062713,
+          "sha256": "cd1e0f2626025461848fb547b353b6da96d278542494694860bb21c6cb0764ad",
+          "inspection_preview": "/tmp/halo-refs-1827faf/marcus_hudson_front_inspection.png",
+          "original_presskit_filename": "FireteamRaven_Render_SpartanHudson_Pose.png",
+          "provenance": "Official Halo: Fireteam Raven community content care pack, as attributed by the Halopedia file metadata; mirrored original downloaded unchanged.",
+          "primary_source_locator": "https://www.halowaypoint.com/en-us/forums/92f069f023a1483db48c88ce05eb4ccf/topics/halo-fireteam-raven-community-content-care-pack/f38ead46-d2bd-4813-9ef3-7dd1f8c82ccf/posts",
+          "primary_source_live_checked": false,
+          "visually_inspected": true,
+          "inspection_method": "Original decoded with Pillow; 1200 px diagnostic preview viewed with view_image. Preview resizing is for inspection only; source unchanged.",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "visible_bbox_alpha_gt_0": [
+            86,
+            58,
+            1472,
+            3382
+          ]
+        }
+      ],
+      "observed_locks": [
+        "Conventional ODST human proportions: dark charcoal undersuit and worn steel grey rigid plates; weathered copper/orange helmet stripe, chest, shoulder, forearm and shin sections. Do not recolor to Ethan blue or Ramos green.",
+        "Rounded ODST helmet with central copper strip, brown/copper tinted visor and dark mechanical lower face. Slim vertical communications antenna and box on anatomical right helmet side (viewer left in frontal pose).",
+        "Front pose confirms HUDSON collar/chest nameplate, asymmetric scuffed white bird emblem on anatomical left chest, copper pectoral plates flanking dark angular central chest spine, vertical dark ammunition holders at abdomen, belt pouches and thigh straps.",
+        "Anatomical right outer forearm has a small strapped metallic blade/tool; anatomical left outer forearm has a larger rectangular panel/device. Preserve the observed asymmetry without mirroring.",
+        "Legs have grey camouflaged fabric at thighs, angular steel grey kneecaps, copper shin plates, lower knee straps and sturdy black boots. Full boots, antenna and weapon muzzle visible in both selected images.",
+        "Action pose: three-quarter front aimed toward image right; right hand at trigger, left hand supporting MA5B; feet apart and knees flexed. Weapon crosses chest and occludes nameplate/center armor.",
+        "Front pose: rifle hangs almost vertical with muzzle down from anatomical right hand (viewer left), left hand at waist; better view of chest and belt. Do not combine incompatible arm positions between the two poses.",
+        "MA5B has long bulky silver upper shroud with transverse segment lines, black lower body/grip, small green receiver light, slender upper barrel and wider lower cylindrical assembly. Retain the selected source weapon, not a sniper rifle or M90 from a different promotional vignette."
+      ],
+      "limitations": [
+        "Action source crops close to top of helmet and right weapon tip; future generation should include explicit clear transparent margins while preserving full silhouette.",
+        "Front and action references are not an orthographic turnaround; rear-only geometry is not established by these two files.",
+        "Catalogue phrase about reconnaissance is not sufficient to infer a different armor or weapon; these selected primary renders show COMM armor and MA5B."
+      ]
+    },
+    {
+      "id": "victor_ramos_raven",
+      "display_name": "Victor Ramos — Halo: Fireteam Raven",
+      "reference_status": "ready_for_generation",
+      "armor_variant": "ODST/HVY",
+      "weapon_exact": "MA5B assault rifle",
+      "recommended_primary_reference": "/tmp/halo-refs-1827faf/victor_ramos_raven.png",
+      "recommended_secondary_reference": "/tmp/halo-refs-1827faf/victor_ramos_front.png",
+      "references": [
+        {
+          "key": "victor_ramos_raven",
+          "path": "/tmp/halo-refs-1827faf/victor_ramos_raven.png",
+          "page": "https://www.halopedia.org/File:HFR_Ramos_Render.png",
+          "direct_image": "https://www.halopedia.org/images/1/1f/HFR_Ramos_Render.png?e0931",
+          "dimensions": [
+            2369,
+            3880
+          ],
+          "mode": "RGBA",
+          "bytes": 6939467,
+          "sha256": "0f408a3e6e716c1bd30a8bf0874b9dd828ea1249708079844def834608d225d0",
+          "inspection_preview": "/tmp/halo-refs-1827faf/victor_ramos_raven_inspection.png",
+          "original_presskit_filename": "FireteamRaven_Render_SpartanRamos_Action.png",
+          "provenance": "Official Halo: Fireteam Raven community content care pack, as attributed by the Halopedia file metadata; mirrored original downloaded unchanged.",
+          "primary_source_locator": "https://www.halowaypoint.com/en-us/forums/92f069f023a1483db48c88ce05eb4ccf/topics/halo-fireteam-raven-community-content-care-pack/f38ead46-d2bd-4813-9ef3-7dd1f8c82ccf/posts",
+          "primary_source_live_checked": false,
+          "visually_inspected": true,
+          "inspection_method": "Original decoded with Pillow; 1200 px diagnostic preview viewed with view_image. Preview resizing is for inspection only; source unchanged.",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "visible_bbox_alpha_gt_0": [
+            103,
+            49,
+            2305,
+            3828
+          ]
+        },
+        {
+          "key": "victor_ramos_front",
+          "path": "/tmp/halo-refs-1827faf/victor_ramos_front.png",
+          "page": "https://www.halopedia.org/File:HFR_Ramos_Render_Front.png",
+          "direct_image": "https://www.halopedia.org/images/b/b8/HFR_Ramos_Render_Front.png?decba",
+          "dimensions": [
+            1710,
+            3880
+          ],
+          "mode": "RGBA",
+          "bytes": 6247896,
+          "sha256": "b45c8431f58ef708350a6fb037c1c6bd111568ff1245eaaa1ea95156c8182b7e",
+          "inspection_preview": "/tmp/halo-refs-1827faf/victor_ramos_front_inspection.png",
+          "original_presskit_filename": "FireteamRaven_Render_SpartanRamos_Pose.png",
+          "provenance": "Official Halo: Fireteam Raven community content care pack, as attributed by the Halopedia file metadata; mirrored original downloaded unchanged.",
+          "primary_source_locator": "https://www.halowaypoint.com/en-us/forums/92f069f023a1483db48c88ce05eb4ccf/topics/halo-fireteam-raven-community-content-care-pack/f38ead46-d2bd-4813-9ef3-7dd1f8c82ccf/posts",
+          "primary_source_live_checked": false,
+          "visually_inspected": true,
+          "inspection_method": "Original decoded with Pillow; 1200 px diagnostic preview viewed with view_image. Preview resizing is for inspection only; source unchanged.",
+          "alpha_extrema": [
+            0,
+            255
+          ],
+          "visible_bbox_alpha_gt_0": [
+            79,
+            21,
+            1652,
+            3824
+          ]
+        }
+      ],
+      "observed_locks": [
+        "ODST HVY armor, olive green and weathered grey metal on black undersuit. Fullbody human proportions with heavier square shoulder/upper arm shells and chest equipment than Hudson; not MJOLNIR.",
+        "Rounded ODST helmet with two green bands separated by dark central strip, green tinted face visor, angular grey armored chin and cheek frame. No tall communications antenna as on Hudson.",
+        "Front pose reveals bulky green breastplate with paired raised grey rectangular central equipment blocks, curved segmented grey shoulder straps, green backpack rising behind shoulders and grouped green abdomen pouches beside a dark central module.",
+        "Scuffed white bird emblem on anatomical right chest is visible in front pose. Keep its placement if visible; action rifle hides much of this detail.",
+        "Large grey shoulder caps, green forearm shells, a small strapped metallic blade/tool on outer anatomical right forearm and a ribbed grey panel on outer anatomical left forearm; green gloves with black joints. Preserve source sides.",
+        "Grey camouflage thigh fabric, green side-thigh pouches/hip plates, grey angular kneecaps with green central sections, black straps near lower knees, green shin armor with long steel grey plates and dark heavy boots.",
+        "Action pose: three-quarter front toward image right, right hand trigger and left supporting MA5B; anatomical left foot (viewer right) forward and right leg bent/back. Whole body, boots and muzzle are shown.",
+        "Front pose: anatomical right hand holds MA5B vertical with muzzle above helmet on viewer left; left arm hangs alongside body. This pose exposes the plastron, side armor and forearm differences but its tall rifle changes the framing.",
+        "Exact weapon in both selected renders is MA5B with silver shroud, black lower housing and small green receiver light. HVY armor does not imply replacing it with a machine gun, launcher or shotgun."
+      ],
+      "limitations": [
+        "Gun and supporting arm occlude much of chest in action reference; use front pose only to resolve armor construction, without combining incompatible limb positions.",
+        "Front rifle extends far above head; leave full barrel and boots inside transparent margins.",
+        "No independent rear orthographic view was downloaded. Do not claim exact 360-degree reconstruction from these sources."
+      ]
+    }
+  ],
+  "no_image_generation_performed": true,
+  "no_source_images_modified": true
+}

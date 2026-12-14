@@ -1,0 +1,32 @@
+[
+  {
+    "key": "jul_mdama_h4_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/jul_mdama_h4.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG sprite for Halo Combats. Recreate Jul 'Mdama exactly in the Halo 4 incarnation seen in the supplied reference: dark midnight-blue curved Sangheili armour, pale mottled reptilian skin, four mandibles, large cyan loop-shaped crest with two upright prongs, asymmetric white Hand glyphs on the chest and shoulders, long exposed forearms, correct alien hands and digitigrade feet. Preserve the reference's near-frontal three-quarter relaxed ready stance, empty hands, proportions and plating. Render as a polished crisp realistic game sprite, clean up printed-page grain and scan joins without changing the design. Entire crest, all fingers and toes within frame with 7% margin. Transparent native-alpha background, no environment, no base, no text, no watermark, no frame. Do not mix in Halo 5 or the Arbiter's armour. No added weapon, no human hands or humanoid boots."
+    }
+  },
+  {
+    "key": "ava_lang_raven_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/ava_lang_profile.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: single full-body transparent game sprite for Halo Combats. Depict Ava Lang in the exact helmeted Halo: Fireteam Raven configuration shown in the reference image. Keep the same side/three-quarter profile facing LEFT, standing with MA5B rifle held pointing down, graphite metallic ODST DEMO helmet with violet cheek inset and smoked visor, purple/violet armour panels with fine silver edges, black undersuit, backpack, thigh holster and purple striped shins. Trace the visible armour shapes, material wear, anatomy, equipment placement and proportions faithfully from reference. Polished realistic game-sprite finish, complete figure, complete rifle, helmet and both boots. 7% clear margin around silhouette. True transparent background, no text, no environmental lighting effects, no ground or shadow, no border. Do not mirror the asymmetric equipment. Do not use any other ODST or Infinite armour."
+    }
+  },
+  {
+    "key": "ethan_graves_raven_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/ethan_graves_raven.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG sprite for Halo Combats. Recreate Ethan Graves specifically from Halo: Fireteam Raven using the supplied official render as exact appearance reference. Preserve the same three-quarter combat stance aiming to the RIGHT with the MA5B rifle, gun supported in both hands and complete barrel visible. Keep his blue steel ODST TAC armour, dark blue visor, metal helmet brow, black ribbed undersuit, asymmetric belt pouches, knife on the anatomical right forearm, backpack and distinct knee/shin plates. Carefully preserve the rifle's bulky light grey upper housing and small green light, armour geometry, proportion and side-specific gear. Crisp realistic game-sprite rendering on genuine transparent alpha background; entire helmet, rifle, fingers and both boots with 7% margin. No firing, no particles, no floor, no shadow plane, no label, no frame. Do not substitute Infinite weapons or a generic ODST."
+    }
+  }
+]

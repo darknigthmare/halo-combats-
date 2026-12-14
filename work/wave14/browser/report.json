@@ -1,0 +1,950 @@
+{
+  "date": "2026-12-14",
+  "runtime": "Playwright with actual headless Chromium /tmp/chromium",
+  "base": "http://127.0.0.1:37099",
+  "expected": {
+    "entries": 256,
+    "assets": 137,
+    "missing": 151,
+    "latest": 12
+  },
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "checks": [
+    {
+      "name": "Portal V14 main navigation",
+      "passed": true,
+      "observed": "HALO COMBATSV14"
+    },
+    {
+      "name": "Portal latest link targets V14",
+      "passed": true,
+      "observed": "prototype/halo_universe_v14.html#nouveautes"
+    },
+    {
+      "name": "Portal desktop no horizontal document overflow",
+      "passed": true,
+      "observed": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "Latest hash enables V14 filter",
+      "passed": true,
+      "observed": "http://127.0.0.1:37099/prototype/halo_universe_v14.html#nouveautes"
+    },
+    {
+      "name": "Latest card count",
+      "passed": true,
+      "observed": "12 fiches sur 256"
+    },
+    {
+      "name": "Catalog totals rendered",
+      "passed": true,
+      "observed": [
+        "256",
+        "137",
+        "151"
+      ]
+    },
+    {
+      "name": "Catalog desktop no horizontal document overflow",
+      "passed": true,
+      "observed": {
+        "width": 1440,
+        "scrollWidth": 1440
+      }
+    },
+    {
+      "name": "Preferred asset loaded: ava_lang_raven",
+      "passed": true,
+      "observed": {
+        "expected": "assets/characters_wave14/ava_lang_raven_static_v01.png",
+        "actual": "http://127.0.0.1:37099/assets/characters_wave14/ava_lang_raven_static_v01.png",
+        "selected": "0"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: ava_lang_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "ava_lang_raven",
+        "assetId": "ava_lang_raven_static_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/characters_wave14/ava_lang_raven_static_v01.png",
+        "complete": true,
+        "naturalWidth": 1199,
+        "naturalHeight": 1312,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 132.328125,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: ava_lang_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Preferred asset loaded: ethan_graves_raven",
+      "passed": true,
+      "observed": {
+        "expected": "assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+        "actual": "http://127.0.0.1:37099/assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+        "selected": "1"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: ethan_graves_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "ethan_graves_raven",
+        "assetId": "ethan_graves_raven_static_v01",
+        "status": "À corriger",
+        "src": "http://127.0.0.1:37099/assets/characters_wave14/ethan_graves_raven_static_v01.png",
+        "complete": true,
+        "naturalWidth": 1254,
+        "naturalHeight": 1254,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 110.328125,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: ethan_graves_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "À corriger",
+        "actualStatus": "À corriger"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: ethan_graves_raven_clean_v02",
+      "passed": true,
+      "observed": {
+        "entryId": "ethan_graves_raven",
+        "assetId": "ethan_graves_raven_clean_v02",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+        "complete": true,
+        "naturalWidth": 1254,
+        "naturalHeight": 1254,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 110.328125,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: ethan_graves_raven_clean_v02",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Ethan V02 to V01 to V02 badge sequence",
+      "passed": true,
+      "observed": [
+        {
+          "index": 1,
+          "badge": "Candidat",
+          "src": "../assets/characters_wave14/ethan_graves_raven_clean_v02.png"
+        },
+        {
+          "index": 0,
+          "badge": "À corriger",
+          "src": "../assets/characters_wave14/ethan_graves_raven_static_v01.png"
+        },
+        {
+          "index": 1,
+          "badge": "Candidat",
+          "src": "../assets/characters_wave14/ethan_graves_raven_clean_v02.png"
+        }
+      ]
+    },
+    {
+      "name": "Preferred asset loaded: marcus_hudson_raven",
+      "passed": true,
+      "observed": {
+        "expected": "assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+        "actual": "http://127.0.0.1:37099/assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+        "selected": "0"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: marcus_hudson_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "marcus_hudson_raven",
+        "assetId": "marcus_hudson_raven_static_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+        "complete": true,
+        "naturalWidth": 1005,
+        "naturalHeight": 1565,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 132.328125,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: marcus_hudson_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Preferred asset loaded: palmer_h4",
+      "passed": true,
+      "observed": {
+        "expected": "assets/characters_wave14/palmer_h4_static_v01.png",
+        "actual": "http://127.0.0.1:37099/assets/characters_wave14/palmer_h4_static_v01.png",
+        "selected": "0"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: palmer_h4_static_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "palmer_h4",
+        "assetId": "palmer_h4_static_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/characters_wave14/palmer_h4_static_v01.png",
+        "complete": true,
+        "naturalWidth": 883,
+        "naturalHeight": 1781,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 110,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: palmer_h4_static_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Preferred asset loaded: victor_ramos_raven",
+      "passed": true,
+      "observed": {
+        "expected": "assets/characters_wave14/victor_ramos_raven_static_v01.png",
+        "actual": "http://127.0.0.1:37099/assets/characters_wave14/victor_ramos_raven_static_v01.png",
+        "selected": "0"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: victor_ramos_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "victor_ramos_raven",
+        "assetId": "victor_ramos_raven_static_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/characters_wave14/victor_ramos_raven_static_v01.png",
+        "complete": true,
+        "naturalWidth": 980,
+        "naturalHeight": 1605,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 132.328125,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: victor_ramos_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Preferred asset loaded: chief_h2_anniversary",
+      "passed": true,
+      "observed": {
+        "expected": "assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+        "actual": "http://127.0.0.1:37099/assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+        "selected": "0"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: chief_h2a_blur_static_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "chief_h2_anniversary",
+        "assetId": "chief_h2a_blur_static_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+        "complete": true,
+        "naturalWidth": 803,
+        "naturalHeight": 1959,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 131.328125,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: chief_h2a_blur_static_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Preferred asset loaded: arbiter_h2_anniversary",
+      "passed": true,
+      "observed": {
+        "expected": "assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+        "actual": "http://127.0.0.1:37099/assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+        "selected": "1"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: arbiter_h2a_blur_static_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "arbiter_h2_anniversary",
+        "assetId": "arbiter_h2a_blur_static_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/costumes_wave14/arbiter_h2a_blur_static_v01.png",
+        "complete": true,
+        "naturalWidth": 1024,
+        "naturalHeight": 1536,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 110,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: arbiter_h2a_blur_static_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: arbiter_h2a_blur_clean_v02",
+      "passed": true,
+      "observed": {
+        "entryId": "arbiter_h2_anniversary",
+        "assetId": "arbiter_h2a_blur_clean_v02",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+        "complete": true,
+        "naturalWidth": 1024,
+        "naturalHeight": 1536,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 110,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: arbiter_h2a_blur_clean_v02",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Preferred asset loaded: costume_lasky_h4",
+      "passed": true,
+      "observed": {
+        "expected": "assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+        "actual": "http://127.0.0.1:37099/assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+        "selected": "0"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: lasky_h4_officer_static_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "costume_lasky_h4",
+        "assetId": "lasky_h4_officer_static_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+        "complete": true,
+        "naturalWidth": 877,
+        "naturalHeight": 1794,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 110,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: lasky_h4_officer_static_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Preferred asset loaded: st_library_ce",
+      "passed": true,
+      "observed": {
+        "expected": "assets/stages_wave14/library_ce_master_v01.png",
+        "actual": "http://127.0.0.1:37099/assets/stages_wave14/library_ce_master_v01.png",
+        "selected": "0"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: library_ce_master_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "st_library_ce",
+        "assetId": "library_ce_master_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/stages_wave14/library_ce_master_v01.png",
+        "complete": true,
+        "naturalWidth": 1672,
+        "naturalHeight": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 132.328125,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: library_ce_master_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Preferred asset loaded: st_metropolis_h2",
+      "passed": true,
+      "observed": {
+        "expected": "assets/stages_wave14/metropolis_h2_master_v01.png",
+        "actual": "http://127.0.0.1:37099/assets/stages_wave14/metropolis_h2_master_v01.png",
+        "selected": "0"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: metropolis_h2_master_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "st_metropolis_h2",
+        "assetId": "metropolis_h2_master_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/stages_wave14/metropolis_h2_master_v01.png",
+        "complete": true,
+        "naturalWidth": 1672,
+        "naturalHeight": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 110,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: metropolis_h2_master_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Preferred asset loaded: st_cairo_h2",
+      "passed": true,
+      "observed": {
+        "expected": "assets/stages_wave14/cairo_h2_commons_master_v01.png",
+        "actual": "http://127.0.0.1:37099/assets/stages_wave14/cairo_h2_commons_master_v01.png",
+        "selected": "0"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: cairo_h2_commons_master_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "st_cairo_h2",
+        "assetId": "cairo_h2_commons_master_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/stages_wave14/cairo_h2_commons_master_v01.png",
+        "complete": true,
+        "naturalWidth": 1672,
+        "naturalHeight": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 110,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: cairo_h2_commons_master_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Preferred asset loaded: st_control_room_ce",
+      "passed": true,
+      "observed": {
+        "expected": "assets/stages_wave14/control_room_ce_master_v01.png",
+        "actual": "http://127.0.0.1:37099/assets/stages_wave14/control_room_ce_master_v01.png",
+        "selected": "0"
+      }
+    },
+    {
+      "name": "Image shown fully without mirror: control_room_ce_master_v01",
+      "passed": true,
+      "observed": {
+        "entryId": "st_control_room_ce",
+        "assetId": "control_room_ce_master_v01",
+        "status": "Candidat",
+        "src": "http://127.0.0.1:37099/assets/stages_wave14/control_room_ce_master_v01.png",
+        "complete": true,
+        "naturalWidth": 1672,
+        "naturalHeight": 941,
+        "objectFit": "contain",
+        "transform": "none",
+        "rect": {
+          "x": 190,
+          "y": 110,
+          "width": 518.5,
+          "height": 600
+        },
+        "containedInParent": true
+      }
+    },
+    {
+      "name": "Variant badge: control_room_ce_master_v01",
+      "passed": true,
+      "observed": {
+        "expectedStatus": "Candidat",
+        "actualStatus": "Candidat"
+      }
+    },
+    {
+      "name": "Latest stages filter",
+      "passed": true,
+      "observed": "4 fiches sur 256"
+    },
+    {
+      "name": "Accent search selects Library",
+      "passed": true,
+      "observed": "1 fiche sur 256"
+    },
+    {
+      "name": "Missing total matches data",
+      "passed": true,
+      "observed": "151 fiches sur 256"
+    },
+    {
+      "name": "Portal mobile no horizontal document overflow",
+      "passed": true,
+      "observed": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "Latest mobile no horizontal document overflow",
+      "passed": true,
+      "observed": {
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "Mobile detail no horizontal overflow",
+      "passed": true,
+      "observed": {
+        "clientWidth": 370,
+        "scrollWidth": 370,
+        "width": 372,
+        "viewport": 390
+      }
+    },
+    {
+      "name": "V13 return link reaches V14: halo_projectiles_v13.html",
+      "passed": true,
+      "observed": {
+        "backLinks": 2
+      }
+    },
+    {
+      "name": "V13 return link reaches V14: halo_originals_v13.html",
+      "passed": true,
+      "observed": {
+        "backLinks": 1
+      }
+    },
+    {
+      "name": "No runtime JavaScript exceptions",
+      "passed": true,
+      "observed": []
+    },
+    {
+      "name": "No failed asset requests",
+      "passed": true,
+      "observed": []
+    },
+    {
+      "name": "No HTTP failures on visited pages",
+      "passed": true,
+      "observed": []
+    }
+  ],
+  "assets": [
+    {
+      "entryId": "ava_lang_raven",
+      "assetId": "ava_lang_raven_static_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/characters_wave14/ava_lang_raven_static_v01.png",
+      "complete": true,
+      "naturalWidth": 1199,
+      "naturalHeight": 1312,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 132.328125,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "ethan_graves_raven",
+      "assetId": "ethan_graves_raven_static_v01",
+      "status": "À corriger",
+      "src": "http://127.0.0.1:37099/assets/characters_wave14/ethan_graves_raven_static_v01.png",
+      "complete": true,
+      "naturalWidth": 1254,
+      "naturalHeight": 1254,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 110.328125,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "ethan_graves_raven",
+      "assetId": "ethan_graves_raven_clean_v02",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+      "complete": true,
+      "naturalWidth": 1254,
+      "naturalHeight": 1254,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 110.328125,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "marcus_hudson_raven",
+      "assetId": "marcus_hudson_raven_static_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+      "complete": true,
+      "naturalWidth": 1005,
+      "naturalHeight": 1565,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 132.328125,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "palmer_h4",
+      "assetId": "palmer_h4_static_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/characters_wave14/palmer_h4_static_v01.png",
+      "complete": true,
+      "naturalWidth": 883,
+      "naturalHeight": 1781,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 110,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "victor_ramos_raven",
+      "assetId": "victor_ramos_raven_static_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/characters_wave14/victor_ramos_raven_static_v01.png",
+      "complete": true,
+      "naturalWidth": 980,
+      "naturalHeight": 1605,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 132.328125,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "chief_h2_anniversary",
+      "assetId": "chief_h2a_blur_static_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+      "complete": true,
+      "naturalWidth": 803,
+      "naturalHeight": 1959,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 131.328125,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "arbiter_h2_anniversary",
+      "assetId": "arbiter_h2a_blur_static_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/costumes_wave14/arbiter_h2a_blur_static_v01.png",
+      "complete": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1536,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 110,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "arbiter_h2_anniversary",
+      "assetId": "arbiter_h2a_blur_clean_v02",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+      "complete": true,
+      "naturalWidth": 1024,
+      "naturalHeight": 1536,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 110,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "costume_lasky_h4",
+      "assetId": "lasky_h4_officer_static_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+      "complete": true,
+      "naturalWidth": 877,
+      "naturalHeight": 1794,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 110,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "st_library_ce",
+      "assetId": "library_ce_master_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/stages_wave14/library_ce_master_v01.png",
+      "complete": true,
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 132.328125,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "st_metropolis_h2",
+      "assetId": "metropolis_h2_master_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/stages_wave14/metropolis_h2_master_v01.png",
+      "complete": true,
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 110,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "st_cairo_h2",
+      "assetId": "cairo_h2_commons_master_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/stages_wave14/cairo_h2_commons_master_v01.png",
+      "complete": true,
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 110,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    },
+    {
+      "entryId": "st_control_room_ce",
+      "assetId": "control_room_ce_master_v01",
+      "status": "Candidat",
+      "src": "http://127.0.0.1:37099/assets/stages_wave14/control_room_ce_master_v01.png",
+      "complete": true,
+      "naturalWidth": 1672,
+      "naturalHeight": 941,
+      "objectFit": "contain",
+      "transform": "none",
+      "rect": {
+        "x": 190,
+        "y": 110,
+        "width": 518.5,
+        "height": 600
+      },
+      "containedInParent": true
+    }
+  ],
+  "screenshots": [
+    "/tmp/halo-v14-browser-qa/portal-desktop.png",
+    "/tmp/halo-v14-browser-qa/catalog-latest-desktop.png",
+    "/tmp/halo-v14-browser-qa/detail-ethan-v02-desktop.png",
+    "/tmp/halo-v14-browser-qa/detail-costume_lasky_h4-desktop.png",
+    "/tmp/halo-v14-browser-qa/detail-st_library_ce-desktop.png",
+    "/tmp/halo-v14-browser-qa/detail-st_metropolis_h2-desktop.png",
+    "/tmp/halo-v14-browser-qa/detail-st_cairo_h2-desktop.png",
+    "/tmp/halo-v14-browser-qa/detail-st_control_room_ce-desktop.png",
+    "/tmp/halo-v14-browser-qa/portal-mobile.png",
+    "/tmp/halo-v14-browser-qa/catalog-mobile-top.png",
+    "/tmp/halo-v14-browser-qa/catalog-stages-mobile.png",
+    "/tmp/halo-v14-browser-qa/detail-cairo-mobile.png"
+  ],
+  "browserVersion": "158.0.8127.0",
+  "passed": true
+}

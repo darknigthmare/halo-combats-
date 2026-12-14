@@ -1,0 +1,853 @@
+{
+  "wave": 14,
+  "review_date": "2026-12-14",
+  "created_utc": "2026-12-14T12:49:26.967530+00:00",
+  "reviewer": "halo_continuity — independent of image generation",
+  "scope": "Followup review of five current delivered candidates: corrected Ethan V02, Hudson V01, Chief H2A V01, Ramos V01 and corrected Arbiter H2A V02. Ethan and Arbiter V01 examined only as correction baselines.",
+  "method": [
+    "Viewed each latest output and its local reference with view_image.",
+    "Measured original RGBA pixels with Pillow/NumPy; alpha histograms, margins and thresholds.",
+    "Viewed actual alpha composites on black and cyan backgrounds. Additional white previews produced as diagnostic intermediates but not used as evidence in verdict.",
+    "Compared exact pixels and 9x9 patches in Ethan former halo regions; sampled hidden RGB in Arbiter to avoid false opaque-background interpretation.",
+    "Verified SHA256 of repository delivery files equals the reviewed generated output."
+  ],
+  "no_image_mutations": true,
+  "no_asset_records_changes": true,
+  "notes": "Only this review JSON written in repository. Scaled/composited diagnostic previews outside repo do not modify source or production images. Candidate is a static catalogue recommendation, not 1:1 certification.",
+  "summary": {
+    "reviewed_latest_outputs": 5,
+    "historical_outputs_compared": 2,
+    "candidate": 5,
+    "needs_correction": 0,
+    "certified_1_to_1": 0
+  },
+  "entries": [
+    {
+      "entity_id": "ethan_graves_raven",
+      "version": "v02",
+      "recommendation": "candidate",
+      "visually_compared_to_reference": true,
+      "whole_subject_visible": true,
+      "observed_facing": "three_quarter_front_aiming_image_right",
+      "observed_matches": [
+        "Version corrigée conserve l’ODST TAC bleu/gris, sous-combinaison noire, casque à visière bleue, sac, couteau sur avant-bras droit et MA5B de la source officielle.",
+        "Pose trois-quarts vers la droite, doigt de détente à droite anatomique et support du fusil à gauche anatomique ; tête, canon, doigts et bottes complets.",
+        "Le triangle sous le MA5B et au-dessus du bras gauche est maintenant véritablement transparent sur les compositions noire et cyan.",
+        "L’espace entre les jambes et les marges autour du casque/arme sont transparents ; aucune nappe grise visible observée."
+      ],
+      "reservations": [
+        "Plaques, rayures, doigtés et microdétails de l’arme restent réinterprétés ; fidélité globale proche mais pas certifiée pixel à pixel.",
+        "Quelques pixels alpha1 subsistent dans une petite zone au-dessus du canon ; ils ne représentent pas un halo visible ni un fond opaque."
+      ],
+      "output_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-97c67346-b0a1-4409-be66-840861672dfc.png",
+      "delivered_path": "/tmp/halo-combats-1827faf/assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+      "delivered_sha256": "b6e86e5d56b79cb616664208b114d0c53e52de211edff34fa242720f9ee0bc82",
+      "delivery_is_reviewed_output": true,
+      "output_dimensions": [
+        1254,
+        1254
+      ],
+      "output_sha256": "b6e86e5d56b79cb616664208b114d0c53e52de211edff34fa242720f9ee0bc82",
+      "output_bytes": 1112163,
+      "output_mode": "RGBA",
+      "reference_files": [
+        {
+          "path": "/tmp/halo-refs-1827faf/ethan_graves_raven.png",
+          "url": "https://www.halopedia.org/File:HFR_Ethan_Graves_render.png",
+          "dimensions": [
+            4096,
+            4096
+          ],
+          "mode": "RGBA",
+          "sha256": "686dc7d5d51ee06c3e577a6dedf2caac4185594b2ad9a0b051ede0a4f5e95cf6"
+        }
+      ],
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zero_pixels": 1137372,
+        "full_pixels": 634,
+        "partial_pixels": 434510,
+        "histogram_bins": {
+          "0-0": 1137372,
+          "1-8": 19983,
+          "9-16": 1047,
+          "17-63": 2533,
+          "64-127": 2262,
+          "128-239": 5259,
+          "240-254": 403426,
+          "255-255": 634
+        },
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bbox_gt0": [
+          0,
+          33,
+          1228,
+          1222
+        ],
+        "bbox_threshold_gt16": [
+          161,
+          68,
+          1190,
+          1217
+        ],
+        "margins_threshold_gt16": {
+          "left": 161,
+          "top": 68,
+          "right": 64,
+          "bottom": 37
+        },
+        "interpretation": "RGB under alpha=0 is invisible. Low-opacity alpha=1..8 residue is distinguished from subject clipping. Subject alpha 240..254 is nearly opaque; absence of alpha255 does not mean missing transparency or a translucent body."
+      },
+      "diagnostic_composites_viewed": [
+        "black",
+        "cyan"
+      ],
+      "recommended_usage": "Static catalogue candidate; source-linked visual reference, not a 1:1 certification or animation spritesheet.",
+      "fidelity_1_to_1_certified": false,
+      "animation_status": "static_only",
+      "correction_review": {
+        "baseline_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-5ec9c2bc-e758-415a-9408-d3bef47e1cd0.png",
+        "baseline_sha256": "75ce92c8ba15c25ce8ce5f3dd69950f018b4e3dd6267a52b2c1742fc5b5ed990",
+        "baseline_recommendation": "needs_correction",
+        "current_recommendation": "candidate",
+        "critical_pixels_before": {
+          "800,315": [
+            153,
+            163,
+            163,
+            25
+          ],
+          "830,340": [
+            161,
+            170,
+            170,
+            30
+          ],
+          "785,95": [
+            127,
+            127,
+            127,
+            2
+          ],
+          "950,130": [
+            127,
+            127,
+            127,
+            2
+          ],
+          "960,500": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "1100,200": [
+            5,
+            6,
+            6,
+            253
+          ]
+        },
+        "critical_pixels_after": {
+          "800,315": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "830,340": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "785,95": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "950,130": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "960,500": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "1100,200": [
+            9,
+            9,
+            10,
+            253
+          ]
+        },
+        "patch_measurements_before": {
+          "patches_9x9_center_xy": {
+            "800,315": {
+              "size": [
+                9,
+                9
+              ],
+              "min_alpha": 24,
+              "max_alpha": 26,
+              "nonzero_pixels": 81,
+              "mean_alpha": 24.950617283950617
+            },
+            "830,340": {
+              "size": [
+                9,
+                9
+              ],
+              "min_alpha": 29,
+              "max_alpha": 31,
+              "nonzero_pixels": 81,
+              "mean_alpha": 30.333333333333332
+            },
+            "785,95": {
+              "size": [
+                9,
+                9
+              ],
+              "min_alpha": 1,
+              "max_alpha": 3,
+              "nonzero_pixels": 81,
+              "mean_alpha": 1.7037037037037037
+            },
+            "950,130": {
+              "size": [
+                9,
+                9
+              ],
+              "min_alpha": 1,
+              "max_alpha": 2,
+              "nonzero_pixels": 81,
+              "mean_alpha": 1.4320987654320987
+            }
+          }
+        },
+        "patch_measurements_after": {
+          "patches_9x9_center_xy": {
+            "800,315": {
+              "size": [
+                9,
+                9
+              ],
+              "min_alpha": 0,
+              "max_alpha": 0,
+              "nonzero_pixels": 0,
+              "mean_alpha": 0.0
+            },
+            "830,340": {
+              "size": [
+                9,
+                9
+              ],
+              "min_alpha": 0,
+              "max_alpha": 0,
+              "nonzero_pixels": 0,
+              "mean_alpha": 0.0
+            },
+            "785,95": {
+              "size": [
+                9,
+                9
+              ],
+              "min_alpha": 0,
+              "max_alpha": 1,
+              "nonzero_pixels": 2,
+              "mean_alpha": 0.024691358024691357
+            },
+            "950,130": {
+              "size": [
+                9,
+                9
+              ],
+              "min_alpha": 0,
+              "max_alpha": 0,
+              "nonzero_pixels": 0,
+              "mean_alpha": 0.0
+            }
+          }
+        },
+        "mask_iou_alpha_gt16": 0.958227943674733,
+        "resolved": "Both former 9x9 opaque-residue patches centered at (800,315) and (830,340) are now entirely alpha0. The lower IoU includes the removed alpha25..30 contaminating patch, not just silhouette movement.",
+        "selection": "Retain clean_v02; keep static_v01 in audit history only, do not deliver it as an additional final asset."
+      }
+    },
+    {
+      "entity_id": "marcus_hudson_raven",
+      "version": "v01",
+      "recommendation": "candidate",
+      "visually_compared_to_reference": true,
+      "whole_subject_visible": true,
+      "observed_facing": "three_quarter_front_aiming_image_right",
+      "observed_matches": [
+        "ODST COMM cuivre/orange et gris sombre, visière brune et bande centrale du casque conservés.",
+        "Antenne et module radio sur le côté droit anatomique du casque (gauche de l’image), couteau/outil de l’avant-bras droit et répartition de ceinture conformes à l’orientation source.",
+        "Même pose d’action trois-quarts vers la droite ; MA5B à capot argenté avec main droite à la détente, main gauche sous le canon. Aucun remplacement par arme de reconnaissance.",
+        "Corps complet, antenne, bottes, doigts et double extrémité de l’arme visibles. Composition cyan propre sans plage de fond opaque."
+      ],
+      "reservations": [
+        "Cadrage extrêmement serré verticalement : marge significative haute 4 px et basse 8 px. Le sujet est entier, mais un espace supplémentaire sera nécessaire si cette pose sert de base à une animation.",
+        "Les rayures, l’emblème blanc du torse, les petites fixations et certains contours de bottes/MA5B sont réinterprétés.",
+        "Résidus alpha1..8 dispersés jusqu’aux bords ; les bords alpha>16 du personnage restent à l’intérieur de la toile."
+      ],
+      "output_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-fa813082-2a10-4ae6-82bb-6b3a7bef9a6e.png",
+      "delivered_path": "/tmp/halo-combats-1827faf/assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+      "delivered_sha256": "9b5e567f309969d9d46236d85e8800f1487fd5f5960160100e4cec418df04ca5",
+      "delivery_is_reviewed_output": true,
+      "output_dimensions": [
+        1005,
+        1565
+      ],
+      "output_sha256": "9b5e567f309969d9d46236d85e8800f1487fd5f5960160100e4cec418df04ca5",
+      "output_bytes": 1624445,
+      "output_mode": "RGBA",
+      "reference_files": [
+        {
+          "path": "/tmp/halo-refs-1827faf/marcus_hudson_raven.png",
+          "url": "https://www.halopedia.org/File:HFR_Hudson_Render.png",
+          "dimensions": [
+            2632,
+            4096
+          ],
+          "mode": "RGBA",
+          "sha256": "220550cb6fae1e49a36ce0ee7b6db50aaef6830bbad1e90af93c5a90a67066e7"
+        },
+        {
+          "path": "/tmp/halo-refs-1827faf/marcus_hudson_front.png",
+          "url": "https://www.halopedia.org/File:HFR_Hudson_Render_Front.png",
+          "dimensions": [
+            1518,
+            3424
+          ],
+          "mode": "RGBA",
+          "sha256": "cd1e0f2626025461848fb547b353b6da96d278542494694860bb21c6cb0764ad"
+        }
+      ],
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zero_pixels": 938112,
+        "full_pixels": 1434,
+        "partial_pixels": 633279,
+        "histogram_bins": {
+          "0-0": 938112,
+          "1-8": 19014,
+          "9-16": 877,
+          "17-63": 2630,
+          "64-127": 2422,
+          "128-239": 5583,
+          "240-254": 602753,
+          "255-255": 1434
+        },
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bbox_gt0": [
+          0,
+          0,
+          978,
+          1565
+        ],
+        "bbox_threshold_gt16": [
+          31,
+          4,
+          975,
+          1557
+        ],
+        "margins_threshold_gt16": {
+          "left": 31,
+          "top": 4,
+          "right": 30,
+          "bottom": 8
+        },
+        "interpretation": "RGB under alpha=0 is invisible. Low-opacity alpha=1..8 residue is distinguished from subject clipping. Subject alpha 240..254 is nearly opaque; absence of alpha255 does not mean missing transparency or a translucent body."
+      },
+      "diagnostic_composites_viewed": [
+        "black",
+        "cyan"
+      ],
+      "recommended_usage": "Static catalogue candidate; source-linked visual reference, not a 1:1 certification or animation spritesheet.",
+      "fidelity_1_to_1_certified": false,
+      "animation_status": "static_only"
+    },
+    {
+      "entity_id": "chief_h2_anniversary",
+      "version": "v01",
+      "recommendation": "candidate",
+      "visually_compared_to_reference": true,
+      "whole_subject_visible": true,
+      "observed_facing": "three_quarter_front_rifle_across_waist_muzzle_image_right",
+      "observed_matches": [
+        "Version Blur Halo 2 Anniversary identifiable : armure Mark VI olive usée, casque et mentonnière classiques, visière or, épaules larges, gros blocs de genoux et semelles.",
+        "BR55 noir avec optique supérieure, poignée et rangées d’évidements triangulaires ; pose et côtés des mains proches du rendu source.",
+        "Casque, bottes et canon entiers. Pas de numéro 117 ajouté sur le torse ni de mélange avec l’armure GEN2 H5.",
+        "Contours significatifs propres sur fond noir/cyan ; les poches transparentes autour de l’arme et du cou ne comportent pas de fond opaque."
+      ],
+      "reservations": [
+        "Marge latérale très serrée : gauche 6 px, droite 4 px au seuil alpha>16. Le canon et le coude restent entiers ; prévoir plus de marge avant animation ou filtrage étendu.",
+        "Proportions et gravures/chips légèrement réinterprétés ; les détails exacts de visière et du mécanisme interne du BR55 ne sont pas certifiés.",
+        "Quelques pixels alpha1..8 atteignent les bords de toile. Le bbox alpha0 seul ne doit pas servir à déclarer le personnage coupé."
+      ],
+      "output_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-3e04dc19-0a60-4c6e-98ca-8041a278774c.png",
+      "delivered_path": "/tmp/halo-combats-1827faf/assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+      "delivered_sha256": "91acdff4bbc8fa914118acdf5978e6b2eb66df87d1526fc872b97f615ccfda1b",
+      "delivery_is_reviewed_output": true,
+      "output_dimensions": [
+        803,
+        1959
+      ],
+      "output_sha256": "91acdff4bbc8fa914118acdf5978e6b2eb66df87d1526fc872b97f615ccfda1b",
+      "output_bytes": 1997666,
+      "output_mode": "RGBA",
+      "reference_files": [
+        {
+          "path": "/tmp/halo-refs-1827faf/chief_h2_anniversary.png",
+          "url": "https://www.halopedia.org/File:H2A_MC_FullBody_Render.png",
+          "dimensions": [
+            614,
+            1399
+          ],
+          "mode": "RGBA",
+          "sha256": "91a82469b2d588493879063b47eacb93b5370263f08ec92fa0da25da29c0caaa"
+        }
+      ],
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zero_pixels": 701752,
+        "full_pixels": 750,
+        "partial_pixels": 870575,
+        "histogram_bins": {
+          "0-0": 701752,
+          "1-8": 30963,
+          "9-16": 1177,
+          "17-63": 3615,
+          "64-127": 3115,
+          "128-239": 7491,
+          "240-254": 824214,
+          "255-255": 750
+        },
+        "corner_alpha": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "bbox_gt0": [
+          0,
+          0,
+          803,
+          1959
+        ],
+        "bbox_threshold_gt16": [
+          6,
+          11,
+          799,
+          1926
+        ],
+        "margins_threshold_gt16": {
+          "left": 6,
+          "top": 11,
+          "right": 4,
+          "bottom": 33
+        },
+        "interpretation": "RGB under alpha=0 is invisible. Low-opacity alpha=1..8 residue is distinguished from subject clipping. Subject alpha 240..254 is nearly opaque; absence of alpha255 does not mean missing transparency or a translucent body."
+      },
+      "diagnostic_composites_viewed": [
+        "black",
+        "cyan"
+      ],
+      "recommended_usage": "Static catalogue candidate; source-linked visual reference, not a 1:1 certification or animation spritesheet.",
+      "fidelity_1_to_1_certified": false,
+      "animation_status": "static_only"
+    },
+    {
+      "entity_id": "victor_ramos_raven",
+      "version": "v01",
+      "recommendation": "candidate",
+      "visually_compared_to_reference": true,
+      "whole_subject_visible": true,
+      "observed_facing": "three_quarter_front_moving_image_right",
+      "observed_matches": [
+        "ODST HVY vert/gris et sous-combinaison noire conservés, casque avec double bande verte et visière verte, épaulières plus lourdes et sac derrière les épaules.",
+        "Même pose d’action : jambe gauche anatomique avancée, droite fléchie/reculée, MA5B maintenu par les deux mains dans la même orientation que la source.",
+        "Couteau/outil sur avant-bras droit, panneau sur avant-bras gauche, grandes poches vertes de ventre/cuisses, genoux gris à centre vert et longues plaques tibiales cohérents.",
+        "Silhouette complète avec pieds, mains et canon visibles ; les compositions réelles noire/cyan ne montrent pas de fond résiduel opaque."
+      ],
+      "reservations": [
+        "Les petits détails des gants, plaques, sangles et du fusil diffèrent de la source ; motif camouflage et usure réinterprétés.",
+        "Le cadrage reste serré (haut 19 px, droite 24 px, bas 22 px). Pas de coupe visible, mais marge limitée pour mouvement.",
+        "Comme dans la source action, le MA5B masque une partie du plastron : ne pas considérer cette pose comme validation de toute sa géométrie."
+      ],
+      "output_path": "/tmp/halo-combats-1827faf/assets/characters_wave14/victor_ramos_raven_static_v01.png",
+      "delivered_path": "/tmp/halo-combats-1827faf/assets/characters_wave14/victor_ramos_raven_static_v01.png",
+      "delivered_sha256": "b1b6bcd1e30b913aa2e96b72b837906aed403357fe10258f47a91e3a42b09117",
+      "delivery_is_reviewed_output": true,
+      "output_dimensions": [
+        980,
+        1605
+      ],
+      "output_sha256": "b1b6bcd1e30b913aa2e96b72b837906aed403357fe10258f47a91e3a42b09117",
+      "output_bytes": 1764766,
+      "output_mode": "RGBA",
+      "reference_files": [
+        {
+          "path": "/tmp/halo-refs-1827faf/victor_ramos_raven.png",
+          "url": "https://www.halopedia.org/File:HFR_Ramos_Render.png",
+          "dimensions": [
+            2369,
+            3880
+          ],
+          "mode": "RGBA",
+          "sha256": "0f408a3e6e716c1bd30a8bf0874b9dd828ea1249708079844def834608d225d0"
+        },
+        {
+          "path": "/tmp/halo-refs-1827faf/victor_ramos_front.png",
+          "url": "https://www.halopedia.org/File:HFR_Ramos_Render_Front.png",
+          "dimensions": [
+            1710,
+            3880
+          ],
+          "mode": "RGBA",
+          "sha256": "b45c8431f58ef708350a6fb037c1c6bd111568ff1245eaaa1ea95156c8182b7e"
+        }
+      ],
+      "alpha": {
+        "range": [
+          0,
+          255
+        ],
+        "zero_pixels": 708681,
+        "full_pixels": 421,
+        "partial_pixels": 863798,
+        "histogram_bins": {
+          "0-0": 708681,
+          "1-8": 239201,
+          "9-16": 2595,
+          "17-63": 3061,
+          "64-127": 2445,
+          "128-239": 6504,
+          "240-254": 609992,
+          "255-255": 421
+        },
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bbox_gt0": [
+          0,
+          0,
+          980,
+          1605
+        ],
+        "bbox_threshold_gt16": [
+          40,
+          19,
+          956,
+          1583
+        ],
+        "margins_threshold_gt16": {
+          "left": 40,
+          "top": 19,
+          "right": 24,
+          "bottom": 22
+        },
+        "interpretation": "RGB under alpha=0 is invisible. Low-opacity alpha=1..8 residue is distinguished from subject clipping. Subject alpha 240..254 is nearly opaque; absence of alpha255 does not mean missing transparency or a translucent body."
+      },
+      "diagnostic_composites_viewed": [
+        "black",
+        "cyan"
+      ],
+      "recommended_usage": "Static catalogue candidate; source-linked visual reference, not a 1:1 certification or animation spritesheet.",
+      "fidelity_1_to_1_certified": false,
+      "animation_status": "static_only"
+    },
+    {
+      "entity_id": "arbiter_h2_anniversary",
+      "version": "v02",
+      "recommendation": "candidate",
+      "visually_compared_to_reference": true,
+      "whole_subject_visible": true,
+      "observed_facing": "three_quarter_front_empty_hands_spread",
+      "observed_matches": [
+        "Silhouette Blur Halo 2 Anniversary identifiable : casque pointu, quatre mandibules, yeux jaunes, plaques d’argent gravées sur sous-combinaison sombre écailleuse.",
+        "Épaules asymétriques en perspective, ailerons du torse, lames d’armure superposées aux avant-bras, mains griffues ouvertes et pieds digitigrades fendus conservés.",
+        "Pose trois-quarts, mains vides et doigts/pieds entiers. Pas d’épée ajoutée, pas de titre/logo/fond de la planche artiste repris en pixels visibles.",
+        "Compositions sur fonds noir et cyan propres. La grande zone grise perçue dans certains aperçus provient de RGB cachés sous alpha0, et ne constitue pas un fond opaque."
+      ],
+      "reservations": [
+        "Le matériau paraît plus clair/brillant que dans la planche source ; motifs gravés et détails de visage sont reconstruits et ne constituent pas une copie 1:1 vérifiée.",
+        "La planche source a une définition limitée par vue : certains petits dessins de plaques ne permettent pas une certification exacte.",
+        "Alpha maximal 254 et médiane du corps 253 : transparence fonctionnelle normale, différence d’opacité très faible ; ne pas rejeter pour absence de pixels alpha255."
+      ],
+      "output_path": "/tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+      "delivered_path": "/tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+      "delivered_sha256": "424cdddda36dae477cf104601f009054e52930e22e1473a5deb672dd9401ae9b",
+      "delivery_is_reviewed_output": true,
+      "output_dimensions": [
+        1024,
+        1536
+      ],
+      "output_sha256": "424cdddda36dae477cf104601f009054e52930e22e1473a5deb672dd9401ae9b",
+      "output_bytes": 2218429,
+      "output_mode": "RGBA",
+      "reference_files": [
+        {
+          "path": "/tmp/halo-refs-1827faf/arbiter_h2_anniversary.jpg",
+          "url": "https://www.halopedia.org/File:H2A-ArbiterThelVadam-Render.jpg",
+          "dimensions": [
+            1420,
+            800
+          ],
+          "mode": "RGB",
+          "sha256": "6fe188aaccee0fbd4e0ea8424d90e3aa3918ce2274078ed940ebe0ae12a8f30b"
+        }
+      ],
+      "alpha": {
+        "range": [
+          0,
+          254
+        ],
+        "zero_pixels": 1042064,
+        "full_pixels": 0,
+        "partial_pixels": 530800,
+        "histogram_bins": {
+          "0-0": 1042064,
+          "1-8": 25817,
+          "9-16": 1197,
+          "17-63": 3117,
+          "64-127": 2741,
+          "128-239": 6923,
+          "240-254": 491005,
+          "255-255": 0
+        },
+        "corner_alpha": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "bbox_gt0": [
+          33,
+          49,
+          996,
+          1477
+        ],
+        "bbox_threshold_gt16": [
+          36,
+          55,
+          994,
+          1475
+        ],
+        "margins_threshold_gt16": {
+          "left": 36,
+          "top": 55,
+          "right": 30,
+          "bottom": 61
+        },
+        "interpretation": "RGB under alpha=0 is invisible. Low-opacity alpha=1..8 residue is distinguished from subject clipping. Subject alpha 240..254 is nearly opaque; absence of alpha255 does not mean missing transparency or a translucent body."
+      },
+      "diagnostic_composites_viewed": [
+        "black",
+        "cyan"
+      ],
+      "recommended_usage": "Static catalogue candidate; source-linked visual reference, not a 1:1 certification or animation spritesheet.",
+      "fidelity_1_to_1_certified": false,
+      "animation_status": "static_only",
+      "correction_review": {
+        "baseline_path": "/tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_static_v01.png",
+        "baseline_sha256": "6c14d5840f12b620314e006797257a2579d227c3edd58e5c66426119616c63d2",
+        "baseline_actual_alpha": {
+          "range": [
+            0,
+            254
+          ],
+          "zero_pixels": 1026795,
+          "full_pixels": 0,
+          "partial_pixels": 546069,
+          "histogram_bins": {
+            "0-0": 1026795,
+            "1-8": 42743,
+            "9-16": 1371,
+            "17-63": 3278,
+            "64-127": 2755,
+            "128-239": 7162,
+            "240-254": 488760,
+            "255-255": 0
+          },
+          "corner_alpha": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "bbox_gt0": [
+            0,
+            49,
+            1010,
+            1536
+          ],
+          "bbox_threshold_gt16": [
+            37,
+            56,
+            994,
+            1473
+          ],
+          "margins_threshold_gt16": {
+            "left": 37,
+            "top": 56,
+            "right": 30,
+            "bottom": 63
+          },
+          "interpretation": "RGB under alpha=0 is invisible. Low-opacity alpha=1..8 residue is distinguished from subject clipping. Subject alpha 240..254 is nearly opaque; absence of alpha255 does not mean missing transparency or a translucent body."
+        },
+        "baseline_hidden_rgb_examples": {
+          "hidden_grey_examples": [
+            {
+              "xy": [
+                632,
+                97
+              ],
+              "rgba": [
+                85,
+                83,
+                81,
+                0
+              ]
+            },
+            {
+              "xy": [
+                75,
+                619
+              ],
+              "rgba": [
+                86,
+                86,
+                86,
+                0
+              ]
+            },
+            {
+              "xy": [
+                361,
+                919
+              ],
+              "rgba": [
+                94,
+                93,
+                93,
+                0
+              ]
+            },
+            {
+              "xy": [
+                270,
+                1290
+              ],
+              "rgba": [
+                99,
+                98,
+                96,
+                0
+              ]
+            }
+          ],
+          "alpha_median_where_gt127": 253.0,
+          "alpha_mode": 253
+        },
+        "current_hidden_rgb_examples": {
+          "hidden_grey_examples": [
+            {
+              "xy": [
+                566,
+                58
+              ],
+              "rgba": [
+                89,
+                85,
+                81,
+                0
+              ]
+            },
+            {
+              "xy": [
+                370,
+                569
+              ],
+              "rgba": [
+                96,
+                93,
+                90,
+                0
+              ]
+            },
+            {
+              "xy": [
+                335,
+                833
+              ],
+              "rgba": [
+                92,
+                90,
+                88,
+                0
+              ]
+            },
+            {
+              "xy": [
+                579,
+                1243
+              ],
+              "rgba": [
+                113,
+                109,
+                106,
+                0
+              ]
+            }
+          ],
+          "alpha_median_where_gt127": 253.0,
+          "alpha_mode": 253
+        },
+        "mask_iou_alpha_gt16": 0.9840818299286849,
+        "finding": "Both V01 and V02 have a largely alpha0 background; do not describe V01 as carrying an opaque grey background. V02 removes weak outer residues and slightly changes edge/detail pixels while retaining the silhouette.",
+        "selection": "Retain clean_v02 as latest reviewed version. Keep static_v01 as an auditable intermediate only; no deletion made."
+      }
+    }
+  ],
+  "preferred_latest_delivery_paths": [
+    "/tmp/halo-combats-1827faf/assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+    "/tmp/halo-combats-1827faf/assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+    "/tmp/halo-combats-1827faf/assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+    "/tmp/halo-combats-1827faf/assets/characters_wave14/victor_ramos_raven_static_v01.png",
+    "/tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png"
+  ],
+  "superseded_history_only": [
+    "/tmp/halo-combats-1827faf/assets/characters_wave14/ethan_graves_raven_static_v01.png",
+    "/tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_static_v01.png"
+  ]
+}
