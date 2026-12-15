@@ -188,3 +188,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### File de production vérifiable
 
 [File JSON de production](../data/franchise_production_queue_v16.json) : 133 tâches correspondant aux fiches historiques sans visuel, dont 124 avec URL de référence déclarée et neuf sans URL ; 70 rapprochements même œuvre à examiner, dont 26 pointent vers au moins une fiche illustrée. Les URL héritées ne sont pas déclarées vérifiées. Chaque tâche conserve son identifiant historique, ses livrables par catégorie et ses états indépendants. Aucun rapprochement promu automatiquement.
+
+### Lot 06 — références des stages
+
+[Neuf dossiers de références](HALO_COMBATS_REFERENCES_STAGES_V16_LOT06.md) : deux pages de contexte consultées (Pillar of Autumn CE et Zeta Halo), sept pistes à vérifier. La file de production V2 distingue les URL héritées des nouvelles pistes. Recovery est la mission principale associée au lieu The Tower ; ne pas compter les deux comme missions indépendantes. Les neuf dossiers nécessitent encore une caméra et une référence visuelle précises. Aucun nouveau PNG.
