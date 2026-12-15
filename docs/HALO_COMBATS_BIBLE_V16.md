@@ -168,3 +168,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Recensement technique — lot 03
 
 [450 lignes supplémentaires](HALO_COMBATS_RECENSEMENT_V16_LOT03.md) : armures, capacités, équipements, vaisseaux, classes navales, créatures, projectiles par jeu, accessoires et HUD. Cinq rapprochements textuels même œuvre, quatre autres œuvres, 441 à rapprocher. Total des trois lots : 1 578 lignes de travail avant déduplication et vérification canonique. Les critères de production séparent pièces, effets, collisions, animations et intégration.
+
+### Variantes et œuvres secondaires — lot 04
+
+[352 lignes supplémentaires](HALO_COMBATS_RECENSEMENT_V16_LOT04.md) : armures Halo 5, REQ, cartes, spin-offs, romans, comics et prototypes Digsite. Trois correspondances textuelles même œuvre, 45 autres œuvres, 304 à rapprocher. Total brut des quatre lots : 1 930 lignes, avant déduplication et vérification. Les prototypes restent séparés du canon ; les variantes REQ nécessitent contrôle de géométrie et comportement.
