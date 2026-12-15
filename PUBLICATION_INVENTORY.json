@@ -173,6 +173,16 @@
   "checksum_policy": "SHA-256 of Git-visible deliverable files, excluding this inventory and SHA256SUMS.txt to avoid recursion.",
   "files": [
     {
+      "path": ".agents/skills/caveman/SKILL.md",
+      "bytes": 4678,
+      "sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b"
+    },
+    {
+      "path": ".agents/skills/claude-mem/SKILL.md",
+      "bytes": 9473,
+      "sha256": "121b1af345e8bbd82d1b5a1f3ab433a81b44dea316aeb32e04151cf3eba1da67"
+    },
+    {
       "path": ".agents/skills/obscura/LICENSE",
       "bytes": 11324,
       "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a"
@@ -183,6 +193,11 @@
       "sha256": "2ab71d43ffa87c4d0fa0efcd895258a7319592f4949bf18a2294a9953ad9a065"
     },
     {
+      "path": ".agents/skills/ponytail/SKILL.md",
+      "bytes": 3496,
+      "sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509"
+    },
+    {
       "path": ".ai-tools/.gitignore",
       "bytes": 23,
       "sha256": "6feaded4e28ea86e001a6751b4e3d960e8b7c31b9616ff9936b79297086e809b"
@@ -191,6 +206,41 @@
       "path": ".ai-tools/README.md",
       "bytes": 12174,
       "sha256": "518ee93aab27bb8c9ad58478a14ff5db6b24bfbcf0c1346dbd7e5b4fefd0176e"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/README.md",
+      "bytes": 2350,
+      "sha256": "e10e243ef168649e30d16fb4abcff722f2e36c39996c823529d1b6d66bc8fc13"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/caveman/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/caveman/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "5eb826cd03151bcc7cce3f80d40e87733237fedfc6c36d6908aca5fd650a0bdb"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/caveman/NOTICE",
+      "bytes": 2456,
+      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/claude-mem/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/claude-mem/NOTICE",
+      "bytes": 242,
+      "sha256": "35003c303ee484c77872fd45eb5d590ce679d1ae7ac5bb672d33069cca66685b"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/ponytail/LICENSE",
+      "bytes": 1071,
+      "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
     },
     {
       "path": ".ai-tools/obscura/README.md",
@@ -218,6 +268,16 @@
       "sha256": "fae354f034e04c63747eff525376fdd6e174e87851e73f6ad2101367c7037b75"
     },
     {
+      "path": ".claude/skills/caveman/SKILL.md",
+      "bytes": 4678,
+      "sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b"
+    },
+    {
+      "path": ".claude/skills/claude-mem/SKILL.md",
+      "bytes": 9473,
+      "sha256": "121b1af345e8bbd82d1b5a1f3ab433a81b44dea316aeb32e04151cf3eba1da67"
+    },
+    {
       "path": ".claude/skills/obscura/LICENSE",
       "bytes": 11324,
       "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a"
@@ -228,19 +288,24 @@
       "sha256": "2ab71d43ffa87c4d0fa0efcd895258a7319592f4949bf18a2294a9953ad9a065"
     },
     {
+      "path": ".claude/skills/ponytail/SKILL.md",
+      "bytes": 3496,
+      "sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509"
+    },
+    {
       "path": ".gitignore",
       "bytes": 240,
       "sha256": "e9e06ca50462974d64989ca6f7c4951c52c47c8dbd0501960770370909b3f9e3"
     },
     {
       "path": "AGENTS.md",
-      "bytes": 1546,
-      "sha256": "3e81466d4fd424c4391f480ba4b82683e4a6fd4423974138fadc4269a388854a"
+      "bytes": 2375,
+      "sha256": "86ad57bdda809030e22fbcf056c5b2609f0498024e6f4b2dcae8821d04a065a6"
     },
     {
       "path": "CLAUDE.md",
-      "bytes": 695,
-      "sha256": "7b05a38d786af6850a14a1c768a2b2665726f0ab7503a40830e6c5c792202987"
+      "bytes": 1524,
+      "sha256": "41d5bbb33370132a0671b61cab3e479f4b6190b0d3a6544c25bf9ef8144ec93d"
     },
     {
       "path": "README.md",
