@@ -184,3 +184,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 05 — ouverture des œuvres non couvertes
 
 [Annexe lot 05](HALO_COMBATS_RECENSEMENT_V16_LOT05.md) : 99 lignes sur les 27 œuvres auparavant sans fiche ni ligne, dont 14 tâches documentaires et 85 pistes non vérifiées. Le registre JSON version 2 atteint 2 029 lignes et 96 œuvres avec lignes d'audit ; les 16 autres disposent de fiches historiques. Les 112 œuvres ont ainsi un point de suivi, non une couverture exhaustive. Le tableau de triage précédent reste un instantané des quatre premiers lots. Les compilations et rééditions doivent être reliées aux sources sans duplication. Aucun nouveau manque visuel confirmé.
+
+### File de production vérifiable
+
+[File JSON de production](../data/franchise_production_queue_v16.json) : 133 tâches correspondant aux fiches historiques sans visuel, dont 124 avec URL de référence déclarée et neuf sans URL ; 70 rapprochements même œuvre à examiner, dont 26 pointent vers au moins une fiche illustrée. Les URL héritées ne sont pas déclarées vérifiées. Chaque tâche conserve son identifiant historique, ses livrables par catégorie et ses états indépendants. Aucun rapprochement promu automatiquement.
