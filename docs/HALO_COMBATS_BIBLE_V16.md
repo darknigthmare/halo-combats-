@@ -172,3 +172,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Variantes et œuvres secondaires — lot 04
 
 [352 lignes supplémentaires](HALO_COMBATS_RECENSEMENT_V16_LOT04.md) : armures Halo 5, REQ, cartes, spin-offs, romans, comics et prototypes Digsite. Trois correspondances textuelles même œuvre, 45 autres œuvres, 304 à rapprocher. Total brut des quatre lots : 1 930 lignes, avant déduplication et vérification. Les prototypes restent séparés du canon ; les variantes REQ nécessitent contrôle de géométrie et comportement.
+
+### Réconciliation inter-lots
+
+[Contrôle nominatif initial](HALO_COMBATS_RECONCILIATION_LOTS_V16.md) : 1 930 lignes relues depuis GitHub, aucune répétition exacte œuvre/catégorie/libellé, dix collisions normalisées œuvre/libellé entre catégories. Aucun retrait automatique ; alias et références à contrôler.
