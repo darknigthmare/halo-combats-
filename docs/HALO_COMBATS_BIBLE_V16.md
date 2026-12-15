@@ -160,3 +160,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Recensement nominatif des jeux — lot 01
 
 [629 lignes de recensement](HALO_COMBATS_RECENSEMENT_JEUX_V16_LOT01.md) : missions, cartes, ennemis, cibles prioritaires, véhicules et armes. Dix correspondances textuelles exactes ; 619 lignes à rapprocher des alias et incarnations avant toute déclaration de manque. Aucun changement de statut des 256 fiches existantes.
+
+### Recensement complémentaire — lot 02
+
+[499 lignes supplémentaires](HALO_COMBATS_RECENSEMENT_V16_LOT02.md) : romans, comics, films, Silver Timeline, cartes H5/Infinite, armes Reach/H4/H5 et unités RTS. 44 correspondances même œuvre, 99 autres incarnations, 356 rapprochements manuels. Les deux lots totalisent 1 128 lignes de travail, non dédupliquées entre lots et non certifiées exhaustives. Les sources individuelles restent à contrôler.
