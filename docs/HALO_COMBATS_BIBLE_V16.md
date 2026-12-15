@@ -164,3 +164,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Recensement complémentaire — lot 02
 
 [499 lignes supplémentaires](HALO_COMBATS_RECENSEMENT_V16_LOT02.md) : romans, comics, films, Silver Timeline, cartes H5/Infinite, armes Reach/H4/H5 et unités RTS. 44 correspondances même œuvre, 99 autres incarnations, 356 rapprochements manuels. Les deux lots totalisent 1 128 lignes de travail, non dédupliquées entre lots et non certifiées exhaustives. Les sources individuelles restent à contrôler.
+
+### Recensement technique — lot 03
+
+[450 lignes supplémentaires](HALO_COMBATS_RECENSEMENT_V16_LOT03.md) : armures, capacités, équipements, vaisseaux, classes navales, créatures, projectiles par jeu, accessoires et HUD. Cinq rapprochements textuels même œuvre, quatre autres œuvres, 441 à rapprocher. Total des trois lots : 1 578 lignes de travail avant déduplication et vérification canonique. Les critères de production séparent pièces, effets, collisions, animations et intégration.
