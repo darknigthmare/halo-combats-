@@ -152,3 +152,7 @@ Le parcours vise l’accueil, les neuf fiches récentes, les dix nouveaux PNG, l
 Les [données V16](../data/universe_catalog_v16.json), le [manifeste](../data/asset_manifest_v16.json), les [tâches](../data/production_tasks_v16.json), les [records](../work/wave16/asset_records.json) et la [réconciliation](../work/wave16/reconciliation.json) constituent l’état courant. **Neuf fichiers sont candidats et une version est à corriger ; aucune fidélité intégrale 1:1 n’est certifiée.**
 
 Projet de fan non officiel. La fidélité 1:1 demeure l’objectif de production, évalué sur les références identifiées, sujet par sujet.
+
+## 9. Inventaire de production et audit franchise
+
+Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les 256 fiches avec présence visuelle et statut, les 112 œuvres et les axes de recherche des éléments non catalogués. L’exhaustivité de la franchise reste à établir.
