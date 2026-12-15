@@ -176,3 +176,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Réconciliation inter-lots
 
 [Contrôle nominatif initial](HALO_COMBATS_RECONCILIATION_LOTS_V16.md) : 1 930 lignes relues depuis GitHub, aucune répétition exacte œuvre/catégorie/libellé, dix collisions normalisées œuvre/libellé entre catégories. Aucun retrait automatique ; alias et références à contrôler.
+
+### Registre de production et triage
+
+[Registre JSON](../data/franchise_audit_register_v16.json) : 1 930 identifiants uniques, 69 œuvres avec lignes nouvelles, 70 candidats même œuvre, 178 autres œuvres et 1 682 non résolus. [Tableau de triage](HALO_COMBATS_TRIAGE_FRANCHISE_V16.md) : 112 œuvres, 27 sans fiche historique ni ligne nouvelle, et liste des 133 manquants visuels historiques. Les statuts canonique, visuel et fidélité des nouvelles lignes restent non vérifiés ; aucune promotion automatique au catalogue actif.
