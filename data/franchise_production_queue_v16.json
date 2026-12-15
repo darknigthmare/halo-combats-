@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "base": "V16",
   "scope": "Confirmed catalogue gaps and candidate review queue; no automatic promotion",
   "tasks": [
@@ -2169,14 +2169,21 @@
       "status": "missing_visual_catalogue",
       "references": [],
       "reference_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
-      "reference_review": "required",
+      "reference_review": "exact_camera_and_visual_required",
       "deliverables": [
         "master",
         "parallax_layers",
         "collision_layout"
       ],
       "fidelity": "unverified",
-      "integration": "not_verified"
+      "integration": "not_verified",
+      "reference_candidates": [
+        {
+          "label": "Requiem",
+          "url": "https://www.halopedia.org/Requiem_(level)",
+          "status": "unverified_locator"
+        }
+      ]
     },
     {
       "id": "visual-st_ark_hw2",
@@ -2187,14 +2194,21 @@
       "status": "missing_visual_catalogue",
       "references": [],
       "reference_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
-      "reference_review": "required",
+      "reference_review": "exact_camera_and_visual_required",
       "deliverables": [
         "master",
         "parallax_layers",
         "collision_layout"
       ],
       "fidelity": "unverified",
-      "integration": "not_verified"
+      "integration": "not_verified",
+      "reference_candidates": [
+        {
+          "label": "The Cartographer — emplacement à confirmer",
+          "url": "https://www.halopedia.org/The_Cartographer",
+          "status": "unverified_locator"
+        }
+      ]
     },
     {
       "id": "visual-st_ark_h3",
@@ -2205,14 +2219,21 @@
       "status": "missing_visual_catalogue",
       "references": [],
       "reference_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
-      "reference_review": "required",
+      "reference_review": "exact_camera_and_visual_required",
       "deliverables": [
         "master",
         "parallax_layers",
         "collision_layout"
       ],
       "fidelity": "unverified",
-      "integration": "not_verified"
+      "integration": "not_verified",
+      "reference_candidates": [
+        {
+          "label": "The Ark",
+          "url": "https://www.halopedia.org/The_Ark_(level)",
+          "status": "unverified_locator"
+        }
+      ]
     },
     {
       "id": "visual-st_high_charity_h2",
@@ -2223,14 +2244,21 @@
       "status": "missing_visual_catalogue",
       "references": [],
       "reference_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
-      "reference_review": "required",
+      "reference_review": "exact_camera_and_visual_required",
       "deliverables": [
         "master",
         "parallax_layers",
         "collision_layout"
       ],
       "fidelity": "unverified",
-      "integration": "not_verified"
+      "integration": "not_verified",
+      "reference_candidates": [
+        {
+          "label": "High Charity — salle à identifier",
+          "url": "https://www.halopedia.org/High_Charity",
+          "status": "unverified_locator"
+        }
+      ]
     },
     {
       "id": "visual-st_cortana_h3",
@@ -2241,14 +2269,21 @@
       "status": "missing_visual_catalogue",
       "references": [],
       "reference_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
-      "reference_review": "required",
+      "reference_review": "exact_camera_and_visual_required",
       "deliverables": [
         "master",
         "parallax_layers",
         "collision_layout"
       ],
       "fidelity": "unverified",
-      "integration": "not_verified"
+      "integration": "not_verified",
+      "reference_candidates": [
+        {
+          "label": "Cortana",
+          "url": "https://www.halopedia.org/Cortana_(level)",
+          "status": "unverified_locator"
+        }
+      ]
     },
     {
       "id": "visual-st_autumn_ce",
@@ -2259,14 +2294,21 @@
       "status": "missing_visual_catalogue",
       "references": [],
       "reference_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
-      "reference_review": "required",
+      "reference_review": "exact_camera_and_visual_required",
       "deliverables": [
         "master",
         "parallax_layers",
         "collision_layout"
       ],
       "fidelity": "unverified",
-      "integration": "not_verified"
+      "integration": "not_verified",
+      "reference_candidates": [
+        {
+          "label": "The Pillar of Autumn — CE",
+          "url": "https://www.halopedia.org/CE%3AThe_Pillar_of_Autumn",
+          "status": "context_page_consulted"
+        }
+      ]
     },
     {
       "id": "visual-st_reckoning_infinite",
@@ -2297,14 +2339,21 @@
       "status": "missing_visual_catalogue",
       "references": [],
       "reference_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
-      "reference_review": "required",
+      "reference_review": "exact_camera_and_visual_required",
       "deliverables": [
         "master",
         "parallax_layers",
         "collision_layout"
       ],
       "fidelity": "unverified",
-      "integration": "not_verified"
+      "integration": "not_verified",
+      "reference_candidates": [
+        {
+          "label": "Zeta Halo — fragment à identifier",
+          "url": "https://www.halopedia.org/HINF%3AOverworld",
+          "status": "context_page_consulted"
+        }
+      ]
     },
     {
       "id": "visual-st_delta_halo_h2",
@@ -2315,14 +2364,21 @@
       "status": "missing_visual_catalogue",
       "references": [],
       "reference_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
-      "reference_review": "required",
+      "reference_review": "exact_camera_and_visual_required",
       "deliverables": [
         "master",
         "parallax_layers",
         "collision_layout"
       ],
       "fidelity": "unverified",
-      "integration": "not_verified"
+      "integration": "not_verified",
+      "reference_candidates": [
+        {
+          "label": "Delta Halo",
+          "url": "https://www.halopedia.org/Delta_Halo_(level)",
+          "status": "unverified_locator"
+        }
+      ]
     },
     {
       "id": "visual-st_new_alex_reach",
@@ -2333,14 +2389,21 @@
       "status": "missing_visual_catalogue",
       "references": [],
       "reference_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
-      "reference_review": "required",
+      "reference_review": "exact_camera_and_visual_required",
       "deliverables": [
         "master",
         "parallax_layers",
         "collision_layout"
       ],
       "fidelity": "unverified",
-      "integration": "not_verified"
+      "integration": "not_verified",
+      "reference_candidates": [
+        {
+          "label": "New Alexandria",
+          "url": "https://www.halopedia.org/New_Alexandria_(level)",
+          "status": "unverified_locator"
+        }
+      ]
     },
     {
       "id": "visual-vfx_needler_supercombine_infinite",
