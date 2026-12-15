@@ -156,3 +156,7 @@ Projet de fan non officiel. La fidélité 1:1 demeure l’objectif de production
 ## 9. Inventaire de production et audit franchise
 
 Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les 256 fiches avec présence visuelle et statut, les 112 œuvres et les axes de recherche des éléments non catalogués. L’exhaustivité de la franchise reste à établir.
+
+### Recensement nominatif des jeux — lot 01
+
+[629 lignes de recensement](HALO_COMBATS_RECENSEMENT_JEUX_V16_LOT01.md) : missions, cartes, ennemis, cibles prioritaires, véhicules et armes. Dix correspondances textuelles exactes ; 619 lignes à rapprocher des alias et incarnations avant toute déclaration de manque. Aucun changement de statut des 256 fiches existantes.
