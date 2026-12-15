@@ -180,3 +180,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Registre de production et triage
 
 [Registre JSON](../data/franchise_audit_register_v16.json) : 1 930 identifiants uniques, 69 œuvres avec lignes nouvelles, 70 candidats même œuvre, 178 autres œuvres et 1 682 non résolus. [Tableau de triage](HALO_COMBATS_TRIAGE_FRANCHISE_V16.md) : 112 œuvres, 27 sans fiche historique ni ligne nouvelle, et liste des 133 manquants visuels historiques. Les statuts canonique, visuel et fidélité des nouvelles lignes restent non vérifiés ; aucune promotion automatique au catalogue actif.
+
+### Lot 05 — ouverture des œuvres non couvertes
+
+[Annexe lot 05](HALO_COMBATS_RECENSEMENT_V16_LOT05.md) : 99 lignes sur les 27 œuvres auparavant sans fiche ni ligne, dont 14 tâches documentaires et 85 pistes non vérifiées. Le registre JSON version 2 atteint 2 029 lignes et 96 œuvres avec lignes d'audit ; les 16 autres disposent de fiches historiques. Les 112 œuvres ont ainsi un point de suivi, non une couverture exhaustive. Le tableau de triage précédent reste un instantané des quatre premiers lots. Les compilations et rééditions doivent être reliées aux sources sans duplication. Aucun nouveau manque visuel confirmé.
