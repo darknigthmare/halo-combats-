@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "counts": {
+    "total": 30,
+    "no_exact_match": 29
+  },
+  "rows": [
+    {
+      "work_id": "h3",
+      "name": "Drone Minor",
+      "role": "enemy",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Drone Major",
+      "role": "enemy",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Shielded Elite Combat Form",
+      "role": "enemy",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Sentinel Minor",
+      "role": "enemy",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Sentinel Major",
+      "role": "enemy",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Worker",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Naval Officer",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Marine",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Wounded Marine",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Marine Pilot",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Marine Sergeant",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "ODST",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [
+        "audit-l3-0034"
+      ],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "ODST Sergeant",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Elite Minor",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Elite Major",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Elite Spec Ops",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Sentinel Captain",
+      "role": "allied",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Sentinel Constructor",
+      "role": "neutral",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Quadwing",
+      "role": "neutral",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Rat",
+      "role": "neutral",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Hornbill",
+      "role": "neutral",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Seagull",
+      "role": "neutral",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Small Yellow Bird",
+      "role": "neutral",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Cichlid",
+      "role": "neutral",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Elephantnose Fish",
+      "role": "neutral",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Butterfly",
+      "role": "neutral",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Elite co-op",
+      "role": "player",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Spartan multiplayer",
+      "role": "player",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Elite multiplayer",
+      "role": "player",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    },
+    {
+      "work_id": "h3",
+      "name": "Forge Monitor",
+      "role": "player",
+      "source": "https://www.halopedia.org/index.php?title=Template:Navbox/Characters/Gameplay/Engine/H3&oldid=1652343",
+      "register_matches": [],
+      "catalog_matches": [],
+      "status": "source_index_attested_alias_and_visual_review",
+      "fidelity_certified": false
+    }
+  ],
+  "limitations": [
+    "H5 index unavailable",
+    "generic Drone and Sentinel entries require reconciliation",
+    "roles do not imply unique sprites"
+  ]
+}
