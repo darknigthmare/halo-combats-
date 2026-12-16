@@ -256,3 +256,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 22 — contrôle PNG complémentaire
 
 [Résultats](../data/franchise_png_header_review_lot22.json) : 16 chemins supplémentaires, signatures, IHDR et dimensions conformes, 14 RGBA et deux RGB, profondeur 8 bits, aucun pointeur LFS. Cumul 24/157 chemins, 133 restants. Contrôle d'en-tête uniquement ; pas de décodage complet ni de SHA-256 recalculé.
+
+### Lot 23 — contrôle PNG complémentaire
+
+[Résultats](../data/franchise_png_header_review_lot23.json) : 12 chemins supplémentaires tentés, 11 signatures/IHDR/dimensions conformes (six RGBA, cinq RGB), un échec de récupération Lasky H4 à retenter, non assimilable à une absence. Cumul 35 conformes sur 157, 122 non validés dont un échec. Aucun décodage complet ni SHA-256 recalculé.
