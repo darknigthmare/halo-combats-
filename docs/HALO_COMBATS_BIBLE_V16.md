@@ -220,3 +220,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 13 — ennemis multi-jeux
 
 [Rapport nominatif](HALO_COMBATS_ENEMY_REVIEW_LOT13.md) et [registre JSON](../data/franchise_enemy_review_lot13_v16.json) : 142 lignes ennemies de H2, H3, Reach, H4, H5 et Infinite, huit raccords candidats et 134 sans raccord nominatif. Alias explicites appliqués ; sources externes non consultées dans ce passage. Les 134 sont des lacunes potentielles, non des absences certifiées, et appartiennent au registre existant. Aucun nouveau PNG.
+
+### Lot 14 — véhicules et flotte
+
+[Rapport](HALO_COMBATS_VEHICLE_REVIEW_LOT14.md) et [registre JSON](../data/franchise_vehicle_review_lot14_v16.json) : 220 lignes existantes comparées aux fiches boss/événement, neuf raccords candidats et 211 non résolus. Les catégories véhicules, REQ, vaisseaux nommés et classes navales restent distinctes. Aucun nouveau manque certifié ; sources externes, alias et PNG non vérifiés dans ce passage.
