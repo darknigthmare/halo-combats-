@@ -288,3 +288,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 30 — contrôle PNG combattants et stages
 
 [Résultats](../data/franchise_png_header_review_lot30.json) : 16 nouveaux chemins, signatures, IHDR et dimensions conformes, neuf RGBA et sept RGB 8 bits, aucun pointeur LFS. Cumul 145/157 chemins conformes, 12 restants. Tartarus et Arbiter présentent des canevas neutre/garde différents. Contrôle d'en-tête uniquement ; aucun SHA-256 recalculé ni sprite modifié.
+
+### Lot 31 — clôture des contrôles d'en-têtes
+
+[Derniers douze contrôles](../data/franchise_png_header_review_lot31.json) et [registre consolidé](../data/franchise_png_header_master_v16.json) : 157/157 chemins uniques récupérés, signature et dimensions conformes, aucun pointeur LFS ni échec non résolu. IHDR explicitement vérifié pour 149 ; 129 RGBA, 20 RGB, huit formats non enregistrés lors du premier lot. Aucun décodage complet, recalcul SHA-256 ni certification visuelle. Les 133 fiches historiques sans visuel restent à produire.
