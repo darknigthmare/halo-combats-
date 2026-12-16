@@ -296,3 +296,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 32 — reprise de l’audit des manquants
 
 [Inventaire par catégorie et livrable](HALO_COMBATS_MISSING_AUDIT_LOT32.md) et [registre machine](../data/franchise_missing_audit_lot32_v16.json). 133 fiches historiques sans visuel ; 2029 lignes complémentaires réparties en 1945 sans correspondance nominale, 70 rapprochements et 14 recherches. 26 variantes supplémentaires à revoir séparément. Les candidats ne constituent pas des absences uniques confirmées ; les références héritées restent à valider.
+
+### Lot 33 — réapparitions et collisions nominales
+
+[Table des 300 groupes](HALO_COMBATS_IDENTITY_REVIEW_LOT33.md) et [registre](../data/franchise_identity_clusters_lot33_v16.json) : 952 occurrences, 298 groupes multi-œuvres, 70 multi-catégories, 24 avec nom historique exact. Aucun regroupement automatique ni réduction du nombre de manquants confirmés ; vérifier les incarnations, homonymes et catégories avant décision.
