@@ -316,3 +316,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 37 — personnages historiques manquants
 
 [61 fiches et verrous visuels](HALO_COMBATS_CHARACTER_MISSING_LOT37.md), [registre](../data/franchise_character_missing_lot37_v16.json). Classification par support et preuve nécessaire, liens hérités non vérifiés ; aucune génération ni certification.
+
+### Lot 38 — manquants historiques hors personnages
+
+[Inventaire détaillé](HALO_COMBATS_NON_CHARACTER_MISSING_LOT38.md) et [registre](../data/franchise_non_character_missing_lot38_v16.json) : 72 fiches (17 costumes, 27 stages, 10 boss, 13 projectiles, 5 VFX). Avec le lot 37, les 133 manquants historiques disposent de contraintes de référence. Liens hérités non vérifiés ; aucune génération ni certification.
