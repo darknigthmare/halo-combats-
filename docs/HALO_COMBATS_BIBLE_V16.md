@@ -196,3 +196,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 07 — réconciliation des 70 candidats
 
 [Rapport de décisions](HALO_COMBATS_RECONCILIATION_LOT07.md) et file de production V3 : 57 liens d'identité documentaire, six liens d'incarnation, deux couvertures partielles de lieu, une couverture partielle de sujet et quatre faux rapprochements. La mission Cortana ne correspond pas au costume de Cortana ; les trois vaisseaux nommés ne correspondent pas à leurs seuls intérieurs. Revue du catalogue uniquement, sans certification canonique externe ni visuelle. Les 133 manquants historiques restent inchangés.
+
+### Lot 08 — rapprochements inter-œuvres
+
+[Rapport](HALO_COMBATS_RECONCILIATION_LOT08.md) et [décisions JSON](../data/franchise_cross_work_review_v16.json) : triage par règles des 178 candidats inter-œuvres, dont 125 identités potentielles à comparer par incarnation, 23 variantes à comparer, 23 continuités distinctes et sept incompatibilités de catégorie. Aucun transfert automatique d'asset. Ce triage ne valide pas les références externes ni la fidélité.
