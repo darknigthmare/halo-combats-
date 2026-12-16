@@ -1,0 +1,853 @@
+{
+  "version": 1,
+  "counts": {
+    "literature": 18,
+    "animation": 9,
+    "game": 19,
+    "live_action": 5,
+    "silver": 4,
+    "comic": 5,
+    "audio": 1
+  },
+  "rows": [
+    {
+      "id": "adriana_gray_team",
+      "name": "Adriana-111 — Gray Team",
+      "work": "Halo: The Cole Protocol",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell",
+        "https://www.halopedia.org/Gray_Team"
+      ],
+      "visual_lock": "Ne pas utiliser un fan art de Spotlight comme référence officielle du modèle.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "arthur_legends",
+      "name": "Arthur-079",
+      "work": "Halo Legends — The Package",
+      "family": "animation",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell"
+      ],
+      "visual_lock": "Verrouiller l’équipement propre à Arthur dans The Package.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "ash_ferret",
+      "name": "Ash-G099 — Ferrets",
+      "work": "Halo: Last Light",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Tenue et phase de mission à préciser ; identité canonique ne certifie pas l’apparence complète.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "bonita_stone",
+      "name": "Bonita Stone",
+      "work": "Halo: The Rubicon Protocol",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Croiser portrait officiel et incarnation Infinite sans inventer de costume issu seulement du roman.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "cal_legends",
+      "name": "Cal-141",
+      "work": "Halo Legends — The Babysitter",
+      "family": "animation",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "visual_lock": "Conserver le design de The Babysitter et sa proportion, sans mélange avec Halo 5.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "halsey_reach",
+      "name": "Catherine Halsey — Halo Reach",
+      "work": "Halo: Reach",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Employer le modèle Reach et sa tenue de l’incarnation choisie ; pas la comédienne Silver.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "chips_dubbo_ce",
+      "name": "Chips Dubbo — CE classique",
+      "work": "Halo: Combat Evolved",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/halo-campaign-evolved/credits",
+        "https://www.halowaypoint.com/news/anniversary-angle-unsc-heroes"
+      ],
+      "visual_lock": "Choisir une capture CE classique correctement attribuée ; ne pas copier le modèle du remake 2026.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "chyler_fud",
+      "name": "Chyler Silva",
+      "work": "Halo 4: Forward Unto Dawn",
+      "family": "live_action",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo_4:_Forward_Unto_Dawn",
+        "https://www.halopedia.org/Chyler_Silva"
+      ],
+      "visual_lock": "Tenue de cadette Corbulo ; toute version Spartan serait une invention.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "cortana_ce",
+      "name": "Cortana — CE classique",
+      "work": "Halo: Combat Evolved",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/thats-so-raven"
+      ],
+      "visual_lock": "Capturer le modèle holographique CE classique ; conserver sa silhouette, ses motifs et sa couleur propres.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "daisy_legends",
+      "name": "Daisy-023",
+      "work": "Halo Legends — Homecoming",
+      "family": "animation",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell"
+      ],
+      "visual_lock": "Verrouiller armure, casque et pendentif sur Homecoming ; ne pas les déduire d’un objet Infinite.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "edward_davis_assault",
+      "name": "Edward Davis",
+      "work": "Halo: Spartan Assault",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Spartan_Assault",
+        "https://www.halowaypoint.com/news/story-shard-precipice"
+      ],
+      "visual_lock": "Utiliser l’incarnation Spartan Assault ; ne pas confondre avec un Executor simulé.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "fal_legends",
+      "name": "Fal ’Chavamee",
+      "work": "Halo Legends — The Duel",
+      "family": "animation",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/story-shard-duality",
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "visual_lock": "Reproduire la stylisation de The Duel ; aucune fusion avec Thel ou Tenrai.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "thorne_spartan_ops",
+      "name": "Gabriel Thorne — Spartan Ops",
+      "work": "Halo 4: Spartan Ops",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-all-about-anvil",
+        "https://www.halodiehards.net/getting-know-fireteam-majestic/",
+        "https://www.halopedia.org/Fireteam_Majestic"
+      ],
+      "visual_lock": "Acquérir des images concordantes de Spartan Ops ; vérifier armure et visage individuellement.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "ghost_legends",
+      "name": "Ghost — pilote du prototype",
+      "work": "Halo Legends — Prototype",
+      "family": "animation",
+      "reference_urls": [
+        "https://www.halopedia.org/Prototype",
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "visual_lock": "Séparer le Marine et son Armor Defense System ; le système constitue une représentation distincte.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "glory_far_dawn",
+      "name": "Glory-of-a-Far-Dawn",
+      "work": "Halo: Cryptum",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza"
+      ],
+      "visual_lock": "Employer l’art officiel de combat skin et multiweapon ; distinguer de simples Forerunners génériques.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "haka_legends",
+      "name": "Haka",
+      "work": "Halo Legends — The Duel",
+      "family": "animation",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/story-shard-duality",
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "visual_lock": "Capturer sa silhouette propre et l’échelle relative à Fal.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "mercy_h2",
+      "name": "Haut Prophète de la Pitié — Halo 2",
+      "work": "Halo 2",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-just-beyond-our-reach"
+      ],
+      "visual_lock": "Halo 2 classique ; préserver visage, coiffure, robe et trône individuels.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "truth_h2",
+      "name": "Haut Prophète de la Vérité — Halo 2",
+      "work": "Halo 2",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-just-beyond-our-reach"
+      ],
+      "visual_lock": "Capturer Halo 2 classique et son trône ; costume et visage distincts de H2A/Halo 3/Silver.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "regret_h2",
+      "name": "Haut Prophète du Regret — Halo 2",
+      "work": "Halo 2",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-just-beyond-our-reach"
+      ],
+      "visual_lock": "Version Halo 2 classique et trône documenté ; aucune fusion avec les deux autres Hiérarques.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "isabel_hw2",
+      "name": "Isabel — Halo Wars 2",
+      "work": "Halo Wars 2",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/halo-fireside"
+      ],
+      "visual_lock": "Verrouiller l’avatar holographique de Halo Wars 2 et sa présentation choisie.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "jacob_keyes_ce",
+      "name": "Jacob Keyes",
+      "work": "Halo: Combat Evolved",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/thats-so-raven"
+      ],
+      "visual_lock": "Choisir les graphismes CE classiques ; les visages Anniversary constituent des variantes.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "jai_gray_team",
+      "name": "Jai-006 — Gray Team",
+      "work": "Halo: The Cole Protocol",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell",
+        "https://www.halopedia.org/Gray_Team"
+      ],
+      "visual_lock": "Choisir une époque de Gray Team ; illustration complète et attribution officielle à vérifier.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "cutter_hw",
+      "name": "James Cutter — Halo Wars",
+      "work": "Halo Wars",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/en-us/news/canon-fodder-local-units"
+      ],
+      "visual_lock": "Uniforme et visage de Halo Wars 2009 ; aucun mélange avec le modèle HW2.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "jul_mdama_h4",
+      "name": "Jul ’Mdama — Halo 4 Spartan Ops",
+      "work": "Halo 4: Spartan Ops",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-4-vertical-umbrage",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "visual_lock": "Capturer Jul dans Spartan Ops ; ne pas remplacer par Sesa ’Refumee ou par Jul Halo 5.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "kai_silver",
+      "name": "Kai-125 — Silver Timeline",
+      "work": "Halo — Television Series, Season One",
+      "family": "silver",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-a-new-beginning"
+      ],
+      "visual_lock": "Conserver le modèle de la série ; l’identité Silver ne remplace pas une éventuelle incarnation core.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "kurt_spi",
+      "name": "Kurt-051 — SPI",
+      "work": "Halo: Ghosts of Onyx",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "visual_lock": "L’illustration officielle inclut une alternative casquée ; ne pas remplacer SPI par MJOLNIR.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "rion_forge",
+      "name": "Lucy Orion « Rion » Forge",
+      "work": "Halo: Smoke and Shadow",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "visual_lock": "Portrait officiel partiel ; ne pas inventer les éléments hors cadre comme détails canoniques.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "lucy_b091",
+      "name": "Lucy-B091",
+      "work": "Halo: Ghosts of Onyx",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "visual_lock": "Choisir une date de l’incarnation ; le portrait seul ne certifie pas les détails de dos.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "makee_silver",
+      "name": "Makee — Silver Timeline",
+      "work": "Halo — Television Series, Season One",
+      "family": "silver",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-unmasked"
+      ],
+      "visual_lock": "Séparer les tenues par épisode ; pas d’insertion dans la chronologie des jeux.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "stacker_ce",
+      "name": "Marcus P. Stacker — CE classique",
+      "work": "Halo: Combat Evolved",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-fiction-festivities",
+        "https://www.halowaypoint.com/news/anniversary-angle-unsc-heroes"
+      ],
+      "visual_lock": "L’identité Stacker est attestée ; apparence CE classique à verrouiller par captures, distincte de Halo 4.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "margaret_black_one",
+      "name": "Margaret-053 — Black-One",
+      "work": "Halo: Blood Line",
+      "family": "comic",
+      "reference_urls": [
+        "https://www.halopedia.org/Black_Team",
+        "https://www.halopedia.org/Halo_comics"
+      ],
+      "visual_lock": "Verrouiller une planche de Blood Line et les signes distinctifs de Black-One.",
+      "required_evidence": "matching issue panels and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "mark_ferret",
+      "name": "Mark-G313 — Ferrets",
+      "work": "Halo: Last Light",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Acquérir les références officielles de la période choisie ; ne pas copier automatiquement Ash.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "marvin_mobuto",
+      "name": "Marvin Mobuto",
+      "work": "Halo: Parasite’s Wake",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-parasites-wake-out-now",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell"
+      ],
+      "visual_lock": "Le visuel Campaign Evolved existe ; vérifier l’équipement visible sans présenter une reconstruction debout comme exacte.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "maya_sankar",
+      "name": "Maya « FERO » Sankar",
+      "work": "Hunt the Truth — Seasons One and Two",
+      "family": "audio",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Distinguer identité réelle et couverture FERO ; portrait officiel partiel, tenue à documenter.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "michael_gray_team",
+      "name": "Michael-120 « Mike » — Gray Team",
+      "work": "Halo: The Cole Protocol",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell",
+        "https://www.halopedia.org/Gray_Team"
+      ],
+      "visual_lock": "Identifier une illustration officielle et la période d’armure avant génération.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "miranda_keyes_h2",
+      "name": "Miranda Keyes",
+      "work": "Halo 2",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Choisir le modèle Halo 2 classique ; conserver H2A et Halo 3 séparés.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "naiya_ray",
+      "name": "Naiya Ray",
+      "work": "Halo: Escalation",
+      "family": "comic",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halopedia.org/Halo_comics"
+      ],
+      "visual_lock": "Sélectionner des planches d’Escalation ; éviter une synthèse de plusieurs numéros.",
+      "required_evidence": "matching issue panels and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "naomi_kilo5",
+      "name": "Naomi-010",
+      "work": "Halo: Glasslands",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halopedia.org/Naomi-010",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "visual_lock": "Verrouiller le Mark VII de Kilo-Five ; le core Infinite n’en est pas une référence automatique.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "nina_kovan",
+      "name": "Nina Kovan",
+      "work": "Halo: The Rubicon Protocol",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Une fiche canonique existe ; références complètes de l’armure encore nécessaires.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "olivia_g291",
+      "name": "Olivia-G291",
+      "work": "Halo: Last Light",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "visual_lock": "Garder l’identifiant G291 malgré une légende d’image G292 dans l’article ; phase et tenue à verrouiller.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "otto_black_three",
+      "name": "Otto-031 — Black-Three",
+      "work": "Halo: Blood Line",
+      "family": "comic",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell",
+        "https://www.halopedia.org/Black_Team"
+      ],
+      "visual_lock": "Otto est Black-Three ; sélectionner les planches Blood Line avant détails de tenue.",
+      "required_evidence": "matching issue panels and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "demarco_spartan_ops",
+      "name": "Paul DeMarco — Spartan Ops",
+      "work": "Halo 4: Spartan Ops",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halodiehards.net/getting-know-fireteam-majestic/",
+        "https://www.halopedia.org/Fireteam_Majestic"
+      ],
+      "visual_lock": "Référence Waypoint historique réhébergée ; verrouiller l’armure propre à DeMarco dans l’œuvre.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "randall_nightfall",
+      "name": "Randall Aiken",
+      "work": "Halo: Nightfall",
+      "family": "live_action",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Nightfall"
+      ],
+      "visual_lock": "Verrouiller la tenue de la Garde coloniale de Sedra ; pas de MJOLNIR inventée.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "riz_silver",
+      "name": "Riz-028 — Silver Timeline",
+      "work": "Halo — Television Series, Season One",
+      "family": "silver",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-a-new-beginning"
+      ],
+      "visual_lock": "Préserver casque et accessoires propres à Riz dans la saison retenue.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "roland_h4",
+      "name": "Roland — IA de l’Infinity",
+      "work": "Halo 4: Spartan Ops",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-4-vertical-umbrage",
+        "https://www.halowaypoint.com/news/canon-fodder-of-protocols-and-prisons"
+      ],
+      "visual_lock": "Avatar de Spartan Ops ; ne pas confondre avec Roland-B210 des Headhunters.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "roma_black_two",
+      "name": "Roma-143 — Black-Two",
+      "work": "Halo: Blood Line",
+      "family": "comic",
+      "reference_urls": [
+        "https://www.halopedia.org/Black_Team",
+        "https://www.halopedia.org/Halo_comics"
+      ],
+      "visual_lock": "Préserver l’identité de Black-Two ; pas de permutation avec Otto ou Victor.",
+      "required_evidence": "matching issue panels and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "rosenda_winter",
+      "name": "Rosenda-A344",
+      "work": "Halo: Winter Contention",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-phoenix-blog",
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Prendre la représentation publiée pour Winter Contention et compléter les angles manquants.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "samuel_animated",
+      "name": "Samuel-034",
+      "work": "Halo: The Fall of Reach — The Animated Series",
+      "family": "animation",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_The_Fall_of_Reach_-_The_Animated_Series"
+      ],
+      "visual_lock": "Garder le modèle de l’adaptation animée ; ne pas annoncer une reconstitution littérale de tout le roman.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "serina_hw",
+      "name": "Serina — Halo Wars",
+      "work": "Halo Wars",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Hologramme Halo Wars 2009 ; ne pas le remplacer par Isabel ou des artifices du pack multijoueur HW2.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "solomon_legends",
+      "name": "Solomon-069",
+      "work": "Halo Legends — The Package",
+      "family": "animation",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell"
+      ],
+      "visual_lock": "Extraire des vues de The Package ; sa silhouette ne doit pas provenir du Major Infinite.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "spartan_1337",
+      "name": "SPARTAN-1337",
+      "work": "Halo Legends — Odd One Out",
+      "family": "animation",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/anniversary-angle-legends-and-lore",
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "visual_lock": "Ranger dans le bonus parodique ; conserver la silhouette de l’épisode.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "stolt_shadow_intent",
+      "name": "Stolt",
+      "work": "Halo: Shadow of Intent",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-blightlands-and-brigands",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "visual_lock": "Identité textuelle confirmée ; illustration canonique intégrale à rechercher avant génération.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "talitha_nightfall",
+      "name": "Talitha Macer",
+      "work": "Halo: Nightfall",
+      "family": "live_action",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Nightfall"
+      ],
+      "visual_lock": "Captures de Nightfall nécessaires pour équipement, visage et tenue.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "weapon_infinite",
+      "name": "The Weapon — Halo Infinite",
+      "work": "Halo Infinite",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/halo-edge-of-dawn-out-now"
+      ],
+      "visual_lock": "Verrouiller son hologramme Infinite ; identité distincte de Cortana, malgré leur filiation.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "thom_deliver_hope",
+      "name": "Thom-A293",
+      "work": "Halo: Reach — Deliver Hope",
+      "family": "live_action",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-phoenix-blog"
+      ],
+      "visual_lock": "Garder la peinture de Deliver Hope ; Winter Contention constitue un autre état.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "lasky_cadet_fud",
+      "name": "Thomas Lasky — cadet",
+      "work": "Halo 4: Forward Unto Dawn",
+      "family": "live_action",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo_4:_Forward_Unto_Dawn",
+        "https://www.halopedia.org/Thomas_Lasky"
+      ],
+      "visual_lock": "Verrouiller l’âge et l’uniforme de Forward Unto Dawn, séparés de l’officier Halo 4.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "ussa_xellus",
+      "name": "Ussa ’Xellus",
+      "work": "Halo: Broken Circle",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "visual_lock": "Le portrait et le burnblade ont une référence officielle ; ne pas inventer une épée énergie moderne.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "vannak_silver",
+      "name": "Vannak-134 — Silver Timeline",
+      "work": "Halo — Television Series, Season One",
+      "family": "silver",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-a-new-beginning"
+      ],
+      "visual_lock": "Employer la version EOD propre à la série ; éviter une substitution par un casque de jeu.",
+      "required_evidence": "matching episode frames and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "veta_lopis",
+      "name": "Veta Lopis",
+      "work": "Halo: Last Light",
+      "family": "literature",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "visual_lock": "Portrait officiel partiel ; acquérir une référence de tenue avant corps entier.",
+      "required_evidence": "official artwork plus text; mark undocumented details as interpretation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "victor_black_four",
+      "name": "Victor-101 — Black-Four",
+      "work": "Halo: Blood Line",
+      "family": "comic",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell",
+        "https://www.halopedia.org/Black_Team"
+      ],
+      "visual_lock": "Victor est Black-Four, spécialisé sniper ; ne pas permuter avec Otto, Black-Three.",
+      "required_evidence": "matching issue panels and costume continuity",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "didact_h4",
+      "name": "Ur-Didact",
+      "work": "Halo 4",
+      "family": "game",
+      "reference_urls": [
+        "https://www.halopedia.org/File:Didact_Masked_Render.png",
+        "https://www.halopedia.org/images/c/c5/Didact_Masked_Render.png?8639f",
+        "https://www.artstation.com/artwork/RnY4D"
+      ],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "original model or matching game captures, front/side/back where available",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    }
+  ]
+}
