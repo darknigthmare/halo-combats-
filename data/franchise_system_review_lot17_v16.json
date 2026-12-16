@@ -1,0 +1,6184 @@
+{
+  "version": 1,
+  "counts": {
+    "Armes": {
+      "total": 165,
+      "matched": 0,
+      "unmatched": 165
+    },
+    "Unités terrestres et aériennes": {
+      "total": 21,
+      "matched": 1,
+      "unmatched": 20
+    },
+    "Équipements": {
+      "total": 22,
+      "matched": 0,
+      "unmatched": 22
+    },
+    "Capacités": {
+      "total": 22,
+      "matched": 0,
+      "unmatched": 22
+    },
+    "Faune et créatures": {
+      "total": 17,
+      "matched": 0,
+      "unmatched": 17
+    },
+    "Flood": {
+      "total": 12,
+      "matched": 1,
+      "unmatched": 11
+    },
+    "Projectiles et effets": {
+      "total": 151,
+      "matched": 0,
+      "unmatched": 151
+    },
+    "Projectiles et effets complémentaires": {
+      "total": 24,
+      "matched": 0,
+      "unmatched": 24
+    },
+    "HUD et interface": {
+      "total": 18,
+      "matched": 0,
+      "unmatched": 18
+    },
+    "REQ armes nommées": {
+      "total": 39,
+      "matched": 0,
+      "unmatched": 39
+    },
+    "Digsite et prototypes à vérifier": {
+      "total": 20,
+      "matched": 0,
+      "unmatched": 20
+    },
+    "unclassified_candidate": {
+      "total": 85,
+      "matched": 0,
+      "unmatched": 85
+    },
+    "research_task": {
+      "total": 14,
+      "matched": 0,
+      "unmatched": 14
+    }
+  },
+  "rows": [
+    {
+      "audit_id": "audit-l1-0546",
+      "name": "MA5B Assault Rifle",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0547",
+      "name": "M6D Magnum",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0548",
+      "name": "M90 Shotgun",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0549",
+      "name": "S2 AM Sniper Rifle",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0550",
+      "name": "M19 SSM Rocket Launcher",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0551",
+      "name": "Plasma Pistol",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0552",
+      "name": "Plasma Rifle",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0553",
+      "name": "Needler",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0554",
+      "name": "Fuel Rod Gun",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0555",
+      "name": "Flamethrower",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0556",
+      "name": "Frag Grenade",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0557",
+      "name": "Plasma Grenade",
+      "work_id": "ce",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0558",
+      "name": "BR55 Battle Rifle",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0559",
+      "name": "M7 SMG",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0560",
+      "name": "M6C Magnum",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0561",
+      "name": "M90 Shotgun",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0562",
+      "name": "S2 AM Sniper Rifle",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0563",
+      "name": "Rocket Launcher",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0564",
+      "name": "Plasma Pistol",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0565",
+      "name": "Plasma Rifle",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0566",
+      "name": "Brute Plasma Rifle",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0567",
+      "name": "Needler",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0568",
+      "name": "Covenant Carbine",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0569",
+      "name": "Beam Rifle",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0570",
+      "name": "Fuel Rod Gun",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0571",
+      "name": "Brute Shot",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0572",
+      "name": "Energy Sword",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0573",
+      "name": "Sentinel Beam",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0574",
+      "name": "Frag Grenade",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0575",
+      "name": "Plasma Grenade",
+      "work_id": "h2",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0576",
+      "name": "MA5C Assault Rifle",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0577",
+      "name": "BR55HB Battle Rifle",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0578",
+      "name": "M7 SMG",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0579",
+      "name": "M6G Magnum",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0580",
+      "name": "M90 Shotgun",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0581",
+      "name": "Sniper Rifle",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0582",
+      "name": "Rocket Launcher",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0583",
+      "name": "Spartan Laser",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0584",
+      "name": "Missile Pod",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0585",
+      "name": "Plasma Pistol",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0586",
+      "name": "Plasma Rifle",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0587",
+      "name": "Needler",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0588",
+      "name": "Carbine",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0589",
+      "name": "Beam Rifle",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0590",
+      "name": "Fuel Rod Gun",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0591",
+      "name": "Brute Shot",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0592",
+      "name": "Spiker",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0593",
+      "name": "Mauler",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0594",
+      "name": "Energy Sword",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0595",
+      "name": "Gravity Hammer",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0596",
+      "name": "Sentinel Beam",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0597",
+      "name": "Flamethrower",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0598",
+      "name": "Frag Grenade",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0599",
+      "name": "Plasma Grenade",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0600",
+      "name": "Spike Grenade",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0601",
+      "name": "Firebomb Grenade",
+      "work_id": "h3",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0602",
+      "name": "MA40 Assault Rifle",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0603",
+      "name": "BR75 Battle Rifle",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0604",
+      "name": "VK78 Commando",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0605",
+      "name": "Mk50 Sidekick",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0606",
+      "name": "CQS48 Bulldog",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0607",
+      "name": "S7 Sniper",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0608",
+      "name": "SPNKr",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0609",
+      "name": "Hydra",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0610",
+      "name": "M392 Bandit",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0611",
+      "name": "Mutilator",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0612",
+      "name": "Plasma Pistol",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0613",
+      "name": "Pulse Carbine",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0614",
+      "name": "Needler",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0615",
+      "name": "Ravager",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0616",
+      "name": "Stalker Rifle",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0617",
+      "name": "Shock Rifle",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0618",
+      "name": "Disruptor",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0619",
+      "name": "Mangler",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0620",
+      "name": "Skewer",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0621",
+      "name": "Heatwave",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0622",
+      "name": "Cindershot",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0623",
+      "name": "Sentinel Beam",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0624",
+      "name": "Energy Sword",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0625",
+      "name": "Gravity Hammer",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0626",
+      "name": "Frag Grenade",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0627",
+      "name": "Plasma Grenade",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0628",
+      "name": "Spike Grenade",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0629",
+      "name": "Dynamo Grenade",
+      "work_id": "infinite",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0065",
+      "name": "MA37 Assault Rifle",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0066",
+      "name": "M392 DMR",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0067",
+      "name": "M6G Magnum",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0068",
+      "name": "M45 Shotgun",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0069",
+      "name": "SRS99-AM Sniper Rifle",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0070",
+      "name": "M41 Rocket Launcher",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0071",
+      "name": "M319 Grenade Launcher",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0072",
+      "name": "Spartan Laser",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0073",
+      "name": "Target Locator",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0074",
+      "name": "Plasma Pistol",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0075",
+      "name": "Plasma Rifle",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0076",
+      "name": "Plasma Repeater",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0077",
+      "name": "Needler",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0078",
+      "name": "Needle Rifle",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0079",
+      "name": "Focus Rifle",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0080",
+      "name": "Concussion Rifle",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0081",
+      "name": "Fuel Rod Gun",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0082",
+      "name": "Energy Sword",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0083",
+      "name": "Gravity Hammer",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0084",
+      "name": "Plasma Launcher",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0085",
+      "name": "Frag Grenade",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0086",
+      "name": "Plasma Grenade",
+      "work_id": "reach",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0087",
+      "name": "MA5D Assault Rifle",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0088",
+      "name": "BR85 Battle Rifle",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0089",
+      "name": "M395 DMR",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0090",
+      "name": "M6H Magnum",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0091",
+      "name": "M45D Shotgun",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0092",
+      "name": "SRS99-S5 Sniper Rifle",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0093",
+      "name": "Rocket Launcher",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0094",
+      "name": "Spartan Laser",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0095",
+      "name": "Sticky Detonator",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0096",
+      "name": "Railgun",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0097",
+      "name": "SAW",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0098",
+      "name": "Plasma Pistol",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0099",
+      "name": "Storm Rifle",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0100",
+      "name": "Needler",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0101",
+      "name": "Carbine",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0102",
+      "name": "Beam Rifle",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0103",
+      "name": "Fuel Rod Gun",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0104",
+      "name": "Concussion Rifle",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0105",
+      "name": "Energy Sword",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0106",
+      "name": "Gravity Hammer",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0107",
+      "name": "Suppressor",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0108",
+      "name": "LightRifle",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0109",
+      "name": "Boltshot",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0110",
+      "name": "Scattershot",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0111",
+      "name": "Binary Rifle",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0112",
+      "name": "Incineration Cannon",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0113",
+      "name": "Frag Grenade",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0114",
+      "name": "Plasma Grenade",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0115",
+      "name": "Pulse Grenade",
+      "work_id": "h4",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0116",
+      "name": "MA5D Assault Rifle",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0117",
+      "name": "BR85 Battle Rifle",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0118",
+      "name": "M395 DMR",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0119",
+      "name": "M6H2 Magnum",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0120",
+      "name": "M20 SMG",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0121",
+      "name": "M45D Shotgun",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0122",
+      "name": "SRS99-S5 Sniper Rifle",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0123",
+      "name": "Rocket Launcher",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0124",
+      "name": "Hydra",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0125",
+      "name": "Railgun",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0126",
+      "name": "SAW",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0127",
+      "name": "Spartan Laser",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0128",
+      "name": "Plasma Pistol",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0129",
+      "name": "Storm Rifle",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0130",
+      "name": "Needler",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0131",
+      "name": "Carbine",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0132",
+      "name": "Beam Rifle",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0133",
+      "name": "Fuel Rod Gun",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0134",
+      "name": "Energy Sword",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0135",
+      "name": "Gravity Hammer",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0136",
+      "name": "Suppressor",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0137",
+      "name": "LightRifle",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0138",
+      "name": "Boltshot",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0139",
+      "name": "Scattershot",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0140",
+      "name": "Binary Rifle",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0141",
+      "name": "Incineration Cannon",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0142",
+      "name": "Plasma Caster",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0143",
+      "name": "Frag Grenade",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0144",
+      "name": "Plasma Grenade",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0145",
+      "name": "Splinter Grenade",
+      "work_id": "h5",
+      "category": "Armes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0176",
+      "name": "Marines",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0177",
+      "name": "Hellbringers",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0178",
+      "name": "ODST",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0179",
+      "name": "Snipers",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0180",
+      "name": "Spartans",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0181",
+      "name": "Combat Engineers",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0182",
+      "name": "Grunts",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0183",
+      "name": "Elite Rangers",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0184",
+      "name": "Jump Pack Brutes",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0185",
+      "name": "Hunters",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0186",
+      "name": "Suicide Grunts",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0187",
+      "name": "Honor Guard",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0188",
+      "name": "Elite Enforcers",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0189",
+      "name": "Brute Warlord",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0190",
+      "name": "Hunter Captain",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0191",
+      "name": "Huragok",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0192",
+      "name": "Skitterer",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0193",
+      "name": "Methane Wagon",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0194",
+      "name": "Goliath",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [
+        {
+          "id": "boss_goliath_hw2",
+          "category": "boss",
+          "assets": 1
+        }
+      ],
+      "status": "candidate_category_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0195",
+      "name": "Bison",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0196",
+      "name": "Frostraven",
+      "work_id": "hw2",
+      "category": "Unités terrestres et aériennes",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0083",
+      "name": "Grappleshot",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0084",
+      "name": "Thruster",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0085",
+      "name": "Drop Wall",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0086",
+      "name": "Threat Sensor",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0087",
+      "name": "Repulsor",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0088",
+      "name": "Active Camo",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0089",
+      "name": "Overshield",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0090",
+      "name": "Threat Seeker",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0091",
+      "name": "Quantum Translocator",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0092",
+      "name": "Repair Field",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0093",
+      "name": "Shroud Screen",
+      "work_id": "infinite",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0094",
+      "name": "Bubble Shield",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0095",
+      "name": "Power Drain",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0096",
+      "name": "Trip Mine",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0097",
+      "name": "Grav Lift",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0098",
+      "name": "Regenerator",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0099",
+      "name": "Radar Jammer",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0100",
+      "name": "Flare",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0101",
+      "name": "Deployable Cover",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0102",
+      "name": "Invincibility",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0103",
+      "name": "Auto-Turret",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0104",
+      "name": "Cloaking",
+      "work_id": "h3",
+      "category": "Équipements",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0105",
+      "name": "Sprint",
+      "work_id": "reach",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0106",
+      "name": "Armor Lock",
+      "work_id": "reach",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0107",
+      "name": "Jet Pack",
+      "work_id": "reach",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0108",
+      "name": "Active Camouflage",
+      "work_id": "reach",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0109",
+      "name": "Hologram",
+      "work_id": "reach",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0110",
+      "name": "Drop Shield",
+      "work_id": "reach",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0111",
+      "name": "Evade",
+      "work_id": "reach",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0112",
+      "name": "Promethean Vision",
+      "work_id": "h4",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0113",
+      "name": "Hardlight Shield",
+      "work_id": "h4",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0114",
+      "name": "Thruster Pack",
+      "work_id": "h4",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0115",
+      "name": "Autosentry",
+      "work_id": "h4",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0116",
+      "name": "Regeneration Field",
+      "work_id": "h4",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0117",
+      "name": "Hologram",
+      "work_id": "h4",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0118",
+      "name": "Active Camouflage",
+      "work_id": "h4",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0119",
+      "name": "Jet Pack",
+      "work_id": "h4",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0120",
+      "name": "Thruster Pack",
+      "work_id": "h5",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0121",
+      "name": "Ground Pound",
+      "work_id": "h5",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0122",
+      "name": "Spartan Charge",
+      "work_id": "h5",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0123",
+      "name": "Clamber",
+      "work_id": "h5",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0124",
+      "name": "Slide",
+      "work_id": "h5",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0125",
+      "name": "Smart Scope",
+      "work_id": "h5",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0126",
+      "name": "Stabilizer",
+      "work_id": "h5",
+      "category": "Capacités",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0184",
+      "name": "Moa",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0185",
+      "name": "Gúta",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0186",
+      "name": "Blind wolf",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0187",
+      "name": "Thorn beast",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0188",
+      "name": "Drinol",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0189",
+      "name": "Helioskrill",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0190",
+      "name": "Quadwing",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0191",
+      "name": "Space whale",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0192",
+      "name": "Morolaath",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0193",
+      "name": "Kez'katu",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0194",
+      "name": "Colo",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0195",
+      "name": "Nishum",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0196",
+      "name": "Scrub grub",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0197",
+      "name": "Mud wasp",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0198",
+      "name": "Rangmejo",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0199",
+      "name": "Dengkra",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0200",
+      "name": "Sharquoi",
+      "work_id": "encyclopedia_2022",
+      "category": "Faune et créatures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0201",
+      "name": "Infection form",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0202",
+      "name": "Carrier form",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0203",
+      "name": "Combat form",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0204",
+      "name": "Spawner form",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0205",
+      "name": "Burster form",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0206",
+      "name": "Thrasher form",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0207",
+      "name": "Bomber form",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0208",
+      "name": "Abomination",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0209",
+      "name": "Proto-Gravemind",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [
+        {
+          "id": "boss_proto_gravemind_hw2",
+          "category": "boss",
+          "assets": 1
+        }
+      ],
+      "status": "candidate_category_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0210",
+      "name": "Flood tentacle",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0211",
+      "name": "Flood blister",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0212",
+      "name": "Flood colony",
+      "work_id": "hw2",
+      "category": "Flood",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0213",
+      "name": "MA5B muzzle flash",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0214",
+      "name": "MA5B tracer",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0215",
+      "name": "M6D muzzle flash",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0216",
+      "name": "M6D bullet impact",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0217",
+      "name": "M90 pellet spread",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0218",
+      "name": "S2 AM tracer",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0219",
+      "name": "M19 rocket",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0220",
+      "name": "M19 rocket exhaust",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0221",
+      "name": "Plasma pistol bolt",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0222",
+      "name": "Plasma pistol charged bolt",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0223",
+      "name": "Plasma rifle bolt",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0224",
+      "name": "Needler needle",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0225",
+      "name": "Needler supercombine",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0226",
+      "name": "Fuel rod projectile",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0227",
+      "name": "Flamethrower flame",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0228",
+      "name": "Frag grenade",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0229",
+      "name": "Frag explosion",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0230",
+      "name": "Plasma grenade",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0231",
+      "name": "Plasma grenade explosion",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0232",
+      "name": "Sentinel beam",
+      "work_id": "ce",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0233",
+      "name": "BR55 burst tracer",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0234",
+      "name": "SMG tracer",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0235",
+      "name": "Magnum muzzle flash",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0236",
+      "name": "Shotgun pellets",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0237",
+      "name": "Sniper tracer",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0238",
+      "name": "Rocket projectile",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0239",
+      "name": "Plasma pistol bolt",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0240",
+      "name": "Plasma pistol charged bolt",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0241",
+      "name": "Plasma rifle bolt",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0242",
+      "name": "Brute plasma rifle bolt",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0243",
+      "name": "Needler needle",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0244",
+      "name": "Carbine projectile",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0245",
+      "name": "Beam rifle beam",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0246",
+      "name": "Fuel rod projectile",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0247",
+      "name": "Brute Shot grenade",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0248",
+      "name": "Sentinel beam",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0249",
+      "name": "Energy sword trail",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0250",
+      "name": "Frag explosion",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0251",
+      "name": "Plasma grenade explosion",
+      "work_id": "h2",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0252",
+      "name": "MA5C tracer",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0253",
+      "name": "BR55HB burst",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0254",
+      "name": "SMG tracer",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0255",
+      "name": "Magnum tracer",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0256",
+      "name": "Shotgun pellets",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0257",
+      "name": "Sniper tracer",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0258",
+      "name": "Rocket projectile",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0259",
+      "name": "Spartan Laser charge",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0260",
+      "name": "Spartan Laser beam",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0261",
+      "name": "Missile Pod missile",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0262",
+      "name": "Plasma pistol bolt",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0263",
+      "name": "Plasma pistol charged bolt",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0264",
+      "name": "Plasma rifle bolt",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0265",
+      "name": "Needler needle",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0266",
+      "name": "Carbine projectile",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0267",
+      "name": "Beam rifle beam",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0268",
+      "name": "Fuel rod projectile",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0269",
+      "name": "Brute Shot grenade",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0270",
+      "name": "Spiker spike",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0271",
+      "name": "Mauler pellets",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0272",
+      "name": "Energy sword trail",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0273",
+      "name": "Gravity hammer shockwave",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0274",
+      "name": "Sentinel beam",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0275",
+      "name": "Flamethrower flame",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0276",
+      "name": "Frag explosion",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0277",
+      "name": "Plasma grenade explosion",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0278",
+      "name": "Spike grenade shrapnel",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0279",
+      "name": "Firebomb flames",
+      "work_id": "h3",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0280",
+      "name": "MA37 tracer",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0281",
+      "name": "DMR tracer",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0282",
+      "name": "Magnum tracer",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0283",
+      "name": "Shotgun pellets",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0284",
+      "name": "Sniper tracer",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0285",
+      "name": "Rocket projectile",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0286",
+      "name": "Grenade launcher grenade",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0287",
+      "name": "Grenade launcher EMP",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0288",
+      "name": "Spartan Laser beam",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0289",
+      "name": "Target Locator strike",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0290",
+      "name": "Plasma pistol bolt",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0291",
+      "name": "Plasma pistol charged bolt",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0292",
+      "name": "Plasma rifle bolt",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0293",
+      "name": "Plasma repeater bolt",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0294",
+      "name": "Needler needle",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0295",
+      "name": "Needle rifle projectile",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0296",
+      "name": "Focus rifle beam",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0297",
+      "name": "Concussion rifle projectile",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0298",
+      "name": "Fuel rod projectile",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0299",
+      "name": "Plasma launcher charge",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0300",
+      "name": "Energy sword trail",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0301",
+      "name": "Gravity hammer shockwave",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0302",
+      "name": "Frag explosion",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0303",
+      "name": "Plasma grenade explosion",
+      "work_id": "reach",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0304",
+      "name": "MA5D tracer",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0305",
+      "name": "BR85 burst",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0306",
+      "name": "DMR tracer",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0307",
+      "name": "Magnum tracer",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0308",
+      "name": "Shotgun pellets",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0309",
+      "name": "Sniper tracer",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0310",
+      "name": "Rocket projectile",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0311",
+      "name": "Spartan Laser beam",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0312",
+      "name": "Sticky Detonator charge",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0313",
+      "name": "Railgun projectile",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0314",
+      "name": "SAW tracer",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0315",
+      "name": "Plasma pistol bolt",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0316",
+      "name": "Plasma pistol charged bolt",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0317",
+      "name": "Storm rifle bolt",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0318",
+      "name": "Needler needle",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0319",
+      "name": "Carbine projectile",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0320",
+      "name": "Beam rifle beam",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0321",
+      "name": "Fuel rod projectile",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0322",
+      "name": "Concussion rifle projectile",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0323",
+      "name": "Suppressor hardlight",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0324",
+      "name": "LightRifle projectile",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0325",
+      "name": "Boltshot projectile",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0326",
+      "name": "Boltshot charged burst",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0327",
+      "name": "Scattershot ricochet",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0328",
+      "name": "Binary rifle beam",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0329",
+      "name": "Incineration Cannon projectile",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0330",
+      "name": "Incineration Cannon submunitions",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0331",
+      "name": "Pulse grenade field",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0332",
+      "name": "Energy sword trail",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0333",
+      "name": "Gravity hammer shockwave",
+      "work_id": "h4",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0334",
+      "name": "MA5D tracer",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0335",
+      "name": "BR85 burst",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0336",
+      "name": "DMR tracer",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0337",
+      "name": "Magnum tracer",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0338",
+      "name": "SMG tracer",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0339",
+      "name": "Shotgun pellets",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0340",
+      "name": "Sniper tracer",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0341",
+      "name": "Rocket projectile",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0342",
+      "name": "Hydra missile",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0343",
+      "name": "Railgun projectile",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0344",
+      "name": "SAW tracer",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0345",
+      "name": "Spartan Laser beam",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0346",
+      "name": "Plasma pistol bolt",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0347",
+      "name": "Plasma pistol charged bolt",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0348",
+      "name": "Storm rifle bolt",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0349",
+      "name": "Needler needle",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0350",
+      "name": "Carbine projectile",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0351",
+      "name": "Beam rifle beam",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0352",
+      "name": "Fuel rod projectile",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0353",
+      "name": "Suppressor projectile",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0354",
+      "name": "LightRifle projectile",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0355",
+      "name": "Boltshot tracking projectile",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0356",
+      "name": "Scattershot ricochet",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0357",
+      "name": "Binary rifle beam",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0358",
+      "name": "Incineration Cannon projectile",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0359",
+      "name": "Plasma Caster grenade",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0360",
+      "name": "Plasma Caster charged burst",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0361",
+      "name": "Splinter grenade field",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0362",
+      "name": "Energy sword trail",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0363",
+      "name": "Gravity hammer shockwave",
+      "work_id": "h5",
+      "category": "Projectiles et effets",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0364",
+      "name": "MA40 tracer",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0365",
+      "name": "BR75 burst",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0366",
+      "name": "VK78 tracer",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0367",
+      "name": "Sidekick tracer",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0368",
+      "name": "Bulldog pellet spread",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0369",
+      "name": "S7 tracer",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0370",
+      "name": "Bandit tracer",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0371",
+      "name": "Shock Rifle chain arc",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0372",
+      "name": "Disruptor damage over time",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0373",
+      "name": "Skewer impact",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0374",
+      "name": "Mangler impact",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0375",
+      "name": "Cindershot bounce",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0376",
+      "name": "Heatwave horizontal spread",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0377",
+      "name": "Heatwave vertical spread",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0378",
+      "name": "Ravager charged impact",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0379",
+      "name": "Needler supercombine",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0380",
+      "name": "Grappleshot cable",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0381",
+      "name": "Repulsor pulse",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0382",
+      "name": "Drop Wall deployment",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0383",
+      "name": "Overshield activation",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0384",
+      "name": "Active Camo distortion",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0385",
+      "name": "Shield recharge",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0386",
+      "name": "Shield break",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0387",
+      "name": "Spartan death effect",
+      "work_id": "infinite",
+      "category": "Projectiles et effets complémentaires",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0433",
+      "name": "Shield bar",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0434",
+      "name": "Health bar",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0435",
+      "name": "Motion tracker",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0436",
+      "name": "Weapon icon",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0437",
+      "name": "Ammo counter",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0438",
+      "name": "Grenade icon",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0439",
+      "name": "Equipment icon",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0440",
+      "name": "Reticle",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0441",
+      "name": "Hit marker",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0442",
+      "name": "Damage indicator",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0443",
+      "name": "Objective marker",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0444",
+      "name": "Waypoint",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0445",
+      "name": "Kill feed",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0446",
+      "name": "Medal icon",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0447",
+      "name": "Scoreboard",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0448",
+      "name": "Boss health bar",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0449",
+      "name": "Spartan selection portrait",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0450",
+      "name": "Faction emblem",
+      "work_id": "infinite",
+      "category": "HUD et interface",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0077",
+      "name": "The Answer",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0078",
+      "name": "Whiplash",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0079",
+      "name": "Arclight",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0080",
+      "name": "Echidna",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0081",
+      "name": "Typhon",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0082",
+      "name": "High Five",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0083",
+      "name": "Ad Victoriam",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0084",
+      "name": "SPNKr Prime",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0085",
+      "name": "Nornfang",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0086",
+      "name": "End of the Line",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0087",
+      "name": "Arrow of Time",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0088",
+      "name": "Oathsworn",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0089",
+      "name": "Blaze of Glory",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0090",
+      "name": "Lawgiver",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0091",
+      "name": "Talon of the Lost",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0092",
+      "name": "Hailstorm",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0093",
+      "name": "Blood of Suban",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0094",
+      "name": "Rain of Oblivion",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0095",
+      "name": "Dying Star",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0096",
+      "name": "Light of Urs",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0097",
+      "name": "Pool of Radiance",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0098",
+      "name": "River of Light",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0099",
+      "name": "Heartseeker",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0100",
+      "name": "Twin Jewels of Maethrillian",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0101",
+      "name": "Open Hand",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0102",
+      "name": "Closed Fist",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0103",
+      "name": "Loathsome Thing",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0104",
+      "name": "Song of Peace",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0105",
+      "name": "Vorpal Talon",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0106",
+      "name": "Ravening Sliver",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0107",
+      "name": "Prophets' Bane",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0108",
+      "name": "Grinder",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0109",
+      "name": "Tartarus' Gavel",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0110",
+      "name": "Corpsemaker",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0111",
+      "name": "Spitfire",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0112",
+      "name": "Void's Tear",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0113",
+      "name": "Whispered Truth",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0114",
+      "name": "Tactical Magnum",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0115",
+      "name": "Gunfighter Magnum",
+      "work_id": "h5",
+      "category": "REQ armes nommées",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0333",
+      "name": "Blind Wolf",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0334",
+      "name": "Thorn Beast",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0335",
+      "name": "Drinol",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0336",
+      "name": "Disintegrator",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0337",
+      "name": "Gravity Wrench",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0338",
+      "name": "Spectre prototype",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0339",
+      "name": "Shadow prototype",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0340",
+      "name": "Early Warthog",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0341",
+      "name": "Early Scorpion",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0342",
+      "name": "Early Elite",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0343",
+      "name": "Early Grunt",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0344",
+      "name": "Early Jackal",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0345",
+      "name": "Early Hunter",
+      "work_id": "ce",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0346",
+      "name": "E3 2003 New Mombasa",
+      "work_id": "h2",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0347",
+      "name": "Earth City",
+      "work_id": "h2",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0348",
+      "name": "Covenant Ship",
+      "work_id": "h2",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0349",
+      "name": "Forerunner Tank",
+      "work_id": "h2",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0350",
+      "name": "Mongoose prototype",
+      "work_id": "h2",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0351",
+      "name": "Flood Juggernaut",
+      "work_id": "h2",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0352",
+      "name": "Cut Sentinel variants",
+      "work_id": "h2",
+      "category": "Digsite et prototypes à vérifier",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0001",
+      "name": "Forge canvas: Alpine",
+      "work_id": "h5_forge",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0002",
+      "name": "Forge canvas: Glacier",
+      "work_id": "h5_forge",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0003",
+      "name": "Forge canvas: Parallax",
+      "work_id": "h5_forge",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0004",
+      "name": "Forge canvas: Tidal",
+      "work_id": "h5_forge",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0005",
+      "name": "Forge canvas: Barrens",
+      "work_id": "h5_forge",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0006",
+      "name": "Comparer unités et cartes à Halo Wars",
+      "work_id": "hw_de",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0007",
+      "name": "Comparer modèles et textures remasterisés",
+      "work_id": "hw_de",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0008",
+      "name": "Comparer éditions CE/H2/H3/H4/ODST/Reach",
+      "work_id": "mcc",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0009",
+      "name": "Comparer cartes et variantes exclusives",
+      "work_id": "mcc",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0010",
+      "name": "Comparer contenu Digsite et mises à jour",
+      "work_id": "mcc",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0011",
+      "name": "Edge",
+      "work_id": "online",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0012",
+      "name": "Reactor",
+      "work_id": "online",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0013",
+      "name": "Icebox",
+      "work_id": "online",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0014",
+      "name": "Diamondback",
+      "work_id": "online",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0015",
+      "name": "Turf",
+      "work_id": "online",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0016",
+      "name": "Armures et armes spécifiques à vérifier",
+      "work_id": "online",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0017",
+      "name": "Stand de tir VR",
+      "work_id": "recruit",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0018",
+      "name": "Spartan",
+      "work_id": "recruit",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0019",
+      "name": "Elite",
+      "work_id": "recruit",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0020",
+      "name": "Grunt",
+      "work_id": "recruit",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0021",
+      "name": "Armes de démonstration",
+      "work_id": "recruit",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0022",
+      "name": "The Mona Lisa",
+      "work_id": "evolutions",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0023",
+      "name": "Headhunters",
+      "work_id": "evolutions",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0024",
+      "name": "Midnight in the Heart of Midlothian",
+      "work_id": "evolutions",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0025",
+      "name": "The Return",
+      "work_id": "evolutions",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0026",
+      "name": "The Impossible Life and the Possible Death of Preston J. Cole",
+      "work_id": "evolutions",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0027",
+      "name": "The Heart of Midlothian",
+      "work_id": "evolutions",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0028",
+      "name": "Human Weakness",
+      "work_id": "evolutions",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0029",
+      "name": "The Babysitter — vérifier attribution",
+      "work_id": "evolutions",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0030",
+      "name": "Iona",
+      "work_id": "saints_testimony",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0031",
+      "name": "Roland",
+      "work_id": "saints_testimony",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0032",
+      "name": "Black-Box",
+      "work_id": "saints_testimony",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0033",
+      "name": "Tribunal IA",
+      "work_id": "saints_testimony",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0034",
+      "name": "Dépouiller édition publiée et index des personnages",
+      "work_id": "empty_throne",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0035",
+      "name": "Dépouiller édition publiée et index des personnages",
+      "work_id": "edge_dawn",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0036",
+      "name": "Dépouiller sommaire et distinguer récits déjà catalogués",
+      "work_id": "chronicles1",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0037",
+      "name": "John-117",
+      "work_id": "fall_reach_boot",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0038",
+      "name": "Catherine Halsey",
+      "work_id": "fall_reach_boot",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0039",
+      "name": "Franklin Mendez",
+      "work_id": "fall_reach_boot",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0040",
+      "name": "Kelly-087",
+      "work_id": "fall_reach_boot",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0041",
+      "name": "Samuel-034",
+      "work_id": "fall_reach_boot",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0042",
+      "name": "Installation d'entraînement",
+      "work_id": "fall_reach_boot",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0043",
+      "name": "John-117",
+      "work_id": "fall_reach_cov",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0044",
+      "name": "Blue Team",
+      "work_id": "fall_reach_cov",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0045",
+      "name": "Covenant",
+      "work_id": "fall_reach_cov",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0046",
+      "name": "Comparer incarnations au roman",
+      "work_id": "fall_reach_cov",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0047",
+      "name": "John-117",
+      "work_id": "fall_reach_inv",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0048",
+      "name": "Jacob Keyes",
+      "work_id": "fall_reach_inv",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0049",
+      "name": "Catherine Halsey",
+      "work_id": "fall_reach_inv",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0050",
+      "name": "Reach",
+      "work_id": "fall_reach_inv",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0051",
+      "name": "Pillar of Autumn",
+      "work_id": "fall_reach_inv",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0052",
+      "name": "Something Has Happened",
+      "work_id": "tales_slipspace",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0053",
+      "name": "Fireteam Majestic",
+      "work_id": "tales_slipspace",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0054",
+      "name": "Hunting Party",
+      "work_id": "tales_slipspace",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0055",
+      "name": "Undefeated",
+      "work_id": "tales_slipspace",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0056",
+      "name": "Knight Takes Bishop",
+      "work_id": "tales_slipspace",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0057",
+      "name": "On the Brink",
+      "work_id": "tales_slipspace",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0058",
+      "name": "James Cutter",
+      "work_id": "genesis_comic",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0059",
+      "name": "John Forge",
+      "work_id": "genesis_comic",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0060",
+      "name": "Ellen Anders",
+      "work_id": "genesis_comic",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0061",
+      "name": "Ripa 'Moramee",
+      "work_id": "genesis_comic",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0062",
+      "name": "Spirit of Fire",
+      "work_id": "genesis_comic",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0063",
+      "name": "N'chala",
+      "work_id": "cradle_life",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0064",
+      "name": "Installation de construction du Portail",
+      "work_id": "cradle_life",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0065",
+      "name": "Sentinelles",
+      "work_id": "cradle_life",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0066",
+      "name": "Cortana",
+      "work_id": "legends_origins1",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0067",
+      "name": "John-117",
+      "work_id": "legends_origins1",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0068",
+      "name": "Forerunners",
+      "work_id": "legends_origins1",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0069",
+      "name": "Flood",
+      "work_id": "legends_origins1",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0070",
+      "name": "Anneaux Halo",
+      "work_id": "legends_origins1",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0071",
+      "name": "Cortana",
+      "work_id": "legends_origins2",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0072",
+      "name": "John-117",
+      "work_id": "legends_origins2",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0073",
+      "name": "UNSC",
+      "work_id": "legends_origins2",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0074",
+      "name": "Covenant",
+      "work_id": "legends_origins2",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0075",
+      "name": "Guerre Humain-Covenant",
+      "work_id": "legends_origins2",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0076",
+      "name": "ODST",
+      "work_id": "landfall",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0077",
+      "name": "Marines",
+      "work_id": "landfall",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0078",
+      "name": "Brutes",
+      "work_id": "landfall",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0079",
+      "name": "Warthog",
+      "work_id": "landfall",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0080",
+      "name": "Pelican",
+      "work_id": "landfall",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0081",
+      "name": "Zone urbaine",
+      "work_id": "landfall",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0082",
+      "name": "Tarkov",
+      "work_id": "we_are_odst",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0083",
+      "name": "ODST",
+      "work_id": "we_are_odst",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0084",
+      "name": "Brute",
+      "work_id": "we_are_odst",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0085",
+      "name": "Capsule ODST",
+      "work_id": "we_are_odst",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0086",
+      "name": "Cimetière",
+      "work_id": "we_are_odst",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0087",
+      "name": "Champ de bataille",
+      "work_id": "we_are_odst",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0088",
+      "name": "Agent du renseignement",
+      "work_id": "memory_agent",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0089",
+      "name": "Enregistrements audio",
+      "work_id": "memory_agent",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0090",
+      "name": "Identifier personnages et lieux par épisode",
+      "work_id": "memory_agent",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0091",
+      "name": "Chakas",
+      "work_id": "rebirth",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0092",
+      "name": "Riser",
+      "work_id": "rebirth",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0093",
+      "name": "Bornstellar — vérifier attribution",
+      "work_id": "rebirth",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0094",
+      "name": "Mendicant Bias",
+      "work_id": "trial_mendicant",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0095",
+      "name": "Tribunal Forerunner",
+      "work_id": "trial_mendicant",
+      "category": "unclassified_candidate",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0096",
+      "name": "Dépouiller récit et relever incarnations",
+      "work_id": "vertical_umbrage",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0097",
+      "name": "Dépouiller récit et relever incarnations",
+      "work_id": "fireside",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0098",
+      "name": "Dépouiller récit et relever continuité",
+      "work_id": "duality",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l5-0099",
+      "name": "Vérifier nature et publication de l'œuvre",
+      "work_id": "noble_future",
+      "category": "research_task",
+      "candidates": [],
+      "status": "research_only",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    }
+  ]
+}
