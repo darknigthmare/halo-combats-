@@ -252,3 +252,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 21 — contrôle des en-têtes PNG
 
 [Résultats binaires partiels](../data/franchise_png_header_review_lot21.json) : huit fichiers récupérés depuis GitHub, signatures PNG et dimensions conformes aux déclarations, aucun pointeur LFS. 149 chemins restent à contrôler. Les 23 PNG hors catalogue du diff sont, selon leurs chemins, deux captures QA de projectiles et 21 captures navigateur ; classification par chemin uniquement. Aucun décodage complet, recalcul SHA-256, correction ou génération effectué.
+
+### Lot 22 — contrôle PNG complémentaire
+
+[Résultats](../data/franchise_png_header_review_lot22.json) : 16 chemins supplémentaires, signatures, IHDR et dimensions conformes, 14 RGBA et deux RGB, profondeur 8 bits, aucun pointeur LFS. Cumul 24/157 chemins, 133 restants. Contrôle d'en-tête uniquement ; pas de décodage complet ni de SHA-256 recalculé.
