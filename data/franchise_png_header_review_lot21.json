@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "scope": "first eight unique paths; header only",
+  "results": [
+    {
+      "path": "assets/bosses_wave9/mammoth_h4_profile_left_v01.png",
+      "git_blob_sha": "e2b54b7d1e83e576f18e6a9703bbffe4a4244bf5",
+      "png_signature": true,
+      "width": 1774,
+      "height": 887,
+      "declared_width": 1774,
+      "declared_height": 887,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/bosses_wave13/mammoth_h4_corrected_v02.png",
+      "git_blob_sha": "2e37e5d1c99967ad0c5adacb50bf20d7a10cc763",
+      "png_signature": true,
+      "width": 1774,
+      "height": 887,
+      "declared_width": 1774,
+      "declared_height": 887,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/characters_wave9/tanaka_h5_initial_right_v01.png",
+      "git_blob_sha": "0310598e22ca9c45fb90c84b0064ba58b62fa3ba",
+      "png_signature": true,
+      "width": 887,
+      "height": 1774,
+      "declared_width": 887,
+      "declared_height": 1774,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/characters_wave9/linda_h5_initial_right_v01.png",
+      "git_blob_sha": "816b93ddab309fa2d74f430f7940232603ae6d96",
+      "png_signature": true,
+      "width": 1089,
+      "height": 1444,
+      "declared_width": 1089,
+      "declared_height": 1444,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/characters_wave9/ntho_h3_initial_right_v01.png",
+      "git_blob_sha": "d2a5df448ad59667c04afaae9c8a487b79e1bc7b",
+      "png_signature": true,
+      "width": 1195,
+      "height": 1316,
+      "declared_width": 1195,
+      "declared_height": 1316,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/characters_wave9/usze_h3_initial_right_v01.png",
+      "git_blob_sha": "2f29f4e5df7509f7f4d1375efb7ed3ae3a8df955",
+      "png_signature": true,
+      "width": 1089,
+      "height": 1445,
+      "declared_width": 1089,
+      "declared_height": 1445,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/characters_wave9/dare_odst_initial_right_v01.png",
+      "git_blob_sha": "f1f0b4bd118a5724eba4d6044a206ed9fd518321",
+      "png_signature": true,
+      "width": 815,
+      "height": 1930,
+      "declared_width": 815,
+      "declared_height": 1930,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/costumes_wave9/buck_h5_spartan_initial_right_v01.png",
+      "git_blob_sha": "e38f0a5c331938b594d40ed888c91f07e6e798ad",
+      "png_signature": true,
+      "width": 782,
+      "height": 2012,
+      "declared_width": 782,
+      "declared_height": 2012,
+      "lfs_pointer": false
+    }
+  ]
+}
