@@ -204,3 +204,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 09 — classification des lignes non rapprochées
 
 [Tableau nominatif](HALO_COMBATS_TRIAGE_LOT09.md) et [registre JSON](../data/franchise_unresolved_triage_v16.json) : 1 781 lignes classées en 25 familles de production, dont 14 tâches documentaires. Les catégories mixtes, prototypes et lieux de campagne restent à vérifier. Aucun manque nouveau confirmé, aucune génération autorisée par le seul tri. Les 133 manquants historiques restent distincts.
+
+### Lot 10 — cibles prioritaires Infinite vérifiées
+
+[Rapport](HALO_COMBATS_VERIFICATION_LOT10.md) et [registre HVT](../data/franchise_verified_hvt_v16.json) : les 15 mini-boss optionnels sont corroborés par Halopedia, aucun ne possède de fiche nominative retrouvée dans les 256 entrées V16. Ils constituent 15 lacunes documentaires identifiées parmi les lignes existantes du lot 01, pas 15 nouvelles lignes ni 15 absences binaires certifiées. Références visuelles individuelles et promotion au catalogue restent à effectuer.
