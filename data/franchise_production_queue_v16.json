@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "base": "V16",
   "scope": "Confirmed catalogue gaps and candidate review queue; no automatic promotion",
   "tasks": [
@@ -2820,7 +2820,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0053",
@@ -2839,7 +2841,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0078",
@@ -2857,7 +2861,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "false_match",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0090",
@@ -2873,7 +2879,9 @@
           "reference_urls": []
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0135",
@@ -2892,7 +2900,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0196",
@@ -2912,7 +2922,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "partial_location",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0213",
@@ -2932,7 +2944,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "partial_location",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0307",
@@ -2951,7 +2965,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0324",
@@ -2969,7 +2985,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0331",
@@ -2989,7 +3007,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0339",
@@ -3008,7 +3028,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0439",
@@ -3027,7 +3049,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0478",
@@ -3047,7 +3071,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0486",
@@ -3063,7 +3089,9 @@
           "reference_urls": []
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0487",
@@ -3081,7 +3109,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0511",
@@ -3099,7 +3129,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0515",
@@ -3115,7 +3147,9 @@
           "reference_urls": []
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l1-0517",
@@ -3134,7 +3168,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0156",
@@ -3152,7 +3188,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0158",
@@ -3170,7 +3208,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0161",
@@ -3188,7 +3228,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "incarnation_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0163",
@@ -3207,7 +3249,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0164",
@@ -3225,7 +3269,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0165",
@@ -3243,7 +3289,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0169",
@@ -3261,7 +3309,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0173",
@@ -3285,7 +3335,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0174",
@@ -3305,7 +3357,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0175",
@@ -3325,7 +3379,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "partial_subject",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0194",
@@ -3343,7 +3399,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0246",
@@ -3362,7 +3420,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0250",
@@ -3381,7 +3441,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0276",
@@ -3401,7 +3463,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0277",
@@ -3421,7 +3485,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0312",
@@ -3440,7 +3506,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0341",
@@ -3459,7 +3527,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0345",
@@ -3478,7 +3548,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0346",
@@ -3497,7 +3569,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0347",
@@ -3516,7 +3590,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0397",
@@ -3534,7 +3610,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0398",
@@ -3552,7 +3630,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0405",
@@ -3570,7 +3650,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "incarnation_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0406",
@@ -3588,7 +3670,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0407",
@@ -3606,7 +3690,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0408",
@@ -3624,7 +3710,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0417",
@@ -3642,7 +3730,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0438",
@@ -3661,7 +3751,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0439",
@@ -3680,7 +3772,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0445",
@@ -3699,7 +3793,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "incarnation_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0449",
@@ -3717,7 +3813,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0450",
@@ -3735,7 +3833,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0456",
@@ -3753,7 +3853,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "incarnation_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0457",
@@ -3771,7 +3873,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "incarnation_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0458",
@@ -3790,7 +3894,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0459",
@@ -3809,7 +3915,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0462",
@@ -3828,7 +3936,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0467",
@@ -3847,7 +3957,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0470",
@@ -3866,7 +3978,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0471",
@@ -3885,7 +3999,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0472",
@@ -3904,7 +4020,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0473",
@@ -3923,7 +4041,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0480",
@@ -3942,7 +4062,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l2-0497",
@@ -3960,7 +4082,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "incarnation_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l3-0128",
@@ -3979,7 +4103,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "false_match",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l3-0145",
@@ -3997,7 +4123,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "false_match",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l3-0149",
@@ -4015,7 +4143,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "false_match",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l3-0189",
@@ -4033,7 +4163,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l3-0209",
@@ -4049,7 +4181,9 @@
           "reference_urls": []
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l4-0192",
@@ -4068,7 +4202,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l4-0226",
@@ -4087,7 +4223,9 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     },
     {
       "audit_id": "audit-l4-0246",
@@ -4106,7 +4244,16 @@
           ]
         }
       ],
-      "decision": "manual_category_and_incarnation_review"
+      "decision": "identity_link",
+      "review_scope": "catalogue_identity_only",
+      "visual_certified": false
     }
-  ]
+  ],
+  "review_counts": {
+    "identity_link": 57,
+    "false_match": 4,
+    "partial_location": 2,
+    "incarnation_link": 6,
+    "partial_subject": 1
+  }
 }
