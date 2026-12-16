@@ -324,3 +324,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 39 — extension des grades Reach et Infinite
 
 [Registre sourcé](../data/franchise_enemy_expansion_lot39_v16.json) : 23 appellations supplémentaires comparées au registre et catalogue, quatre corrections nominales à vérifier. Sources secondaires Halopedia HR/HI consultées ; variantes graphiques et alias à confirmer, aucun sprite généré. Registre complémentaire séparé du maître pour éviter les doubles comptes.
+
+### Lot 40 — extension Halo 3
+
+[Registre](../data/franchise_h3_expansion_lot40_v16.json) : 30 sujets ou rôles attestés par l’index Halopedia H3 (révision 1652343), 29 sans correspondance nominale exacte dans les deux registres comparés. Alias et variantes à vérifier ; aucune génération. Index H5 inaccessible lors de cette consultation.
