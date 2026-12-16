@@ -292,3 +292,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 31 — clôture des contrôles d'en-têtes
 
 [Derniers douze contrôles](../data/franchise_png_header_review_lot31.json) et [registre consolidé](../data/franchise_png_header_master_v16.json) : 157/157 chemins uniques récupérés, signature et dimensions conformes, aucun pointeur LFS ni échec non résolu. IHDR explicitement vérifié pour 149 ; 129 RGBA, 20 RGB, huit formats non enregistrés lors du premier lot. Aucun décodage complet, recalcul SHA-256 ni certification visuelle. Les 133 fiches historiques sans visuel restent à produire.
+
+### Lot 32 — reprise de l’audit des manquants
+
+[Inventaire par catégorie et livrable](HALO_COMBATS_MISSING_AUDIT_LOT32.md) et [registre machine](../data/franchise_missing_audit_lot32_v16.json). 133 fiches historiques sans visuel ; 2029 lignes complémentaires réparties en 1945 sans correspondance nominale, 70 rapprochements et 14 recherches. 26 variantes supplémentaires à revoir séparément. Les candidats ne constituent pas des absences uniques confirmées ; les références héritées restent à valider.
