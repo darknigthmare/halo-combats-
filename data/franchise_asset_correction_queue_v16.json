@@ -1,0 +1,825 @@
+{
+  "version": 1,
+  "flagged": [
+    {
+      "path": "assets/bosses_wave9/mammoth_h4_profile_left_v01.png",
+      "entities": [
+        "M510 Mammoth — Halo 4"
+      ],
+      "ids": [
+        "mammoth_h4_profile_left_v01"
+      ],
+      "hashes": [
+        "a2b886a9f41fe24464b789f26476c05774a78ad7705f205906b39b7bcd0314d0"
+      ],
+      "issues": [
+        "declared_correction",
+        "margin_review"
+      ],
+      "notes": [
+        "Cabine verte, six-roues dont trois visibles côté proche, passerelle centrale et grosse tourelle arrière de Halo 4.",
+        "Véhicule entier, antennes et canon visibles.",
+        "Léger angle supérieur/avant, pas orthographie stricte.",
+        "Panneaux fins, textes et détails des roues/tourelle extrapolés.",
+        "Liserés colorés périphériques et marges latérales étroites à corriger avant animation."
+      ]
+    },
+    {
+      "path": "assets/characters_wave9/linda_h5_initial_right_v01.png",
+      "entities": [
+        "Linda-058"
+      ],
+      "ids": [
+        "linda_h5_initial_right_v01"
+      ],
+      "hashes": [
+        "c73debf68dd6f42590c38ffaad703b6a1e9b0da6850603e57e527b01693436e4"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Armure ARGUS taupe/gris et sous-combinaison noire",
+        "Multiples lentilles ambre et boîtiers asymétriques du casque",
+        "Bloc dorsal haut conservé",
+        "Long fusil à lunette entièrement visible, tenu à deux mains",
+        "Marquages fins et détails masqués dans la référence extrapolés.",
+        "Asymétries du casque et emplacement latéral des capteurs à contrôler sur vues orthogonales officielles supplémentaires.",
+        "Marge au-dessus de la silhouette très étroite (10 px au seuil alpha 16), et 14 px à droite du canon.",
+        "Pose statique, prête pour catalogue ; pas de garde latérale stricte ni clip animé.",
+        "Transparence native [0,255]. Des pixels résiduels alpha 1 à 10 existent hors silhouette ; aucune retouche appliquée."
+      ]
+    },
+    {
+      "path": "assets/characters_wave9/ntho_h3_initial_right_v01.png",
+      "entities": [
+        "N’tho ’Sraom"
+      ],
+      "ids": [
+        "ntho_h3_initial_right_v01"
+      ],
+      "hashes": [
+        "6506925630945ad5f9ca0ee30e156112170148528663cce12e8636854ef78355"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Harnais Combat cobalt de Halo 3",
+        "Crête arrière du casque et grandes épaules",
+        "Mandibules et jambes digitigrades, pieds fendus",
+        "Lumières vertes pectorales",
+        "Fusil à plasma violet/bleu en main droite, carabine dans le dos",
+        "Bleu plus clair que le rendu de référence et usure accrue.",
+        "Petits glyphes pectoraux et forme exacte des mandibules ne sont pas identiques pixel par pixel.",
+        "Marge haute limitée à 3 px au seuil alpha 16 ; pointe de crête visible mais cadrage serré.",
+        "Pose statique et perspective trois-quarts ; flanc et dos non certifiables depuis une seule vue de référence.",
+        "Transparence native [0,255]. Des pixels résiduels alpha 1 à 10 existent hors silhouette ; aucune retouche appliquée."
+      ]
+    },
+    {
+      "path": "assets/characters_wave9/dare_odst_initial_right_v01.png",
+      "entities": [
+        "Veronica Dare"
+      ],
+      "ids": [
+        "dare_odst_initial_right_v01"
+      ],
+      "hashes": [
+        "0bb2c2cb63b046591d2fc8a184aae49abe4f2c4703f6ee4fff7f6cca9bed04bf"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Casque RECON fermé, visière dorée étroite, marquage DARE visible",
+        "Armure humaine ODST fine sombre et plastron distinct",
+        "Abdomen segmenté à voyant central vert",
+        "Gants partiels avec doigts visibles",
+        "Pistolet bas dans la main droite, silhouette entière",
+        "Dessin détaillé du pistolet et relief des plaques présentent des extrapolations ; modèle exact M6C/SOCOM à confronter à une vue latérale dédiée.",
+        "Marquages UNSC/ONI reproduits approximativement, non certifiés.",
+        "Parties latérales du casque et de la ceinture partiellement absentes de la référence source.",
+        "Pose statique, pas de moveset animé.",
+        "Transparence native [0,255]. Des pixels résiduels alpha 1 à 10 existent hors silhouette ; aucune retouche appliquée."
+      ]
+    },
+    {
+      "path": "assets/costumes_wave9/arbiter_h5_kaidon_initial_right_v01.png",
+      "entities": [
+        "Thel ’Vadam — Halo 5"
+      ],
+      "ids": [
+        "arbiter_h5_kaidon_initial_right_v01"
+      ],
+      "hashes": [
+        "15a89b2e1d6c3ed7b62adaf90adfba26e0cb00fc951581d1f86187bdb047707a"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Armure Kaidon bronze et or ancien de Halo 5",
+        "Grande crête gravée, épaules et spines dorsales",
+        "Bras droit entièrement armuré et bras gauche nu, asymétrie conservée",
+        "Mains vides comme sur la référence",
+        "Pieds à deux doigts et reliefs superposés",
+        "Gravures et nombre/disposition exacte des écailles extrapolés, non identiques pixel par pixel.",
+        "Silhouette légèrement redressée par rapport à la pose de référence.",
+        "Alpha natif atypique 0–254 : corps proche de l’opacité, aucun pixel 255, à surveiller sur fonds clairs.",
+        "La composante RGB conserve un halo brun dans des pixels totalement transparents ; ne pas conclure à un fond opaque à partir d’une prévisualisation ignorant alpha.",
+        "Marge haute de 13 px au seuil alpha 16 ; pas de crête coupée.",
+        "Transparence native conservée sans suppression de pixels résiduels, sans retouche."
+      ]
+    },
+    {
+      "path": "assets/characters_wave14/ethan_graves_raven_static_v01.png",
+      "entities": [
+        "Ethan Graves"
+      ],
+      "ids": [
+        "ethan_graves_raven_static_v01"
+      ],
+      "hashes": [
+        "75ce92c8ba15c25ce8ce5f3dd69950f018b4e3dd6267a52b2c1742fc5b5ed990"
+      ],
+      "issues": [
+        "declared_correction"
+      ],
+      "notes": [
+        "Armure ODST TAC bleue, MA5B et pose cohérents avec la référence.",
+        "Version initiale non préférée : résidu semi-transparent sous le fusil, avec alpha 25/30 aux points contrôlés. Utiliser la V02 corrigée."
+      ]
+    },
+    {
+      "path": "assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+      "entities": [
+        "Marcus Hudson"
+      ],
+      "ids": [
+        "marcus_hudson_raven_static_v01"
+      ],
+      "hashes": [
+        "9b5e567f309969d9d46236d85e8800f1487fd5f5960160100e4cec418df04ca5"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Hudson ODST COMM cuivre/orange, matériel de communication sur son côté source, MA5B, poches et proportions comparés au kit presse Raven.",
+        "Silhouette complète mais marges verticales 4/8 pixels ; prévoir de la place supplémentaire avant animation. Marques et micro-usure redessinées."
+      ]
+    },
+    {
+      "path": "assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+      "entities": [
+        "John-117 — Halo 2 Anniversary"
+      ],
+      "ids": [
+        "chief_h2a_blur_static_v01"
+      ],
+      "hashes": [
+        "91acdff4bbc8fa914118acdf5978e6b2eb66df87d1526fc872b97f615ccfda1b"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Variante cinématique Blur : Mark VI olive, BR55 et pose du rendu Akin Bilgic, sans mélange avec le modèle classique 2004 ou le modèle de gameplay.",
+        "Silhouette entière mais marges gauche/droite de 6/4 pixels au seuil alpha >16. Élargir avant animation ; usure et détails de l'arme redessinés."
+      ]
+    },
+    {
+      "path": "assets/stages_wave15/genesis_gateway_master_v01.png",
+      "entities": [
+        "Genesis — plateforme forerunner"
+      ],
+      "ids": [
+        "genesis_gateway_master_v01"
+      ],
+      "hashes": [
+        "a6ce69b8eed27f56a889457927c142bfc9ea2d34b48c754ebcf3bd0b783fe29f"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Passerelle sombre centrale, plateformes symétriques angulaires, grands arcs ouverts cyan et double flèche du Gateway conservés selon la capture de presse Halo 5.",
+        "Master aplati en perspective ; lumière et textures renforcées, formes secondaires et nuages reconstruits. Ne représente pas le sentier naturel de Reunion. Aucun calque séparé, collision ou caméra de duel latéral produit."
+      ]
+    },
+    {
+      "path": "assets/stages_wave14/library_ce_master_v01.png",
+      "entities": [
+        "La Bibliothèque — CE classique"
+      ],
+      "ids": [
+        "library_ce_master_v01"
+      ],
+      "hashes": [
+        "71c0a9beccc425b9986332edcbe5679fac4f41d9cc27d93f60045e05d5c2efcf"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Chambre de l'Index : cadres polygonaux bleu-violet, colonne cyan, disque et bornes inclinées conservés d'après la capture du palier.",
+        "Premier plan éclairci/dégagé et motifs redessinés. Master opaque aplati avec perspective ; aucun calque de parallaxe séparé ni géométrie jouable livrés."
+      ]
+    },
+    {
+      "path": "assets/stages_wave16/meridian_station_h5_reference_v01.png",
+      "entities": [
+        "Meridian — station coloniale"
+      ],
+      "ids": [
+        "meridian_station_h5_reference_v01"
+      ],
+      "hashes": [
+        "38c6245fedd92b0190d3c8cd2a4d7046a37e96863958dd1ad83be80df92b3e58"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Rue de Meridian Station identifiée dans le kit presse : modules blancs à bord jaune, enseignes SUPPLIES STATION et FOOD, câbles suspendus, réservoir sur pilotis, véhicule blanc et falaises vitrifiées.",
+        "La référence de Pinnacle Station écartée en V15 n'est pas utilisée. La nouvelle source résout l'ambiguïté du lieu. Micro-marquages, véhicule et usure sont réinterprétés.",
+        "Master RGB aplati 1672 × 941. Aucun calque indépendant ni collision jouable généré."
+      ]
+    },
+    {
+      "path": "assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+      "entities": [
+        "Silent Auditorium"
+      ],
+      "ids": [
+        "silent_auditorium_intact_reference_v01"
+      ],
+      "hashes": [
+        "582a7cc3e92dc93d5ace3529f7cc249f435acfc23576d4c162360c603c131ecc"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Oculus doré, plateau circulaire, supports anguleux, monument axial, galeries latérales aux cylixes cyan et éclairage bronze/bleu conservés. Capture de jeu du contributeur Faber 00-07, publiée en décembre 2021.",
+        "État intact du lieu conservé ; proportions fines, textures, petits signes et luminosité réinterprétés. Pas de certification des glyphes.",
+        "Master RGB aplati 1672 × 941. Calques indépendants, destruction, collisions et éclairage animé encore à produire."
+      ]
+    },
+    {
+      "path": "assets/stages_wave13/truth_hangar_ce_master_v01.png",
+      "entities": [
+        "Truth and Reconciliation — hangar"
+      ],
+      "ids": [
+        "truth_hangar_ce_master_v01"
+      ],
+      "hashes": [
+        "06175b738037654ed586ce07e0ed068e8ccddce6b13b0c0cbf87972961b21eb6"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Hangar Truth and Reconciliation, Halo CE classique : piliers, galeries, cour rectangulaire, frise bleue et Spirit sur la galerie gauche comparés à la capture.",
+        "Scène nettoyée des figurants ; caisses, boucliers et Spirit sont inclus dans le master et ne sont pas encore des sprites indépendants.",
+        "Vue en plongée, master RGB aplati ; géométrie fine redessinée, aucun calque de parallaxe ni arène latérale jouable livré."
+      ]
+    },
+    {
+      "path": "assets/bosses_wave5/boss_locust_hw_profile_v01.png",
+      "entities": [
+        "Locust"
+      ],
+      "ids": [
+        "boss_locust_hw_profile_v01"
+      ],
+      "hashes": [
+        "b6650c9af4ef3e7ad04884baef60e9553bc42f10874c87be6ca728286a5fa51d"
+      ],
+      "issues": [
+        "declared_correction"
+      ],
+      "notes": [
+        "Le véhicule est entier, orienté vers la gauche, avec la longue coque/canon violet et les accents cyan reconnaissables des deux références Halo Wars fournies. Défaut structurel : quatre pieds sont visibles en bas, auxquels s'ajoute un cinquième appendice violet articulé en haut à droite. Cet appendice reprend la patte éloignée de l'input, alors que quatre pattes ont déjà été dessinées dessous. Cette variante ne respecte pas la structure à quatre pattes et exige une correction. Un halo violet/gris étendu accompagne la silhouette malgré un vrai canal alpha. La teinte, les ouvertures et les jointures restent interprétées ; la vue est en trois-quarts, pas en profil orthographique. V01 conservée comme candidat avec défaut, sans certification ni préférence de production. RGBA avec alpha réel 0–254 et 1,038,932 pixels entièrement transparents. Aucun pixel alpha > 16 au bord ; marges gauche/haut/droite/bas à ce seuil : 164/80/199/71 px sur 1536 × 1024. La marge de 10 % n'est pas atteinte sur tous les côtés. PNG mesuré en lecture seule, aucun pixel modifié. Profil fixe candidat : pas de découpage en éléments mobiles, animation, collisions, comportement de boss ou intégration moteur.",
+        "Le véhicule est entier, orienté vers la gauche, avec la longue coque/canon violet et les accents cyan reconnaissables des deux références Halo Wars fournies.",
+        "Défaut structurel : quatre pieds sont visibles en bas, auxquels s'ajoute un cinquième appendice violet articulé en haut à droite. Cet appendice reprend la patte éloignée de l'input, alors que quatre pattes ont déjà été dessinées dessous. Cette variante ne respecte pas la structure à quatre pattes et exige une correction.",
+        "Un halo violet/gris étendu accompagne la silhouette malgré un vrai canal alpha. La teinte, les ouvertures et les jointures restent interprétées ; la vue est en trois-quarts, pas en profil orthographique. V01 conservée comme candidat avec défaut, sans certification ni préférence de production.",
+        "RGBA avec alpha réel 0–254 et 1,038,932 pixels entièrement transparents. Aucun pixel alpha > 16 au bord ; marges gauche/haut/droite/bas à ce seuil : 164/80/199/71 px sur 1536 × 1024. La marge de 10 % n'est pas atteinte sur tous les côtés.",
+        "PNG mesuré en lecture seule, aucun pixel modifié. Profil fixe candidat : pas de découpage en éléments mobiles, animation, collisions, comportement de boss ou intégration moteur.",
+        "Quelques pixels de faible alpha (1 à 16) atteignent le bord ; contrôler le bruit de détourage en composition."
+      ]
+    },
+    {
+      "path": "assets/bosses_wave5/boss_warden_h5_profile_v01.png",
+      "entities": [
+        "Warden Eternal",
+        "Warden Eternal"
+      ],
+      "ids": [
+        "boss_warden_h5_profile_v01",
+        "boss_warden_h5_profile_v01"
+      ],
+      "hashes": [
+        "c325a5a544f0038013082626826fb0fde91d6cc1aa6f959d705baefe250a1d9d"
+      ],
+      "issues": [
+        "shared_path"
+      ],
+      "notes": [
+        "Un seul Warden entier tourné vers la gauche : deux bras, deux jambes, pieds griffus, casque annulaire, épée et plaques dorsales flottantes restent dans le cadre. La petite plaque séparée derrière l'épaule est déjà présente dans le rendu source ; elle n'est pas comptée comme un membre. Comparaison individuelle avec le rendu de presse H5 fourni : armure argentée et noire, circuits orange, visage lumineux, halo dorsal bleu et lame orange conservés. Les jonctions du casque, les doigts et les plaques réinterprètent certains détails ; aucune certification 1:1. La vue devient latérale oblique, sans être orthographique. L'épée entière est tenue dans la main proche, tandis que l'autre main reste ouverte. Le halo bleu fait partie du PNG, sans couche FX séparée. Des franges rouges, jaunes et blanches restent visibles sur plusieurs arêtes. À vérifier sur le décor de jeu avant animation ; les pixels n'ont pas été modifiés. RGBA avec alpha réel 0–255 ; 1235758 pixels entièrement transparents. Aucun pixel alpha > 16 au bord. Marges gauche/haut/droite/bas à ce seuil : 155/142/174/125 px sur 1312 × 1199. Pixels de faible alpha au bord : {'left': 5, 'right': 0, 'top': 0, 'bottom': 0}.",
+        "Un seul Warden entier tourné vers la gauche : deux bras, deux jambes, pieds griffus, casque annulaire, épée et plaques dorsales flottantes restent dans le cadre. La petite plaque séparée derrière l'épaule est déjà présente dans le rendu source ; elle n'est pas comptée comme un membre.",
+        "Comparaison individuelle avec le rendu de presse H5 fourni : armure argentée et noire, circuits orange, visage lumineux, halo dorsal bleu et lame orange conservés. Les jonctions du casque, les doigts et les plaques réinterprètent certains détails ; aucune certification 1:1.",
+        "La vue devient latérale oblique, sans être orthographique. L'épée entière est tenue dans la main proche, tandis que l'autre main reste ouverte. Le halo bleu fait partie du PNG, sans couche FX séparée.",
+        "Des franges rouges, jaunes et blanches restent visibles sur plusieurs arêtes. À vérifier sur le décor de jeu avant animation ; les pixels n'ont pas été modifiés.",
+        "RGBA avec alpha réel 0–255 ; 1235758 pixels entièrement transparents. Aucun pixel alpha > 16 au bord. Marges gauche/haut/droite/bas à ce seuil : 155/142/174/125 px sur 1312 × 1199. Pixels de faible alpha au bord : {'left': 5, 'right': 0, 'top': 0, 'bottom': 0}.",
+        "Quelques pixels de faible alpha (1 à 16) atteignent le bord ; contrôler le bruit de détourage en composition.",
+        "Un seul Warden entier tourné vers la gauche : deux bras, deux jambes, pieds griffus, casque annulaire, épée et plaques dorsales flottantes restent dans le cadre. La petite plaque séparée derrière l'épaule est déjà présente dans le rendu source ; elle n'est pas comptée comme un membre. Comparaison individuelle avec le rendu de presse H5 fourni : armure argentée et noire, circuits orange, visage lumineux, halo dorsal bleu et lame orange conservés. Les jonctions du casque, les doigts et les plaques réinterprètent certains détails ; aucune certification 1:1. La vue devient latérale oblique, sans être orthographique. L'épée entière est tenue dans la main proche, tandis que l'autre main reste ouverte. Le halo bleu fait partie du PNG, sans couche FX séparée. Des franges rouges, jaunes et blanches restent visibles sur plusieurs arêtes. À vérifier sur le décor de jeu avant animation ; les pixels n'ont pas été modifiés. RGBA avec alpha réel 0–255 ; 1235758 pixels entièrement transparents. Aucun pixel alpha > 16 au bord. Marges gauche/haut/droite/bas à ce seuil : 155/142/174/125 px sur 1312 × 1199. Pixels de faible alpha au bord : {'left': 5, 'right': 0, 'top': 0, 'bottom': 0}.",
+        "Un seul Warden entier tourné vers la gauche : deux bras, deux jambes, pieds griffus, casque annulaire, épée et plaques dorsales flottantes restent dans le cadre. La petite plaque séparée derrière l'épaule est déjà présente dans le rendu source ; elle n'est pas comptée comme un membre.",
+        "Comparaison individuelle avec le rendu de presse H5 fourni : armure argentée et noire, circuits orange, visage lumineux, halo dorsal bleu et lame orange conservés. Les jonctions du casque, les doigts et les plaques réinterprètent certains détails ; aucune certification 1:1.",
+        "La vue devient latérale oblique, sans être orthographique. L'épée entière est tenue dans la main proche, tandis que l'autre main reste ouverte. Le halo bleu fait partie du PNG, sans couche FX séparée.",
+        "Des franges rouges, jaunes et blanches restent visibles sur plusieurs arêtes. À vérifier sur le décor de jeu avant animation ; les pixels n'ont pas été modifiés.",
+        "RGBA avec alpha réel 0–255 ; 1235758 pixels entièrement transparents. Aucun pixel alpha > 16 au bord. Marges gauche/haut/droite/bas à ce seuil : 155/142/174/125 px sur 1312 × 1199. Pixels de faible alpha au bord : {'left': 5, 'right': 0, 'top': 0, 'bottom': 0}.",
+        "Quelques pixels de faible alpha (1 à 16) atteignent le bord ; contrôler le bruit de détourage en composition."
+      ]
+    },
+    {
+      "path": "assets/characters_wave4/carter_reach_neutral_right_v01.png",
+      "entities": [
+        "Carter A259"
+      ],
+      "ids": [
+        "carter_reach_neutral_right_v01"
+      ],
+      "hashes": [
+        "6e179e5460dbb6d5f0d340cee9cbfea5ca17cd6a71af6e5a6f1c5f4b30f1df88"
+      ],
+      "issues": [
+        "declared_correction"
+      ],
+      "notes": [
+        "Figure entière debout en trois-quarts vers la droite, mains vides, casque bleu et visière dorée ; deux mains et deux bottes visibles. Comparaison avec le rendu promotionnel Carter fourni : la grande épaulière grise à emblème et le TACPAD sont portés par le bras anatomique gauche, situé du côté éloigné dans cette nouvelle orientation. Le petit volume d’épaule opposé reste distinct ; le personnage n’est pas simplement retourné comme une image miroir. La bande rouge de cuisse est visible sur la jambe proche dans le nouveau PNG ; son attribution anatomique paraît différente de celle de la jambe proche du rendu source orienté à gauche. Ce point et les marquages asymétriques des jambes doivent être vérifiés ou corrigés à partir de vues complémentaires. Le rendu promotionnel E3 2010 ne certifie pas seul le modèle final du jeu. Les pixels échantillonnés dans le halo extérieur ont alpha 0. La figure ne touche aucun bord au seuil alpha > 16 ; 60 pixels de faible alpha atteignent le bord gauche et 8 le bord inférieur. Les marges verticales sont serrées : 19 px en haut et 61 px en bas. Précision lors de la comparaison avec la retouche : la bande rouge sur la cuisse droite proche est le défaut ciblé. La variante corrigée la replace sur la cuisse gauche ; elle est préférée, et ce premier PNG reste conservé sans modification.",
+        "Figure entière debout en trois-quarts vers la droite, mains vides, casque bleu et visière dorée ; deux mains et deux bottes visibles.",
+        "Comparaison avec le rendu promotionnel Carter fourni : la grande épaulière grise à emblème et le TACPAD sont portés par le bras anatomique gauche, situé du côté éloigné dans cette nouvelle orientation. Le petit volume d’épaule opposé reste distinct ; le personnage n’est pas simplement retourné comme une image miroir.",
+        "La bande rouge de cuisse est visible sur la jambe proche dans le nouveau PNG ; son attribution anatomique paraît différente de celle de la jambe proche du rendu source orienté à gauche. Ce point et les marquages asymétriques des jambes doivent être vérifiés ou corrigés à partir de vues complémentaires. Le rendu promotionnel E3 2010 ne certifie pas seul le modèle final du jeu.",
+        "Les pixels échantillonnés dans le halo extérieur ont alpha 0. La figure ne touche aucun bord au seuil alpha > 16 ; 60 pixels de faible alpha atteignent le bord gauche et 8 le bord inférieur. Les marges verticales sont serrées : 19 px en haut et 61 px en bas.",
+        "Précision lors de la comparaison avec la retouche : la bande rouge sur la cuisse droite proche est le défaut ciblé. La variante corrigée la replace sur la cuisse gauche ; elle est préférée, et ce premier PNG reste conservé sans modification.",
+        "Quelques pixels de faible alpha (1 à 16) atteignent le bord ; contrôler le bruit de détourage en composition.",
+        "Marges inférieures à 2 % du canevas ou à 8 px : top."
+      ]
+    },
+    {
+      "path": "assets/characters_wave13/knight_h4_static_v01.png",
+      "entities": [
+        "Chevalier prométhéen — standard"
+      ],
+      "ids": [
+        "knight_h4_static_v01"
+      ],
+      "hashes": [
+        "e51f6dbd18a32dd4543dc1d242942355c20ca5c3580bcbb07560447a0ee82e72"
+      ],
+      "issues": [
+        "declared_correction"
+      ],
+      "notes": [
+        "Carapace Halo 4, visage avancé, canon au bras droit et petits bras internes conservés dans les grandes formes.",
+        "La lame pointe vers la droite image, au lieu de traverser le torse vers la gauche comme la pose Standard retenue : correction de pose requise. Une autre pose E3 existe avec la lame vers la droite ; ce n’est pas une inversion anatomique.",
+        "Version initiale conservée pour traçabilité ; ne pas la présenter comme frame validée."
+      ]
+    },
+    {
+      "path": "assets/characters_wave13/knight_h4_corrected_v02.png",
+      "entities": [
+        "Chevalier prométhéen — standard"
+      ],
+      "ids": [
+        "knight_h4_corrected_v02"
+      ],
+      "hashes": [
+        "45cd38a1780395554f036e427ffc840f68d485bfe0f1a2253aaeaac9952cad74"
+      ],
+      "issues": [
+        "declared_correction"
+      ],
+      "notes": [
+        "La lame du bras gauche traverse maintenant le corps vers la gauche image comme la pose Standard de référence ; canon au bras droit anatomique conservé.",
+        "Correction partielle : la lame reste trop courte et recentrée, et l’avant-bras a bougé par rapport à la source Standard. Statut à corriger maintenu pour la pose 1:1.",
+        "Cette V02 devient l’aperçu préféré ; V01 conservée et accessible pour la comparaison."
+      ]
+    },
+    {
+      "path": "assets/characters_wave13/agryna_infinite_static_v01.png",
+      "entities": [
+        "Commandante Laurette Agryna"
+      ],
+      "ids": [
+        "agryna_infinite_static_v01"
+      ],
+      "hashes": [
+        "fc24b2689157bd19a0048068b9b4218b201564b7e80186100a22a3ccc7975910"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Armure ivoire/gris sauge, visière bleue, caméra du côté droit anatomique, bras croisés et bottes comparés à la référence Academy.",
+        "Pose entière ; marges haut/bas courtes (14 et 28 pixels), microdétails et emblèmes redessinés ; dos non documenté.",
+        "Alpha natif conservé sans traitement ; pixels de bord colorés à alpha 1 identifiés séparément de la silhouette."
+      ]
+    },
+    {
+      "path": "assets/characters_wave4/escharum_infinite_neutral_right_v01.png",
+      "entities": [
+        "Escharum"
+      ],
+      "ids": [
+        "escharum_infinite_neutral_right_v01"
+      ],
+      "hashes": [
+        "7a05eb37e4990ccca3e07705ae9692785e06d9a0443a98ce003407d37d6c5f41"
+      ],
+      "issues": [
+        "declared_correction"
+      ],
+      "notes": [
+        "Figure entière en pose neutre vers la droite, visage âgé découvert, barbe grise, large gabarit et armure sombre rouge/argent. Les mains, les pieds et le manche dorsal sont visibles et ne sont pas coupés. Comparaison avec escharum_infinite_presskit_inspection_722px.png : dans la référence orientée vers la gauche, le manche dorsal et la longue branche argentée gravée du col sont du côté anatomique gauche. Dans le PNG généré orienté vers la droite, ils sont placés du côté proche anatomique droit. Cette permutation d’asymétrie nécessite une correction ciblée avant validation. La rangée de blocs/poches sur le flanc apparaît elle aussi sur le côté droit proche dans le nouveau PNG, tandis que la référence la montre côté gauche ; vérifier ce déplacement avec une vue complémentaire du dos et des hanches. Les avant-bras n’ont pas la même inversion apparente : le grand assemblage de plaques rouges est conservé sur l’avant-bras anatomique gauche et le bracelet plus simple sur le droit, comme dans la référence. Il faut préserver cette attribution lors de la correction du col et du manche, sans retourner tout le personnage. PNG RGBA 1024×1536, alpha 0–254. Les échantillons du fond sombre ont alpha 0 sauf le point 900,700 de faible alpha 1 ; aucun fond opaque général n’est détecté. Aucun contenu alpha > 16 ne touche un bord ; 7 pixels de faible alpha atteignent le bord gauche. Les marges utiles haut/bas sont de 56 et 67 px. Elles évitent la coupe mais ne respectent pas les 10 % du canevas demandés. La pose demeure un trois-quarts, non une vue latérale orthographique certifiée.",
+        "Figure entière en pose neutre vers la droite, visage âgé découvert, barbe grise, large gabarit et armure sombre rouge/argent. Les mains, les pieds et le manche dorsal sont visibles et ne sont pas coupés.",
+        "Comparaison avec escharum_infinite_presskit_inspection_722px.png : dans la référence orientée vers la gauche, le manche dorsal et la longue branche argentée gravée du col sont du côté anatomique gauche. Dans le PNG généré orienté vers la droite, ils sont placés du côté proche anatomique droit. Cette permutation d’asymétrie nécessite une correction ciblée avant validation.",
+        "La rangée de blocs/poches sur le flanc apparaît elle aussi sur le côté droit proche dans le nouveau PNG, tandis que la référence la montre côté gauche ; vérifier ce déplacement avec une vue complémentaire du dos et des hanches.",
+        "Les avant-bras n’ont pas la même inversion apparente : le grand assemblage de plaques rouges est conservé sur l’avant-bras anatomique gauche et le bracelet plus simple sur le droit, comme dans la référence. Il faut préserver cette attribution lors de la correction du col et du manche, sans retourner tout le personnage.",
+        "PNG RGBA 1024×1536, alpha 0–254. Les échantillons du fond sombre ont alpha 0 sauf le point 900,700 de faible alpha 1 ; aucun fond opaque général n’est détecté. Aucun contenu alpha > 16 ne touche un bord ; 7 pixels de faible alpha atteignent le bord gauche.",
+        "Les marges utiles haut/bas sont de 56 et 67 px. Elles évitent la coupe mais ne respectent pas les 10 % du canevas demandés. La pose demeure un trois-quarts, non une vue latérale orthographique certifiée.",
+        "Quelques pixels de faible alpha (1 à 16) atteignent le bord ; contrôler le bruit de détourage en composition."
+      ]
+    },
+    {
+      "path": "assets/characters_wave6/flood_human_h3_initial_right_v01.png",
+      "entities": [
+        "Flood — forme de combat humaine"
+      ],
+      "ids": [
+        "flood_human_h3_initial_right_v01"
+      ],
+      "hashes": [
+        "797977d2db5522459e9301ea199666380651edd0a56e6e02731338e14628bf6a"
+      ],
+      "issues": [
+        "declared_correction"
+      ],
+      "notes": [
+        "Une forme humaine Flood entière, deux bottes, bras droit humain conservé et bras gauche mutant identifiables ; aucune hybridation visible avec un hôte Élite ou Brute. La silhouette demeure presque frontale malgré la consigne droite. Candidat documentaire conservé, non préféré pour la pose de combat ; une correction d’orientation V02 a été produite. Matériaux et appendices proches de la planche de Vic DeLeon ; longueur/épaisseur des tentacules et frondes interprétées. Le rendu n’est pas certifié 1:1. Alpha réel 0–255 ; marges G/H/D/B au seuil >16 : 224/15/158/15 px sur 1312×1199 ; pas de coupe au seuil, espace vertical très réduit. Revue centrale indépendante contre la planche de modèle : un seul hôte humain Flood de Halo 3, reliquats d’armure et treillis, biomasse jaune olive, bras muté terminé par des excroissances et un bras humain distinct. Les bottes, la masse supérieure et les excroissances sont entières. La pose reste majoritairement frontale et reprend l’axe de la vue gauche de la planche ; elle ne constitue pas le profil vers la droite demandé. Conserver V01 comme variante historique et préférer une correction d’orientation si celle-ci est réussie. L’anatomie et les excroissances sont réinterprétées ; leur côté doit être conservé lors de la nouvelle pose, sans miroir artificiel. Marge verticale très faible. Mesure indépendante sans retouche : 1312 × 1199 px, RGBA, alpha 0–255, 1078550 pixels entièrement transparents. Contacts du cadre au seuil alpha > 16 : {'left': 0, 'right': 0, 'top': 0, 'bottom': 0}. Marges au même seuil : {'left': 224, 'top': 15, 'right': 158, 'bottom': 15}.",
+        "Une forme humaine Flood entière, deux bottes, bras droit humain conservé et bras gauche mutant identifiables ; aucune hybridation visible avec un hôte Élite ou Brute.",
+        "La silhouette demeure presque frontale malgré la consigne droite. Candidat documentaire conservé, non préféré pour la pose de combat ; une correction d’orientation V02 a été produite.",
+        "Matériaux et appendices proches de la planche de Vic DeLeon ; longueur/épaisseur des tentacules et frondes interprétées. Le rendu n’est pas certifié 1:1.",
+        "Alpha réel 0–255 ; marges G/H/D/B au seuil >16 : 224/15/158/15 px sur 1312×1199 ; pas de coupe au seuil, espace vertical très réduit.",
+        "Revue centrale indépendante contre la planche de modèle : un seul hôte humain Flood de Halo 3, reliquats d’armure et treillis, biomasse jaune olive, bras muté terminé par des excroissances et un bras humain distinct.",
+        "Les bottes, la masse supérieure et les excroissances sont entières. La pose reste majoritairement frontale et reprend l’axe de la vue gauche de la planche ; elle ne constitue pas le profil vers la droite demandé. Conserver V01 comme variante historique et préférer une correction d’orientation si celle-ci est réussie.",
+        "L’anatomie et les excroissances sont réinterprétées ; leur côté doit être conservé lors de la nouvelle pose, sans miroir artificiel. Marge verticale très faible.",
+        "Mesure indépendante sans retouche : 1312 × 1199 px, RGBA, alpha 0–255, 1078550 pixels entièrement transparents. Contacts du cadre au seuil alpha > 16 : {'left': 0, 'right': 0, 'top': 0, 'bottom': 0}. Marges au même seuil : {'left': 224, 'top': 15, 'right': 158, 'bottom': 15}.",
+        "Quelques pixels de faible alpha (1 à 16) atteignent le bord ; contrôler le bruit de détourage en composition.",
+        "Marges inférieures à 2 % du canevas ou à 8 px : top, bottom."
+      ]
+    },
+    {
+      "path": "assets/characters_wave6/dinh_infinite_initial_right_v01.png",
+      "entities": [
+        "Hieu Dinh"
+      ],
+      "ids": [
+        "dinh_infinite_initial_right_v01"
+      ],
+      "hashes": [
+        "7c3485787dc8d7bac25eb915443f89ea7de0cb89d312036255e601640df11725"
+      ],
+      "issues": [
+        "declared_correction"
+      ],
+      "notes": [
+        "Casque ARTAIUS à viseur rouge, épaule rouge droite et radio gauche conservés ; jambes reprises du concept officiel. Asymétrie incorrecte confirmée par deux revues : le groupe de grosses poches bleues est placé sur la hanche anatomique droite sous l’épaule rouge, au lieu de la hanche gauche côté radio du rendu final. Le halo RGB de l’aperçu ne démontre pas un fond visible : points externes contrôlés par QA centrale avec alpha 0 ; aucune coupe alpha >16 au cadre. La correction ciblée V02 a été demandée au service imagegen et rejetée ; aucun fichier V02 n’a été produit, V01 n’est ni écrasée ni déclarée corrigée. Revue centrale indépendante contre la référence finale et le concept entier : visière rouge, épaule rouge droite anatomique, radio à gauche et cuisse gauche sanglée reconnaissables. Deux mains vides et deux jambes, silhouette entière orientée en trois-quarts vers la droite. Erreur d’asymétrie de ceinture confirmée : le groupe principal de grosses poches bleues est à gauche anatomique sur la référence finale (côté radio, droite de l’image), mais devient dominant à droite anatomique sur V01 (sous l’épaule rouge, gauche de l’image). Une correction ciblée est nécessaire ; V01 doit rester conservée sans être préférée. Le concept officiel sert uniquement à compléter les tibias et bottes occultés par le cadrage final. Ces volumes ne sont pas certifiés conformes au modèle final ; les accessoires et couleurs visibles du rendu final restent la référence prioritaire. L’aperçu coloré autour du corps ne démontre pas un fond opaque : quatre points hors silhouette testés ont un alpha nul. Aucun contact alpha >16 au cadre ; détails des mains, plaques et franges encore à valider. Mesure indépendante sans retouche : 1024 × 1536 px, RGBA, alpha 0–254, 1011766 pixels entièrement transparents. Contacts du cadre au seuil alpha > 16 : {'left': 0, 'right': 0, 'top': 0, 'bottom': 0}. Marges au même seuil : {'left': 143, 'top': 39, 'right': 151, 'bottom': 31}.",
+        "Casque ARTAIUS à viseur rouge, épaule rouge droite et radio gauche conservés ; jambes reprises du concept officiel.",
+        "Asymétrie incorrecte confirmée par deux revues : le groupe de grosses poches bleues est placé sur la hanche anatomique droite sous l’épaule rouge, au lieu de la hanche gauche côté radio du rendu final.",
+        "Le halo RGB de l’aperçu ne démontre pas un fond visible : points externes contrôlés par QA centrale avec alpha 0 ; aucune coupe alpha >16 au cadre.",
+        "La correction ciblée V02 a été demandée au service imagegen et rejetée ; aucun fichier V02 n’a été produit, V01 n’est ni écrasée ni déclarée corrigée.",
+        "Revue centrale indépendante contre la référence finale et le concept entier : visière rouge, épaule rouge droite anatomique, radio à gauche et cuisse gauche sanglée reconnaissables. Deux mains vides et deux jambes, silhouette entière orientée en trois-quarts vers la droite.",
+        "Erreur d’asymétrie de ceinture confirmée : le groupe principal de grosses poches bleues est à gauche anatomique sur la référence finale (côté radio, droite de l’image), mais devient dominant à droite anatomique sur V01 (sous l’épaule rouge, gauche de l’image). Une correction ciblée est nécessaire ; V01 doit rester conservée sans être préférée.",
+        "Le concept officiel sert uniquement à compléter les tibias et bottes occultés par le cadrage final. Ces volumes ne sont pas certifiés conformes au modèle final ; les accessoires et couleurs visibles du rendu final restent la référence prioritaire.",
+        "L’aperçu coloré autour du corps ne démontre pas un fond opaque : quatre points hors silhouette testés ont un alpha nul. Aucun contact alpha >16 au cadre ; détails des mains, plaques et franges encore à valider.",
+        "Mesure indépendante sans retouche : 1024 × 1536 px, RGBA, alpha 0–254, 1011766 pixels entièrement transparents. Contacts du cadre au seuil alpha > 16 : {'left': 0, 'right': 0, 'top': 0, 'bottom': 0}. Marges au même seuil : {'left': 143, 'top': 39, 'right': 151, 'bottom': 31}.",
+        "Quelques pixels de faible alpha (1 à 16) atteignent le bord ; contrôler le bruit de détourage en composition."
+      ]
+    },
+    {
+      "path": "assets/characters_wave4/kat_reach_neutral_right_v01.png",
+      "entities": [
+        "Kat B320"
+      ],
+      "ids": [
+        "kat_reach_neutral_right_v01"
+      ],
+      "hashes": [
+        "8b8234664bbf62cfbdfb6a22928e983eeb53e29f756f994bb69eabee80f19ae5"
+      ],
+      "issues": [
+        "declared_correction"
+      ],
+      "notes": [
+        "Spartan en armure bleu acier, visière argentée fermée, bras mécanique au premier plan et autre bras normalement protégé. Le casque, les deux mains vides et les deux bottes sont entièrement dans le cadre ; aucune figure supplémentaire visible. Dans ce profil orienté vers la droite, le bras prosthétique visible au premier plan est cohérent avec le côté anatomique droit. En revanche, le hardcase est clairement visible sur la cuisse du même flanc que la prothèse : il apparaît donc sur la cuisse droite. Le brief et le verrou de personnage demandent le hardcase à gauche. Corriger cette asymétrie en déplaçant uniquement le hardcase ; ne pas retourner tout le personnage. Pose calme proche du profil ; jambes et bottes partiellement superposées. Le casque Air Assault, son module latéral et la géométrie exacte de la prothèse doivent encore être comparés au modèle Reach. Aucune fidélité 1:1 n’est certifiée. PNG RGBA 1024 × 1536, alpha 0 à 254, 1248765 pixels entièrement transparents. Aucun contenu alpha >16 ne touche le cadre ; trois pixels de faible alpha atteignent le bord inférieur. Marges de 35 px au-dessus du casque et 45 px sous les bottes : la demande de 10 % de marge verticale n’est pas respectée. Les points de fond gris/bleu examinés ont alpha 0 ; ce halo dans l’aperçu ne prouve pas un fond opaque. Les faibles résidus alpha et le contour complet restent à vérifier en composition.",
+        "Spartan en armure bleu acier, visière argentée fermée, bras mécanique au premier plan et autre bras normalement protégé. Le casque, les deux mains vides et les deux bottes sont entièrement dans le cadre ; aucune figure supplémentaire visible.",
+        "Dans ce profil orienté vers la droite, le bras prosthétique visible au premier plan est cohérent avec le côté anatomique droit. En revanche, le hardcase est clairement visible sur la cuisse du même flanc que la prothèse : il apparaît donc sur la cuisse droite. Le brief et le verrou de personnage demandent le hardcase à gauche. Corriger cette asymétrie en déplaçant uniquement le hardcase ; ne pas retourner tout le personnage.",
+        "Pose calme proche du profil ; jambes et bottes partiellement superposées. Le casque Air Assault, son module latéral et la géométrie exacte de la prothèse doivent encore être comparés au modèle Reach. Aucune fidélité 1:1 n’est certifiée.",
+        "PNG RGBA 1024 × 1536, alpha 0 à 254, 1248765 pixels entièrement transparents. Aucun contenu alpha >16 ne touche le cadre ; trois pixels de faible alpha atteignent le bord inférieur. Marges de 35 px au-dessus du casque et 45 px sous les bottes : la demande de 10 % de marge verticale n’est pas respectée.",
+        "Les points de fond gris/bleu examinés ont alpha 0 ; ce halo dans l’aperçu ne prouve pas un fond opaque. Les faibles résidus alpha et le contour complet restent à vérifier en composition.",
+        "Quelques pixels de faible alpha (1 à 16) atteignent le bord ; contrôler le bruit de détourage en composition."
+      ]
+    },
+    {
+      "path": "assets/characters_wave15/kelly_h5_reference_v01.png",
+      "entities": [
+        "Kelly-087"
+      ],
+      "ids": [
+        "kelly_h5_reference_v01"
+      ],
+      "hashes": [
+        "85c568a610a09d8d5ec2987d3ca69c915cf6d7a30e5385199b7a60a67b736cd6"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Kelly Halo 5 : armure HERMES GEN2 bleu-gris à liserés dorés, grande visière ambre, sous-combinaison noire et shotgun diagonal comparés au rendu promotionnel complet.",
+        "Corps et arme entiers ; marges gauche/haut/droite/bas de 17/12/14/16 px au seuil alpha > 16. Cadrage à élargir avant animation.",
+        "Référence de 540 × 1020 px : microdétails du fusil, usure et petits marquages réinterprétés ; absence de vues de dos. Un alpha résiduel de 1 au coin inférieur gauche reste conservé, sans nettoyage automatique."
+      ]
+    },
+    {
+      "path": "assets/characters_wave15/romeo_odst_reference_v01.png",
+      "entities": [
+        "Kojo « Romeo » Agu"
+      ],
+      "ids": [
+        "romeo_odst_reference_v01"
+      ],
+      "hashes": [
+        "d1f6f115debf7e023d8545dbff77f92ebe7720f51023ea9d2a2a2ef5e1ca5695"
+      ],
+      "issues": [
+        "declared_correction",
+        "margin_review"
+      ],
+      "notes": [
+        "Romeo casqué avec capteurs ronds sur le côté droit anatomique du front, plastron et épaulette gauche bleu-gris usés, SRS99D-S2 AM diagonal abaissé ; pose et équipement comparés au rendu promotionnel.",
+        "Cadrage insuffisant : sommet du casque au bord supérieur et bottes à 1 px du bord inférieur ; coude droit et canon proches des limites. Marges gauche/haut/droite/bas de 7/0/5/1 px au seuil alpha > 16.",
+        "Version historique à corriger, conservée pour comparaison. La V02 est préférée ; détails fins du fusil, marquages et usure restent réinterprétés."
+      ]
+    },
+    {
+      "path": "assets/stages_wave15/boneyard_junkyard_master_v01.png",
+      "entities": [
+        "Boneyard"
+      ],
+      "ids": [
+        "boneyard_junkyard_master_v01"
+      ],
+      "hashes": [
+        "69d9aa2206533b1fde5524c0b13ec0df1a2a51548c94c132f28a2eddabe50ca1"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Coque de frégate démontée, deux grues jaunes, coursive industrielle, bâtiments ocre/gris et conduite du premier plan comparés à la capture du jeu par JackVibe. Montagnes et ciel sombre conservés.",
+        "Le petit Scorpion de la cour a été omis pour le décor ; textures, éléments fins et volumes secondaires redessinés, éclairage plus lisible. Master aplati : grues, conduites et éléments de coque restent incorporés, sans parallaxe, objets indépendants ni collisions."
+      ]
+    },
+    {
+      "path": "assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+      "entities": [
+        "Citadelle de l’Alliance"
+      ],
+      "ids": [
+        "citadel_h3_rings_reference_v01"
+      ],
+      "hashes": [
+        "6e7eacb6ac105d3dc19348cecc34a733cfe7e613a6876c4bd223b7d3ae9cc7e9"
+      ],
+      "issues": [
+        "declared_correction",
+        "margin_review"
+      ],
+      "notes": [
+        "Vue en contre-plongée de la salle des anneaux de The Covenant, avec piliers et panneaux forerunners bronze/gris, projecteurs cyan et anneaux en profondeur. Capture communautaire JackVibe, pas kit presse.",
+        "Les contours lointains se recouvrent trop pour établir indépendamment un total exact de sept anneaux. Version conservée à corriger ; ni sept contours distincts ni un huitième certain ne sont certifiés.",
+        "Master RGB aplati 1672 × 941. Ce visuel représente la Citadelle de campagne, pas la carte multijoueur Citadel. Aucun calque ou collision produit."
+      ]
+    },
+    {
+      "path": "assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+      "entities": [
+        "Citadelle de l’Alliance"
+      ],
+      "ids": [
+        "citadel_h3_rings_reference_v02"
+      ],
+      "hashes": [
+        "9ad43fc26e1fb09f2d262b9a9d1bff721e71ae345eb765649aa33938e6b9a6f9"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Vue en contre-plongée de la salle des anneaux de The Covenant, avec piliers et panneaux forerunners bronze/gris, projecteurs cyan et anneaux en profondeur. Capture communautaire JackVibe, pas kit presse.",
+        "Correction ciblée des anneaux lointains : les deux grands et les cinq suivants sont distinguables lors de deux revues, soit sept au total. V02 préférée ; V01 conservée à corriger. Bloom, microformes et matériaux reconstruits, fidélité intégrale non certifiée.",
+        "Master RGB aplati 1672 × 941. Ce visuel représente la Citadelle de campagne, pas la carte multijoueur Citadel. Aucun calque ou collision produit."
+      ]
+    },
+    {
+      "path": "assets/stages_wave13/guardian_h3_master_v01.png",
+      "entities": [
+        "Guardian la forêt"
+      ],
+      "ids": [
+        "guardian_h3_master_v01"
+      ],
+      "hashes": [
+        "ca57b79ca3fe103fc3f0869c3f9ff845811e8ae179639f9ec356836aee432090"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Guardian Halo 3 : plateforme centrale radiale, passerelles, troncs moussus et auvent Forerunner droit comparés au plan Env4.",
+        "Master RGB aplati 1672×941 ; la vue en plongée conserve les grands volumes mais les textures et proportions fines sont réinterprétées.",
+        "Pas de calques de parallaxe indépendants, de sol de duel latéral ou de collisions de stage livrés."
+      ]
+    },
+    {
+      "path": "assets/stages_wave15/sunaion_powerwalkways_master_v01.png",
+      "entities": [
+        "Passerelle de Sunaion"
+      ],
+      "ids": [
+        "sunaion_powerwalkways_master_v01"
+      ],
+      "hashes": [
+        "cdb4726a740f95acd27baef641ccf6729279e6a3211740d9f6a128c578a43e2d"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Passerelles obliques reliant les plateformes circulaires sur mer, cylindres suspendus, générateurs cyan et éclairages orange conservés depuis la capture de presse ; ville dans l’état intact de cette scène.",
+        "Petits ennemis de la référence omis pour le décor ; gravures, câbles et arcs lumineux reconstruits, contraste accru. Master aplati : eau et arcs sont peints, sans animation, parallaxe ni collision."
+      ]
+    },
+    {
+      "path": "assets/stages_wave10/silent_cartographer_ce_master_v01.png",
+      "entities": [
+        "Plage du Cartographe silencieux"
+      ],
+      "ids": [
+        "silent_cartographer_ce_master_v01"
+      ],
+      "hashes": [
+        "f2c836dafe6ed83366c1edf1efd33d3ee77696f06be293e77ba79a2c0f45e3ca"
+      ],
+      "issues": [
+        "declared_correction"
+      ],
+      "notes": [
+        "Image valide RGB 1672 × 941 ; masse Forerunner grise, falaises, sable et arc de Halo lisibles, sans personnage ni HUD.",
+        "Le grand auvent/pylône devient plus arrondi et bulbeux que les volumes anguleux de la référence classique ; proportions, supports et entrée sont recomposés.",
+        "Ciel bleu très saturé et lumière assombrie donnent une ambiance plus nocturne ; alignement de l’éclairage sur la mission classique à vérifier.",
+        "La bande de sable basse est utilisable comme composition de stage, mais le littoral et la disposition exacte du lieu ne sont pas établis par ce master.",
+        "Correction géométrique et comparaison au décor CE classique nécessaires ; ne pas certifier 1:1 ni mélanger avec Anniversary.",
+        "Un seul master aplati opaque ; aucun calque de parallaxe indépendant ni animation."
+      ]
+    },
+    {
+      "path": "assets/stages_wave14/metropolis_h2_master_v01.png",
+      "entities": [
+        "Pont de New Mombasa"
+      ],
+      "ids": [
+        "metropolis_h2_master_v01"
+      ],
+      "hashes": [
+        "f631e26022ab47b316ab70dd13257c679a00051b468db00dc1c19258743d8892"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Arche, haubans, glissières, skyline de New Mombasa, ascenseur spatial et croiseur lointain conservés ; personnages/véhicules ponctuels retirés.",
+        "Cadrage 16:9 plus frontal et sol dégagé. Les façades et détails du croiseur sont redessinés ; master aplati, pas de vue latérale orthographique certifiée."
+      ]
+    },
+    {
+      "path": "assets/stages_wave14/cairo_h2_commons_master_v01.png",
+      "entities": [
+        "Station Le Caire"
+      ],
+      "ids": [
+        "cairo_h2_commons_master_v01"
+      ],
+      "hashes": [
+        "5e8a1f26bdd405da6e2e1038dd271494c43527498a92a42e45fdcddf8eb5c12d"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Commons R-01 : murs à panneaux, piliers, bacs d'arbres, coursive vitrée à renforts en X et verrière étoilée comparés au press kit MCC classique.",
+        "Bande de sol dégagée et végétation redessinée. Cette zone ne représente pas un hangar ; master opaque aplati sans calques indépendants."
+      ]
+    },
+    {
+      "path": "assets/stages_wave16/nmpd_odst_reference_v01.png",
+      "entities": [
+        "Toit du NMPD"
+      ],
+      "ids": [
+        "nmpd_odst_reference_v01"
+      ],
+      "hashes": [
+        "cd1d761ea88ae2366d56d1583d0e508a117bd438eb6b5768a19ee821ef626173"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Mur à insigne NMPD, passerelle supérieure, tour aux vitres trapézoïdales ambrées, balcons arrondis, conduites, projecteurs et grues conservés. Cadrage comparé à la capture promotionnelle.",
+        "Lumière orange et contraste rehaussés ; textures et petits panneaux reconstruits. Master RGB aplati 1672 × 941, sans personnages ni HUD. Calques de parallaxe, objets indépendants et collisions non produits."
+      ]
+    },
+    {
+      "path": "assets/stages_wave14/control_room_ce_master_v01.png",
+      "entities": [
+        "Vallée de la salle de contrôle"
+      ],
+      "ids": [
+        "control_room_ce_master_v01"
+      ],
+      "hashes": [
+        "97b389b325c20695776bc8c69e4a7ac3f9d7f85d4b3775b264af03a6c98b5fd9"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Pont rocheux devant la pyramide métallique à gradins, rampe centrale distincte, colonne cyan, canyon et neige conservés.",
+        "Caméra abaissée, arbres rééchelonnés et entrée du ravin simplifiée pour la bande de combat ; adaptations visibles, pas reconstruction 1:1 globale. Décor maître aplati."
+      ]
+    },
+    {
+      "path": "assets/projectiles_wave10/spike_infinite_profile_right_v01.png",
+      "entities": [
+        "Grenade à pointes Jovokada"
+      ],
+      "ids": [
+        "spike_infinite_profile_right_v01"
+      ],
+      "hashes": [
+        "56d9d8703ba5b0d7d1dcacfa7e4d9275578fa8d08e8f3a21a1571054f28b7359"
+      ],
+      "issues": [
+        "margin_review"
+      ],
+      "notes": [
+        "Une seule grenade à pointes ; poignée enveloppée à gauche, tête métallique à droite, deux petits témoins jaunes et pointes de queue conservés.",
+        "Pointes entièrement visibles ; pas de seconde copie réfléchie, de logo ni de texte de la référence.",
+        "Angles, implantation et largeur des grandes lames, transition poignée/tête et géométrie de la face avant diffèrent légèrement ; comparaison au modèle de jeu nécessaire.",
+        "Alpha réel 0–255, marges haut/bas 12/15 px très étroites malgré les 15 % demandés.",
+        "Orientation créée par le générateur, sans miroir automatique ; aucune trajectoire ni animation."
+      ]
+    }
+  ],
+  "extra": [
+    "prototype/qa_v13/projectiles_canvas.png",
+    "prototype/qa_v13/projectiles_dynamo_canvas.png",
+    "work/wave14/browser/catalog-latest-desktop.png",
+    "work/wave14/browser/catalog-mobile-top.png",
+    "work/wave14/browser/catalog-stages-mobile.png",
+    "work/wave14/browser/detail-cairo-mobile.png",
+    "work/wave14/browser/detail-costume_lasky_h4-desktop.png",
+    "work/wave14/browser/detail-ethan-v02-desktop.png",
+    "work/wave14/browser/detail-st_cairo_h2-desktop.png",
+    "work/wave14/browser/detail-st_control_room_ce-desktop.png",
+    "work/wave14/browser/detail-st_library_ce-desktop.png",
+    "work/wave14/browser/detail-st_metropolis_h2-desktop.png",
+    "work/wave14/browser/file-offline-catalog.png",
+    "work/wave14/browser/file-offline-ethan-v01.png",
+    "work/wave14/browser/portal-desktop.png",
+    "work/wave14/browser/portal-mobile.png",
+    "work/wave15/browser/catalogue-desktop.png",
+    "work/wave15/browser/catalogue-mobile.png",
+    "work/wave15/browser/detail-mobile-attempt1.png",
+    "work/wave15/browser/detail-mobile.png",
+    "work/wave16/browser/catalogue-desktop.png",
+    "work/wave16/browser/catalogue-mobile.png",
+    "work/wave16/browser/detail-mobile.png"
+  ],
+  "scope": "metadata only"
+}
