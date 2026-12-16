@@ -236,3 +236,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 17 — armements, systèmes et familles restantes
 
 [Rapport](HALO_COMBATS_SYSTEM_REVIEW_LOT17.md) et [registre JSON](../data/franchise_system_review_lot17_v16.json) : 610 lignes, deux raccords nominaux, 594 sujets sans raccord et 14 tâches de recherche distinctes. Comparaison exacte normalisée, sans contrôle externe ou binaire ; aucun manque visuel nouveau certifié. Les lots 10–17 doivent être consolidés par ID avant tout cumul de couverture.
+
+### Lot 18 — consolidation maître
+
+[Registre maître](../data/franchise_master_review_v16.json) : les 2 029 identifiants du registre général sont tous reliés à au moins un rapport des lots 10–17 (zéro non relié). 1 945 sans raccord nominatif dans ces rapports, 70 raccords candidats et 14 recherches. Les 178 candidats inter-œuvres historiques restent conservés dans original_candidate_ids et original_match_status ; ils ne sont pas annulés par la comparaison locale. Les 256 fiches historiques et 26 variantes additionnelles restent dans des sections séparées. Aucun statut ne certifie un manque binaire ni la fidélité visuelle. Prochaine étape : inspection des fichiers et vérification des sources.
