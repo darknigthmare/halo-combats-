@@ -212,3 +212,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 11 — variantes légendaires Infinite
 
 [Rapport](HALO_COMBATS_VERIFICATION_LOT11.md) et [registre](../data/franchise_infinite_weapon_variants_v16.json) : 26 variantes recensées à partir de Halopedia (15 HVT, sept Valor, deux campagne, deux multijoueur), aucune correspondance nominative dans les 256 fiches ou les 2 029 lignes du registre général. Les associations individuelles HVT restent à vérifier. Les 26 entrées sont dans un registre complémentaire distinct ; ne pas confondre lacune nominative et absence binaire. Aucun PNG produit.
+
+### Lot 12 — ennemis Halo CE classique
+
+[Rapport](HALO_COMBATS_VERIFICATION_LOT12.md) et [registre](../data/franchise_ce_enemy_review_v16.json) : 16 sujets du lot 01 confrontés à la liste des espèces et entités de Halopedia et aux 13 fiches CE historiques. Quinze lacunes nominatives et une rencontre Hunter existante à comparer à l'ennemi individuel. Field Master à distinguer du Zealot avant ajout. Les subdivisions par hôte et références visuelles restent à contrôler. Aucun nouveau PNG ni promotion au catalogue.
