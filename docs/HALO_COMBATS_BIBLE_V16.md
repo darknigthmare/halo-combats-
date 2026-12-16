@@ -248,3 +248,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 20 — file de correction graphique
 
 [Rapport](HALO_COMBATS_ASSET_CORRECTIONS_LOT20.md) et [file JSON](../data/franchise_asset_correction_queue_v16.json) : 36 chemins uniques signalés, dont 13 corrections déclarées et un chemin Warden Eternal référencé deux fois avec le même ID et hash déclaré. 23 PNG du diff hors catalogue à classifier. Aucun fichier supprimé, aucun contrôle binaire ni correction graphique exécuté.
+
+### Lot 21 — contrôle des en-têtes PNG
+
+[Résultats binaires partiels](../data/franchise_png_header_review_lot21.json) : huit fichiers récupérés depuis GitHub, signatures PNG et dimensions conformes aux déclarations, aucun pointeur LFS. 149 chemins restent à contrôler. Les 23 PNG hors catalogue du diff sont, selon leurs chemins, deux captures QA de projectiles et 21 captures navigateur ; classification par chemin uniquement. Aucun décodage complet, recalcul SHA-256, correction ou génération effectué.
