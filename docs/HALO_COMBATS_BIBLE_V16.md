@@ -232,3 +232,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 16 — roster et armures
 
 [Rapport nominatif](HALO_COMBATS_ROSTER_REVIEW_LOT16.md) et [registre JSON](../data/franchise_roster_review_lot16_v16.json) : 611 lignes comparées, 44 raccords candidats et 567 non résolues. Les identités, incarnations, armures et noyaux restent distincts. Comparaison nominative uniquement ; aucune vérification externe ou binaire, aucun nouveau manque certifié ni PNG produit.
+
+### Lot 17 — armements, systèmes et familles restantes
+
+[Rapport](HALO_COMBATS_SYSTEM_REVIEW_LOT17.md) et [registre JSON](../data/franchise_system_review_lot17_v16.json) : 610 lignes, deux raccords nominaux, 594 sujets sans raccord et 14 tâches de recherche distinctes. Comparaison exacte normalisée, sans contrôle externe ou binaire ; aucun manque visuel nouveau certifié. Les lots 10–17 doivent être consolidés par ID avant tout cumul de couverture.
