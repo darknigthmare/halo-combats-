@@ -192,3 +192,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 06 — références des stages
 
 [Neuf dossiers de références](HALO_COMBATS_REFERENCES_STAGES_V16_LOT06.md) : deux pages de contexte consultées (Pillar of Autumn CE et Zeta Halo), sept pistes à vérifier. La file de production V2 distingue les URL héritées des nouvelles pistes. Recovery est la mission principale associée au lieu The Tower ; ne pas compter les deux comme missions indépendantes. Les neuf dossiers nécessitent encore une caméra et une référence visuelle précises. Aucun nouveau PNG.
+
+### Lot 07 — réconciliation des 70 candidats
+
+[Rapport de décisions](HALO_COMBATS_RECONCILIATION_LOT07.md) et file de production V3 : 57 liens d'identité documentaire, six liens d'incarnation, deux couvertures partielles de lieu, une couverture partielle de sujet et quatre faux rapprochements. La mission Cortana ne correspond pas au costume de Cortana ; les trois vaisseaux nommés ne correspondent pas à leurs seuls intérieurs. Revue du catalogue uniquement, sans certification canonique externe ni visuelle. Les 133 manquants historiques restent inchangés.
