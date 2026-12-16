@@ -228,3 +228,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 15 — stages et environnements
 
 [Rapport nominatif](HALO_COMBATS_STAGE_REVIEW_LOT15.md) et [registre JSON](../data/franchise_stage_review_lot15_v16.json) : 415 lignes comparées, six raccords candidats dont deux missions à couverture partielle, 409 non résolues. Les missions ne sont pas des arènes automatiquement ; les accessoires nécessitent une vérification indépendante. Sources externes et PNG non inspectés ; aucun nouveau manque certifié.
+
+### Lot 16 — roster et armures
+
+[Rapport nominatif](HALO_COMBATS_ROSTER_REVIEW_LOT16.md) et [registre JSON](../data/franchise_roster_review_lot16_v16.json) : 611 lignes comparées, 44 raccords candidats et 567 non résolues. Les identités, incarnations, armures et noyaux restent distincts. Comparaison nominative uniquement ; aucune vérification externe ou binaire, aucun nouveau manque certifié ni PNG produit.
