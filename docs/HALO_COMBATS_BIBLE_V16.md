@@ -240,3 +240,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 18 — consolidation maître
 
 [Registre maître](../data/franchise_master_review_v16.json) : les 2 029 identifiants du registre général sont tous reliés à au moins un rapport des lots 10–17 (zéro non relié). 1 945 sans raccord nominatif dans ces rapports, 70 raccords candidats et 14 recherches. Les 178 candidats inter-œuvres historiques restent conservés dans original_candidate_ids et original_match_status ; ils ne sont pas annulés par la comparaison locale. Les 256 fiches historiques et 26 variantes additionnelles restent dans des sections séparées. Aucun statut ne certifie un manque binaire ni la fidélité visuelle. Prochaine étape : inspection des fichiers et vérification des sources.
+
+### Lot 19 — intégrité graphique déclarée
+
+[Audit graphique](../data/franchise_asset_integrity_review_v16.json) : 158 références d'assets pour 157 chemins uniques ; 13 références nécessitent une correction déclarée, 25 ont une marge inférieure à 16 px au seuil alpha documenté, 145 sont candidates, 158 sont non animées, zéro certifiée 1:1. La PR 9 liste 69 chemins PNG modifiés dont 46 références du catalogue (les autres chemins sont inventoriés dans le JSON). Une absence du diff ne prouve pas une absence du dépôt. Métadonnées uniquement : aucun hash recalculé ni PNG décodé dans ce lot.
