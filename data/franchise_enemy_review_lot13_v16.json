@@ -1,0 +1,1781 @@
+{
+  "version": 1,
+  "counts": {
+    "h2": {
+      "total": 27,
+      "matched": 1,
+      "unmatched": 26
+    },
+    "h3": {
+      "total": 29,
+      "matched": 3,
+      "unmatched": 26
+    },
+    "reach": {
+      "total": 26,
+      "matched": 3,
+      "unmatched": 23
+    },
+    "h4": {
+      "total": 20,
+      "matched": 1,
+      "unmatched": 19
+    },
+    "h5": {
+      "total": 19,
+      "matched": 0,
+      "unmatched": 19
+    },
+    "infinite": {
+      "total": 21,
+      "matched": 0,
+      "unmatched": 21
+    }
+  },
+  "rows": [
+    {
+      "audit_id": "audit-l1-0264",
+      "name": "Elite Minor",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0265",
+      "name": "Elite Major",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0266",
+      "name": "Elite Ultra",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0267",
+      "name": "Elite Zealot",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0268",
+      "name": "Elite Honor Guard",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0269",
+      "name": "Elite Councilor",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0270",
+      "name": "Elite Ranger",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0271",
+      "name": "Elite Stealth",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0272",
+      "name": "Grunt Minor",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0273",
+      "name": "Grunt Major",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0274",
+      "name": "Grunt Ultra",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0275",
+      "name": "Grunt Heavy",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0276",
+      "name": "Jackal Minor",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0277",
+      "name": "Jackal Major",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0278",
+      "name": "Jackal Sniper",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0279",
+      "name": "Brute Minor",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0280",
+      "name": "Brute Captain",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0281",
+      "name": "Drone",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0282",
+      "name": "Hunter",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0283",
+      "name": "Flood Infection Form",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0284",
+      "name": "Flood Carrier Form",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0285",
+      "name": "Flood Human Combat Form",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0286",
+      "name": "Flood Elite Combat Form",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0287",
+      "name": "Flood Brute Combat Form",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0288",
+      "name": "Sentinel",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0289",
+      "name": "Major Sentinel",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0290",
+      "name": "Enforcer",
+      "work_id": "h2",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [
+        {
+          "id": "boss_enforcer_h2",
+          "assets": 1
+        }
+      ],
+      "status": "catalogue_candidate",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0291",
+      "name": "Brute Minor",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0292",
+      "name": "Brute Major",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0293",
+      "name": "Brute Ultra",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0294",
+      "name": "Brute Captain",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0295",
+      "name": "Brute Captain Major",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0296",
+      "name": "Brute Captain Ultra",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0297",
+      "name": "Brute Chieftain",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0298",
+      "name": "Brute War Chieftain",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0299",
+      "name": "Brute Stalker",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0300",
+      "name": "Brute Jumppack",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0301",
+      "name": "Brute Bodyguard",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0302",
+      "name": "Grunt Minor",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0303",
+      "name": "Grunt Major",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0304",
+      "name": "Grunt Ultra",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0305",
+      "name": "Grunt Heavy",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0306",
+      "name": "Jackal Minor",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0307",
+      "name": "Jackal Major",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [
+        {
+          "id": "jackal_major_h3",
+          "assets": 1
+        }
+      ],
+      "status": "catalogue_candidate",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0308",
+      "name": "Jackal Sniper",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0309",
+      "name": "Drone",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0310",
+      "name": "Hunter",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [
+        {
+          "id": "hunter_h3",
+          "assets": 2
+        }
+      ],
+      "status": "catalogue_candidate",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0311",
+      "name": "Flood Infection Form",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0312",
+      "name": "Flood Carrier Form",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0313",
+      "name": "Flood Human Combat Form",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [
+        {
+          "id": "flood_human_h3",
+          "assets": 2
+        }
+      ],
+      "status": "catalogue_candidate",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0314",
+      "name": "Flood Elite Combat Form",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0315",
+      "name": "Flood Brute Combat Form",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0316",
+      "name": "Flood Tank Form",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0317",
+      "name": "Flood Stalker Form",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0318",
+      "name": "Flood Ranged Form",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0319",
+      "name": "Sentinel",
+      "work_id": "h3",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0320",
+      "name": "Elite Minor",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0321",
+      "name": "Elite Officer",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0322",
+      "name": "Elite Ultra",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0323",
+      "name": "Elite General",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0324",
+      "name": "Elite Zealot",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [
+        {
+          "id": "zealot_reach",
+          "assets": 2
+        }
+      ],
+      "status": "catalogue_candidate",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0325",
+      "name": "Elite Field Marshal",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0326",
+      "name": "Elite Ranger",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0327",
+      "name": "Elite Spec Ops",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0328",
+      "name": "Grunt Minor",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0329",
+      "name": "Grunt Major",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0330",
+      "name": "Grunt Ultra",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0331",
+      "name": "Grunt Heavy",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [
+        {
+          "id": "grunt_heavy_reach",
+          "assets": 1
+        }
+      ],
+      "status": "catalogue_candidate",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0332",
+      "name": "Jackal Minor",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0333",
+      "name": "Jackal Major",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0334",
+      "name": "Jackal Sniper",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0335",
+      "name": "Skirmisher Minor",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0336",
+      "name": "Skirmisher Major",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0337",
+      "name": "Skirmisher Murmillo",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0338",
+      "name": "Skirmisher Commando",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0339",
+      "name": "Skirmisher Champion",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [
+        {
+          "id": "skirmisher_champion_reach",
+          "assets": 1
+        }
+      ],
+      "status": "catalogue_candidate",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0340",
+      "name": "Brute Minor",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0341",
+      "name": "Brute Major",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0342",
+      "name": "Brute Chieftain",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0343",
+      "name": "Hunter",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0344",
+      "name": "Engineer",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0345",
+      "name": "Gúta",
+      "work_id": "reach",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0346",
+      "name": "Elite Storm",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0347",
+      "name": "Elite Ranger",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0348",
+      "name": "Elite Commander",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0349",
+      "name": "Elite Zealot",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0350",
+      "name": "Grunt Storm",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0351",
+      "name": "Grunt Imperial",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0352",
+      "name": "Grunt Heavy",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0353",
+      "name": "Grunt Ranger",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0354",
+      "name": "Jackal Storm",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0355",
+      "name": "Jackal Ranger",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0356",
+      "name": "Jackal Sniper",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0357",
+      "name": "Hunter",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0358",
+      "name": "Promethean Knight",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [
+        {
+          "id": "knight_h4",
+          "assets": 2
+        }
+      ],
+      "status": "catalogue_candidate",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0359",
+      "name": "Knight Battlewagon",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0360",
+      "name": "Knight Lancer",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0361",
+      "name": "Knight Commander",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0362",
+      "name": "Crawler",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0363",
+      "name": "Crawler Alpha",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0364",
+      "name": "Crawler Sniper",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0365",
+      "name": "Watcher",
+      "work_id": "h4",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0366",
+      "name": "Elite Minor",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0367",
+      "name": "Elite Officer",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0368",
+      "name": "Elite Ranger",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0369",
+      "name": "Elite Zealot",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0370",
+      "name": "Grunt Minor",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0371",
+      "name": "Grunt Major",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0372",
+      "name": "Grunt Heavy",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0373",
+      "name": "Jackal Minor",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0374",
+      "name": "Jackal Major",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0375",
+      "name": "Jackal Sniper",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0376",
+      "name": "Hunter",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0377",
+      "name": "Promethean Soldier",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0378",
+      "name": "Soldier Officer",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0379",
+      "name": "Soldier Sniper",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0380",
+      "name": "Knight",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0381",
+      "name": "Knight Battlewagon",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0382",
+      "name": "Crawler",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0383",
+      "name": "Crawler Alpha",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0384",
+      "name": "Watcher",
+      "work_id": "h5",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0385",
+      "name": "Brute Warrior",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0386",
+      "name": "Brute Berserker",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0387",
+      "name": "Brute Captain",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0388",
+      "name": "Brute Chieftain",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0389",
+      "name": "Brute Sniper",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0390",
+      "name": "Elite Mercenary",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0391",
+      "name": "Elite Officer",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0392",
+      "name": "Elite Ultra",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0393",
+      "name": "Elite Warlord",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0394",
+      "name": "Elite Spec Ops",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0395",
+      "name": "Grunt Conscript",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0396",
+      "name": "Grunt Assault",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0397",
+      "name": "Grunt Mule",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0398",
+      "name": "Grunt Ultra",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0399",
+      "name": "Jackal Freebooter",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0400",
+      "name": "Jackal Raider",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0401",
+      "name": "Jackal Sniper",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0402",
+      "name": "Skimmer",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0403",
+      "name": "Hunter",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0404",
+      "name": "Sentinel Aggressor",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0405",
+      "name": "Sentinel Eliminator",
+      "work_id": "infinite",
+      "source_locator": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "source_status": "not_checked_this_pass",
+      "catalogue_matches": [],
+      "status": "no_named_match",
+      "visual_status": "unverified"
+    }
+  ]
+}
