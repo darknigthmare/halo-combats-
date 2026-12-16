@@ -244,3 +244,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 19 — intégrité graphique déclarée
 
 [Audit graphique](../data/franchise_asset_integrity_review_v16.json) : 158 références d'assets pour 157 chemins uniques ; 13 références nécessitent une correction déclarée, 25 ont une marge inférieure à 16 px au seuil alpha documenté, 145 sont candidates, 158 sont non animées, zéro certifiée 1:1. La PR 9 liste 69 chemins PNG modifiés dont 46 références du catalogue (les autres chemins sont inventoriés dans le JSON). Une absence du diff ne prouve pas une absence du dépôt. Métadonnées uniquement : aucun hash recalculé ni PNG décodé dans ce lot.
+
+### Lot 20 — file de correction graphique
+
+[Rapport](HALO_COMBATS_ASSET_CORRECTIONS_LOT20.md) et [file JSON](../data/franchise_asset_correction_queue_v16.json) : 36 chemins uniques signalés, dont 13 corrections déclarées et un chemin Warden Eternal référencé deux fois avec le même ID et hash déclaré. 23 PNG du diff hors catalogue à classifier. Aucun fichier supprimé, aucun contrôle binaire ni correction graphique exécuté.
