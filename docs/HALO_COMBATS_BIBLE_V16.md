@@ -312,3 +312,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 36 — rapprochements historiques et continuités
 
 [Table](HALO_COMBATS_HISTORICAL_LINKS_LOT36.md) et [registre](../data/franchise_historical_links_lot36_v16.json) : 24 groupes, 96 occurrences. Adaptations Silver isolées, apparitions et incarnations à vérifier. Aucun asset réutilisé ni manquant supprimé.
+
+### Lot 37 — personnages historiques manquants
+
+[61 fiches et verrous visuels](HALO_COMBATS_CHARACTER_MISSING_LOT37.md), [registre](../data/franchise_character_missing_lot37_v16.json). Classification par support et preuve nécessaire, liens hérités non vérifiés ; aucune génération ni certification.
