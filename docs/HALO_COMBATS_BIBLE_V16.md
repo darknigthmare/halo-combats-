@@ -268,3 +268,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 25 — contrôle PNG complémentaire
 
 [Résultats](../data/franchise_png_header_review_lot25.json) : 16 nouveaux chemins, signatures, IHDR et dimensions conformes, RGBA 8 bits, aucun pointeur LFS. Cumul 65/157 chemins conformes, 92 restants. Contrôle d'en-tête uniquement ; aucun SHA-256 recalculé ni sprite modifié.
+
+### Lot 26 — contrôle PNG personnages
+
+[Résultats](../data/franchise_png_header_review_lot26.json) : 16 nouveaux chemins, signatures, IHDR et dimensions conformes, RGBA 8 bits, aucun pointeur LFS. Cumul 81/157 chemins conformes, 76 restants. Plusieurs poses ont des dimensions de canevas différentes ; prévoir un ancrage commun sans déformation. Contrôle d'en-tête uniquement ; aucun SHA-256 recalculé ni sprite modifié.
