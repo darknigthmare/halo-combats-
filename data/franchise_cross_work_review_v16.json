@@ -1,0 +1,2284 @@
+{
+  "version": 1,
+  "scope": "rule-based documentary triage",
+  "counts": {
+    "category_mismatch": 7,
+    "variant_comparison_required": 23,
+    "continuity_separate": 23,
+    "identity_candidate_incarnation_required": 125
+  },
+  "decisions": [
+    {
+      "audit_id": "audit-l1-0006",
+      "decision": "category_mismatch",
+      "candidate_ids": [
+        "spark_h3"
+      ],
+      "compatible_ids": [],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0173",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "st_harvest_hw"
+      ],
+      "compatible_ids": [
+        "st_harvest_hw"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0214",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "st_alpha_base_raven"
+      ],
+      "compatible_ids": [
+        "st_alpha_base_raven"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0220",
+      "decision": "category_mismatch",
+      "candidate_ids": [
+        "boss_scarab_ftr",
+        "boss_scarab_h2_protos"
+      ],
+      "compatible_ids": [],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0250",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "zealot_reach"
+      ],
+      "compatible_ids": [
+        "zealot_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0257",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "jackal_major_h3"
+      ],
+      "compatible_ids": [
+        "jackal_major_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0267",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "zealot_reach"
+      ],
+      "compatible_ids": [
+        "zealot_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0275",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "grunt_heavy_reach"
+      ],
+      "compatible_ids": [
+        "grunt_heavy_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0277",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "jackal_major_h3"
+      ],
+      "compatible_ids": [
+        "jackal_major_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0305",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "grunt_heavy_reach"
+      ],
+      "compatible_ids": [
+        "grunt_heavy_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0333",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "jackal_major_h3"
+      ],
+      "compatible_ids": [
+        "jackal_major_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0349",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "zealot_reach"
+      ],
+      "compatible_ids": [
+        "zealot_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0352",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "grunt_heavy_reach"
+      ],
+      "compatible_ids": [
+        "grunt_heavy_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0369",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "zealot_reach"
+      ],
+      "compatible_ids": [
+        "zealot_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0372",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "grunt_heavy_reach"
+      ],
+      "compatible_ids": [
+        "grunt_heavy_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0374",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "jackal_major_h3"
+      ],
+      "compatible_ids": [
+        "jackal_major_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0424",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "ghost_legends"
+      ],
+      "compatible_ids": [
+        "ghost_legends"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0432",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "ghost_legends"
+      ],
+      "compatible_ids": [
+        "ghost_legends"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0446",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "ghost_legends"
+      ],
+      "compatible_ids": [
+        "ghost_legends"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0455",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "boss_scarab_ftr",
+        "boss_scarab_h2_protos"
+      ],
+      "compatible_ids": [
+        "boss_scarab_ftr",
+        "boss_scarab_h2_protos"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0464",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "ghost_legends"
+      ],
+      "compatible_ids": [
+        "ghost_legends"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0482",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "ghost_legends"
+      ],
+      "compatible_ids": [
+        "ghost_legends"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0495",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "ghost_legends"
+      ],
+      "compatible_ids": [
+        "ghost_legends"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0513",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "ghost_legends"
+      ],
+      "compatible_ids": [
+        "ghost_legends"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0516",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "boss_scarab_ftr",
+        "boss_scarab_h2_protos"
+      ],
+      "compatible_ids": [
+        "boss_scarab_ftr",
+        "boss_scarab_h2_protos"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0529",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "boss_mantis_h4"
+      ],
+      "compatible_ids": [
+        "boss_mantis_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0533",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "boss_vulture_hw"
+      ],
+      "compatible_ids": [
+        "boss_vulture_hw"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0536",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "ghost_legends"
+      ],
+      "compatible_ids": [
+        "ghost_legends"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0539",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "boss_locust_hw"
+      ],
+      "compatible_ids": [
+        "boss_locust_hw"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l1-0542",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "boss_scarab_ftr",
+        "boss_scarab_h2_protos"
+      ],
+      "compatible_ids": [
+        "boss_scarab_ftr",
+        "boss_scarab_h2_protos"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0004",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "st_arcadia_hw"
+      ],
+      "compatible_ids": [
+        "st_arcadia_hw"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0152",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "boss_mantis_h4"
+      ],
+      "compatible_ids": [
+        "boss_mantis_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0153",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "ghost_legends"
+      ],
+      "compatible_ids": [
+        "ghost_legends"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0162",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "anders_hw"
+      ],
+      "compatible_ids": [
+        "anders_hw"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0168",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "compatible_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0171",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "serina_hw"
+      ],
+      "compatible_ids": [
+        "serina_hw"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0197",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0198",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "compatible_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0199",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0200",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "compatible_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0201",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "samuel_animated"
+      ],
+      "compatible_ids": [
+        "samuel_animated"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0202",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "halsey_reach"
+      ],
+      "compatible_ids": [
+        "halsey_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0203",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "jacob_keyes_ce"
+      ],
+      "compatible_ids": [
+        "jacob_keyes_ce"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0212",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "daisy_legends"
+      ],
+      "compatible_ids": [
+        "daisy_legends"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0213",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kurt_spi"
+      ],
+      "compatible_ids": [
+        "kurt_spi"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0216",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0217",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "cortana_ce",
+        "costume_cortana_h3",
+        "costume_cortana_h4"
+      ],
+      "compatible_ids": [
+        "cortana_ce",
+        "costume_cortana_h3",
+        "costume_cortana_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0218",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "jacob_keyes_ce"
+      ],
+      "compatible_ids": [
+        "jacob_keyes_ce"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0219",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "compatible_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0227",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "marvin_mobuto"
+      ],
+      "compatible_ids": [
+        "marvin_mobuto"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0228",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "spark_h3"
+      ],
+      "compatible_ids": [
+        "spark_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0229",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0230",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "compatible_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0231",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0232",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "compatible_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0237",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "halsey_reach"
+      ],
+      "compatible_ids": [
+        "halsey_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0238",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "compatible_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0243",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "cortana_ce",
+        "costume_cortana_h3",
+        "costume_cortana_h4"
+      ],
+      "compatible_ids": [
+        "cortana_ce",
+        "costume_cortana_h3",
+        "costume_cortana_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0245",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "tartarus_h2"
+      ],
+      "compatible_ids": [
+        "tartarus_h2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0248",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "halsey_reach"
+      ],
+      "compatible_ids": [
+        "halsey_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0251",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "ash_ferret"
+      ],
+      "compatible_ids": [
+        "ash_ferret"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0252",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "olivia_g291"
+      ],
+      "compatible_ids": [
+        "olivia_g291"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0253",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "mark_ferret"
+      ],
+      "compatible_ids": [
+        "mark_ferret"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0256",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0257",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "compatible_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0258",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "compatible_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0261",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "compatible_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0269",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "tartarus_h2"
+      ],
+      "compatible_ids": [
+        "tartarus_h2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0275",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "jacob_keyes_ce"
+      ],
+      "compatible_ids": [
+        "jacob_keyes_ce"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0286",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "didact_h4"
+      ],
+      "compatible_ids": [
+        "didact_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0301",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "didact_h4"
+      ],
+      "compatible_ids": [
+        "didact_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0309",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "spark_h3"
+      ],
+      "compatible_ids": [
+        "spark_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0318",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "jul_mdama_h4"
+      ],
+      "compatible_ids": [
+        "jul_mdama_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0320",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "arbiter_h5_kaidon",
+        "arbiter_h2_anniversary",
+        "arbiter_h2_classic"
+      ],
+      "compatible_ids": [
+        "arbiter_h5_kaidon",
+        "arbiter_h2_anniversary",
+        "arbiter_h2_classic"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0321",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "halsey_reach"
+      ],
+      "compatible_ids": [
+        "halsey_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0323",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "naomi_kilo5"
+      ],
+      "compatible_ids": [
+        "naomi_kilo5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0329",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "jul_mdama_h4"
+      ],
+      "compatible_ids": [
+        "jul_mdama_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0331",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "arbiter_h5_kaidon",
+        "arbiter_h2_anniversary",
+        "arbiter_h2_classic"
+      ],
+      "compatible_ids": [
+        "arbiter_h5_kaidon",
+        "arbiter_h2_anniversary",
+        "arbiter_h2_classic"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0333",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "naomi_kilo5"
+      ],
+      "compatible_ids": [
+        "naomi_kilo5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0342",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0343",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "compatible_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0344",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "compatible_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0352",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "veta_lopis"
+      ],
+      "compatible_ids": [
+        "veta_lopis"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0353",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "ash_ferret"
+      ],
+      "compatible_ids": [
+        "ash_ferret"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0354",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "olivia_g291"
+      ],
+      "compatible_ids": [
+        "olivia_g291"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0355",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "mark_ferret"
+      ],
+      "compatible_ids": [
+        "mark_ferret"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0356",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0360",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "veta_lopis"
+      ],
+      "compatible_ids": [
+        "veta_lopis"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0361",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "ash_ferret"
+      ],
+      "compatible_ids": [
+        "ash_ferret"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0362",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "olivia_g291"
+      ],
+      "compatible_ids": [
+        "olivia_g291"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0363",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "mark_ferret"
+      ],
+      "compatible_ids": [
+        "mark_ferret"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0367",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "pavium_hw2"
+      ],
+      "compatible_ids": [
+        "pavium_hw2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0368",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "voridus_hw2"
+      ],
+      "compatible_ids": [
+        "voridus_hw2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0374",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "spark_h3"
+      ],
+      "compatible_ids": [
+        "spark_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0376",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "spark_h3"
+      ],
+      "compatible_ids": [
+        "spark_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0382",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "spark_h3"
+      ],
+      "compatible_ids": [
+        "spark_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0404",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "jega_infinite"
+      ],
+      "compatible_ids": [
+        "jega_infinite"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0409",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "halsey_reach"
+      ],
+      "compatible_ids": [
+        "halsey_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0410",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "jacob_keyes_ce"
+      ],
+      "compatible_ids": [
+        "jacob_keyes_ce"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0411",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "miranda_keyes_h2"
+      ],
+      "compatible_ids": [
+        "miranda_keyes_h2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0418",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "cortana_ce",
+        "costume_cortana_h3",
+        "costume_cortana_h4"
+      ],
+      "compatible_ids": [
+        "cortana_ce",
+        "costume_cortana_h3",
+        "costume_cortana_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0420",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0421",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kai_silver"
+      ],
+      "compatible_ids": [
+        "kai_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0422",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "riz_silver"
+      ],
+      "compatible_ids": [
+        "riz_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0423",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "vannak_silver"
+      ],
+      "compatible_ids": [
+        "vannak_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0424",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "halsey_reach"
+      ],
+      "compatible_ids": [
+        "halsey_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0425",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "jacob_keyes_ce"
+      ],
+      "compatible_ids": [
+        "jacob_keyes_ce"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0426",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "miranda_keyes_h2"
+      ],
+      "compatible_ids": [
+        "miranda_keyes_h2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0433",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "makee_silver"
+      ],
+      "compatible_ids": [
+        "makee_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0434",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "cortana_ce",
+        "costume_cortana_h3",
+        "costume_cortana_h4"
+      ],
+      "compatible_ids": [
+        "cortana_ce",
+        "costume_cortana_h3",
+        "costume_cortana_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0446",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "compatible_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0447",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0448",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "locke_h5"
+      ],
+      "compatible_ids": [
+        "locke_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0455",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0460",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "halsey_reach"
+      ],
+      "compatible_ids": [
+        "halsey_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0469",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0477",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "palmer_h4"
+      ],
+      "compatible_ids": [
+        "palmer_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0478",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "lasky_cadet_fud",
+        "costume_lasky_h4"
+      ],
+      "compatible_ids": [
+        "lasky_cadet_fud",
+        "costume_lasky_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0479",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "arbiter_h5_kaidon",
+        "arbiter_h2_anniversary",
+        "arbiter_h2_classic"
+      ],
+      "compatible_ids": [
+        "arbiter_h5_kaidon",
+        "arbiter_h2_anniversary",
+        "arbiter_h2_classic"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0481",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "thorne_spartan_ops"
+      ],
+      "compatible_ids": [
+        "thorne_spartan_ops"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0482",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "jul_mdama_h4"
+      ],
+      "compatible_ids": [
+        "jul_mdama_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0484",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "didact_h4"
+      ],
+      "compatible_ids": [
+        "didact_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0485",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0486",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0487",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "compatible_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0488",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "compatible_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0491",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "atriox_hw2"
+      ],
+      "compatible_ids": [
+        "atriox_hw2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0492",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "decimus_hw2"
+      ],
+      "compatible_ids": [
+        "decimus_hw2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l2-0493",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "let_volir_hw2"
+      ],
+      "compatible_ids": [
+        "let_volir_hw2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l3-0080",
+      "decision": "category_mismatch",
+      "candidate_ids": [
+        "yoroi_tenrai"
+      ],
+      "compatible_ids": [],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l3-0081",
+      "decision": "category_mismatch",
+      "candidate_ids": [
+        "eaglestrike_entrenched"
+      ],
+      "compatible_ids": [],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l3-0082",
+      "decision": "category_mismatch",
+      "candidate_ids": [
+        "chimera_firewall"
+      ],
+      "compatible_ids": [],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l3-0146",
+      "decision": "category_mismatch",
+      "candidate_ids": [
+        "st_spirit_hangar_hw2"
+      ],
+      "compatible_ids": [],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0026",
+      "decision": "category_mismatch",
+      "candidate_ids": [
+        "boss_helioskrill"
+      ],
+      "compatible_ids": [],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0163",
+      "decision": "variant_comparison_required",
+      "candidate_ids": [
+        "st_blood_gulch_ce"
+      ],
+      "compatible_ids": [
+        "st_blood_gulch_ce"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0191",
+      "decision": "continuity_separate",
+      "candidate_ids": [
+        "palmer_h4"
+      ],
+      "compatible_ids": [
+        "palmer_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0211",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "vale_h5"
+      ],
+      "compatible_ids": [
+        "vale_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0216",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "ntho_h3"
+      ],
+      "compatible_ids": [
+        "ntho_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0217",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "usze_h3"
+      ],
+      "compatible_ids": [
+        "usze_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0219",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "jai_gray_team"
+      ],
+      "compatible_ids": [
+        "jai_gray_team"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0220",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "adriana_gray_team"
+      ],
+      "compatible_ids": [
+        "adriana_gray_team"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0233",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "buck_h5_spartan"
+      ],
+      "compatible_ids": [
+        "buck_h5_spartan"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0234",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "dare_odst"
+      ],
+      "compatible_ids": [
+        "dare_odst"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0238",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "gretchen_spartan"
+      ],
+      "compatible_ids": [
+        "gretchen_spartan"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0239",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "jun_reach"
+      ],
+      "compatible_ids": [
+        "jun_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0241",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "buck_h5_spartan"
+      ],
+      "compatible_ids": [
+        "buck_h5_spartan"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0242",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "dare_odst"
+      ],
+      "compatible_ids": [
+        "dare_odst"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0249",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0250",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "compatible_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0251",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0252",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "compatible_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0253",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "compatible_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0258",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0259",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "compatible_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0260",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0261",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "compatible_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0265",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0266",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "compatible_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0267",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0268",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "compatible_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0269",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "escharum_infinite"
+      ],
+      "compatible_ids": [
+        "escharum_infinite"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0272",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "atriox_hw2"
+      ],
+      "compatible_ids": [
+        "atriox_hw2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0274",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "arbiter_h5_kaidon",
+        "arbiter_h2_anniversary",
+        "arbiter_h2_classic"
+      ],
+      "compatible_ids": [
+        "arbiter_h5_kaidon",
+        "arbiter_h2_anniversary",
+        "arbiter_h2_classic"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0275",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "vale_h5"
+      ],
+      "compatible_ids": [
+        "vale_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0278",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "atriox_hw2"
+      ],
+      "compatible_ids": [
+        "atriox_hw2"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0281",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "didact_h4"
+      ],
+      "compatible_ids": [
+        "didact_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0282",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "cortana_ce",
+        "costume_cortana_h3",
+        "costume_cortana_h4"
+      ],
+      "compatible_ids": [
+        "cortana_ce",
+        "costume_cortana_h3",
+        "costume_cortana_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0283",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "boss_warden_h5",
+        "warden_eternal_h5"
+      ],
+      "compatible_ids": [
+        "warden_eternal_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0289",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "palmer_h4"
+      ],
+      "compatible_ids": [
+        "palmer_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0290",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "jun_reach"
+      ],
+      "compatible_ids": [
+        "jun_reach"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0292",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "lasky_cadet_fud",
+        "costume_lasky_h4"
+      ],
+      "compatible_ids": [
+        "lasky_cadet_fud",
+        "costume_lasky_h4"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0293",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0297",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0298",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "compatible_ids": [
+        "kelly_legends_package",
+        "kelly_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0299",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "compatible_ids": [
+        "fred_legends_package",
+        "fred_h5"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0300",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "compatible_ids": [
+        "linda_h5",
+        "linda_lonewolf"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0305",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "compatible_ids": [
+        "chief_campaign_evolved",
+        "chief_fud_live",
+        "chief_h2_anniversary",
+        "chief_h2_classic",
+        "chief_h4_markvi",
+        "chief_h5_markvi",
+        "costume_chief_ce_mark_v",
+        "chief_h3_markvi",
+        "chief_silver"
+      ],
+      "asset_reuse_authorized": false
+    },
+    {
+      "audit_id": "audit-l4-0306",
+      "decision": "identity_candidate_incarnation_required",
+      "candidate_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "compatible_ids": [
+        "johnson_ce",
+        "johnson_h3"
+      ],
+      "asset_reuse_authorized": false
+    }
+  ]
+}
