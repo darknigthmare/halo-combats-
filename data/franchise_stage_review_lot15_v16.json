@@ -1,0 +1,4212 @@
+{
+  "version": 1,
+  "counts": {
+    "Missions de campagne": {
+      "total": 130,
+      "matched": 2,
+      "unmatched": 128
+    },
+    "Cartes multijoueur": {
+      "total": 215,
+      "matched": 4,
+      "unmatched": 211
+    },
+    "Firefight": {
+      "total": 18,
+      "matched": 0,
+      "unmatched": 18
+    },
+    "Accessoires de stages": {
+      "total": 45,
+      "matched": 0,
+      "unmatched": 45
+    },
+    "Lieux": {
+      "total": 7,
+      "matched": 0,
+      "unmatched": 7
+    }
+  },
+  "rows": [
+    {
+      "audit_id": "audit-l1-0001",
+      "name": "The Pillar of Autumn",
+      "work_id": "ce",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0002",
+      "name": "Halo",
+      "work_id": "ce",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0003",
+      "name": "The Truth and Reconciliation",
+      "work_id": "ce",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0004",
+      "name": "The Silent Cartographer",
+      "work_id": "ce",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0005",
+      "name": "Assault on the Control Room",
+      "work_id": "ce",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0006",
+      "name": "343 Guilty Spark",
+      "work_id": "ce",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0007",
+      "name": "The Library",
+      "work_id": "ce",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0008",
+      "name": "Two Betrayals",
+      "work_id": "ce",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0009",
+      "name": "Keyes",
+      "work_id": "ce",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0010",
+      "name": "The Maw",
+      "work_id": "ce",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0011",
+      "name": "Battle Creek",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0012",
+      "name": "Blood Gulch",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [
+        {
+          "id": "st_blood_gulch_ce",
+          "assets": 1
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0013",
+      "name": "Boarding Action",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0014",
+      "name": "Chill Out",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0015",
+      "name": "Chiron TL-34",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0016",
+      "name": "Damnation",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0017",
+      "name": "Derelict",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0018",
+      "name": "Hang 'Em High",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0019",
+      "name": "Longest",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0020",
+      "name": "Prisoner",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0021",
+      "name": "Rat Race",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0022",
+      "name": "Sidewinder",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0023",
+      "name": "Wizard",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0024",
+      "name": "Death Island",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0025",
+      "name": "Danger Canyon",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0026",
+      "name": "Gephyrophobia",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0027",
+      "name": "Ice Fields",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0028",
+      "name": "Infinity",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0029",
+      "name": "Timberland",
+      "work_id": "ce",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0030",
+      "name": "The Heretic",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0031",
+      "name": "The Armory",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0032",
+      "name": "Cairo Station",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0033",
+      "name": "Outskirts",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0034",
+      "name": "Metropolis",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0035",
+      "name": "The Arbiter",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0036",
+      "name": "The Oracle",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0037",
+      "name": "Delta Halo",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0038",
+      "name": "Regret",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0039",
+      "name": "Sacred Icon",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0040",
+      "name": "Quarantine Zone",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0041",
+      "name": "Gravemind",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0042",
+      "name": "Uprising",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0043",
+      "name": "High Charity",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0044",
+      "name": "The Great Journey",
+      "work_id": "h2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0045",
+      "name": "Ascension",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0046",
+      "name": "Beaver Creek",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0047",
+      "name": "Burial Mounds",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0048",
+      "name": "Coagulation",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0049",
+      "name": "Colossus",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0050",
+      "name": "Foundation",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0051",
+      "name": "Headlong",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0052",
+      "name": "Ivory Tower",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0053",
+      "name": "Lockout",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [
+        {
+          "id": "st_lockout_h2",
+          "assets": 1
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0054",
+      "name": "Midship",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0055",
+      "name": "Waterworks",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0056",
+      "name": "Zanzibar",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0057",
+      "name": "Containment",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0058",
+      "name": "Warlock",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0059",
+      "name": "Sanctuary",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0060",
+      "name": "Turf",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0061",
+      "name": "Backwash",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0062",
+      "name": "Elongation",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0063",
+      "name": "Gemini",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0064",
+      "name": "Relic",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0065",
+      "name": "Terminal",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0066",
+      "name": "Desolation",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0067",
+      "name": "Tombstone",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0068",
+      "name": "District",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0069",
+      "name": "Uplift",
+      "work_id": "h2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0070",
+      "name": "Arrival",
+      "work_id": "h3",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0071",
+      "name": "Sierra 117",
+      "work_id": "h3",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0072",
+      "name": "Crow's Nest",
+      "work_id": "h3",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0073",
+      "name": "Tsavo Highway",
+      "work_id": "h3",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0074",
+      "name": "The Storm",
+      "work_id": "h3",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0075",
+      "name": "Floodgate",
+      "work_id": "h3",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0076",
+      "name": "The Ark",
+      "work_id": "h3",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0077",
+      "name": "The Covenant",
+      "work_id": "h3",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0078",
+      "name": "Cortana",
+      "work_id": "h3",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0079",
+      "name": "Halo",
+      "work_id": "h3",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0080",
+      "name": "Construct",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0081",
+      "name": "Epitaph",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0082",
+      "name": "Guardian",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0083",
+      "name": "High Ground",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0084",
+      "name": "Isolation",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0085",
+      "name": "Last Resort",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0086",
+      "name": "Narrows",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0087",
+      "name": "Sandtrap",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0088",
+      "name": "Snowbound",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0089",
+      "name": "The Pit",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0090",
+      "name": "Valhalla",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [
+        {
+          "id": "st_valhalla_h3",
+          "assets": 1
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0091",
+      "name": "Foundry",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0092",
+      "name": "Rat's Nest",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0093",
+      "name": "Standoff",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0094",
+      "name": "Avalanche",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0095",
+      "name": "Blackout",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0096",
+      "name": "Ghost Town",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0097",
+      "name": "Cold Storage",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0098",
+      "name": "Assembly",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0099",
+      "name": "Orbital",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0100",
+      "name": "Sandbox",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0101",
+      "name": "Citadel",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0102",
+      "name": "Heretic",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0103",
+      "name": "Longshore",
+      "work_id": "h3",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0104",
+      "name": "Prepare to Drop",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0105",
+      "name": "Mombasa Streets",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0106",
+      "name": "Tayari Plaza",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0107",
+      "name": "Uplift Reserve",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0108",
+      "name": "Kizingo Boulevard",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0109",
+      "name": "ONI Alpha Site",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0110",
+      "name": "NMPD HQ",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0111",
+      "name": "Kikowani Station",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0112",
+      "name": "Data Hive",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0113",
+      "name": "Coastal Highway",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0114",
+      "name": "Epilogue",
+      "work_id": "odst",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0115",
+      "name": "Alpha Site",
+      "work_id": "odst",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0116",
+      "name": "Chasm Ten",
+      "work_id": "odst",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0117",
+      "name": "Crater",
+      "work_id": "odst",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0118",
+      "name": "Last Exit",
+      "work_id": "odst",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0119",
+      "name": "Lost Platoon",
+      "work_id": "odst",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0120",
+      "name": "Rally Point",
+      "work_id": "odst",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0121",
+      "name": "Security Zone",
+      "work_id": "odst",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0122",
+      "name": "Windward",
+      "work_id": "odst",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0123",
+      "name": "Noble Actual",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0124",
+      "name": "Winter Contingency",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0125",
+      "name": "ONI Sword Base",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0126",
+      "name": "Nightfall",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0127",
+      "name": "Tip of the Spear",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0128",
+      "name": "Long Night of Solace",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0129",
+      "name": "Exodus",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0130",
+      "name": "New Alexandria",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0131",
+      "name": "The Package",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0132",
+      "name": "The Pillar of Autumn",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0133",
+      "name": "Lone Wolf",
+      "work_id": "reach",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0134",
+      "name": "Boardwalk",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0135",
+      "name": "Boneyard",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [
+        {
+          "id": "st_boneyard_reach",
+          "assets": 1
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0136",
+      "name": "Countdown",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0137",
+      "name": "Forge World",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0138",
+      "name": "Powerhouse",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0139",
+      "name": "Reflection",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0140",
+      "name": "Spire",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0141",
+      "name": "Sword Base",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0142",
+      "name": "Zealot",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0143",
+      "name": "Anchor 9",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0144",
+      "name": "Breakpoint",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0145",
+      "name": "Tempest",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0146",
+      "name": "Condemned",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0147",
+      "name": "Highlands",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0148",
+      "name": "Battle Canyon",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0149",
+      "name": "Breakneck",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0150",
+      "name": "High Noon",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0151",
+      "name": "Penance",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0152",
+      "name": "Ridgeline",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0153",
+      "name": "Solitary",
+      "work_id": "reach",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0154",
+      "name": "Dawn",
+      "work_id": "h4",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0155",
+      "name": "Requiem",
+      "work_id": "h4",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0156",
+      "name": "Forerunner",
+      "work_id": "h4",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0157",
+      "name": "Infinity",
+      "work_id": "h4",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0158",
+      "name": "Reclaimer",
+      "work_id": "h4",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0159",
+      "name": "Shutdown",
+      "work_id": "h4",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0160",
+      "name": "Composer",
+      "work_id": "h4",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0161",
+      "name": "Midnight",
+      "work_id": "h4",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0162",
+      "name": "Epilogue",
+      "work_id": "h4",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0163",
+      "name": "Abandon",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0164",
+      "name": "Adrift",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0165",
+      "name": "Complex",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0166",
+      "name": "Exile",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0167",
+      "name": "Haven",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0168",
+      "name": "Longbow",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0169",
+      "name": "Meltdown",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0170",
+      "name": "Ragnarok",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0171",
+      "name": "Solace",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0172",
+      "name": "Vortex",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0173",
+      "name": "Harvest",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0174",
+      "name": "Shatter",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0175",
+      "name": "Wreckage",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0176",
+      "name": "Landfall",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0177",
+      "name": "Monolith",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0178",
+      "name": "Skyline",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0179",
+      "name": "Daybreak",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0180",
+      "name": "Outcast",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0181",
+      "name": "Perdition",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0182",
+      "name": "Pitfall",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0183",
+      "name": "Vertigo",
+      "work_id": "h4",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0184",
+      "name": "Osiris",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0185",
+      "name": "Blue Team",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0186",
+      "name": "Glassed",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0187",
+      "name": "Meridian Station",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0188",
+      "name": "Unconfirmed",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0189",
+      "name": "Evacuation",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0190",
+      "name": "Reunion",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0191",
+      "name": "Swords of Sanghelios",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0192",
+      "name": "Alliance",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0193",
+      "name": "Enemy Lines",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0194",
+      "name": "Before the Storm",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0195",
+      "name": "Battle of Sunaion",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0196",
+      "name": "Genesis",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [
+        {
+          "id": "st_genesis_h5",
+          "assets": 1
+        }
+      ],
+      "status": "partial_location_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0197",
+      "name": "The Breaking",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0198",
+      "name": "Guardians",
+      "work_id": "h5",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0199",
+      "name": "Warship Gbraakon",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0200",
+      "name": "Foundation",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0201",
+      "name": "Outpost Tremonius",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0202",
+      "name": "The Tower",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0203",
+      "name": "Excavation Site",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0204",
+      "name": "Conservatory",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0205",
+      "name": "Spire",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0206",
+      "name": "Pelican Down",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0207",
+      "name": "The Sequence",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0208",
+      "name": "Nexus",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0209",
+      "name": "The Command Spire",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0210",
+      "name": "Repository",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0211",
+      "name": "The Road",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0212",
+      "name": "House of Reckoning",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0213",
+      "name": "Silent Auditorium",
+      "work_id": "infinite",
+      "category": "Missions de campagne",
+      "candidates": [
+        {
+          "id": "st_silent_auditorium",
+          "assets": 1
+        }
+      ],
+      "status": "partial_location_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0214",
+      "name": "Alpha Base",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0215",
+      "name": "Relic Approach",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0216",
+      "name": "Relic Interior",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0217",
+      "name": "Arcadia City",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0218",
+      "name": "Arcadia Outskirts",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0219",
+      "name": "Dome of Light",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0220",
+      "name": "Scarab",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0221",
+      "name": "Anders' Signal",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0222",
+      "name": "The Flood",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0223",
+      "name": "Shield World",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0224",
+      "name": "Cleansing",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0225",
+      "name": "Repairs",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0226",
+      "name": "Beachhead",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0227",
+      "name": "Reactor",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0228",
+      "name": "Escape",
+      "work_id": "hw",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0229",
+      "name": "The Signal",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0230",
+      "name": "A New Enemy",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0231",
+      "name": "Ascension",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0232",
+      "name": "One Three Zero",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0233",
+      "name": "The Cartographer",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0234",
+      "name": "Lights Out",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0235",
+      "name": "From the Deep",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0236",
+      "name": "Hold the Line",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0237",
+      "name": "Under the Dark",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0238",
+      "name": "The Foundry",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0239",
+      "name": "The Halo",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0240",
+      "name": "Last Stand",
+      "work_id": "hw2",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0241",
+      "name": "Gatecrashers",
+      "work_id": "spearbreaker",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0242",
+      "name": "Not on My Watch",
+      "work_id": "spearbreaker",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0243",
+      "name": "What Could Go Wrong?",
+      "work_id": "nightmare",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0244",
+      "name": "Fighting Retreat",
+      "work_id": "nightmare",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0245",
+      "name": "Light the Fuse",
+      "work_id": "nightmare",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0246",
+      "name": "The Archive",
+      "work_id": "nightmare",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0247",
+      "name": "Manifestation",
+      "work_id": "nightmare",
+      "category": "Missions de campagne",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0001",
+      "name": "Arena Breakout",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0002",
+      "name": "Altitude",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0003",
+      "name": "Antifreeze",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0004",
+      "name": "Arcadia",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0005",
+      "name": "Basin",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0006",
+      "name": "Battle of Noctus",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0007",
+      "name": "Breakout Arena",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0008",
+      "name": "Coliseum",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0009",
+      "name": "Deadlock",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0010",
+      "name": "Depths",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0011",
+      "name": "District",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0012",
+      "name": "Eden",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0013",
+      "name": "Empire",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0014",
+      "name": "Entombed",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0015",
+      "name": "Escape from ARC",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0016",
+      "name": "Fathom",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0017",
+      "name": "Guillotine",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0018",
+      "name": "Highrise",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0019",
+      "name": "March on Stormbreak",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0020",
+      "name": "Mercy",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0021",
+      "name": "Molten",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0022",
+      "name": "Overgrowth",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0023",
+      "name": "Parallax",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0024",
+      "name": "Pegasus",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0025",
+      "name": "Plaza",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0026",
+      "name": "Raid on Apex 7",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0027",
+      "name": "Regret",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0028",
+      "name": "Recurve",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0029",
+      "name": "Riptide",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0030",
+      "name": "Scavenger",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0031",
+      "name": "Skirmish at Darkstar",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0032",
+      "name": "Stasis",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0033",
+      "name": "The Rig",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0034",
+      "name": "Torque",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0035",
+      "name": "Trident",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0036",
+      "name": "Tyrant",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0037",
+      "name": "Urban",
+      "work_id": "h5",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0038",
+      "name": "Aquarius",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0039",
+      "name": "Bazaar",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0040",
+      "name": "Behemoth",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0041",
+      "name": "Deadlock",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0042",
+      "name": "Fragmentation",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0043",
+      "name": "Highpower",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0044",
+      "name": "Launch Site",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0045",
+      "name": "Live Fire",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0046",
+      "name": "Recharge",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0047",
+      "name": "Streets",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0048",
+      "name": "Catalyst",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0049",
+      "name": "Breaker",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0050",
+      "name": "Argyle",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0051",
+      "name": "Detachment",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0052",
+      "name": "Chasm",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0053",
+      "name": "Cliffhanger",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0054",
+      "name": "Oasis",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0055",
+      "name": "Forest",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0056",
+      "name": "Scarr",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0057",
+      "name": "Solitude",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0058",
+      "name": "Dredge",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0059",
+      "name": "Forbidden",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0060",
+      "name": "Prism",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0061",
+      "name": "Illusion",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0062",
+      "name": "Elevation",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0063",
+      "name": "Interference",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0064",
+      "name": "Fortress",
+      "work_id": "infinite",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0388",
+      "name": "UNSC supply crate",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0389",
+      "name": "Covenant supply crate",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0390",
+      "name": "Health pack",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0391",
+      "name": "Overshield pickup",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0392",
+      "name": "Active camouflage pickup",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0393",
+      "name": "Teleporter",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0394",
+      "name": "Covenant energy barrier",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0395",
+      "name": "Covenant stationary shield",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0396",
+      "name": "Warthog wreck",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0397",
+      "name": "Blast door",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0398",
+      "name": "Forerunner bridge",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0399",
+      "name": "Escape pod",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0400",
+      "name": "Flood biomass",
+      "work_id": "ce",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0401",
+      "name": "Fusion coil",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0402",
+      "name": "Plasma battery",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0403",
+      "name": "Sandbag",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0404",
+      "name": "Portable barrier",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0405",
+      "name": "Weapon rack",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0406",
+      "name": "Man cannon",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0407",
+      "name": "Gravity lift",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0408",
+      "name": "Teleporter",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0409",
+      "name": "UNSC turret",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0410",
+      "name": "Covenant plasma turret",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0411",
+      "name": "Scarab wreck",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0412",
+      "name": "Flood growth",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0413",
+      "name": "Forerunner terminal",
+      "work_id": "h3",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0414",
+      "name": "Fusion coil kinetic",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0415",
+      "name": "Fusion coil plasma",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0416",
+      "name": "Fusion coil shock",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0417",
+      "name": "Fusion coil hardlight",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0418",
+      "name": "Weapon rack",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0419",
+      "name": "Ammo station",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0420",
+      "name": "Vehicle pad",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0421",
+      "name": "Equipment pad",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0422",
+      "name": "Power weapon pad",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0423",
+      "name": "Man cannon",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0424",
+      "name": "Teleporter",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0425",
+      "name": "Banished gate",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0426",
+      "name": "Banished barricade",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0427",
+      "name": "Forerunner console",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0428",
+      "name": "Spartan core container",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0429",
+      "name": "Mjolnir armor locker",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0430",
+      "name": "Propaganda tower",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0431",
+      "name": "FOB terminal",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0432",
+      "name": "Rescue beacon",
+      "work_id": "infinite",
+      "category": "Accessoires de stages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0139",
+      "name": "Beachhead",
+      "work_id": "reach",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0140",
+      "name": "Corvette",
+      "work_id": "reach",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0141",
+      "name": "Courtyard",
+      "work_id": "reach",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0142",
+      "name": "Glacier",
+      "work_id": "reach",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0143",
+      "name": "Holdout",
+      "work_id": "reach",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0144",
+      "name": "Outpost",
+      "work_id": "reach",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0145",
+      "name": "Overlook",
+      "work_id": "reach",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0146",
+      "name": "Waterfront",
+      "work_id": "reach",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0147",
+      "name": "Unearthed",
+      "work_id": "reach",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0148",
+      "name": "Installation 04",
+      "work_id": "reach",
+      "category": "Firefight",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0149",
+      "name": "Bloodline",
+      "work_id": "h2a",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0150",
+      "name": "Lockdown",
+      "work_id": "h2a",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0151",
+      "name": "Shrine",
+      "work_id": "h2a",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0152",
+      "name": "Stonetown",
+      "work_id": "h2a",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0153",
+      "name": "Warlord",
+      "work_id": "h2a",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0154",
+      "name": "Zenith",
+      "work_id": "h2a",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0155",
+      "name": "Remnant",
+      "work_id": "h2a",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0156",
+      "name": "Battle Canyon",
+      "work_id": "cea",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0157",
+      "name": "Breakneck",
+      "work_id": "cea",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0158",
+      "name": "High Noon",
+      "work_id": "cea",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0159",
+      "name": "Penance",
+      "work_id": "cea",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0160",
+      "name": "Ridgeline",
+      "work_id": "cea",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0161",
+      "name": "Solitary",
+      "work_id": "cea",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0162",
+      "name": "Installation 04",
+      "work_id": "cea",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0163",
+      "name": "Blood Gulch",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0164",
+      "name": "Chasms",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0165",
+      "name": "Crevice",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0166",
+      "name": "Docks",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0167",
+      "name": "Fort Deen",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0168",
+      "name": "Frozen Valley",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0169",
+      "name": "Glacial Ravine",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0170",
+      "name": "Labyrinth",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0171",
+      "name": "Pirth Outskirts",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0172",
+      "name": "Release",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0173",
+      "name": "Repository",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0174",
+      "name": "Terminal Moraine",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0175",
+      "name": "Tundra",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0176",
+      "name": "Barrens",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0177",
+      "name": "Memorial Basin",
+      "work_id": "hw",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0178",
+      "name": "Ashes",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0179",
+      "name": "Bedrock",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0180",
+      "name": "Frontier",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0181",
+      "name": "Highway",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0182",
+      "name": "Mirage",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0183",
+      "name": "Rift",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0184",
+      "name": "Sentry",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0185",
+      "name": "Vault",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0186",
+      "name": "Badlands",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0187",
+      "name": "Fissures",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0188",
+      "name": "Fort Jordan",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0189",
+      "name": "The Dunes",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0190",
+      "name": "The Proving Grounds",
+      "work_id": "hw2",
+      "category": "Cartes multijoueur",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0326",
+      "name": "Reach",
+      "work_id": "silver_s2",
+      "category": "Lieux",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0327",
+      "name": "Visegrád",
+      "work_id": "silver_s2",
+      "category": "Lieux",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0328",
+      "name": "Sanctuary",
+      "work_id": "silver_s2",
+      "category": "Lieux",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0329",
+      "name": "Onyx",
+      "work_id": "silver_s2",
+      "category": "Lieux",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0330",
+      "name": "Aleria",
+      "work_id": "silver_s2",
+      "category": "Lieux",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0331",
+      "name": "Installation 04",
+      "work_id": "silver_s2",
+      "category": "Lieux",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0332",
+      "name": "CASTLE Base",
+      "work_id": "silver_s2",
+      "category": "Lieux",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    }
+  ]
+}
