@@ -300,3 +300,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 33 — réapparitions et collisions nominales
 
 [Table des 300 groupes](HALO_COMBATS_IDENTITY_REVIEW_LOT33.md) et [registre](../data/franchise_identity_clusters_lot33_v16.json) : 952 occurrences, 298 groupes multi-œuvres, 70 multi-catégories, 24 avec nom historique exact. Aucun regroupement automatique ni réduction du nombre de manquants confirmés ; vérifier les incarnations, homonymes et catégories avant décision.
+
+### Lot 34 — collisions de catégories
+
+[Registre des collisions](../data/franchise_category_collision_lot34_v16.json) : 70 groupes, 264 occurrences, 145 partitions par catégorie d’origine. Aucune fusion autorisée par ce contrôle structurel ; validation sémantique et visuelle encore requise.
