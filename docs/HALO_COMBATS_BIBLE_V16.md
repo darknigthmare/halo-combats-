@@ -260,3 +260,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 23 — contrôle PNG complémentaire
 
 [Résultats](../data/franchise_png_header_review_lot23.json) : 12 chemins supplémentaires tentés, 11 signatures/IHDR/dimensions conformes (six RGBA, cinq RGB), un échec de récupération Lasky H4 à retenter, non assimilable à une absence. Cumul 35 conformes sur 157, 122 non validés dont un échec. Aucun décodage complet ni SHA-256 recalculé.
+
+### Lot 24 — contrôle PNG boss et véhicules
+
+[Résultats](../data/franchise_png_header_review_lot24.json) : 13 nouveaux chemins et reprise Lasky H4 réussie. Les 14 signatures, IHDR et dimensions sont conformes, RGBA 8 bits, aucun pointeur LFS. Cumul 49/157 chemins conformes, 108 restants. Contrôle d'en-tête uniquement ; aucun SHA-256 recalculé ni sprite modifié.
