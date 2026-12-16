@@ -280,3 +280,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 28 — contrôle PNG Spartans et ODST
 
 [Résultats](../data/franchise_png_header_review_lot28.json) : 16 nouveaux chemins, signatures, IHDR et dimensions conformes, RGBA 8 bits, aucun pointeur LFS. Cumul 113/157 chemins conformes, 44 restants. Jega, Jerome et Jorge ont des canevas neutre/garde différents ; ancrage commun à vérifier. Contrôle d'en-tête uniquement ; aucun SHA-256 recalculé ni sprite modifié.
+
+### Lot 29 — contrôle PNG ODST et commandants
+
+[Résultats](../data/franchise_png_header_review_lot29.json) : 16 nouveaux chemins, signatures, IHDR et dimensions conformes, RGBA 8 bits, aucun pointeur LFS. Cumul 129/157 chemins conformes, 28 restants. Rookie et Rtas présentent des canevas neutre/garde différents. Contrôle d'en-tête uniquement ; aucun SHA-256 recalculé ni sprite modifié.
