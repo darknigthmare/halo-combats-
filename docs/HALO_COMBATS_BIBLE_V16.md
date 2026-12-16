@@ -216,3 +216,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 12 — ennemis Halo CE classique
 
 [Rapport](HALO_COMBATS_VERIFICATION_LOT12.md) et [registre](../data/franchise_ce_enemy_review_v16.json) : 16 sujets du lot 01 confrontés à la liste des espèces et entités de Halopedia et aux 13 fiches CE historiques. Quinze lacunes nominatives et une rencontre Hunter existante à comparer à l'ennemi individuel. Field Master à distinguer du Zealot avant ajout. Les subdivisions par hôte et références visuelles restent à contrôler. Aucun nouveau PNG ni promotion au catalogue.
+
+### Lot 13 — ennemis multi-jeux
+
+[Rapport nominatif](HALO_COMBATS_ENEMY_REVIEW_LOT13.md) et [registre JSON](../data/franchise_enemy_review_lot13_v16.json) : 142 lignes ennemies de H2, H3, Reach, H4, H5 et Infinite, huit raccords candidats et 134 sans raccord nominatif. Alias explicites appliqués ; sources externes non consultées dans ce passage. Les 134 sont des lacunes potentielles, non des absences certifiées, et appartiennent au registre existant. Aucun nouveau PNG.
