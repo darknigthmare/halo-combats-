@@ -200,3 +200,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 08 — rapprochements inter-œuvres
 
 [Rapport](HALO_COMBATS_RECONCILIATION_LOT08.md) et [décisions JSON](../data/franchise_cross_work_review_v16.json) : triage par règles des 178 candidats inter-œuvres, dont 125 identités potentielles à comparer par incarnation, 23 variantes à comparer, 23 continuités distinctes et sept incompatibilités de catégorie. Aucun transfert automatique d'asset. Ce triage ne valide pas les références externes ni la fidélité.
+
+### Lot 09 — classification des lignes non rapprochées
+
+[Tableau nominatif](HALO_COMBATS_TRIAGE_LOT09.md) et [registre JSON](../data/franchise_unresolved_triage_v16.json) : 1 781 lignes classées en 25 familles de production, dont 14 tâches documentaires. Les catégories mixtes, prototypes et lieux de campagne restent à vérifier. Aucun manque nouveau confirmé, aucune génération autorisée par le seul tri. Les 133 manquants historiques restent distincts.
