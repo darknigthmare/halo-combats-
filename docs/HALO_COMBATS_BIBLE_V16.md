@@ -224,3 +224,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 14 — véhicules et flotte
 
 [Rapport](HALO_COMBATS_VEHICLE_REVIEW_LOT14.md) et [registre JSON](../data/franchise_vehicle_review_lot14_v16.json) : 220 lignes existantes comparées aux fiches boss/événement, neuf raccords candidats et 211 non résolus. Les catégories véhicules, REQ, vaisseaux nommés et classes navales restent distinctes. Aucun nouveau manque certifié ; sources externes, alias et PNG non vérifiés dans ce passage.
+
+### Lot 15 — stages et environnements
+
+[Rapport nominatif](HALO_COMBATS_STAGE_REVIEW_LOT15.md) et [registre JSON](../data/franchise_stage_review_lot15_v16.json) : 415 lignes comparées, six raccords candidats dont deux missions à couverture partielle, 409 non résolues. Les missions ne sont pas des arènes automatiquement ; les accessoires nécessitent une vérification indépendante. Sources externes et PNG non inspectés ; aucun nouveau manque certifié.
