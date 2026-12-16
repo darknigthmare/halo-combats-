@@ -208,3 +208,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 10 — cibles prioritaires Infinite vérifiées
 
 [Rapport](HALO_COMBATS_VERIFICATION_LOT10.md) et [registre HVT](../data/franchise_verified_hvt_v16.json) : les 15 mini-boss optionnels sont corroborés par Halopedia, aucun ne possède de fiche nominative retrouvée dans les 256 entrées V16. Ils constituent 15 lacunes documentaires identifiées parmi les lignes existantes du lot 01, pas 15 nouvelles lignes ni 15 absences binaires certifiées. Références visuelles individuelles et promotion au catalogue restent à effectuer.
+
+### Lot 11 — variantes légendaires Infinite
+
+[Rapport](HALO_COMBATS_VERIFICATION_LOT11.md) et [registre](../data/franchise_infinite_weapon_variants_v16.json) : 26 variantes recensées à partir de Halopedia (15 HVT, sept Valor, deux campagne, deux multijoueur), aucune correspondance nominative dans les 256 fiches ou les 2 029 lignes du registre général. Les associations individuelles HVT restent à vérifier. Les 26 entrées sont dans un registre complémentaire distinct ; ne pas confondre lacune nominative et absence binaire. Aucun PNG produit.
