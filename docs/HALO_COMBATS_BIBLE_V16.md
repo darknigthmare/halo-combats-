@@ -308,3 +308,7 @@ Voir [l’annexe d’inventaire V16](HALO_COMBATS_INVENTAIRE_AUDIT_V16.md) : les
 ### Lot 35 — incarnations de même catégorie
 
 [Registre](../data/franchise_incarnation_review_lot35_v16.json) : 230 groupes, 688 occurrences, 15 groupes avec nom historique exact. Complément des 70 collisions du lot 34. Aucun rapprochement visuel ni fusion validés.
+
+### Lot 36 — rapprochements historiques et continuités
+
+[Table](HALO_COMBATS_HISTORICAL_LINKS_LOT36.md) et [registre](../data/franchise_historical_links_lot36_v16.json) : 24 groupes, 96 occurrences. Adaptations Silver isolées, apparitions et incarnations à vérifier. Aucun asset réutilisé ni manquant supprimé.
