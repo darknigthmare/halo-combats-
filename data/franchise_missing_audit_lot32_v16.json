@@ -1,0 +1,1998 @@
+{
+  "version": 1,
+  "groups": {
+    "Missions de campagne": {
+      "total": 130,
+      "no_named_match_review": 128,
+      "candidate_review": 2,
+      "research_only": 0
+    },
+    "Cartes multijoueur": {
+      "total": 215,
+      "no_named_match_review": 211,
+      "candidate_review": 4,
+      "research_only": 0
+    },
+    "Firefight": {
+      "total": 18,
+      "no_named_match_review": 18,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Ennemis": {
+      "total": 158,
+      "no_named_match_review": 149,
+      "candidate_review": 9,
+      "research_only": 0
+    },
+    "Cibles prioritaires": {
+      "total": 15,
+      "no_named_match_review": 15,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Véhicules": {
+      "total": 140,
+      "no_named_match_review": 131,
+      "candidate_review": 9,
+      "research_only": 0
+    },
+    "Armes": {
+      "total": 165,
+      "no_named_match_review": 165,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Commandants": {
+      "total": 15,
+      "no_named_match_review": 7,
+      "candidate_review": 8,
+      "research_only": 0
+    },
+    "Unités terrestres et aériennes": {
+      "total": 21,
+      "no_named_match_review": 20,
+      "candidate_review": 1,
+      "research_only": 0
+    },
+    "Personnages": {
+      "total": 418,
+      "no_named_match_review": 383,
+      "candidate_review": 35,
+      "research_only": 0
+    },
+    "Armures": {
+      "total": 149,
+      "no_named_match_review": 149,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Noyaux d’armure": {
+      "total": 9,
+      "no_named_match_review": 9,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Équipements": {
+      "total": 22,
+      "no_named_match_review": 22,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Capacités": {
+      "total": 22,
+      "no_named_match_review": 22,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Vaisseaux nommés": {
+      "total": 27,
+      "no_named_match_review": 27,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Classes navales UNSC": {
+      "total": 18,
+      "no_named_match_review": 18,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Classes navales Covenant et Banished": {
+      "total": 12,
+      "no_named_match_review": 12,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Faune et créatures": {
+      "total": 17,
+      "no_named_match_review": 17,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Flood": {
+      "total": 12,
+      "no_named_match_review": 11,
+      "candidate_review": 1,
+      "research_only": 0
+    },
+    "Projectiles et effets": {
+      "total": 151,
+      "no_named_match_review": 151,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Projectiles et effets complémentaires": {
+      "total": 24,
+      "no_named_match_review": 24,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Accessoires de stages": {
+      "total": 45,
+      "no_named_match_review": 45,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "HUD et interface": {
+      "total": 18,
+      "no_named_match_review": 18,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "REQ armes nommées": {
+      "total": 39,
+      "no_named_match_review": 39,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "REQ véhicules": {
+      "total": 23,
+      "no_named_match_review": 23,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Personnages et ennemis": {
+      "total": 20,
+      "no_named_match_review": 19,
+      "candidate_review": 1,
+      "research_only": 0
+    },
+    "Lieux": {
+      "total": 7,
+      "no_named_match_review": 7,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "Digsite et prototypes à vérifier": {
+      "total": 20,
+      "no_named_match_review": 20,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "unclassified_candidate": {
+      "total": 85,
+      "no_named_match_review": 85,
+      "candidate_review": 0,
+      "research_only": 0
+    },
+    "research_task": {
+      "total": 14,
+      "no_named_match_review": 0,
+      "candidate_review": 0,
+      "research_only": 14
+    }
+  },
+  "historical_counts": {
+    "boss": 10,
+    "character": 61,
+    "costume": 17,
+    "stage": 27,
+    "vfx": 5,
+    "projectile": 13
+  },
+  "historical_missing": [
+    {
+      "id": "boss_abaddon",
+      "name": "Abaddon",
+      "work_id": "fractures_book",
+      "work": "Halo: Fractures",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "whole subject and encounter assets"
+    },
+    {
+      "id": "boss_thanolekgolo",
+      "name": "Essaim Thanolekgolo",
+      "work_id": "nightfall",
+      "work": "Halo: Nightfall",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-of-protocols-and-prisons",
+        "https://www.halopedia.org/Halo:_Nightfall"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "whole subject and encounter assets"
+    },
+    {
+      "id": "boss_helioskrill",
+      "name": "Helioskrill — animal",
+      "work_id": "encyclopedia_2022",
+      "work": "Halo Encyclopedia (2022)",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "whole subject and encounter assets"
+    },
+    {
+      "id": "boss_johnson_green",
+      "name": "Johnson — Green Machine",
+      "work_id": "hw2",
+      "work": "Halo Wars 2",
+      "category": "boss",
+      "reference_urls": [
+        "https://news.xbox.com/en-us/2017/05/24/sgt-johnson-fights-halo-wars-2-xbox-one-windows-10/"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "whole subject and encounter assets"
+    },
+    {
+      "id": "boss_kinsano_cyclops",
+      "name": "Kinsano — Flame Cyclops",
+      "work_id": "hw2",
+      "work": "Halo Wars 2",
+      "category": "boss",
+      "reference_urls": [
+        "https://news.xbox.com/en-us/2017/03/20/kinsano-brings-heat-halo-wars-2-xbox-one-windows-10-today/",
+        "https://www.halopedia.org/Halo_Wars_2",
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "whole subject and encounter assets"
+    },
+    {
+      "id": "boss_scarab_banished_hw2",
+      "name": "Scarab paria — Halo Wars 2",
+      "work_id": "hw2",
+      "work": "Halo Wars 2",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-give-em-lore",
+        "https://www.halopedia.org/Halo_Wars_2"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "whole subject and encounter assets"
+    },
+    {
+      "id": "boss_scarab_ftr",
+      "name": "Scarab — Fireteam Raven",
+      "work_id": "raven",
+      "work": "Halo: Fireteam Raven",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/thats-so-raven"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "whole subject and encounter assets"
+    },
+    {
+      "id": "boss_scarab_h2_protos",
+      "name": "Scarab — incarnation Halo 2",
+      "work_id": "h2",
+      "work": "Halo 2",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-give-em-lore",
+        "https://www.halopedia.org/Campaign"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "whole subject and encounter assets"
+    },
+    {
+      "id": "boss_super_scarab_hw",
+      "name": "Super Scarab",
+      "work_id": "hw",
+      "work": "Halo Wars",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-give-em-lore",
+        "https://www.halopedia.org/Halo_Wars"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "whole subject and encounter assets"
+    },
+    {
+      "id": "boss_vulture_hw",
+      "name": "Vulture — Halo Wars",
+      "work_id": "hw",
+      "work": "Halo Wars",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo_Wars"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "whole subject and encounter assets"
+    },
+    {
+      "id": "adriana_gray_team",
+      "name": "Adriana-111 — Gray Team",
+      "work_id": "cole_protocol",
+      "work": "Halo: The Cole Protocol",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell",
+        "https://www.halopedia.org/Gray_Team"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "arthur_legends",
+      "name": "Arthur-079",
+      "work_id": "legends_package",
+      "work": "Halo Legends — The Package",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "ash_ferret",
+      "name": "Ash-G099 — Ferrets",
+      "work_id": "last_light",
+      "work": "Halo: Last Light",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "bonita_stone",
+      "name": "Bonita Stone",
+      "work_id": "rubicon",
+      "work": "Halo: The Rubicon Protocol",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "cal_legends",
+      "name": "Cal-141",
+      "work_id": "legends_babysitter",
+      "work": "Halo Legends — The Babysitter",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "halsey_reach",
+      "name": "Catherine Halsey — Halo Reach",
+      "work_id": "reach",
+      "work": "Halo: Reach",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "chips_dubbo_ce",
+      "name": "Chips Dubbo — CE classique",
+      "work_id": "ce",
+      "work": "Halo: Combat Evolved",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/halo-campaign-evolved/credits",
+        "https://www.halowaypoint.com/news/anniversary-angle-unsc-heroes"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "chyler_fud",
+      "name": "Chyler Silva",
+      "work_id": "fud",
+      "work": "Halo 4: Forward Unto Dawn",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo_4:_Forward_Unto_Dawn",
+        "https://www.halopedia.org/Chyler_Silva"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "cortana_ce",
+      "name": "Cortana — CE classique",
+      "work_id": "ce",
+      "work": "Halo: Combat Evolved",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/thats-so-raven"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "daisy_legends",
+      "name": "Daisy-023",
+      "work_id": "legends_homecoming",
+      "work": "Halo Legends — Homecoming",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "edward_davis_assault",
+      "name": "Edward Davis",
+      "work_id": "assault",
+      "work": "Halo: Spartan Assault",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Spartan_Assault",
+        "https://www.halowaypoint.com/news/story-shard-precipice"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "fal_legends",
+      "name": "Fal ’Chavamee",
+      "work_id": "legends_duel",
+      "work": "Halo Legends — The Duel",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/story-shard-duality",
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "thorne_spartan_ops",
+      "name": "Gabriel Thorne — Spartan Ops",
+      "work_id": "spartan_ops",
+      "work": "Halo 4: Spartan Ops",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-all-about-anvil",
+        "https://www.halodiehards.net/getting-know-fireteam-majestic/",
+        "https://www.halopedia.org/Fireteam_Majestic"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "ghost_legends",
+      "name": "Ghost — pilote du prototype",
+      "work_id": "legends_prototype",
+      "work": "Halo Legends — Prototype",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Prototype",
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "glory_far_dawn",
+      "name": "Glory-of-a-Far-Dawn",
+      "work_id": "cryptum",
+      "work": "Halo: Cryptum",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "haka_legends",
+      "name": "Haka",
+      "work_id": "legends_duel",
+      "work": "Halo Legends — The Duel",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/story-shard-duality",
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "mercy_h2",
+      "name": "Haut Prophète de la Pitié — Halo 2",
+      "work_id": "h2",
+      "work": "Halo 2",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-just-beyond-our-reach"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "truth_h2",
+      "name": "Haut Prophète de la Vérité — Halo 2",
+      "work_id": "h2",
+      "work": "Halo 2",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-just-beyond-our-reach"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "regret_h2",
+      "name": "Haut Prophète du Regret — Halo 2",
+      "work_id": "h2",
+      "work": "Halo 2",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-just-beyond-our-reach"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "isabel_hw2",
+      "name": "Isabel — Halo Wars 2",
+      "work_id": "hw2",
+      "work": "Halo Wars 2",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/halo-fireside"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "jacob_keyes_ce",
+      "name": "Jacob Keyes",
+      "work_id": "ce",
+      "work": "Halo: Combat Evolved",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/thats-so-raven"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "jai_gray_team",
+      "name": "Jai-006 — Gray Team",
+      "work_id": "cole_protocol",
+      "work": "Halo: The Cole Protocol",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell",
+        "https://www.halopedia.org/Gray_Team"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "cutter_hw",
+      "name": "James Cutter — Halo Wars",
+      "work_id": "hw",
+      "work": "Halo Wars",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/en-us/news/canon-fodder-local-units"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "jul_mdama_h4",
+      "name": "Jul ’Mdama — Halo 4 Spartan Ops",
+      "work_id": "spartan_ops",
+      "work": "Halo 4: Spartan Ops",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-4-vertical-umbrage",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "kai_silver",
+      "name": "Kai-125 — Silver Timeline",
+      "work_id": "silver_s1",
+      "work": "Halo — Television Series, Season One",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-a-new-beginning"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "kurt_spi",
+      "name": "Kurt-051 — SPI",
+      "work_id": "ghosts_onyx",
+      "work": "Halo: Ghosts of Onyx",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "rion_forge",
+      "name": "Lucy Orion « Rion » Forge",
+      "work_id": "smoke_shadow",
+      "work": "Halo: Smoke and Shadow",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "lucy_b091",
+      "name": "Lucy-B091",
+      "work_id": "ghosts_onyx",
+      "work": "Halo: Ghosts of Onyx",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "makee_silver",
+      "name": "Makee — Silver Timeline",
+      "work_id": "silver_s1",
+      "work": "Halo — Television Series, Season One",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-unmasked"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "stacker_ce",
+      "name": "Marcus P. Stacker — CE classique",
+      "work_id": "ce",
+      "work": "Halo: Combat Evolved",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-fiction-festivities",
+        "https://www.halowaypoint.com/news/anniversary-angle-unsc-heroes"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "margaret_black_one",
+      "name": "Margaret-053 — Black-One",
+      "work_id": "blood_line",
+      "work": "Halo: Blood Line",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Black_Team",
+        "https://www.halopedia.org/Halo_comics"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "mark_ferret",
+      "name": "Mark-G313 — Ferrets",
+      "work_id": "last_light",
+      "work": "Halo: Last Light",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "marvin_mobuto",
+      "name": "Marvin Mobuto",
+      "work_id": "parasites_wake",
+      "work": "Halo: Parasite’s Wake",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-parasites-wake-out-now",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "maya_sankar",
+      "name": "Maya « FERO » Sankar",
+      "work_id": "hunt_truth",
+      "work": "Hunt the Truth — Seasons One and Two",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "michael_gray_team",
+      "name": "Michael-120 « Mike » — Gray Team",
+      "work_id": "cole_protocol",
+      "work": "Halo: The Cole Protocol",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell",
+        "https://www.halopedia.org/Gray_Team"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "miranda_keyes_h2",
+      "name": "Miranda Keyes",
+      "work_id": "h2",
+      "work": "Halo 2",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "naiya_ray",
+      "name": "Naiya Ray",
+      "work_id": "escalation",
+      "work": "Halo: Escalation",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halopedia.org/Halo_comics"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "naomi_kilo5",
+      "name": "Naomi-010",
+      "work_id": "glasslands",
+      "work": "Halo: Glasslands",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Naomi-010",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "nina_kovan",
+      "name": "Nina Kovan",
+      "work_id": "rubicon",
+      "work": "Halo: The Rubicon Protocol",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "olivia_g291",
+      "name": "Olivia-G291",
+      "work_id": "last_light",
+      "work": "Halo: Last Light",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "otto_black_three",
+      "name": "Otto-031 — Black-Three",
+      "work_id": "blood_line",
+      "work": "Halo: Blood Line",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell",
+        "https://www.halopedia.org/Black_Team"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "demarco_spartan_ops",
+      "name": "Paul DeMarco — Spartan Ops",
+      "work_id": "spartan_ops",
+      "work": "Halo 4: Spartan Ops",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halodiehards.net/getting-know-fireteam-majestic/",
+        "https://www.halopedia.org/Fireteam_Majestic"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "randall_nightfall",
+      "name": "Randall Aiken",
+      "work_id": "nightfall",
+      "work": "Halo: Nightfall",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Nightfall"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "riz_silver",
+      "name": "Riz-028 — Silver Timeline",
+      "work_id": "silver_s1",
+      "work": "Halo — Television Series, Season One",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-a-new-beginning"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "roland_h4",
+      "name": "Roland — IA de l’Infinity",
+      "work_id": "spartan_ops",
+      "work": "Halo 4: Spartan Ops",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-4-vertical-umbrage",
+        "https://www.halowaypoint.com/news/canon-fodder-of-protocols-and-prisons"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "roma_black_two",
+      "name": "Roma-143 — Black-Two",
+      "work_id": "blood_line",
+      "work": "Halo: Blood Line",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Black_Team",
+        "https://www.halopedia.org/Halo_comics"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "rosenda_winter",
+      "name": "Rosenda-A344",
+      "work_id": "winter_contention",
+      "work": "Halo: Winter Contention",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-phoenix-blog",
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "samuel_animated",
+      "name": "Samuel-034",
+      "work_id": "animated_reach",
+      "work": "Halo: The Fall of Reach — The Animated Series",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_The_Fall_of_Reach_-_The_Animated_Series"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "serina_hw",
+      "name": "Serina — Halo Wars",
+      "work_id": "hw",
+      "work": "Halo Wars",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "solomon_legends",
+      "name": "Solomon-069",
+      "work_id": "legends_package",
+      "work": "Halo Legends — The Package",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends",
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "spartan_1337",
+      "name": "SPARTAN-1337",
+      "work_id": "legends_odd",
+      "work": "Halo Legends — Odd One Out",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/anniversary-angle-legends-and-lore",
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "stolt_shadow_intent",
+      "name": "Stolt",
+      "work_id": "shadow_intent",
+      "work": "Halo: Shadow of Intent",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-blightlands-and-brigands",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "talitha_nightfall",
+      "name": "Talitha Macer",
+      "work_id": "nightfall",
+      "work": "Halo: Nightfall",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Nightfall"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "weapon_infinite",
+      "name": "The Weapon — Halo Infinite",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/halo-edge-of-dawn-out-now"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "thom_deliver_hope",
+      "name": "Thom-A293",
+      "work_id": "deliver_hope",
+      "work": "Halo: Reach — Deliver Hope",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-phoenix-blog"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "lasky_cadet_fud",
+      "name": "Thomas Lasky — cadet",
+      "work_id": "fud",
+      "work": "Halo 4: Forward Unto Dawn",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo_4:_Forward_Unto_Dawn",
+        "https://www.halopedia.org/Thomas_Lasky"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "ussa_xellus",
+      "name": "Ussa ’Xellus",
+      "work_id": "broken_circle",
+      "work": "Halo: Broken Circle",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "vannak_silver",
+      "name": "Vannak-134 — Silver Timeline",
+      "work_id": "silver_s1",
+      "work": "Halo — Television Series, Season One",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-a-new-beginning"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "veta_lopis",
+      "name": "Veta Lopis",
+      "work_id": "last_light",
+      "work": "Halo: Last Light",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024",
+        "https://www.halowaypoint.com/news/official-halo-book-guide"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "victor_black_four",
+      "name": "Victor-101 — Black-Four",
+      "work_id": "blood_line",
+      "work": "Halo: Blood Line",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-heart-and-soell",
+        "https://www.halopedia.org/Black_Team"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "costume_cortana_h3",
+      "name": "Cortana — Halo 3",
+      "work_id": "h3",
+      "work": "Halo 3",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "costume_cortana_h4",
+      "name": "Cortana — Halo 4",
+      "work_id": "h4",
+      "work": "Halo 4",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "eaglestrike_entrenched",
+      "name": "EAGLESTRIKE — configuration Entrenched de base",
+      "work_id": "entrenched",
+      "work": "Halo Infinite — Fracture: Entrenched",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/fracture-entrenched-event"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "fred_legends_package",
+      "name": "Fred-104 — The Package",
+      "work_id": "legends_package",
+      "work": "Halo Legends — The Package",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "costume_cutter_hw2",
+      "name": "James Cutter — Halo Wars 2",
+      "work_id": "hw2",
+      "work": "Halo Wars 2",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-fireside"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "chief_campaign_evolved",
+      "name": "John-117 — Campaign Evolved",
+      "work_id": "campaign_evolved",
+      "work": "Halo: Campaign Evolved",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-campaign-evolved-out-now"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "chief_fud_live",
+      "name": "John-117 — Forward Unto Dawn",
+      "work_id": "fud",
+      "work": "Halo 4: Forward Unto Dawn",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo_4:_Forward_Unto_Dawn",
+        "https://www.halowaypoint.com/news/silver-debrief-a-new-beginning"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "chief_h2_classic",
+      "name": "John-117 — Halo 2 classique",
+      "work_id": "h2",
+      "work": "Halo 2",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "chief_h4_markvi",
+      "name": "John-117 — Halo 4",
+      "work_id": "h4",
+      "work": "Halo 4",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "chief_h5_markvi",
+      "name": "John-117 — Halo 5",
+      "work_id": "h5",
+      "work": "Halo 5: Guardians",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "costume_chief_ce_mark_v",
+      "name": "John-117 — Mark V CE classique",
+      "work_id": "ce",
+      "work": "Halo: Combat Evolved",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "chief_h3_markvi",
+      "name": "John-117 — Mark VI Halo 3",
+      "work_id": "h3",
+      "work": "Halo 3",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "chief_silver",
+      "name": "John-117 — série TV",
+      "work_id": "silver_s1",
+      "work": "Halo — Television Series, Season One",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-a-new-beginning"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "kelly_legends_package",
+      "name": "Kelly-087 — The Package",
+      "work_id": "legends_package",
+      "work": "Halo Legends — The Package",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "linda_lonewolf",
+      "name": "Linda-058 — Lone Wolf",
+      "work_id": "lone_wolf",
+      "work": "Halo: Lone Wolf",
+      "category": "costume",
+      "reference_urls": [
+        "https://digital.darkhorse.com/books/63b48e0c77784d12a5d6567009cdf7d7/halo-lone-wolf-1"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "arbiter_h2_classic",
+      "name": "Thel ’Vadam — Arbiter Halo 2 classique",
+      "work_id": "h2",
+      "work": "Halo 2",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "yoroi_tenrai",
+      "name": "YOROI — configuration Tenrai de base",
+      "work_id": "tenrai",
+      "work": "Halo Infinite — Fracture: Tenrai",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/en-us/news/fracture-tenrai-event-launch"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "st_algolis_legends",
+      "name": "Algolis — site de Prototype",
+      "work_id": "legends_prototype",
+      "work": "Halo Legends — Prototype",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Prototype"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_alpha_base_raven",
+      "name": "Alpha Base",
+      "work_id": "raven",
+      "work": "Halo: Fireteam Raven",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/thats-so-raven"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_alpha_shard",
+      "name": "Alpha Shard",
+      "work_id": "nightfall",
+      "work": "Halo: Nightfall",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-high-value-histories"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_arcadia_hw",
+      "name": "Arcadia — zone urbaine",
+      "work_id": "hw",
+      "work": "Halo Wars",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/en-us/news/canon-fodder-local-units",
+        "https://www.halopedia.org/Halo_Wars"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_corbulo_fud",
+      "name": "Corbulo Academy",
+      "work_id": "fud",
+      "work": "Halo 4: Forward Unto Dawn",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-4-tenth-anniversary"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_draetheus_assault",
+      "name": "Draetheus V — zone d’évacuation",
+      "work_id": "assault",
+      "work": "Halo: Spartan Assault",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Spartan_Assault"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_etran_hw",
+      "name": "Etran Harborage — intérieur du monde bouclier",
+      "work_id": "hw",
+      "work": "Halo Wars",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/en-us/news/canon-fodder-local-units",
+        "https://www.halopedia.org/Halo_Wars"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_gamma_strike",
+      "name": "Gamma Halo — complexe de l’artefact",
+      "work_id": "strike",
+      "work": "Halo: Spartan Strike",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Spartan_Strike"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_harvest_hw",
+      "name": "Harvest — site forerunner",
+      "work_id": "hw",
+      "work": "Halo Wars",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/en-us/news/canon-fodder-local-units",
+        "https://www.halopedia.org/Halo_Wars"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_heian_legends",
+      "name": "Heian — ruines de The Babysitter",
+      "work_id": "legends_babysitter",
+      "work": "Halo Legends — The Babysitter",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_mantle_h4",
+      "name": "Mantle’s Approach — coursive du final",
+      "work_id": "h4",
+      "work": "Halo 4",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Mantle%27s_Approach"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_paxopolis",
+      "name": "Paxopolis — Onyx",
+      "work_id": "legacy_onyx",
+      "work": "Halo: Legacy of Onyx",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halopedia.org/Paxopolis"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_sanghelios_camp_h5",
+      "name": "Sanghelios — campement de l’Arbiter",
+      "work_id": "h5",
+      "work": "Halo 5: Guardians",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_sedra_nightfall",
+      "name": "Sedra — rue coloniale",
+      "work_id": "nightfall",
+      "work": "Halo: Nightfall",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Nightfall"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_spirit_hangar_hw2",
+      "name": "Spirit of Fire — hangar",
+      "work_id": "hw2",
+      "work": "Halo Wars 2",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo_Wars_2"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_ivanoff_h4",
+      "name": "Station Ivanoff — salle du Compositeur",
+      "work_id": "h4",
+      "work": "Halo 4",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Ivanoff_Station"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_spire_infinite",
+      "name": "Zeta Halo — flèche de reconstruction",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "didact_h4",
+      "name": "Ur-Didact",
+      "work_id": "h4",
+      "work": "Halo 4",
+      "category": "character",
+      "reference_urls": [
+        "https://www.halopedia.org/File:Didact_Masked_Render.png",
+        "https://www.halopedia.org/images/c/c5/Didact_Masked_Render.png?8639f",
+        "https://www.artstation.com/artwork/RnY4D"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "full body static reference; animation separate"
+    },
+    {
+      "id": "st_requiem_h4",
+      "name": "Antichambre de Requiem",
+      "work_id": "h4",
+      "work": "Halo 4",
+      "category": "stage",
+      "reference_urls": [],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_ark_hw2",
+      "name": "Avant poste de l’Arche",
+      "work_id": "hw2",
+      "work": "Halo Wars 2",
+      "category": "stage",
+      "reference_urls": [],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_ark_h3",
+      "name": "Cartographe de l’Arche",
+      "work_id": "h3",
+      "work": "Halo 3",
+      "category": "stage",
+      "reference_urls": [],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_high_charity_h2",
+      "name": "Grand hall de Grande Bonté",
+      "work_id": "h2",
+      "work": "Halo 2",
+      "category": "stage",
+      "reference_urls": [],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_cortana_h3",
+      "name": "Grande Bonté infectée",
+      "work_id": "h3",
+      "work": "Halo 3",
+      "category": "stage",
+      "reference_urls": [],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_autumn_ce",
+      "name": "Hangar du Pillar of Autumn",
+      "work_id": "ce",
+      "work": "Halo: Combat Evolved",
+      "category": "stage",
+      "reference_urls": [],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_reckoning_infinite",
+      "name": "Maison du Jugement",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-fiction-festivities"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_zeta_infinite",
+      "name": "Plateau fracturé de Zeta Halo",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "stage",
+      "reference_urls": [],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_delta_halo_h2",
+      "name": "Ruines de Delta Halo",
+      "work_id": "h2",
+      "work": "Halo 2",
+      "category": "stage",
+      "reference_urls": [],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "st_new_alex_reach",
+      "name": "Toit de Nouvelle Alexandrie",
+      "work_id": "reach",
+      "work": "Halo: Reach",
+      "category": "stage",
+      "reference_urls": [],
+      "status": "missing_catalogued_visual",
+      "deliverable": "stage master and separate parallax layers"
+    },
+    {
+      "id": "vfx_needler_supercombine_infinite",
+      "name": "Supercombine du Needler",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "vfx",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "effect frames"
+    },
+    {
+      "id": "proj_plasma_pistol_bolt_infinite",
+      "name": "Pistolet à plasma · tir normal",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "proj_plasma_pistol_overcharge_infinite",
+      "name": "Pistolet à plasma · surcharge",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "proj_pulse_carbine_infinite",
+      "name": "Carabine à impulsion · décharge",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "proj_ravager_bolt_infinite",
+      "name": "Ravageur · décharge",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "proj_ravager_charged_infinite",
+      "name": "Ravageur · charge",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "vfx_ravager_pool_infinite",
+      "name": "Ravageur · nappe de plasma",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "vfx",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "effect frames"
+    },
+    {
+      "id": "proj_cindershot_infinite",
+      "name": "Calcineur · orbe",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "proj_heatwave_infinite",
+      "name": "Vague de chaleur · particule",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "proj_hydra_infinite",
+      "name": "Hydra · micromissile",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "proj_spnkr_infinite",
+      "name": "SPNKr · roquette",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "proj_disruptor_infinite",
+      "name": "Disrupteur · décharge",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "vfx_shock_rifle_infinite",
+      "name": "Fusil électrique · décharge",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "vfx",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "effect frames"
+    },
+    {
+      "id": "vfx_sentinel_beam_infinite",
+      "name": "Laser de sentinelle · faisceau",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "vfx",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "effect frames"
+    },
+    {
+      "id": "proj_stalker_infinite",
+      "name": "Fusil traqueur · décharge",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "proj_mangler_infinite",
+      "name": "Déchiqueteur · pointe",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "proj_spike_shrapnel_infinite",
+      "name": "Grenade à pointes · éclat",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "isolated projectile and effect review"
+    },
+    {
+      "id": "vfx_gravity_hammer_infinite",
+      "name": "Marteau antigravité · onde",
+      "work_id": "infinite",
+      "work": "Halo Infinite",
+      "category": "vfx",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "status": "missing_catalogued_visual",
+      "deliverable": "effect frames"
+    }
+  ],
+  "additional_variants": [
+    {
+      "id": "infinite-variant-duelistenergysword",
+      "name": "Duelist Energy Sword",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-unboundplasmapistol",
+      "name": "Unbound Plasma Pistol",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-volatileskewer",
+      "name": "Volatile Skewer",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-calcinedisruptor",
+      "name": "Calcine Disruptor",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-rivenmangler",
+      "name": "Riven Mangler",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-arcanesentinelbeam",
+      "name": "Arcane Sentinel Beam",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-m41tracker",
+      "name": "M41 Tracker",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-ravagerrebound",
+      "name": "Ravager Rebound",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-stalkerrifleultra",
+      "name": "Stalker Rifle Ultra",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-rapidfirepulsecarbine",
+      "name": "Rapidfire Pulse Carbine",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-scatterboundheatwave",
+      "name": "Scatterbound Heatwave",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-rushdownhammer",
+      "name": "Rushdown Hammer",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-purgingshockrifle",
+      "name": "Purging Shock Rifle",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-pinpointneedler",
+      "name": "Pinpoint Needler",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-backdraftcindershot",
+      "name": "Backdraft Cindershot",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-strikersidekick",
+      "name": "Striker Sidekick",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-ma40longshot",
+      "name": "MA40 Longshot",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-convergencebulldog",
+      "name": "Convergence Bulldog",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-impactcommando",
+      "name": "Impact Commando",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-br75breacher",
+      "name": "BR75 Breacher",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-s7flexfiresniper",
+      "name": "S7 Flexfire Sniper",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-pursuithydra",
+      "name": "Pursuit Hydra",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-elitebloodblade",
+      "name": "Elite Bloodblade",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-diminisherofhope",
+      "name": "Diminisher of Hope",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-banditevo",
+      "name": "Bandit Evo",
+      "status": "variant_review_required"
+    },
+    {
+      "id": "infinite-variant-scorpiontail",
+      "name": "Scorpion Tail",
+      "status": "variant_review_required"
+    }
+  ]
+}
