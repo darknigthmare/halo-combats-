@@ -1,0 +1,2277 @@
+{
+  "version": 1,
+  "counts": {
+    "Véhicules": {
+      "total": 140,
+      "matched": 9,
+      "unmatched": 131
+    },
+    "Vaisseaux nommés": {
+      "total": 27,
+      "matched": 0,
+      "unmatched": 27
+    },
+    "Classes navales UNSC": {
+      "total": 18,
+      "matched": 0,
+      "unmatched": 18
+    },
+    "Classes navales Covenant et Banished": {
+      "total": 12,
+      "matched": 0,
+      "unmatched": 12
+    },
+    "REQ véhicules": {
+      "total": 23,
+      "matched": 0,
+      "unmatched": 23
+    }
+  },
+  "rows": [
+    {
+      "audit_id": "audit-l1-0421",
+      "name": "Warthog M12",
+      "work_id": "ce",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0422",
+      "name": "Rocket Warthog",
+      "work_id": "ce",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0423",
+      "name": "Scorpion M808B",
+      "work_id": "ce",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0424",
+      "name": "Ghost",
+      "work_id": "ce",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0425",
+      "name": "Banshee",
+      "work_id": "ce",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0426",
+      "name": "Wraith",
+      "work_id": "ce",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0427",
+      "name": "Spirit",
+      "work_id": "ce",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0428",
+      "name": "Pelican",
+      "work_id": "ce",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0429",
+      "name": "Warthog",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0430",
+      "name": "Gauss Warthog",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0431",
+      "name": "Scorpion",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0432",
+      "name": "Ghost",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0433",
+      "name": "Banshee",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0434",
+      "name": "Wraith",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0435",
+      "name": "Spectre",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0436",
+      "name": "Shadow",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0437",
+      "name": "Phantom",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0438",
+      "name": "Pelican",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0439",
+      "name": "Scarab",
+      "work_id": "h2",
+      "category": "Véhicules",
+      "candidates": [
+        {
+          "id": "boss_scarab_h2_protos",
+          "assets": 0
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0440",
+      "name": "Warthog",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0441",
+      "name": "Gauss Warthog",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0442",
+      "name": "Troop Warthog",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0443",
+      "name": "Mongoose",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0444",
+      "name": "Scorpion",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0445",
+      "name": "Elephant",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0446",
+      "name": "Ghost",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0447",
+      "name": "Banshee",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0448",
+      "name": "Wraith",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0449",
+      "name": "Anti-Air Wraith",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0450",
+      "name": "Chopper",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0451",
+      "name": "Prowler",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0452",
+      "name": "Hornet",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0453",
+      "name": "Pelican",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0454",
+      "name": "Phantom",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0455",
+      "name": "Scarab",
+      "work_id": "h3",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0456",
+      "name": "Warthog",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0457",
+      "name": "Gauss Warthog",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0458",
+      "name": "Rocket Warthog",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0459",
+      "name": "Mongoose",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0460",
+      "name": "Scorpion",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0461",
+      "name": "Falcon",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0462",
+      "name": "Sabre",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0463",
+      "name": "Pelican",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0464",
+      "name": "Ghost",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0465",
+      "name": "Banshee",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0466",
+      "name": "Wraith",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0467",
+      "name": "Revenant",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0468",
+      "name": "Spirit",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0469",
+      "name": "Phantom",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0470",
+      "name": "Seraph",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0471",
+      "name": "Forklift",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0472",
+      "name": "Truck",
+      "work_id": "reach",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0473",
+      "name": "Warthog",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0474",
+      "name": "Gauss Warthog",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0475",
+      "name": "Rocket Warthog",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0476",
+      "name": "Mongoose",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0477",
+      "name": "Scorpion",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0478",
+      "name": "Mantis",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [
+        {
+          "id": "boss_mantis_h4",
+          "assets": 1
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0479",
+      "name": "Mammoth",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0480",
+      "name": "Pelican",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0481",
+      "name": "Broadsword",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0482",
+      "name": "Ghost",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0483",
+      "name": "Banshee",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0484",
+      "name": "Wraith",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0485",
+      "name": "Phantom",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0486",
+      "name": "Lich",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [
+        {
+          "id": "boss_lich_h4",
+          "assets": 1
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0487",
+      "name": "Harvester",
+      "work_id": "h4",
+      "category": "Véhicules",
+      "candidates": [
+        {
+          "id": "boss_harvester_h4",
+          "assets": 1
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0488",
+      "name": "Warthog",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0489",
+      "name": "Rocket Warthog",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0490",
+      "name": "Razorback",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0491",
+      "name": "Mongoose",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0492",
+      "name": "Gungoose",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0493",
+      "name": "Scorpion",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0494",
+      "name": "Wasp",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0495",
+      "name": "Ghost",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0496",
+      "name": "Banshee",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0497",
+      "name": "Wraith",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0498",
+      "name": "Chopper",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0499",
+      "name": "Phantom",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0500",
+      "name": "Pelican",
+      "work_id": "infinite",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0501",
+      "name": "Warthog",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0502",
+      "name": "Scorpion",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0503",
+      "name": "Grizzly",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0504",
+      "name": "Cobra",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0505",
+      "name": "Wolverine",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0506",
+      "name": "Gremlin",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0507",
+      "name": "Elephant",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0508",
+      "name": "Cyclops",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0509",
+      "name": "Hornet",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0510",
+      "name": "Hawk",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0511",
+      "name": "Vulture",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [
+        {
+          "id": "boss_vulture_hw",
+          "assets": 0
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0512",
+      "name": "Pelican",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0513",
+      "name": "Ghost",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0514",
+      "name": "Wraith",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0515",
+      "name": "Locust",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [
+        {
+          "id": "boss_locust_hw",
+          "assets": 2
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0516",
+      "name": "Scarab",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0517",
+      "name": "Super Scarab",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [
+        {
+          "id": "boss_super_scarab_hw",
+          "assets": 0
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0518",
+      "name": "Banshee",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0519",
+      "name": "Vampire",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0520",
+      "name": "Spirit",
+      "work_id": "hw",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0521",
+      "name": "Jackrabbit",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0522",
+      "name": "Warthog",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0523",
+      "name": "Kodiak",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0524",
+      "name": "Scorpion",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0525",
+      "name": "Grizzly",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0526",
+      "name": "Wolverine",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0527",
+      "name": "Cyclops",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0528",
+      "name": "Colossus",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0529",
+      "name": "Mantis",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0530",
+      "name": "Mastodon",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0531",
+      "name": "Hornet",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0532",
+      "name": "Nightingale",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0533",
+      "name": "Vulture",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0534",
+      "name": "Condor",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0535",
+      "name": "Chopper",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0536",
+      "name": "Ghost",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0537",
+      "name": "Marauder",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0538",
+      "name": "Wraith",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0539",
+      "name": "Locust",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0540",
+      "name": "Reaver",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0541",
+      "name": "Blisterback",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0542",
+      "name": "Scarab",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0543",
+      "name": "Banshee",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0544",
+      "name": "Shroud",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l1-0545",
+      "name": "Phantom",
+      "work_id": "hw2",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0146",
+      "name": "Warthog",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0147",
+      "name": "Gauss Warthog",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0148",
+      "name": "Rocket Warthog",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0149",
+      "name": "Mongoose",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0150",
+      "name": "Gungoose",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0151",
+      "name": "Scorpion",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0152",
+      "name": "Mantis",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0153",
+      "name": "Ghost",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0154",
+      "name": "Banshee",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0155",
+      "name": "Wraith",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0156",
+      "name": "Phaeton",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [
+        {
+          "id": "boss_phaeton_h5",
+          "assets": 1
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0157",
+      "name": "Goblin",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0158",
+      "name": "Kraken",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [
+        {
+          "id": "boss_kraken_h5",
+          "assets": 1
+        }
+      ],
+      "status": "candidate",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0159",
+      "name": "Pelican",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0160",
+      "name": "Phantom",
+      "work_id": "h5",
+      "category": "Véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0127",
+      "name": "Pillar of Autumn",
+      "work_id": "ce",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0128",
+      "name": "Truth and Reconciliation",
+      "work_id": "ce",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0129",
+      "name": "In Amber Clad",
+      "work_id": "h2",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0130",
+      "name": "High Charity",
+      "work_id": "h2",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0131",
+      "name": "Solemn Penance",
+      "work_id": "h2",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0132",
+      "name": "Forerunner Dreadnought",
+      "work_id": "h2",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0133",
+      "name": "Forward Unto Dawn",
+      "work_id": "h3",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0134",
+      "name": "Shadow of Intent",
+      "work_id": "h3",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0135",
+      "name": "Aegis Fate",
+      "work_id": "h3",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0136",
+      "name": "High Charity",
+      "work_id": "h3",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0137",
+      "name": "Anodyne Spirit",
+      "work_id": "h3",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0138",
+      "name": "Pillar of Autumn",
+      "work_id": "reach",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0139",
+      "name": "Savannah",
+      "work_id": "reach",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0140",
+      "name": "Long Night of Solace",
+      "work_id": "reach",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0141",
+      "name": "Grafton",
+      "work_id": "reach",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0142",
+      "name": "Ardent Prayer",
+      "work_id": "reach",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0143",
+      "name": "Infinity",
+      "work_id": "h4",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0144",
+      "name": "Forward Unto Dawn",
+      "work_id": "h4",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0145",
+      "name": "Mantle's Approach",
+      "work_id": "h4",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0146",
+      "name": "Spirit of Fire",
+      "work_id": "hw",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0147",
+      "name": "Prophecy",
+      "work_id": "hw",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0148",
+      "name": "Spear of the Arbiter",
+      "work_id": "hw",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0149",
+      "name": "Spirit of Fire",
+      "work_id": "hw2",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0150",
+      "name": "Enduring Conviction",
+      "work_id": "hw2",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0151",
+      "name": "Infinity",
+      "work_id": "infinite",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0152",
+      "name": "Gbraakon",
+      "work_id": "infinite",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0153",
+      "name": "Ghost of Barolon",
+      "work_id": "infinite",
+      "category": "Vaisseaux nommés",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0154",
+      "name": "Halcyon-class light cruiser",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0155",
+      "name": "Marathon-class heavy cruiser",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0156",
+      "name": "Autumn-class heavy cruiser",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0157",
+      "name": "Paris-class heavy frigate",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0158",
+      "name": "Charon-class light frigate",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0159",
+      "name": "Stalwart-class light frigate",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0160",
+      "name": "Strident-class heavy frigate",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0161",
+      "name": "Anlace-class light frigate",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0162",
+      "name": "Epoch-class heavy carrier",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0163",
+      "name": "Orion-class assault carrier",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0164",
+      "name": "Punic-class supercarrier",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0165",
+      "name": "Infinity-class supercarrier",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0166",
+      "name": "Phoenix-class colony ship",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0167",
+      "name": "Point Blank-class prowler",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0168",
+      "name": "Winter-class prowler",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0169",
+      "name": "Sahara-class heavy prowler",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0170",
+      "name": "Halberd-class destroyer",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0171",
+      "name": "Hillsborough-class destroyer",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales UNSC",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0172",
+      "name": "CAS-class assault carrier",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0173",
+      "name": "CSO-class supercarrier",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0174",
+      "name": "CCS-class battlecruiser",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0175",
+      "name": "CPV-class heavy destroyer",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0176",
+      "name": "CRS-class light cruiser",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0177",
+      "name": "SDV-class heavy corvette",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0178",
+      "name": "RCS-class armored cruiser",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0179",
+      "name": "DDS-class carrier",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0180",
+      "name": "ORS-class heavy cruiser",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0181",
+      "name": "Covenant supercruiser",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0182",
+      "name": "Banished dreadnought",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0183",
+      "name": "Karve",
+      "work_id": "encyclopedia_2022",
+      "category": "Classes navales Covenant et Banished",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0116",
+      "name": "ONI Warthog",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0117",
+      "name": "ONI Scorpion",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0118",
+      "name": "ONI Mantis",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0119",
+      "name": "ONI Gungoose",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0120",
+      "name": "ONI Mongoose",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0121",
+      "name": "ONI Rocket Warthog",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0122",
+      "name": "ONI Gauss Warthog",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0123",
+      "name": "Urban Warthog",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0124",
+      "name": "Urban Scorpion",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0125",
+      "name": "Urban Mantis",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0126",
+      "name": "Corp Warthog",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0127",
+      "name": "Corp Scorpion",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0128",
+      "name": "Corp Mantis",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0129",
+      "name": "Sword Ghost",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0130",
+      "name": "Sword Banshee",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0131",
+      "name": "Sword Wraith",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0132",
+      "name": "Ultra Ghost",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0133",
+      "name": "Ultra Banshee",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0134",
+      "name": "Ultra Wraith",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0135",
+      "name": "Temple Ghost",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0136",
+      "name": "Temple Banshee",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0137",
+      "name": "Temple Wraith",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0138",
+      "name": "Phaeton Helios",
+      "work_id": "h5",
+      "category": "REQ véhicules",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    }
+  ]
+}
