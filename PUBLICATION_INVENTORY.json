@@ -1843,6 +1843,16 @@
       "sha256": "747628fdce4a3d4ca595f1be8bfe1b80700dbcc70c160218830e95d8145be667"
     },
     {
+      "path": ".agents/skills/caveman/SKILL.md",
+      "bytes": 4678,
+      "sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b"
+    },
+    {
+      "path": ".agents/skills/claude-mem/SKILL.md",
+      "bytes": 9473,
+      "sha256": "121b1af345e8bbd82d1b5a1f3ab433a81b44dea316aeb32e04151cf3eba1da67"
+    },
+    {
       "path": ".agents/skills/codegraph/SKILL.md",
       "bytes": 2694,
       "sha256": "2a82ade99baa4d26146de2cf6ffc0bc76c75092eaf684ac468e13d2b0b3aa450"
@@ -1903,6 +1913,11 @@
       "sha256": "2e6a14a7b817335c08b3027fc3da6dd28195236eb8088d165b566902ec894e2b"
     },
     {
+      "path": ".agents/skills/ponytail/SKILL.md",
+      "bytes": 3496,
+      "sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509"
+    },
+    {
       "path": ".agents/skills/router/SKILL.md",
       "bytes": 751,
       "sha256": "370d611ad88781cac23dd47f2dc677885e12d7fe906081d2a28b175586deee4e"
@@ -1958,6 +1973,41 @@
       "sha256": "87f95d6df68b322a94934a8dc17875f43118f7c235d0615c3f12cb09444e5496"
     },
     {
+      "path": ".ai-tools/assistant-skills/README.md",
+      "bytes": 2350,
+      "sha256": "e10e243ef168649e30d16fb4abcff722f2e36c39996c823529d1b6d66bc8fc13"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/caveman/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/caveman/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "5eb826cd03151bcc7cce3f80d40e87733237fedfc6c36d6908aca5fd650a0bdb"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/caveman/NOTICE",
+      "bytes": 2456,
+      "sha256": "14a6f7ba4406a876c904dd2a167cd4f05d348cb3e53af2a3c5164b724ba7c129"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/claude-mem/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/claude-mem/NOTICE",
+      "bytes": 242,
+      "sha256": "35003c303ee484c77872fd45eb5d590ce679d1ae7ac5bb672d33069cca66685b"
+    },
+    {
+      "path": ".ai-tools/assistant-skills/ponytail/LICENSE",
+      "bytes": 1071,
+      "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
+    },
+    {
       "path": ".ai-tools/obscura/README.md",
       "bytes": 4795,
       "sha256": "c856d14393876f06b04d579a4ea7e34add28522f943ffcf8edca0c105314ed6d"
@@ -1996,6 +2046,16 @@
       "path": ".claude/skills/audio-design/SKILL.md",
       "bytes": 794,
       "sha256": "747628fdce4a3d4ca595f1be8bfe1b80700dbcc70c160218830e95d8145be667"
+    },
+    {
+      "path": ".claude/skills/caveman/SKILL.md",
+      "bytes": 4678,
+      "sha256": "415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b"
+    },
+    {
+      "path": ".claude/skills/claude-mem/SKILL.md",
+      "bytes": 9473,
+      "sha256": "121b1af345e8bbd82d1b5a1f3ab433a81b44dea316aeb32e04151cf3eba1da67"
     },
     {
       "path": ".claude/skills/codegraph/SKILL.md",
@@ -2058,6 +2118,11 @@
       "sha256": "2e6a14a7b817335c08b3027fc3da6dd28195236eb8088d165b566902ec894e2b"
     },
     {
+      "path": ".claude/skills/ponytail/SKILL.md",
+      "bytes": 3496,
+      "sha256": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509"
+    },
+    {
       "path": ".claude/skills/router/SKILL.md",
       "bytes": 751,
       "sha256": "370d611ad88781cac23dd47f2dc677885e12d7fe906081d2a28b175586deee4e"
@@ -2109,13 +2174,13 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 1546,
-      "sha256": "3e81466d4fd424c4391f480ba4b82683e4a6fd4423974138fadc4269a388854a"
+      "bytes": 2375,
+      "sha256": "86ad57bdda809030e22fbcf056c5b2609f0498024e6f4b2dcae8821d04a065a6"
     },
     {
       "path": "CLAUDE.md",
-      "bytes": 695,
-      "sha256": "7b05a38d786af6850a14a1c768a2b2665726f0ab7503a40830e6c5c792202987"
+      "bytes": 1524,
+      "sha256": "41d5bbb33370132a0671b61cab3e479f4b6190b0d3a6544c25bf9ef8144ec93d"
     },
     {
       "path": "README.md",
@@ -3204,8 +3269,8 @@
     },
     {
       "path": "docs/HALO_COMBATS_BIBLE_V16.md",
-      "bytes": 16004,
-      "sha256": "5372579969312f0a68487f255f0e7056a614d0584f33371f0ea3bd5145bf9722"
+      "bytes": 35934,
+      "sha256": "23948be64f55e265f7b7f5cd8681eee4ae4567ceb54739e4bfe90ec8caec1e0a"
     },
     {
       "path": "docs/HALO_COMBATS_CATALOGUE_V10.md",
