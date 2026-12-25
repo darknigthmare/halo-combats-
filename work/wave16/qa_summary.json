@@ -1,0 +1,287 @@
+{
+  "version": 16,
+  "recorded_at_utc": "2026-12-14T21:55:59.311491+00:00",
+  "status": "Catalogue checks passed in four separate browser processes; no dataset acceptance attempt failed or required a product fix.",
+  "baseline_commit": "6eb117247fd254b188a6f290ee9aaa8602b23d6f",
+  "scope": "Catalogue, new PNG delivery, image selection and navigation. No full combat-engine, animation or artistic 1:1 certification.",
+  "counts": {
+    "entries": 256,
+    "legacy_entries": 256,
+    "new_entries": 0,
+    "titles": 112,
+    "titles_with_entries": 50,
+    "by_category": {
+      "boss": 34,
+      "character": 128,
+      "costume": 24,
+      "projectile": 19,
+      "stage": 46,
+      "vfx": 5
+    },
+    "new_by_category": {},
+    "coverage_by_category": {
+      "boss": {
+        "entries": 34,
+        "illustrated": 24,
+        "missing": 10
+      },
+      "character": {
+        "entries": 128,
+        "illustrated": 67,
+        "missing": 61
+      },
+      "costume": {
+        "entries": 24,
+        "illustrated": 7,
+        "missing": 17
+      },
+      "projectile": {
+        "entries": 19,
+        "illustrated": 6,
+        "missing": 13
+      },
+      "stage": {
+        "entries": 46,
+        "illustrated": 19,
+        "missing": 27
+      },
+      "vfx": {
+        "entries": 5,
+        "illustrated": 0,
+        "missing": 5
+      }
+    },
+    "unique_png_assets": 157,
+    "legacy_png_assets": 147,
+    "new_png_assets": 10,
+    "new_png_by_category": {
+      "boss": 1,
+      "character": 4,
+      "stage": 5
+    },
+    "illustrated_entries": 123,
+    "missing_images": 133,
+    "missing_images_before": 142,
+    "newly_illustrated_entries": 9,
+    "enriched_existing_entries": 0,
+    "corrected_existing_entries": 0,
+    "generation_calls": 14,
+    "generation_successes": 10,
+    "generation_rejections": 4,
+    "certified_1_to_1_assets": 0,
+    "new_animation_clips": 0,
+    "independent_parallax_layers": 0,
+    "original_expansion_counted_separately": true
+  },
+  "node": {
+    "passed": 7,
+    "total": 7,
+    "failed": 0,
+    "receipt": "prototype/qa_v16/catalog_node_results.txt"
+  },
+  "dom": {
+    "passed": 11,
+    "total": 11,
+    "receipt": "prototype/qa_v16/catalog_dom_results.json",
+    "simulated": true
+  },
+  "chromium": {
+    "browser_version": "158.0.8127.0",
+    "browser_distribution": "@sparticuz/chromium@158.0.1",
+    "playwright_version": "1.62.1",
+    "node_version": "24.24.0",
+    "execution": "Four separate Chromium processes, one per phase; fresh contexts within phases.",
+    "final_segments_passed": true,
+    "continuous_session_validated": false,
+    "passed_execution_results": 82,
+    "distinct_checks": 79,
+    "deduplication": "Exact check names across the four final reports; three repeated initial-lot checks removed. All actual executions remain in the phase reports.",
+    "phases": {
+      "http": {
+        "passed": 36,
+        "total": 36,
+        "checked_at": "2026-12-14T21:53:25.570Z",
+        "report": "work/wave16/browser/report_http.json"
+      },
+      "mobile": {
+        "passed": 11,
+        "total": 11,
+        "checked_at": "2026-12-14T21:53:43.681Z",
+        "report": "work/wave16/browser/report_mobile.json"
+      },
+      "offline": {
+        "passed": 26,
+        "total": 26,
+        "checked_at": "2026-12-14T21:53:56.147Z",
+        "report": "work/wave16/browser/report_offline.json"
+      },
+      "variants": {
+        "passed": 9,
+        "total": 9,
+        "checked_at": "2026-12-14T21:54:09.153Z",
+        "report": "work/wave16/browser/report_variants.json"
+      }
+    },
+    "http_new_images_verified": 10,
+    "offline_new_images_verified": 10,
+    "offline_mode": "file:// with network disabled",
+    "mobile_detail_checked": "st_meridian_h5; all ten images were checked on desktop HTTP and offline, not individually on mobile.",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000,
+        "mode": "desktop"
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "mode": "mobile simulated"
+      }
+    ],
+    "final_segment_errors": {
+      "pageErrors": 0,
+      "pageCrashes": 0,
+      "targetCrashes": 0,
+      "failedRequests": 0,
+      "httpErrors": 0
+    },
+    "failed_dataset_acceptance_attempts": 0,
+    "product_corrections_required_during_reception": false,
+    "captures": [
+      "work/wave16/browser/catalogue-desktop.png",
+      "work/wave16/browser/catalogue-mobile.png",
+      "work/wave16/browser/detail-mobile.png"
+    ],
+    "capture_review": {
+      "reviewed_by": "halo_v16_integration",
+      "reviewed_at_utc": "2026-12-14T21:55:59.311491+00:00",
+      "desktop": "The nine new entry cards and their images are visible; counts show 256 entries, 157 PNGs and 133 missing images.",
+      "mobile_catalogue": "The 390 × 844 viewport shows readable wrapped text and totals without horizontal overflow.",
+      "mobile_detail": "The Meridian PNG is visibly painted and fully contained; the caption identifies Halo 5: Guardians / Meridian Station. The modal uses vertical scrolling.",
+      "artistic_fidelity_certified": false
+    },
+    "aggregate_receipt": "prototype/qa_v16/browser_results.json"
+  },
+  "citadel_variant_acceptance": {
+    "entry_id": "st_citadel_h3",
+    "preferred_asset_id": "citadel_h3_rings_reference_v02",
+    "observed_preferred_by_mode": {
+      "http": "citadel_h3_rings_reference_v02",
+      "offline": "citadel_h3_rings_reference_v02"
+    },
+    "assets_by_mode": {
+      "http": [
+        {
+          "mode": "HTTP",
+          "entryId": "st_citadel_h3",
+          "assetId": "citadel_h3_rings_reference_v01",
+          "badge": "À corriger",
+          "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+          "incarnationShown": true,
+          "src": "http://127.0.0.1:35431/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+          "width": 1672,
+          "height": 941,
+          "objectFit": "contain",
+          "transform": "none",
+          "contained": true
+        },
+        {
+          "mode": "HTTP",
+          "entryId": "st_citadel_h3",
+          "assetId": "citadel_h3_rings_reference_v02",
+          "badge": "Candidat",
+          "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+          "incarnationShown": true,
+          "src": "http://127.0.0.1:35431/assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+          "width": 1672,
+          "height": 941,
+          "objectFit": "contain",
+          "transform": "none",
+          "contained": true
+        }
+      ],
+      "offline": [
+        {
+          "mode": "offline",
+          "entryId": "st_citadel_h3",
+          "assetId": "citadel_h3_rings_reference_v01",
+          "badge": "À corriger",
+          "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+          "incarnationShown": true,
+          "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v01.png",
+          "width": 1672,
+          "height": 941,
+          "objectFit": "contain",
+          "transform": "none",
+          "contained": true
+        },
+        {
+          "mode": "offline",
+          "entryId": "st_citadel_h3",
+          "assetId": "citadel_h3_rings_reference_v02",
+          "badge": "Candidat",
+          "incarnation": "Halo 3 — The Covenant, intérieur de la Citadelle de l'Arche et hologrammes des anneaux",
+          "incarnationShown": true,
+          "src": "file:///workspace/scratch/2198b6f1f47c/halo-combats/assets/stages_wave16/citadel_h3_rings_reference_v02.png",
+          "width": 1672,
+          "height": 941,
+          "objectFit": "contain",
+          "transform": "none",
+          "contained": true
+        }
+      ]
+    }
+  },
+  "integrity": {
+    "legacy_png_count": 147,
+    "legacy_png_byte_identical": true,
+    "historical_asset_metadata_preserved": true,
+    "new_png_verified_against_manifest_sha256": 10,
+    "new_png_candidates": 9,
+    "new_png_needs_correction": 1,
+    "new_preferred_assets": 9,
+    "all_new_preferred_assets_candidate": true,
+    "legacy_receipt": "work/wave16/reconciliation.json",
+    "generated_images_modified_by_test": false
+  },
+  "tested_product_sha256": {
+    "index.html": "0990aec5ecc68b4e74066793a3b8044c77d3a6be5cfba76ca76e6873a9b8eba2",
+    "prototype/portal_v16.js": "50f6077fd1eb636a9f26c3d096853080a8509e269b11b96b247d288a0d4806b4",
+    "prototype/halo_universe_v16.html": "e32521c9e4eea82f96db9cc19533a66772c353eb8f608d228403e8ddd9571467",
+    "prototype/universe_v16/app.js": "b2b2186eaf22a073fbd04762bfc3cdfe80b8380f594080b4c4236a8f60672d66",
+    "prototype/universe_v16/catalog.js": "73af0a2e6a427657bdb677372eac1d1a54bf287a9ab2c1e66036d8caa529c67d",
+    "prototype/universe_v16/style.css": "a893309345467a6e0cf46316da7b4828de6cc4df88df9735225532c359339c9d",
+    "prototype/halo_projectiles_v13.html": "f0d86e6550d2394c0d3337c49ec8932817ca9aec0b467188547d05e8dc8d25f8",
+    "prototype/halo_originals_v13.html": "32a3e966e3004652d0ed3cc470ea6f7f249d96367851501d7dbc78ac4fe62532"
+  },
+  "same_product_files_across_final_segments": true,
+  "tested_data_sha256": {
+    "data/universe_catalog_v16.json": "9e9101c5a97e3c8d2867668c072fa9084ff73db06b902d389dfb34135f77aff3",
+    "data/asset_manifest_v16.json": "b185b167ff27762074b2a92a2e1cea3e63685a4d703069622d74ad7112a29b54",
+    "data/production_tasks_v16.json": "8aaeaeae4382e262054506d5e7360d19d51bb013513b4bdf8c0c014d8476246e",
+    "work/wave16/asset_records.json": "5e81bb6feebabbace881c0809face32c3a5483a92beeb3ac3e2a1c0c9701eb35",
+    "work/wave16/generation_results.json": "7d54aa26026a82edd6ac3f6ea02a5bde0c974a24ceedc10788c4537d79fe4529"
+  },
+  "receipt_sha256": {
+    "work/wave16/browser/report_http.json": "ad5e436dfb03d80516d937edce435aee42aa86f44796358eb9a3204f753781c2",
+    "work/wave16/browser/report_mobile.json": "80d39450e4e2156f2da342118b018f86e0f9cd5b0d9ab2d370b109732d5af2a3",
+    "work/wave16/browser/report_offline.json": "54e56319d1f73c87aecd6492a45eb38b4aafb3aa139665414da83298775afe9a",
+    "work/wave16/browser/report_variants.json": "7b64db0bd09105f19ed753de36581644382b8d44541ac366e2bc43e471e42b4d",
+    "prototype/qa_v16/catalog_node_results.txt": "6eedea3b4b7642500cec55629cebcaa8242fba509dbe23344c576fea68254446",
+    "prototype/qa_v16/catalog_dom_results.json": "94e36d14f39d9bad741b38222fd5ba210e5ac8b8e1d8e4738843eb2e1969c233",
+    "work/wave16/reconciliation.json": "402163f8862568e1449073bc663655f84178570da11efb7f1d9d7edbaae83f95",
+    "prototype/qa_v16/browser_results.json": "8faa384cd3053b45717bb71d7f4bc5bd8eca5064fae932db7d20a4774f73224c"
+  },
+  "test_script_sha256": {
+    "prototype/qa_v16/catalog.test.cjs": "a81942f7a30ab1c36004b23e8dfca109583f20b37edd36fc5421514c5fe4cbf9",
+    "prototype/qa_v16/catalog.dom.cjs": "0a77b80a6a3c4d037ccb8af15b6164ce8104acfb69862ae56949020988c9541f",
+    "prototype/qa_v16/catalog.browser.cjs": "cad9ae76a9919fd035e4257ac1ae385d3a9261df9d3e504810d085641cb90615"
+  },
+  "limitations": [
+    "Four isolated browser processes do not validate a long continuous browser session.",
+    "Mobile checks use a simulated viewport, not a physical phone; only the Meridian detail was opened in the mobile phase.",
+    "The new visuals are static candidates; stage layers, collisions, animations and combat behavior are not validated by these catalogue tests.",
+    "Source-version captions and asset metadata are checked for consistency, not as an independent certification of source artwork or complete visual fidelity.",
+    "Historical V13/V14/V15 QA receipts are retained and are not represented as rerun."
+  ]
+}

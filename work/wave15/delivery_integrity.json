@@ -1,0 +1,72 @@
+{
+  "records": 10,
+  "fulfilled": 10,
+  "rejected": 3,
+  "verified_new_image_copies": [
+    {
+      "id": "gretchen_spartan_reference_v01",
+      "path": "assets/characters_wave15/gretchen_spartan_reference_v01.png",
+      "sha256": "15b00a0de22d815de5476bf951419bfdde301459b8000579cee7ed55a3832aea",
+      "byte_identical_to_generated_output": true
+    },
+    {
+      "id": "karve_profile_reference_v01",
+      "path": "assets/bosses_wave15/karve_profile_reference_v01.png",
+      "sha256": "240aaecc0ae7bb83dbb4153506c1932fdd5345428f1dba61cc00357c08df8e37",
+      "byte_identical_to_generated_output": true
+    },
+    {
+      "id": "genesis_gateway_master_v01",
+      "path": "assets/stages_wave15/genesis_gateway_master_v01.png",
+      "sha256": "a6ce69b8eed27f56a889457927c142bfc9ea2d34b48c754ebcf3bd0b783fe29f",
+      "byte_identical_to_generated_output": true
+    },
+    {
+      "id": "sunaion_powerwalkways_master_v01",
+      "path": "assets/stages_wave15/sunaion_powerwalkways_master_v01.png",
+      "sha256": "cdb4726a740f95acd27baef641ccf6729279e6a3211740d9f6a128c578a43e2d",
+      "byte_identical_to_generated_output": true
+    },
+    {
+      "id": "boneyard_junkyard_master_v01",
+      "path": "assets/stages_wave15/boneyard_junkyard_master_v01.png",
+      "sha256": "69d9aa2206533b1fde5524c0b13ec0df1a2a51548c94c132f28a2eddabe50ca1",
+      "byte_identical_to_generated_output": true
+    },
+    {
+      "id": "kelly_h5_reference_v01",
+      "path": "assets/characters_wave15/kelly_h5_reference_v01.png",
+      "sha256": "85c568a610a09d8d5ec2987d3ca69c915cf6d7a30e5385199b7a60a67b736cd6",
+      "byte_identical_to_generated_output": true
+    },
+    {
+      "id": "romeo_odst_reference_v01",
+      "path": "assets/characters_wave15/romeo_odst_reference_v01.png",
+      "sha256": "d1f6f115debf7e023d8545dbff77f92ebe7720f51023ea9d2a2a2ef5e1ca5695",
+      "byte_identical_to_generated_output": true
+    },
+    {
+      "id": "romeo_odst_reference_v02",
+      "path": "assets/characters_wave15/romeo_odst_reference_v02.png",
+      "sha256": "9203979529dc1bfd6cc2a28d14ea9a6e36eaf293eb54bebdde70523301c24480",
+      "byte_identical_to_generated_output": true
+    },
+    {
+      "id": "johnson_ce_reference_v01",
+      "path": "assets/costumes_wave15/johnson_ce_reference_v01.png",
+      "sha256": "eba9ef90a65eea3ee3fac6815dcef4e997f36750f39cecfaa1fac5c8c9d96146",
+      "byte_identical_to_generated_output": true
+    },
+    {
+      "id": "chimera_firewall_reference_v01",
+      "path": "assets/costumes_wave15/chimera_firewall_reference_v01.png",
+      "sha256": "90e95f8694d9b7477cfc1b916639eaa71b9c7a1fcb8aed1afb8bd1b896363d3d",
+      "byte_identical_to_generated_output": true
+    }
+  ],
+  "missing_outputs_for_rejected": [
+    "chief_h4_reference_v01",
+    "cortana_h4_reference_v01",
+    "didact_h4_reference_v01"
+  ]
+}

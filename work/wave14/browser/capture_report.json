@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-14",
+  "purpose": "Final screenshots after native lazy images enter viewport and finish loading",
+  "screenshots": [
+    "/tmp/halo-v14-browser-qa/catalog-latest-desktop.png",
+    "/tmp/halo-v14-browser-qa/detail-costume_lasky_h4-desktop.png",
+    "/tmp/halo-v14-browser-qa/catalog-stages-mobile.png",
+    "/tmp/halo-v14-browser-qa/detail-cairo-mobile.png",
+    "/tmp/halo-v14-browser-qa/file-offline-catalog.png"
+  ],
+  "checks": [
+    {
+      "name": "All visible catalogue thumbnails decoded before screenshot",
+      "passed": true,
+      "observed": [
+        {
+          "src": "http://127.0.0.1:46581/assets/characters_wave14/ava_lang_raven_static_v01.png",
+          "complete": true,
+          "width": 1199
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+          "complete": true,
+          "width": 1254
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+          "complete": true,
+          "width": 1005
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/characters_wave14/palmer_h4_static_v01.png",
+          "complete": true,
+          "width": 883
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/characters_wave14/victor_ramos_raven_static_v01.png",
+          "complete": true,
+          "width": 980
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+          "complete": true,
+          "width": 803
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+          "complete": true,
+          "width": 1024
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+          "complete": true,
+          "width": 877
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/stages_wave14/library_ce_master_v01.png",
+          "complete": true,
+          "width": 1672
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/stages_wave14/metropolis_h2_master_v01.png",
+          "complete": true,
+          "width": 1672
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/stages_wave14/cairo_h2_commons_master_v01.png",
+          "complete": true,
+          "width": 1672
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/stages_wave14/control_room_ce_master_v01.png",
+          "complete": true,
+          "width": 1672
+        }
+      ]
+    },
+    {
+      "name": "Lasky notes do not claim no image generated",
+      "passed": true,
+      "observed": "Fiche répertoriée, pose fixe disponible ; rôle dans Halo Combats proposé et non implémenté. Priorité support, scénario ou présentation ; aucune capacité de combat canonique n’est attribuée.\nV14 : Lasky adulte Halo 4, uniforme gris/noir, plaques de col/épaule, bandes dorées, pochette gauche, holster droit et M6H abaissé dans la main droite anatomique.\nV14 : Rendu source 440×900 ; visage et micro-insignes reconstruits, dos non documenté. Variante du personnage Lasky, pas nouvelle identité."
+    },
+    {
+      "name": "All visible catalogue thumbnails decoded before screenshot",
+      "passed": true,
+      "observed": [
+        {
+          "src": "http://127.0.0.1:46581/assets/stages_wave14/library_ce_master_v01.png",
+          "complete": true,
+          "width": 1672
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/stages_wave14/metropolis_h2_master_v01.png",
+          "complete": true,
+          "width": 1672
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/stages_wave14/cairo_h2_commons_master_v01.png",
+          "complete": true,
+          "width": 1672
+        },
+        {
+          "src": "http://127.0.0.1:46581/assets/stages_wave14/control_room_ce_master_v01.png",
+          "complete": true,
+          "width": 1672
+        }
+      ]
+    },
+    {
+      "name": "All visible catalogue thumbnails decoded before screenshot",
+      "passed": true,
+      "observed": [
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/ava_lang_raven_static_v01.png",
+          "complete": true,
+          "width": 1199
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+          "complete": true,
+          "width": 1254
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+          "complete": true,
+          "width": 1005
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/palmer_h4_static_v01.png",
+          "complete": true,
+          "width": 883
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/victor_ramos_raven_static_v01.png",
+          "complete": true,
+          "width": 980
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+          "complete": true,
+          "width": 803
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+          "complete": true,
+          "width": 1024
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+          "complete": true,
+          "width": 877
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/library_ce_master_v01.png",
+          "complete": true,
+          "width": 1672
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/metropolis_h2_master_v01.png",
+          "complete": true,
+          "width": 1672
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/cairo_h2_commons_master_v01.png",
+          "complete": true,
+          "width": 1672
+        },
+        {
+          "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/control_room_ce_master_v01.png",
+          "complete": true,
+          "width": 1672
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

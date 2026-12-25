@@ -1,0 +1,15 @@
+✔ la V15 conserve tous les PNG V14, leurs métadonnées et les identités des fiches (462.141997ms)
+✔ les nouvelles images existent et relient une fiche, un record, un manifeste et une provenance (26.295784ms)
+✔ les comptes V15 et par catégorie correspondent aux octets livrés et aux fiches restantes (3.771237ms)
+✔ le filtre du lot V15 trouve seulement les nouvelles fiches et conserve costumes et incarnations (19.714ms)
+✔ les scripts chargent le catalogue V15 exact hors ligne et le portail affiche ses comptes (33.553049ms)
+✔ les tâches visuelles suivent les assets et les tâches de gameplay V14 restent inchangées (7.659991ms)
+✔ l’accueil et le catalogue V15 ont des liens existants et gardent les activités historiques (0.943948ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 688.596411

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "knight_h4_corrected",
+    "entity_id": "knight_h4",
+    "refs": [
+      "/workspace/scratch/1999010857be/generated_images/exec-f88dcc28-d6ac-44e3-bca6-455e95436acc.png",
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/knight_h4.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image 1 is the game sprite to correct; image 2 is the authoritative Halo 4 reference. Correct ONLY the large orange hard-light blade on the Knight's anatomical LEFT arm (the arm at image-right). In image 1 the long blade points the wrong way. In the reference image 2, the blade's attachment is at the left-arm wrist at image-right, and its broad long serrated tip extends horizontally toward IMAGE-LEFT across the front of the torso. Make that blade geometry and orientation faithfully match image 2, including the orange cutting edge and dark segmented spine. Keep the gun on the anatomical right arm at image-left exactly as it is. Keep head, carapace, limbs, smaller inner hands, colors, pose, feet and all other details of image 1 unchanged. This is a local blade correction, not a mirrored whole character. Retain the full body and whole weapons; extend transparent canvas if required for 6 percent clear margins. True transparent RGBA background, no scenery, ground shadow, lettering, additional objects or new effects."
+  },
+  {
+    "id": "dinh_infinite_corrected",
+    "entity_id": "dinh_infinite",
+    "refs": [
+      "/workspace/scratch/1999010857be/halo-combats/assets/characters_wave6/dinh_infinite_initial_right_v01.png",
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/dinh_model.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image 1 is an existing full-body Hieu Dinh game sprite that needs one equipment-side correction. Image 2 is the authoritative in-game Halo Infinite model. Preserve ALL of image 1's pose, full-body proportion, red visor with teeth motif, helmet optics, red salvaged right shoulder at image-left, radio/antenna on left shoulder at image-right, red chest armor, forearms, hands, legs, colors, boots and native orientation. Correct ONLY the main blue belt pouches: image 2 places the pair of LARGE blue pouches on Dinh's anatomical LEFT hip, which is the IMAGE-RIGHT side under the radio shoulder. Move that main large blue pouch group from image-left to image-right, and remove that mistaken large group from image-left so the opposite hip has the simpler belt from the reference. Keep central blue pelvis plate central. Do not mirror the figure or swap the shoulder armor, radio, helmet optics or legs. Maintain existing static guard pose without adding weapons. Whole character visible with transparent margins around all extremities. True transparent RGBA background, no floor, no shadow, no typography, no extra figure."
+  },
+  {
+    "id": "mammoth_h4_corrected",
+    "entity_id": "boss_mammoth_h4",
+    "refs": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/mammoth_h4.jpg",
+      "/workspace/scratch/1999010857be/halo-combats/assets/bosses_wave9/mammoth_h4_profile_left_v01.png"
+    ],
+    "prompt": "Use case: identity-preserve / precise-object-edit. Produce a corrected standalone full-vehicle game sprite of the Halo 4 M510 Mammoth. Image 1 is the authoritative original Halo 4 render, image 2 is the previous sprite needing better fidelity and clear canvas margins. Use image 1 for exact geometry, material, panel shape and proportions. Preserve its three-quarter left-facing angle, olive-sand military body, large green armored cabin windows at image-left, six giant tires (three visible on near side plus far front), open central side walkway, exposed pipes on roof, large rear upper turret and short thick forward-pointing barrel, railings, antennas, ladders, small side turret and UNSC markings only where present in reference. Match wheelbase, cabin slope and turret silhouette carefully; do not make a generic tank or invent panels. Clean detailed 2D game sprite with neutral illumination, no colored edge fringe. Show the ENTIRE vehicle, all tires, antennas, rails and cannon with at least 8 percent EMPTY transparent margins on every side of a wide landscape canvas. No ground, no scenery, no shadow, no base, no extra text, no duplicate views. True transparent RGBA background. Keep native orientation, no mirroring."
+  }
+]

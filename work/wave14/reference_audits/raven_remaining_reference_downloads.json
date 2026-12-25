@@ -1,0 +1,58 @@
+[
+  {
+    "key": "marcus_hudson_raven",
+    "path": "/tmp/halo-refs-1827faf/marcus_hudson_raven.png",
+    "page": "https://www.halopedia.org/File:HFR_Hudson_Render.png",
+    "direct_image": "https://www.halopedia.org/images/3/3d/HFR_Hudson_Render.png?db7c4",
+    "dimensions": [
+      2632,
+      4096
+    ],
+    "mode": "RGBA",
+    "bytes": 7546174,
+    "sha256": "220550cb6fae1e49a36ce0ee7b6db50aaef6830bbad1e90af93c5a90a67066e7",
+    "inspection_preview": "/tmp/halo-refs-1827faf/marcus_hudson_raven_inspection.png"
+  },
+  {
+    "key": "marcus_hudson_front",
+    "path": "/tmp/halo-refs-1827faf/marcus_hudson_front.png",
+    "page": "https://www.halopedia.org/File:HFR_Hudson_Render_Front.png",
+    "direct_image": "https://www.halopedia.org/images/3/3a/HFR_Hudson_Render_Front.png?e280a",
+    "dimensions": [
+      1518,
+      3424
+    ],
+    "mode": "RGBA",
+    "bytes": 5062713,
+    "sha256": "cd1e0f2626025461848fb547b353b6da96d278542494694860bb21c6cb0764ad",
+    "inspection_preview": "/tmp/halo-refs-1827faf/marcus_hudson_front_inspection.png"
+  },
+  {
+    "key": "victor_ramos_raven",
+    "path": "/tmp/halo-refs-1827faf/victor_ramos_raven.png",
+    "page": "https://www.halopedia.org/File:HFR_Ramos_Render.png",
+    "direct_image": "https://www.halopedia.org/images/1/1f/HFR_Ramos_Render.png?e0931",
+    "dimensions": [
+      2369,
+      3880
+    ],
+    "mode": "RGBA",
+    "bytes": 6939467,
+    "sha256": "0f408a3e6e716c1bd30a8bf0874b9dd828ea1249708079844def834608d225d0",
+    "inspection_preview": "/tmp/halo-refs-1827faf/victor_ramos_raven_inspection.png"
+  },
+  {
+    "key": "victor_ramos_front",
+    "path": "/tmp/halo-refs-1827faf/victor_ramos_front.png",
+    "page": "https://www.halopedia.org/File:HFR_Ramos_Render_Front.png",
+    "direct_image": "https://www.halopedia.org/images/b/b8/HFR_Ramos_Render_Front.png?decba",
+    "dimensions": [
+      1710,
+      3880
+    ],
+    "mode": "RGBA",
+    "bytes": 6247896,
+    "sha256": "b45c8431f58ef708350a6fb037c1c6bd111568ff1245eaaa1ea95156c8182b7e",
+    "inspection_preview": "/tmp/halo-refs-1827faf/victor_ramos_front_inspection.png"
+  }
+]

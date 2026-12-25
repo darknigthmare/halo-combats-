@@ -1,0 +1,125 @@
+{
+  "wave": 14,
+  "review_date": "2026-12-14",
+  "created_utc": "2026-12-14T12:52:07.848707+00:00",
+  "reviewer": "halo_continuity — independent of image generation",
+  "scope": "Final Lasky Halo 4 officer costume only. No asset_records, production images, source images, builder or application file modified.",
+  "method": [
+    "Viewed official 440x900 profile render, 529x997 uniform support screenshot and generated result with view_image.",
+    "Viewed actual alpha composites of output on black and cyan backgrounds.",
+    "Measured original RGBA histogram and thresholded bounds using Pillow. Diagnostic previews are temporary files outside the repository."
+  ],
+  "entity_id": "costume_lasky_h4",
+  "asset_id": "lasky_h4_officer_static_v01",
+  "recommendation": "candidate",
+  "output_path": "/workspace/scratch/1827faf88ae1/generated_images/exec-8742ec57-abe4-4b31-9946-048e737efabc.png",
+  "delivered_path": "/tmp/halo-combats-1827faf/assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+  "delivered_sha256": "5bdc94c18bcf7e37a42db113e1d5de1a49109e2a23df12425e336e6544653a9e",
+  "delivery_is_reviewed_output": true,
+  "output_dimensions": [
+    877,
+    1794
+  ],
+  "output_sha256": "5bdc94c18bcf7e37a42db113e1d5de1a49109e2a23df12425e336e6544653a9e",
+  "output_bytes": 1446623,
+  "output_mode": "RGBA",
+  "reference_files": [
+    {
+      "path": "/tmp/halo-refs-1827faf/lasky_h4_profile.png",
+      "dimensions": [
+        440,
+        900
+      ],
+      "mode": "RGBA",
+      "bytes": 356799,
+      "sha256": "0b316dc74885a8742eea36cc9604af025a3553d136f58b7cbb216e8c996ce212"
+    },
+    {
+      "path": "/tmp/halo-refs-1827faf/lasky_h4_uniform.png",
+      "dimensions": [
+        529,
+        997
+      ],
+      "mode": "RGBA",
+      "bytes": 1286022,
+      "sha256": "b5bf7e9eb389feb14e729e3b519925ff1ac86bb66fd106297edc212a5eacd418"
+    }
+  ],
+  "reference_urls": [
+    "https://www.halopedia.org/File:H4_profile_-_Lasky.png",
+    "https://www.halopedia.org/images/2/24/H4_profile_-_Lasky.png?4c8b8"
+  ],
+  "visually_compared_to_reference": true,
+  "whole_subject_visible": true,
+  "observed_facing": "three_quarter_front; pistol lowered in anatomical right hand (viewer left); left arm down",
+  "observed_matches": [
+    "Apparence générale proche du rendu officiel : homme adulte sans casque, cheveux bruns courts coiffés sur le côté, visage anguleux, sourcils marqués et expression sérieuse.",
+    "Uniforme officier gris anthracite avec plastron segmenté, pans noirs latéraux, col et protection d’épaules gris métallisé ; pas de mélange avec une armure Spartan.",
+    "Galons dorés de manche et poignets, insigne circulaire sur la partie gauche anatomique du torse, pattes de col, pochette à la hanche gauche et holster/sangle de cuisse droite conservés.",
+    "Plaque d’avant-bras droit et pistolet gris abaissé dans la main droite anatomique (gauche de l’image), conformément à la référence profil ; aucune inversion horizontale observée.",
+    "Tête, doigts, pistolet entier, pantalon et deux chaussures intégralement visibles. Arme de famille M6H cohérente en silhouette avec la référence ; aucune arme longue ajoutée.",
+    "Espaces autour des bras, à l’intérieur de la poignée du pistolet et entre les jambes transparents sur compositions noire/cyan. Pas de fond blanc/rocheux des références repris en pixels visibles."
+  ],
+  "reservations": [
+    "La référence principale officielle ne fait que 440x900 px : forme globale du visage reconnaissable, mais iris, rides, forme fine du nez/bouche et identité exacte des traits ne sont pas certifiables à cette définition.",
+    "Détails internes du pistolet, petits insignes, coutures et usure sont reconstruits ; ils ne constituent pas une copie 1:1 vérifiée.",
+    "Le rendu du visage et du tissu est plus détaillé que la référence. La couleur et la luminosité varient légèrement, sans changement manifeste de tenue.",
+    "Marge basse seulement 24 px au seuil alpha>16, contre gauche35/haut39/droite78 : sujet entier pour le catalogue statique, espace supplémentaire nécessaire pour un futur mouvement.",
+    "Faibles pixels alpha1..8 touchent certains bords ; ils ne représentent pas un personnage coupé ni un fond opaque."
+  ],
+  "alpha": {
+    "range": [
+      0,
+      255
+    ],
+    "zero_pixels": 949559,
+    "full_pixels": 1269,
+    "partial_pixels": 622510,
+    "histogram_bins": {
+      "0-0": 949559,
+      "1-8": 32229,
+      "9-16": 1680,
+      "17-63": 3478,
+      "64-127": 3210,
+      "128-239": 7533,
+      "240-254": 574380,
+      "255-255": 1269
+    },
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bbox_gt0": [
+      0,
+      31,
+      839,
+      1794
+    ],
+    "bbox_threshold_gt16": [
+      35,
+      39,
+      799,
+      1770
+    ],
+    "margins_threshold_gt16": {
+      "left": 35,
+      "top": 39,
+      "right": 78,
+      "bottom": 24
+    },
+    "interpretation": "RGB under alpha0 is invisible and ignored. Subject alpha240..254 is almost opaque; low-opacity alpha1..8 residue must not be confused with visible subject clipping."
+  },
+  "recommended_usage": "Static catalogue candidate linked to Halo 4 visual references; validate microdetails against higher resolution references before precision closeups or animation.",
+  "fidelity_1_to_1_certified": false,
+  "animation_status": "static_only",
+  "no_image_mutations": true,
+  "no_asset_records_changes": true,
+  "summary": {
+    "reviewed": 1,
+    "candidate": 1,
+    "needs_correction": 0,
+    "certified_1_to_1": 0
+  }
+}

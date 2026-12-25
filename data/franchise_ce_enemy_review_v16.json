@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "rows": [
+    {
+      "name": "Elite Minor",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0248",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Elite Major",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0249",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Elite Zealot",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0250",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Elite Stealth",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0251",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Elite Special Operations",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0252",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Grunt Minor",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0253",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Grunt Major",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0254",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Grunt Special Operations",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0255",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Jackal Minor",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0256",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Jackal Major",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0257",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Hunter",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0258",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [
+        "boss_hunters_ce"
+      ],
+      "status": "pair_encounter_review",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Flood Infection Form",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0259",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Flood Carrier Form",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0260",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Flood Human Combat Form",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0261",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Flood Elite Combat Form",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0262",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    },
+    {
+      "name": "Sentinel",
+      "work_id": "ce",
+      "audit_id": "audit-l1-0263",
+      "source": "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "catalogue_candidates": [],
+      "status": "no_named_ce_enemy_entry_found",
+      "visual_status": "unverified"
+    }
+  ]
+}

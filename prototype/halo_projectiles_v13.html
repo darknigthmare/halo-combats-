@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07141b">
+  <title>Halo Combats · Arsenal V13</title>
+  <link rel="stylesheet" href="projectiles_v13/style.css">
+  <script defer src="projectiles_v13/rules.js"></script>
+  <script defer src="projectiles_v13/assets.js"></script>
+  <script defer src="projectiles_v13/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#arena">Passer au stand de tir</a>
+  <header class="topbar">
+    <a class="brand" href="halo_universe_v16.html"><span class="brand-mark" aria-hidden="true">H</span><span>HALO <strong>COMBATS</strong><small>Archives de combat · V13</small></span></a>
+    <nav aria-label="Navigation du projet"><a href="halo_universe_v16.html">Catalogue V16</a><a href="halo_extensions_v10.html">Équipes</a><a href="halo_combats_lab_v8.html">Combat</a></nav>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow">ARSENAL / CHAMP DE TIR</p><h1 id="page-title">Chaque projectile<br>change l’approche.</h1><p class="lead">Rebonds, adhérence, éclats, supercombine et champ électrique. Choisissez votre équipement, visez, puis observez ses interactions avec la cible et le couvert.</p></div>
+      <div class="profile"><span class="signal" aria-hidden="true"></span><div><strong>HALO INFINITE</strong><span>Profil de référence CU32 · 30.04.2024</span><small>Adaptation 2D du projet</small></div></div>
+    </section>
+    <section class="arsenal" aria-labelledby="arsenal-title">
+      <div class="section-heading"><h2 id="arsenal-title">Choisir l’équipement</h2><span>Touches 1 à 5</span></div>
+      <div class="weapons" role="group" aria-label="Équipement actif">
+        <button class="weapon active" type="button" data-weapon="frag" aria-pressed="true"><span class="key">1</span><img src="../assets/projectiles_wave10/frag_infinite_initial_v01.png" alt="Grenade M9 de Halo Infinite"><strong>M9</strong><span>Fragmentation</span></button>
+        <button class="weapon" type="button" data-weapon="plasma" aria-pressed="false"><span class="key">2</span><img src="../assets/projectiles_wave10/plasma_grenade_infinite_initial_v01.png" alt="Grenade à plasma de Halo Infinite"><strong>PLASMA</strong><span>Adhérence à la cible</span></button>
+        <button class="weapon" type="button" data-weapon="spike" aria-pressed="false"><span class="key">3</span><img src="../assets/projectiles_wave10/spike_infinite_profile_right_v01.png" alt="Grenade à pointes Jovokada"><strong>JOVOKADA</strong><span>Éclats au contact</span></button>
+        <button class="weapon" type="button" data-weapon="needler" aria-pressed="false"><span class="key">4</span><img src="../assets/projectiles_wave10/needler_shard_infinite_right_v01.png" alt="Cristal de Needler de Halo Infinite"><strong>NEEDLER</strong><span>Accumulation de cristaux</span></button>
+        <button class="weapon" type="button" data-weapon="dynamo" aria-pressed="false"><span class="key">5</span><img src="../assets/projectiles_wave13/dynamo_infinite_static_v01.png" alt="Grenade dynamo de Halo Infinite"><strong>DYNAMO</strong><span>Champ électrique</span></button>
+      </div>
+      <p class="weapon-description" id="weapon-description">Lancez en cloche et exploitez le rebond.</p>
+    </section>
+    <section class="range" aria-labelledby="range-title">
+      <div class="range-header"><div><p class="eyebrow">EXERCICE LIBRE</p><h2 id="range-title">Stand de tir</h2></div><div class="range-actions"><button id="pause" type="button">Pause <kbd>P</kbd></button><button id="reset" type="button">Nouvel exercice</button></div></div>
+      <div class="hud" aria-label="État du stand"><div><span>ÉQUIPEMENT</span><strong id="hud-weapon">M9</strong></div><div><span>MUNITIONS</span><strong id="hud-ammo">2 / 2</strong></div><div><span>CIBLE</span><strong id="hud-target">1 400 PV</strong></div><div><span>DÉGÂTS</span><strong id="hud-damage">0</strong></div></div>
+      <div class="canvas-wrap"><canvas id="arena" width="1200" height="560" tabindex="0" aria-label="Stand de tir 2D. Visez avec la souris, cliquez pour tirer, ou utilisez les réglages et boutons sous le stand.">Votre navigateur doit prendre en charge le canvas. Toutes les commandes du stand sont aussi disponibles sous l’image.</canvas><div class="paused-overlay" id="paused-overlay" hidden><strong>EXERCICE EN PAUSE</strong><span>Les projectiles et leurs fusées sont gelés.</span><button id="resume" type="button">Reprendre</button></div><span class="range-badge">ENVIRONNEMENT D’EXERCICE ORIGINAL · POSES FIXES</span></div>
+      <div class="status" id="status" role="status" aria-live="polite">Visez dans le stand, puis cliquez pour lancer la grenade.</div>
+      <div class="touch-controls" aria-label="Commandes du stand">
+        <button type="button" data-hold="left" aria-label="Se déplacer à gauche">← <span>Gauche</span></button>
+        <button type="button" data-hold="right" aria-label="Se déplacer à droite">→ <span>Droite</span></button>
+        <button type="button" id="fire" class="primary">Lancer / tirer <kbd>Espace</kbd></button>
+        <button type="button" id="reload">Recharger <kbd>R</kbd></button>
+      </div>
+      <div class="range-settings">
+        <label class="aim-label" for="aim">Angle de tir <strong id="aim-value">13° vers le haut</strong><input id="aim" type="range" min="-80" max="80" value="-13" step="1"></label>
+        <label for="target-kind">Nature de la cible<select id="target-kind"><option value="combatant">Combattant simulé</option><option value="vehicle">Véhicule simulé</option><option value="structure">Structure simulée</option></select></label>
+        <div class="toggles"><label><input id="moving-target" type="checkbox"> Cible mobile</label><label><input id="cover" type="checkbox"> Couvert central</label><label><input id="hitboxes" type="checkbox"> Voir les collisions</label></div>
+      </div>
+      <p class="hint">Déplacement : <kbd>←</kbd> <kbd>→</kbd> ou <kbd>Q</kbd> <kbd>D</kbd>. Maintenez le tir pour le Needler. Un nouvel exercice renouvelle les stocks et réinitialise la cible.</p>
+    </section>
+    <section class="readouts" aria-label="Résultats et règles">
+      <article><div class="section-heading"><h2>Retour de tir</h2><span id="sim-time">0,00 s</span></div><dl class="stats"><div><dt>Impacts</dt><dd id="stat-impacts">0</dd></div><div><dt>Rebonds</dt><dd id="stat-bounces">0</dd></div><div><dt>Adhérences</dt><dd id="stat-sticks">0</dd></div><div><dt>Supercombines</dt><dd id="stat-super">0</dd></div></dl><ol id="event-log" class="event-log" aria-label="Derniers événements"><li>Prêt à tirer.</li></ol></article>
+      <article class="rules-card"><p class="eyebrow">CONTRAT DE CET EXERCICE</p><h2>Identités préservées,<br>valeurs 2D mesurables.</h2><p>Le projectile appartient toujours à son émetteur. Une cible hors combat ne cumule plus d’aiguilles. Le couvert bloque les trajectoires et les explosions ; la fin d’exercice retire toutes les entités.</p><details><summary>Sources, paramètres et état des visuels</summary><p>Quatre PNG candidats V10 et la nouvelle Dynamo V13 sont affichés entiers sans miroir. Le Major utilise sa pose fixe existante. Les cibles, le stand et les effets de contrôle sont des repères graphiques originaux ; les clips et VFX de production restent à produire.</p><p>Les vitesses, rayons, dégâts, stocks et seuil de sept aiguilles sont des paramètres Halo Combats. Le profil Jovokada retient la fusée de 1,2 s au repos documentée dans CU32. Le champ Dynamo possède une cadence et une durée bornées ; cet exercice ne simule pas l’EMP d’un véhicule jouable. Aucune équivalence avec l’équilibrage actuel d’Infinite n’est annoncée.</p><ul><li><a href="https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory" target="_blank" rel="noopener noreferrer">Inventaire officiel Halo Infinite</a></li><li><a href="https://www.halowaypoint.com/news/banished-honor-sandbox" target="_blank" rel="noopener noreferrer">Halo Waypoint · Sandbox CU32</a></li><li><a href="projectiles_v13/README.md">Paramètres et périmètre du laboratoire</a></li></ul></details></article>
+    </section>
+  </main>
+  <footer>HALO COMBATS · V13 <span>Projet de fan · laboratoire jouable de projectiles</span></footer>
+</body>
+</html>

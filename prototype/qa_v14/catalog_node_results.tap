@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: la V14 conserve tous les PNG V13, leurs métadonnées et les identités des fiches
+ok 1 - la V14 conserve tous les PNG V13, leurs métadonnées et les identités des fiches
+  ---
+  duration_ms: 568.48598
+  type: 'test'
+  ...
+# Subtest: les nouvelles images existent et relient une fiche, un record, un manifeste et une provenance
+ok 2 - les nouvelles images existent et relient une fiche, un record, un manifeste et une provenance
+  ---
+  duration_ms: 50.779702
+  type: 'test'
+  ...
+# Subtest: les comptes V14 et par catégorie correspondent aux octets livrés et aux fiches restantes
+ok 3 - les comptes V14 et par catégorie correspondent aux octets livrés et aux fiches restantes
+  ---
+  duration_ms: 3.679791
+  type: 'test'
+  ...
+# Subtest: le filtre du lot V14 trouve seulement les nouvelles fiches et conserve costumes et incarnations
+ok 4 - le filtre du lot V14 trouve seulement les nouvelles fiches et conserve costumes et incarnations
+  ---
+  duration_ms: 14.890871
+  type: 'test'
+  ...
+# Subtest: les scripts chargent le catalogue V14 exact hors ligne et le portail affiche ses comptes
+ok 5 - les scripts chargent le catalogue V14 exact hors ligne et le portail affiche ses comptes
+  ---
+  duration_ms: 26.205277
+  type: 'test'
+  ...
+# Subtest: les tâches visuelles suivent les assets et les tâches de gameplay V13 restent inchangées
+ok 6 - les tâches visuelles suivent les assets et les tâches de gameplay V13 restent inchangées
+  ---
+  duration_ms: 4.785243
+  type: 'test'
+  ...
+# Subtest: l’accueil et le catalogue V14 ont des liens existants et gardent les activités historiques
+ok 7 - l’accueil et le catalogue V14 ont des liens existants et gardent les activités historiques
+  ---
+  duration_ms: 0.934535
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1170.588822

@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-14",
+  "source_images_published_in_repository": false,
+  "references": [
+    {
+      "entity_id": "kelly_h5",
+      "local_reference_path": "/tmp/halo-v15-character-references/kelly_h5.png",
+      "source_urls": [
+        "https://www.halopedia.org/File:H5G-Render-Kelly.png",
+        "https://www.halopedia.org/images/b/b6/H5G-Render-Kelly.png?71a63",
+        "https://web.archive.org/web/20150629031730/https://www.halowaypoint.com/en-us/games/halo-5-guardians/xbox-one"
+      ],
+      "source_type": "Official Halo 5 press-kit render mirrored by Halopedia",
+      "attribution_evidence": "Halopedia file summary identifies the official Halo 5: Guardians press kit, archived Halo Waypoint source and the original filename h5-guardians-render-kelly-a406299381314b0e9842d79670f81583.png.",
+      "original_dimensions": [
+        540,
+        1020
+      ],
+      "reference_sha256": "d440a19986e12e4dfa8829f55ca46215a5d0c2859ead1dc1e7a44ce21dbfc9a8",
+      "inspected_full_body": true,
+      "design_lock": [
+        "HERMES GEN2 gray-blue armor",
+        "amber-gold visor",
+        "fine gold panel edging",
+        "black shotgun diagonal toward image-right",
+        "no mirror"
+      ],
+      "limits": [
+        "Small source image; extra resolution cannot certify reconstructed markings.",
+        "Only front three-quarter view."
+      ]
+    },
+    {
+      "entity_id": "romeo_odst",
+      "local_reference_path": "/tmp/halo-v15-character-references/romeo_odst.png",
+      "source_urls": [
+        "https://www.halopedia.org/File:Halo3_ODST_Romeo.png",
+        "https://www.halopedia.org/images/4/48/Halo3_ODST_Romeo.png?78bb8",
+        "https://files.bungie.org/odst_assets/"
+      ],
+      "source_type": "Official Halo 3: ODST press-kit render mirrored by Halopedia",
+      "attribution_evidence": "Halopedia identifies the official press-kit render of Kojo Agu, original Halo3_ODST_Romeo.jpg and the files.bungie.org/odst_assets archive.",
+      "original_dimensions": [
+        1985,
+        2674
+      ],
+      "reference_sha256": "72932c4b25c5fed4935c894cbf4a388310797b29f653331707b867612556cb15",
+      "inspected_full_body": true,
+      "design_lock": [
+        "paired forehead sensors at image-left / anatomical right",
+        "worn blue-gray chest and anatomical left shoulder plate",
+        "SRS99D-S2 AM held diagonally toward image-right",
+        "exposed fingertips, thigh pouches, shin armor",
+        "no mirror"
+      ],
+      "limits": [
+        "V01 cramped at helmet and boots; V02 reframed.",
+        "Microgeometry and inscriptions reinterpreted, no rear view."
+      ]
+    },
+    {
+      "entity_id": "didact_h4",
+      "local_reference_path": "/tmp/halo-v15-character-references/didact_h4.png",
+      "source_urls": [
+        "https://www.halopedia.org/File:Didact_Masked_Render.png",
+        "https://www.halopedia.org/images/c/c5/Didact_Masked_Render.png?8639f",
+        "https://www.artstation.com/artwork/RnY4D"
+      ],
+      "source_type": "Halo 4 artist render, cutout mirrored by Halopedia",
+      "attribution_evidence": "Halopedia credits Kolby Jukes and names kolby-jukes-didact-2.jpg as the original. The ArtStation page opened but its art contents were not exposed in the web text response.",
+      "original_dimensions": [
+        1230,
+        1857
+      ],
+      "reference_sha256": "b6408096cb0d2fce56ffa38b08d4466c822f10a0b2e3026bb91848750a1a2bbd",
+      "inspected_full_body": true,
+      "design_lock": [
+        "masked Halo 4 design",
+        "right hand extended toward image-left",
+        "orange tracery and eyes",
+        "floating angular shoulder panels",
+        "dark red upper-arm underlayers",
+        "split pointed feet"
+      ],
+      "generation_outcome": "rejected_by_service",
+      "asset_created": false
+    }
+  ],
+  "reviewer": "halo_character_generation",
+  "new_animation_clips": 0,
+  "fidelity_1_to_1_certified": false
+}

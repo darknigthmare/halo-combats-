@@ -1,75 +1,80 @@
-# Halo Combats — V10 : bible, extensions et nouveaux visuels
+# Halo Combats — V16 : neuf fiches supplémentaires illustrées
 
-La V10 reprend la V9 fusionnée et intègre les **trois guides complets** : guide général, Extension 01 (équipes, taunts, tag et bonus) et Extension 02 (emplacements verrouillés, déblocages et droits). La bible relie **68 sections et 311 exigences** à leur adaptation Halo et à leurs preuves de réalisation.
+La V16 ajoute **10 PNG pour 9 fiches auparavant sans visuel** : **4 personnages ou moniteurs, 4 stages et le Condor de Halo Wars 2**. Le catalogue atteint **157 PNG**, **123 fiches illustrées** et **133 encore sans visuel**, sur 256 fiches. Les **147 PNG V15 sont conservés octet pour octet**.
 
-Le catalogue contient **256 fiches**, **111 PNG distincts** et **112 œuvres ou composants**. Sept PNG sont ajoutés, et les 104 historiques sont conservés octet pour octet. Le laboratoire local des extensions expose des règles exécutables avec des poses fixes.
+Le lot poursuit la [PR nº 9](https://github.com/darknigthmare/halo-combats-/pull/9), sur la branche `content/halo-v13-reprise-assets-gameplay`. Avec V13, V14 et V15, cette PR apporte **46 PNG et 39 fiches nouvellement illustrées** par rapport à V10.
 
 ## Ouvrir le projet
 
+Ouvrir [index.html](index.html) depuis une copie complète du dépôt. Le catalogue fonctionne avec ses données embarquées, y compris sans serveur. Pour une consultation HTTP locale :
+
+```sh
+python3 -m http.server 8080
+```
+
+Puis visiter [l’accueil local](http://localhost:8080/).
+
 | Entrée | Contenu |
 |---|---|
-| [Bible active V10](docs/HALO_COMBATS_BIBLE_V10.md) | Fondations, trois guides, décisions, fidélité, extensions et état réel de production. |
-| [Catalogue visuel V10](prototype/halo_universe_v10.html) | Recherche, catégories, œuvres, continuités, manquants et images entières. |
-| [Laboratoire des extensions](prototype/halo_extensions_v10.html) | Composition, aperçu verrouillé, progression, assist/tag/taunt/super/finisher et bonus. |
-| [Classeur de production](docs/HALO_COMBATS_PRODUCTION_V10.xlsx) | Synthèse recalculable, catalogue et exigences. |
+| [Nouveautés V16](prototype/halo_universe_v16.html#nouveautes) | Neuf fiches, dix images entières, variantes, sources et réserves. |
+| [Bible active V16](docs/HALO_COMBATS_BIBLE_V16.md) | Incarnations, comptes, décisions de fidélité et manquants. |
+| [Stand de tir V13](prototype/halo_projectiles_v13.html) | M9, plasma, pointes, Needler et Dynamo, déjà livrés dans la PR. |
+| [Dernier Signal](prototype/halo_originals_v13.html) | Cinquante fiches originales de conception, scénario et kits. |
+| [Classeur V13 historique](docs/HALO_COMBATS_PRODUCTION_V13.xlsx) | État V13 ; le suivi courant V16 est dans la bible et les données ci-dessus. |
 
-Les deux pages HTML fonctionnent depuis le dépôt complet, directement ou via un serveur HTTP local :
+## Nouveau lot
 
-```sh
-python -m http.server 8080
-```
+| Groupe | Sujets et versions | PNG |
+|---|---|---:|
+| Personnages | Fernando Esparza, modèle source promotionnel Infinite ; Ellen Anders, tenue de laboratoire cinématique Halo Wars 2009. | 2 |
+| Moniteurs | 2401 Penitent Tangent, coque Halo 2 classique ; 343 Guilty Spark, coque Halo 3. | 2 |
+| Stages | NMPD HQ extérieur ODST ; rue coloniale de Meridian Station H5 ; salle des anneaux de la Citadelle H3 ; Silent Auditorium intact. | 5 |
+| Vaisseau | Condor armé Halo Wars 2, vue avant trois-quarts du dossier artiste Kai Du. | 1 |
 
-Ouvrir ensuite `http://localhost:8080/prototype/halo_universe_v10.html`. Conserver les dossiers `assets`, `data` et `prototype` ensemble.
+La **Citadelle possède deux versions** : V02 préférée, avec sept anneaux distinguables lors de la revue ; V01 conservée **À corriger** pour ses contours lointains ambigus. Le statut et l’incarnation de la légende suivent l’image sélectionnée. Dix PNG correspondent donc à neuf sujets.
 
-## Les trois guides sont intégrés
+Les cinq silhouettes sont des PNG individuels à transparence native. Les cinq images de décors sont des **masters RGB aplatis de 1672 × 941 px** ; leurs calques de parallaxe, objets indépendants et collisions restent à produire. Le lot comporte **neuf candidats statiques et une version à corriger**. Les microdétails reconstruits et les particularités d’alpha sont documentés dans la [revue indépendante](work/wave16/independent_review_v16.md).
 
-Les copies originales se trouvent dans [docs/guides_combat](docs/guides_combat/), avec leurs SHA-256 et leur provenance. Elles étaient absentes des documents et données du point de départ V9.
+## Références et manquants
 
-L’[annexe d’intégration](docs/HALO_COMBATS_GUIDE_INTEGRATION_V10.md) reprend toutes les sections et suit 311 exigences. L’intégration documentaire est complète ; l’implémentation des mécaniques reste partielle et son état est indiqué séparément. Les exemples généralistes sont adaptés aux incarnations Halo, aux relations attestées et aux limites de leurs équipements.
+L’[audit de références](work/wave16/reference_audit_v16.md) et l’[inventaire des sources](work/wave16/reference_inventory_v16.json) distinguent modèles d’artistes, anciens kits de presse, rendus promotionnels et captures de contributeurs. Meridian correspond à la station coloniale ; l’image de Pinnacle Station écartée en V15 ne sert pas de référence à ce lot.
 
-Le laboratoire met en œuvre un sous-ensemble représentatif : duo actif/réserve, coûts, récupération, interruptions, tag après KO, résultat de super, finisher conditionnel, bonus et droits locaux. Il ne livre ni réseau, ni paiement, ni service d’abonnement. Les clips de sélection, combat et cinéma restent à produire.
+Le [journal V16](work/wave16/generation_results.json) contient **14 appels, 10 sorties et 4 refus du service**. Kinsano Cyclops, Johnson Green Machine, EAGLESTRIKE et YOROI restent sans nouveau PNG. Aucun costume n’a été produit dans cette vague. Les refus historiques du Didact, du Major H4 et de Cortana H4 restent consignés dans V15.
 
-## Images de ce lot
+| Catégorie | Illustrées | Sans visuel |
+|---|---:|---:|
+| Personnages | 67 | 61 |
+| Costumes | 7 | 17 |
+| Stages | 19 | 27 |
+| Boss et événements | 24 | 10 |
+| Projectiles | 6 | 13 |
+| VFX | 0 | 5 |
+| **Total** | **123** | **133** |
 
-| Nouvelle image | Incarnation | État |
-|---|---|---|
-| Pavium | Halo Wars 2: Awakening the Nightmare | Candidat |
-| Cour de Sword Base | Halo: Reach | Candidat |
-| Cartographe silencieux | Halo CE classique | À corriger |
-| M9, grenade plasma, grenade à pointes, aiguille Needler | Halo Infinite | Quatre candidats statiques |
+Le registre compte 112 œuvres ou composants, dont 50 ont des fiches détaillées. Il ne couvre pas encore toutes les apparitions de Halo. Une fiche illustrée mesure la présence d’une image ; les poses fixes et masters ne constituent pas encore un combattant animé ou une arène jouable.
 
-Chaque PNG garde ses références, ses réserves, sa transparence et son orientation. Le Cartographe présente une géométrie trop arrondie ; sa fiche l’indique. Les deux décors sont des masters aplatis.
-
-**Aucune image n’est certifiée 1:1, aucun nouveau clip animé ni calque de parallaxe indépendant n’est annoncé.** Les mécaniques de test ne valident pas un moveset complet.
-
-## Production réconciliée
-
-| Mesure | V10 |
-|---|---:|
-| Personnages / costumes / stages / boss | 128 / 24 / 46 / 34 |
-| Projectiles / VFX | 19 / 5 |
-| Fiches illustrées / sans visuel | 84 / 172 |
-| Anciens manquants V9 encore sans image | 152 sur 155 |
-| Nouveaux dossiers projectile/VFX sans image | 20 sur 24 |
-| PNG historiques préservés / nouveaux | 104 / 7 |
-
-Les nouveaux dossiers rendent visible du travail supplémentaire ; ils expliquent la hausse du total des manquants. Ils spécifient le comportement futur des entités sans prétendre livrer leurs collisions.
-
-Corrections : Chevalier standard rattaché à Halo 4 ; profil Infinite CU32 explicite ; continuités séparées. Les paramètres 2D et les chorégraphies sont présentés comme des adaptations du projet.
-
-## Vérification et sources de production
+## Validation
 
 ```sh
-node --test prototype/qa_v9/catalog.test.cjs prototype/qa_v10/catalog.test.cjs prototype/qa_v10/extensions.test.cjs
+python3 scripts/build_wave16.py
+node --test prototype/qa_v16/catalog.test.cjs
+node prototype/qa_v16/catalog.dom.cjs
+node prototype/qa_v16/catalog.browser.cjs
 ```
 
-Cette commande vérifie **46 tests** : 30 pour les extensions, 8 pour les nouvelles données et 8 de régression du catalogue V9. Les **38 contrôles navigateur** (12 catalogue +26 laboratoire) ont réussi sur ordinateur et mobile, sans erreur JavaScript. Les reçus et captures sont conservés dans [qa_v10](prototype/qa_v10/). Un [audit indépendant](work/wave10/v10_independent_audit.json) vérifie 29 points de conservation, provenance, comptage et cohérence.
+Le constructeur exige Python 3 et Pillow. Les contrôles Node/DOM utilisent les modules standards ; le navigateur nécessite Playwright et Chromium. Le [guide de réception](prototype/qa_v16/README.md) décrit les variables de configuration et les phases séparées HTTP, mobile simulé, hors ligne et variantes historiques.
 
-- [Catalogue documenté](docs/HALO_COMBATS_CATALOGUE_V10.md), [données](data/universe_catalog_v10.json) et [manifeste des PNG](data/asset_manifest_v10.json).
-- [Projectiles et VFX](docs/HALO_COMBATS_PROJECTILES_V10.md), [spécifications](data/projectiles_v10.json) et [tâches de production](data/production_tasks_v10.json).
-- [Matrice des guides](data/combat_guide_coverage_v10.json), [revues des images](work/wave10/asset_reviews.json) et [journal de génération](work/wave10/root_generation_followup.json).
-- [Guide du laboratoire](prototype/extensions_v10/README.md).
+Les résultats effectivement exécutés sont consignés dans la [synthèse de réception V16](work/wave16/qa_summary.json). La [réconciliation](work/wave16/reconciliation.json) contrôle les empreintes des 147 PNG historiques, les dix sorties nouvelles et les compteurs. Les contrôles techniques ne certifient pas la fidélité artistique et ne refont pas toute la réception du moteur de combat.
 
-Historique conservé : [V9](README_V9.md), [V8](README_V8.md), [bible V1](docs/HALO_COMBATS_BIBLE_V1.md), [laboratoire V8](prototype/halo_combats_lab_v8.html).
+La réception V16 passe : **7/7 tests Node, 11/11 contrôles DOM et 79 contrôles Chromium distincts** dans quatre processus séparés. Les dix PNG chargent en HTTP et hors ligne ; les variantes Citadelle V02/V01 affichent leurs propres statuts et incarnations. Les quatre phases passent dès leur premier lancement, sans erreur JavaScript, requête échouée ni plantage observé. Les captures bureau et mobile simulé ont été relues.
 
-Projet de fan non officiel. La fidélité visuelle et la couverture de l’univers restent des objectifs de production vérifiables, pas des certifications déduites du nombre de fichiers.
+## Données et historique
+
+- [Catalogue V16](data/universe_catalog_v16.json), [manifeste](data/asset_manifest_v16.json), [tâches](data/production_tasks_v16.json), [records](work/wave16/asset_records.json), [prompts](work/wave16/generation_prompts.json).
+- [Revue indépendante complète](work/wave16/independent_review_v16.json), [synthèse lisible](work/wave16/independent_review_v16.md) et [références](work/wave16/reference_inventory_v16.json).
+- [Bible V15](docs/HALO_COMBATS_BIBLE_V15.md), [README V15](README_V15.md), [bible V14](docs/HALO_COMBATS_BIBLE_V14.md), [bible V13](docs/HALO_COMBATS_BIBLE_V13.md).
+- [Trois guides, 68 sections et 311 exigences](docs/HALO_COMBATS_GUIDE_INTEGRATION_V10.md), [laboratoire de duel V8](prototype/halo_combats_lab_v8.html), [équipes V10](prototype/halo_extensions_v10.html).
+
+Le [stand V13](prototype/projectiles_v13/README.md) et l’[extension originale Dernier Signal](docs/HALO_COMBATS_ORIGINAL_EXPANSION_V13.md) conservent leurs états documentés. Les 290 PNG et quatre fichiers audio planifiés pour Dernier Signal restent à produire.
+
+Projet de fan non officiel. La fidélité 1:1 demeure l’objectif de production, évalué sur les références identifiées. Aucune nouvelle animation ni certification globale 1:1 n’est déclarée dans ce lot.

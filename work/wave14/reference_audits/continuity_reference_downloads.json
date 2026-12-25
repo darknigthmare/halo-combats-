@@ -1,0 +1,46 @@
+[
+  {
+    "path": "/tmp/halo-refs-1827faf/jul_mdama_h4.png",
+    "url": "https://www.halopedia.org/images/8/81/H4-JulMdama-ScanRender.png?9bfa4",
+    "size": [
+      1380,
+      2770
+    ],
+    "mode": "RGBA",
+    "bytes": 5719118,
+    "sha256": "dd5b3b10c77605fd3f69a5d7d483b72a9dad41ecd3c2eaab6845dace5544fb4a"
+  },
+  {
+    "path": "/tmp/halo-refs-1827faf/ava_lang_raven.png",
+    "url": "https://www.halopedia.org/images/3/35/HFR-Ava.png?e2095",
+    "size": [
+      1067,
+      2098
+    ],
+    "mode": "RGBA",
+    "bytes": 1876137,
+    "sha256": "9a08a8114ba458d30b8f167a5f94a16c9c1007d59a53096ef791b85d61b9b9b7"
+  },
+  {
+    "path": "/tmp/halo-refs-1827faf/ethan_graves_raven.png",
+    "url": "https://www.halopedia.org/images/2/27/HFR_Ethan_Graves_render.png?6d096",
+    "size": [
+      4096,
+      4096
+    ],
+    "mode": "RGBA",
+    "bytes": 8485849,
+    "sha256": "686dc7d5d51ee06c3e577a6dedf2caac4185594b2ad9a0b051ede0a4f5e95cf6"
+  },
+  {
+    "path": "/tmp/halo-refs-1827faf/ava_lang_profile.png",
+    "url": "https://www.halopedia.org/images/e/e1/HFR_AvaLang_Render_Profile.png?3820d",
+    "size": [
+      4096,
+      4096
+    ],
+    "mode": "RGBA",
+    "bytes": 5249040,
+    "sha256": "157cba59629b944e2387fa896fcc67c5a19c40eed82f361ab5bc7f9d01081897"
+  }
+]

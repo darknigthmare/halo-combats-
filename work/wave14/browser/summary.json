@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-14",
+  "reviewer": "halo_references",
+  "result": "passed",
+  "browser": "158.0.8127.0",
+  "http": {
+    "passed": true,
+    "checks": 59,
+    "assets_loaded": 14,
+    "report": "/tmp/halo-v14-browser-qa/report.json"
+  },
+  "offline": {
+    "passed": true,
+    "checks": 20,
+    "assets_loaded": 14,
+    "mode": "file:// and context offline=true",
+    "report": "/tmp/halo-v14-browser-qa/offline_report.json",
+    "run_after_final_lasky_text_rebuild": true
+  },
+  "capture_readiness": {
+    "passed": true,
+    "checks": 4,
+    "report": "/tmp/halo-v14-browser-qa/capture_report.json",
+    "native_lazy_thumbnails_scrolled_and_decoded_before_final_capture": true
+  },
+  "snapshot": {
+    "entries": 256,
+    "assets": 137,
+    "missing": 151,
+    "latest": 12
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "key_findings": [
+    "Les 12 fiches récentes et les 14 images de la vague V14 se chargent dans Chromium réel.",
+    "Images de détail object-fit contain, sans transform, intégralement dans leur conteneur.",
+    "Parcours Ethan V02 → V01 → V02 : Candidat → À corriger → Candidat en HTTP et file:// hors ligne.",
+    "Filtres de catégorie, recherche accentuée Bibliothèque, bouton Manquants, statistiques et retours V13 vers V14 vérifiés.",
+    "Aucun débordement horizontal du document ou de la modale mobile mesuré ; captures bureau/mobile inspectées.",
+    "Pas d’erreur JavaScript ou de requête échouée enregistrée sur les pages testées.",
+    "Le texte contradictoire Lasky « non générée » a été signalé, corrigé par l’intégrateur puis recapturé.",
+    "Les cartes vierges dans les premières captures longues résultaient du chargement paresseux hors écran ; les captures finales ont été refaites après défilement natif et décodage de toutes les vignettes."
+  ],
+  "limitations": [
+    "Réception d’affichage et navigation ; ne certifie pas fidélité 1:1, animation ou gameplay des nouveaux PNG.",
+    "Tests bureau et mobile simulés dans Chromium headless, pas sur appareil physique.",
+    "Liens externes de référence non ouverts ; leur présence a été rendue, pas leur disponibilité générale auditée.",
+    "Bible V14 vérifiée par l’intégration ; le contenu Markdown ne fait pas partie des contrôles de rendu navigateur ci-dessus."
+  ],
+  "inspected_screenshot_examples": [
+    "portal-desktop.png",
+    "portal-mobile.png",
+    "catalog-latest-desktop.png",
+    "catalog-mobile-top.png",
+    "catalog-stages-mobile.png",
+    "detail-st_library_ce-desktop.png",
+    "detail-st_control_room_ce-desktop.png",
+    "detail-st_metropolis_h2-desktop.png",
+    "detail-st_cairo_h2-desktop.png",
+    "detail-cairo-mobile.png",
+    "detail-costume_lasky_h4-desktop.png",
+    "file-offline-ethan-v01.png"
+  ],
+  "commands": [
+    "\"$CODEX_PRIMARY_RUNTIME_NODE\" /tmp/halo-v14-browser-qa/review.cjs",
+    "\"$CODEX_PRIMARY_RUNTIME_NODE\" /tmp/halo-v14-browser-qa/offline.cjs",
+    "\"$CODEX_PRIMARY_RUNTIME_NODE\" /tmp/halo-v14-browser-qa/capture.cjs"
+  ],
+  "reproduction_notes": "Playwright est chargé depuis CODEX_PRIMARY_RUNTIME_NODE_MODULES/playwright ; exécutable navigateur /tmp/chromium. Les scripts review.cjs et capture.cjs démarrent leur serveur HTTP local éphémère dans le même processus Node. Lancer capture.cjs après les deux autres pour préserver les captures longues avec toutes les vignettes chargées. Aucun téléchargement de navigateur.",
+  "data_files_at_final_capture": [
+    {
+      "path": "/tmp/halo-combats-1827faf/data/universe_catalog_v14.json",
+      "sha256": "13e29fb271a07d0e013066faf697de897493dd4d00408c87918e95e8f7e65101"
+    },
+    {
+      "path": "/tmp/halo-combats-1827faf/prototype/universe_v14/catalog.js",
+      "sha256": "e1c8dc77a878447ded7b298ad81d456a353e00b5a0067269b47a0631a51ee5d3"
+    },
+    {
+      "path": "/tmp/halo-combats-1827faf/prototype/universe_v14/app.js",
+      "sha256": "84c31fb1e1290fdcd15eae81a5795cfbd198eef7cba71ddcb42e935258486c50"
+    },
+    {
+      "path": "/tmp/halo-combats-1827faf/prototype/halo_universe_v14.html",
+      "sha256": "043405d96287b7ada6fb72a1f8446a776eab532a984ac74989b167a7157c35a9"
+    },
+    {
+      "path": "/tmp/halo-combats-1827faf/index.html",
+      "sha256": "968c3dd52ea5acd784e39b7e320c0a0d71397e453dce5905f1c35300d02f392d"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "/tmp/halo-v14-browser-qa/catalog-latest-desktop.png",
+      "bytes": 1313228,
+      "sha256": "a4344ac556450d41cafee8e25c212416d771d047f5ee94f9d7d1d5ac6a5dc68b"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/catalog-mobile-top.png",
+      "bytes": 166004,
+      "sha256": "50205a2315d9b531581933fef3da0bd1bd470435aefd0d1fb71938c1cc8dc414"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/catalog-stages-mobile.png",
+      "bytes": 164533,
+      "sha256": "059851375652c145f8d98e8661addb74a6a93aecd4426bbe3e247202723575d2"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/detail-cairo-mobile.png",
+      "bytes": 202932,
+      "sha256": "7882cb355165359af0b5c6b7709153b6f0a4b14bf0fc9325bbf660f186ab7931"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/detail-costume_lasky_h4-desktop.png",
+      "bytes": 495628,
+      "sha256": "173d90b910e8b7e067a20b7ad5037dc55792a011315c781901ed37c0255075c0"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/detail-ethan-v02-desktop.png",
+      "bytes": 484540,
+      "sha256": "52f23595002bc0ec76b27f386261963b7c1888a2dc44a6a07862abdf7e40e3eb"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/detail-st_cairo_h2-desktop.png",
+      "bytes": 543464,
+      "sha256": "1d14bd8cee0f85e685931ead6bf39d7f79dfb0ec145d9b8ffc74f730cd0993da"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/detail-st_control_room_ce-desktop.png",
+      "bytes": 593037,
+      "sha256": "3e03b3effe5f806d675adb64eb14d335c68d6bec9778838cb18e5f1edbd4932c"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/detail-st_library_ce-desktop.png",
+      "bytes": 454305,
+      "sha256": "7e72f842dd249a27dfab12527771982c928db0685e8455b4e49a3c3e21c277b5"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/detail-st_metropolis_h2-desktop.png",
+      "bytes": 502830,
+      "sha256": "2766972043a0da48f40d17ce9391608cddbe11836e632da950f96fd60dfd63ca"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/file-offline-catalog.png",
+      "bytes": 1313228,
+      "sha256": "a4344ac556450d41cafee8e25c212416d771d047f5ee94f9d7d1d5ac6a5dc68b"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/file-offline-ethan-v01.png",
+      "bytes": 335684,
+      "sha256": "7a0049677c759c2fe50f0d572361c7d707c462afa4152ae25e6b35af5700390f"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/portal-desktop.png",
+      "bytes": 1415604,
+      "sha256": "ea483960a695aee214b43c2bda5d6f53e0129ca667a2d19c4a563a7a7496ee83"
+    },
+    {
+      "path": "/tmp/halo-v14-browser-qa/portal-mobile.png",
+      "bytes": 298552,
+      "sha256": "c44f74a83fc251a42746203e944b61e6b97c8a957f980fc592a7bee0b334665e"
+    }
+  ]
+}

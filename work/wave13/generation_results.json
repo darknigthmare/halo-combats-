@@ -1,0 +1,355 @@
+[
+  {
+    "id": "kelly_h5",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 3d3e2950-853f-43ac-950a-df2e8af2e4bd.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "entity_id": "kelly_h5",
+    "call_index": 1,
+    "attempt": 1,
+    "results_group": "generation_batch1_results",
+    "prompt_key": "generation_prompts_batch1.json::kelly_h5",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/kelly_h5.png"
+    ]
+  },
+  {
+    "id": "romeo_odst",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID e85a31d9-bbd6-4af9-871d-e94b9f0065e9.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "entity_id": "romeo_odst",
+    "call_index": 2,
+    "attempt": 1,
+    "results_group": "generation_batch1_results",
+    "prompt_key": "generation_prompts_batch1.json::romeo_odst",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/romeo_odst.png"
+    ]
+  },
+  {
+    "id": "agryna_infinite",
+    "status": "fulfilled",
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-429a801a-b48d-4c9e-9909-2682525706a0.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "entity_id": "agryna_infinite",
+    "call_index": 3,
+    "attempt": 1,
+    "results_group": "generation_batch1_results",
+    "prompt_key": "generation_prompts_batch1.json::agryna_infinite",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/agryna_infinite.jpg"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-429a801a-b48d-4c9e-9909-2682525706a0.png"
+  },
+  {
+    "id": "let_volir_hw2",
+    "status": "fulfilled",
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-c678eb68-bab9-4f03-9a87-3514a9b01475.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "entity_id": "let_volir_hw2",
+    "call_index": 4,
+    "attempt": 1,
+    "results_group": "generation_batch2_results",
+    "prompt_key": "generation_prompts_batch2.json::let_volir_hw2",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/let_volir_hw2.jpg"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-c678eb68-bab9-4f03-9a87-3514a9b01475.png"
+  },
+  {
+    "id": "grunt_heavy_reach",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 2e5d4f00-aef6-4c2f-8af9-9eda792bfbd8.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "entity_id": "grunt_heavy_reach",
+    "call_index": 5,
+    "attempt": 1,
+    "results_group": "generation_batch2_results",
+    "prompt_key": "generation_prompts_batch2.json::grunt_heavy_reach",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/grunt_heavy_reach.png"
+    ]
+  },
+  {
+    "id": "didact_h4",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 7df2932b-1a2f-45ba-85e4-8d991e65b15b.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "entity_id": "didact_h4",
+    "call_index": 6,
+    "attempt": 1,
+    "results_group": "generation_batch2_results",
+    "prompt_key": "generation_prompts_batch2.json::didact_h4",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/didact_h4.png"
+    ]
+  },
+  {
+    "id": "knight_h4",
+    "status": "fulfilled",
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-f88dcc28-d6ac-44e3-bca6-455e95436acc.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "entity_id": "knight_h4",
+    "call_index": 7,
+    "attempt": 1,
+    "results_group": "generation_batch2_results",
+    "prompt_key": "generation_prompts_batch2.json::knight_h4",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/knight_h4.png"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-f88dcc28-d6ac-44e3-bca6-455e95436acc.png"
+  },
+  {
+    "id": "kelly_h5",
+    "attempt": 2,
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID a8800af2-b2ec-4273-84b4-ff589ef8c059.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "entity_id": "kelly_h5",
+    "call_index": 8,
+    "results_group": "generation_retry1_results",
+    "prompt_key": "generation_prompts_batch1.json::kelly_h5",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/kelly_h5.png"
+    ]
+  },
+  {
+    "id": "romeo_odst",
+    "attempt": 2,
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID b52a2771-5a4c-44b9-80dd-08df74f6301f.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "entity_id": "romeo_odst",
+    "call_index": 9,
+    "results_group": "generation_retry1_results",
+    "prompt_key": "generation_prompts_batch1.json::romeo_odst",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/romeo_odst.png"
+    ]
+  },
+  {
+    "id": "grunt_heavy_reach",
+    "attempt": 2,
+    "status": "fulfilled",
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-bc8701de-0aeb-47fd-8ff2-6d48e7bd8615.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "entity_id": "grunt_heavy_reach",
+    "call_index": 10,
+    "results_group": "generation_retry2_results",
+    "prompt_key": "generation_prompts_batch2.json::grunt_heavy_reach",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/grunt_heavy_reach.png"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-bc8701de-0aeb-47fd-8ff2-6d48e7bd8615.png"
+  },
+  {
+    "id": "didact_h4",
+    "attempt": 2,
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 16aac6d9-0772-4a01-9b96-3d936c29f912.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "entity_id": "didact_h4",
+    "call_index": 11,
+    "results_group": "generation_retry2_results",
+    "prompt_key": "generation_prompts_batch2.json::didact_h4",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/didact_h4.png"
+    ]
+  },
+  {
+    "id": "knight_h4_corrected",
+    "entity_id": "knight_h4",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID c1a28638-926f-4823-8e42-931d4a1f19a8.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "call_index": 12,
+    "attempt": 1,
+    "results_group": "generation_corrections_results",
+    "prompt_key": "generation_prompts_corrections.json::knight_h4_corrected",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/generated_images/exec-f88dcc28-d6ac-44e3-bca6-455e95436acc.png",
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/knight_h4.png"
+    ]
+  },
+  {
+    "id": "dinh_infinite_corrected",
+    "entity_id": "dinh_infinite",
+    "status": "fulfilled",
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-bbb3acb8-ed70-4e9e-905d-b87f8f490066.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "call_index": 13,
+    "attempt": 1,
+    "results_group": "generation_corrections_results",
+    "prompt_key": "generation_prompts_corrections.json::dinh_infinite_corrected",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/assets/characters_wave6/dinh_infinite_initial_right_v01.png",
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/dinh_model.png"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-bbb3acb8-ed70-4e9e-905d-b87f8f490066.png"
+  },
+  {
+    "id": "mammoth_h4_corrected",
+    "entity_id": "boss_mammoth_h4",
+    "status": "fulfilled",
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-ea2ca6d8-8574-4b71-b4c5-e564e8610fde.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "call_index": 14,
+    "attempt": 1,
+    "results_group": "generation_corrections_results",
+    "prompt_key": "generation_prompts_corrections.json::mammoth_h4_corrected",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/mammoth_h4.jpg",
+      "/workspace/scratch/1999010857be/halo-combats/assets/bosses_wave9/mammoth_h4_profile_left_v01.png"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-ea2ca6d8-8574-4b71-b4c5-e564e8610fde.png"
+  },
+  {
+    "id": "chief_h2_classic",
+    "entity_id": "chief_h2_classic",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 3f8a13ad-2c6c-4516-a042-c00a24eac29b.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "call_index": 15,
+    "attempt": 1,
+    "results_group": "generation_batch3_results",
+    "prompt_key": "generation_prompts_batch3.json::chief_h2_classic",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/chief_h2_classic.png"
+    ]
+  },
+  {
+    "id": "mantis_h4",
+    "entity_id": "boss_mantis_h4",
+    "status": "fulfilled",
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-92ea21e1-3dc3-4900-833a-9d44067d9bb6.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "call_index": 16,
+    "attempt": 1,
+    "results_group": "generation_batch3_results",
+    "prompt_key": "generation_prompts_batch3.json::mantis_h4",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/mantis_h4.jpg"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-92ea21e1-3dc3-4900-833a-9d44067d9bb6.png"
+  },
+  {
+    "id": "dynamo_infinite",
+    "entity_id": "proj_dynamo_infinite",
+    "status": "fulfilled",
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-76bd7730-7cd6-4321-8f77-430dff2e15ab.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "call_index": 17,
+    "attempt": 1,
+    "results_group": "generation_batch3_results",
+    "prompt_key": "generation_prompts_batch3.json::dynamo_infinite",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/dynamo_infinite.png"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-76bd7730-7cd6-4321-8f77-430dff2e15ab.png"
+  },
+  {
+    "id": "guardian_h3",
+    "entity_id": "st_guardian_h3",
+    "status": "fulfilled",
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-9e95c853-a4ba-4975-9be7-9f2b3156ebe3.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "call_index": 18,
+    "attempt": 1,
+    "results_group": "generation_batch4_results",
+    "prompt_key": "generation_prompts_batch4.json::guardian_h3",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/guardian_h3_env4.jpg"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-9e95c853-a4ba-4975-9be7-9f2b3156ebe3.png"
+  },
+  {
+    "id": "skewer_infinite",
+    "entity_id": "proj_skewer_infinite",
+    "status": "fulfilled",
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-e3ec0e12-cb89-43be-8505-b1fab3aa9845.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "call_index": 19,
+    "attempt": 1,
+    "results_group": "generation_batch4_results",
+    "prompt_key": "generation_prompts_batch4.json::skewer_infinite",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/skewer_projectile.png"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-e3ec0e12-cb89-43be-8505-b1fab3aa9845.png"
+  },
+  {
+    "id": "chief_h5",
+    "entity_id": "chief_h5_markvi",
+    "status": "rejected",
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID b3e4e298-4858-44f0-9561-8fc83acce75e.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "call_index": 20,
+    "attempt": 1,
+    "results_group": "generation_batch4_results",
+    "prompt_key": "generation_prompts_batch4.json::chief_h5",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/chief_h5.png"
+    ]
+  },
+  {
+    "id": "knight_h4_corrected",
+    "entity_id": "knight_h4",
+    "status": "fulfilled",
+    "attempt": 2,
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-ba75a9a8-c683-4839-abd3-1ef479610bd2.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "call_index": 21,
+    "results_group": "generation_retry3_results",
+    "prompt_key": "generation_prompts_retry3.json::knight_h4_corrected",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/generated_images/exec-f88dcc28-d6ac-44e3-bca6-455e95436acc.png",
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/knight_h4.png"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-ba75a9a8-c683-4839-abd3-1ef479610bd2.png"
+  },
+  {
+    "id": "chief_h2_classic",
+    "status": "rejected",
+    "attempt": 2,
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 4c33bca8-348a-48c8-8b1e-77a5f9a9d93c.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "entity_id": "chief_h2_classic",
+    "call_index": 22,
+    "results_group": "generation_retry3_results",
+    "prompt_key": "generation_prompts_retry3.json::chief_h2_classic",
+    "input_reference_paths": [],
+    "execution_note": "The retry kept the identical text prompt but accidentally omitted its reference file due to a job-field mapping mismatch. The service rejected the output; no image was delivered or integrated."
+  },
+  {
+    "id": "chief_h5",
+    "entity_id": "chief_h5_markvi",
+    "status": "rejected",
+    "attempt": 2,
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 1e5937e3-2199-415e-9653-1dd5930a7aaf.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "call_index": 23,
+    "results_group": "generation_batch5_results",
+    "prompt_key": "generation_prompts_batch5.json::chief_h5",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/chief_h5.png"
+    ]
+  },
+  {
+    "id": "chief_ce_classic",
+    "entity_id": "costume_chief_ce_mark_v",
+    "status": "rejected",
+    "attempt": 1,
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 157fa754-e1e0-4aff-b55a-4c0c060695ca.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "call_index": 24,
+    "results_group": "generation_batch5_results",
+    "prompt_key": "generation_prompts_batch5.json::chief_ce_classic",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/chief_ce_full.png"
+    ]
+  },
+  {
+    "id": "truth_hangar_ce",
+    "entity_id": "st_truth_hangar_ce",
+    "status": "fulfilled",
+    "attempt": 1,
+    "output_hint": "Generated images are saved to /workspace/scratch/1999010857be/generated_images as /workspace/scratch/1999010857be/generated_images/exec-6730e7d6-d645-4ed3-aa0e-0084dcc0a8e5.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "call_index": 25,
+    "results_group": "generation_batch5_results",
+    "prompt_key": "generation_prompts_batch5.json::truth_hangar_ce",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/truth_reconciliation_hangar_ce.jpg"
+    ],
+    "output_local_path": "/workspace/scratch/1999010857be/generated_images/exec-6730e7d6-d645-4ed3-aa0e-0084dcc0a8e5.png"
+  },
+  {
+    "id": "chief_ce_classic",
+    "entity_id": "costume_chief_ce_mark_v",
+    "status": "rejected",
+    "attempt": 2,
+    "error": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 279d6f96-48ad-45a9-9f6f-e1a8f8a2e782.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")",
+    "call_index": 26,
+    "results_group": "generation_retry4_results",
+    "prompt_key": "generation_prompts_batch5.json::chief_ce_classic",
+    "input_reference_paths": [
+      "/workspace/scratch/1999010857be/halo-combats/work/wave13/references/chief_ce_full.png"
+    ]
+  }
+]

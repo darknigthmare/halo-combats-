@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-14",
+  "reviewer": "halo_reference_audit",
+  "scope": "Independent visual comparison of V15 PNG candidates against inspected canonical reference images; initial review extended as stage files became available.",
+  "baseline_commit": "2fd697462ce5f8719c3e54e98dbf32e28b1276a2",
+  "reference_audit": "work/wave15/reference_audit.md",
+  "certification_1_to_1": false,
+  "reviews": [
+    {
+      "entry_id": "gretchen_spartan",
+      "asset": "assets/characters_wave15/gretchen_spartan_reference_v01.png",
+      "sha256": "15b00a0de22d815de5476bf951419bfdde301459b8000579cee7ed55a3832aea",
+      "size": [945, 1664],
+      "mode": "RGBA",
+      "alpha_extrema": [0, 255],
+      "alpha_nonzero_bbox": [0, 17, 945, 1664],
+      "alpha_bbox_gt_16": [187, 105, 783, 1589],
+      "alpha_bbox_gt_128": [187, 106, 783, 1588],
+      "reference_page": "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza",
+      "reference_image": "https://wpassets.halowaypoint.com/wp-content/2022/06/ENC-Gretchen.jpg",
+      "reference_local": "/workspace/scratch/09ff880d5fad/reference-inspection/ENC-Gretchen.jpg",
+      "reference_dimensions": [1498, 2635],
+      "reference_and_asset_opened_visually": true,
+      "decision": "coherent_static_candidate_with_reservations",
+      "identity_preserved": [
+        "Prothèse de jambe gauche anatomique conservée à droite dans cette vue de face.",
+        "Épaule gauche verte et épaule droite claire conservées sans miroir.",
+        "Casque fermé, visière verte, armure gris/olive et silhouette complète.",
+        "Pose et fusil diagonal vers le bas conservés."
+      ],
+      "reservations": [
+        "Microgravures, texture et petits volumes réinterprétés ; aucune certification 1:1.",
+        "De très faibles résidus alpha atteignent certains bords ; au seuil alpha > 16, la silhouette garde une marge sur les quatre côtés."
+      ],
+      "structural_regeneration_required": false
+    },
+    {
+      "entry_id": "event_karve",
+      "asset": "assets/bosses_wave15/karve_profile_reference_v01.png",
+      "sha256": "240aaecc0ae7bb83dbb4153506c1932fdd5345428f1dba61cc00357c08df8e37",
+      "size": [1920, 819],
+      "mode": "RGBA",
+      "alpha_extrema": [0, 255],
+      "alpha_nonzero_bbox": [0, 0, 1919, 819],
+      "alpha_bbox_gt_16": [82, 136, 1859, 713],
+      "alpha_bbox_gt_128": [83, 137, 1859, 712],
+      "reference_page": "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza",
+      "reference_image": "https://wpassets.halowaypoint.com/wp-content/2022/06/ENC-Karve.jpg",
+      "reference_local": "/tmp/halo-v15-references/ENC-Karve.jpg",
+      "reference_dimensions": [2402, 1080],
+      "reference_view_used": "Upper-left profile of the inspected reference sheet, bow pointing left.",
+      "reference_and_asset_opened_visually": true,
+      "decision": "coherent_static_candidate_with_reservations",
+      "identity_preserved": [
+        "Profil complet avec proue vers la gauche.",
+        "Deux grandes sections avant rouge sombre et tronc mécanique gris.",
+        "Batteries/canons avant, structures supérieures et arrière segmenté conservés.",
+        "Une seule vue de profil ; pas de mélange avec la vue arrière en trois quarts."
+      ],
+      "reservations": [
+        "Microdétails et patine réinterprétés ; aucune certification 1:1.",
+        "Quelques effilochures rouges visibles entre coque basse et canons : contrôler sur fond clair.",
+        "De très faibles résidus alpha atteignent certains bords ; au seuil alpha > 16, la silhouette garde une marge sur les quatre côtés."
+      ],
+      "structural_regeneration_required": false
+    },
+    {
+      "entry_id": "st_genesis_h5",
+      "asset": "assets/stages_wave15/genesis_gateway_master_v01.png",
+      "sha256": "a6ce69b8eed27f56a889457927c142bfc9ea2d34b48c754ebcf3bd0b783fe29f",
+      "size": [1672, 941],
+      "mode": "RGB",
+      "reference_page": "https://www.halopedia.org/File:H5G_-_Genesis_summit.jpg",
+      "reference_image": "https://www.halopedia.org/images/4/4c/H5G_-_Genesis_summit.jpg?c6386",
+      "reference_local": "/tmp/halo-v15-references/H5G_-_Genesis_summit.jpg",
+      "reference_dimensions": [1920, 1080],
+      "variant": "Gateway / The Breaking, Halo 5: Guardians",
+      "reference_and_asset_opened_visually": true,
+      "decision": "coherent_static_stage_candidate_with_reservations",
+      "identity_preserved": [
+        "Passerelle axiale sombre et rampes angulaires symétriques.",
+        "Plateformes latérales massives gris-argent et leurs silhouettes caractéristiques.",
+        "Grands arcs concentriques ouverts à filets cyan dans le ciel.",
+        "Double flèche centrale et ambiance bleu nuit orageuse ; aucun personnage ou HUD."
+      ],
+      "reservations": [
+        "Contraste, luminosité et saturation cyan rehaussés par rapport à la capture.",
+        "Nuages, patine et microdivisions des panneaux réinterprétés ; aucune certification 1:1.",
+        "Image maîtresse unique RGB ; aucune couche de parallaxe ni géométrie jouable séparée validée ici."
+      ],
+      "structural_regeneration_required": false
+    },
+    {
+      "entry_id": "st_sunaion_h5",
+      "asset": "assets/stages_wave15/sunaion_powerwalkways_master_v01.png",
+      "sha256": "cdb4726a740f95acd27baef641ccf6729279e6a3211740d9f6a128c578a43e2d",
+      "size": [1672, 941],
+      "mode": "RGB",
+      "reference_page": "https://www.halopedia.org/File:H5G_PK_BattleOfSunaionPower_Screenshot.jpg",
+      "reference_image": "https://www.halopedia.org/images/5/56/H5G_PK_BattleOfSunaionPower_Screenshot.jpg?890bd",
+      "reference_local": "/tmp/halo-v15-references/H5G_PK_BattleOfSunaionPower_Screenshot.jpg",
+      "reference_dimensions": [1920, 1080],
+      "variant": "Exterior power walkways / Battle of Sunaion, Halo 5: Guardians, intact state",
+      "reference_and_asset_opened_visually": true,
+      "decision": "coherent_static_stage_candidate_with_reservations",
+      "identity_preserved": [
+        "Passerelles obliques reliant les plateformes circulaires sur une mer visible.",
+        "Deux grands générateurs suspendus et piles cylindriques autour.",
+        "Arcs électriques cyan et métal violet/gris à ornements dorés.",
+        "Balises orange et état intact du lieu ; ennemis et logos absents."
+      ],
+      "reservations": [
+        "Luminosité, cyan et ornements dorés accentués par rapport à la capture.",
+        "Petits glyphes, patine et nuages réinterprétés ; aucune certification 1:1.",
+        "Image maîtresse unique RGB ; aucune couche de parallaxe ni géométrie jouable séparée validée ici."
+      ],
+      "structural_regeneration_required": false
+    },
+    {
+      "entry_id": "st_boneyard_reach",
+      "asset": "assets/stages_wave15/boneyard_junkyard_master_v01.png",
+      "sha256": "69d9aa2206533b1fde5524c0b13ec0df1a2a51548c94c132f28a2eddabe50ca1",
+      "size": [1672, 941],
+      "mode": "RGB",
+      "reference_page": "https://www.halopedia.org/File:HR_Boneyard_Junkyard.png",
+      "reference_image": "https://www.halopedia.org/images/c/cd/HR_Boneyard_Junkyard.png",
+      "reference_local": "/tmp/halo-v15-references/HR_Boneyard_Junkyard.png",
+      "reference_dimensions": [1920, 1080],
+      "reference_origin": "Screenshot of Halo: Reach in MCC created by Halopedia contributor JackVibe, uploaded 2024-11-13; not an official press kit image.",
+      "variant": "Boneyard multiplayer junkyard view, Halo: Reach in MCC",
+      "reference_and_asset_opened_visually": true,
+      "decision": "coherent_static_stage_candidate_with_reservations",
+      "identity_preserved": [
+        "Immense coque/ossature de frégate démontée au centre-gauche, avec ses ouvertures caractéristiques.",
+        "Deux grues jaunes, dont la grande grue à droite.",
+        "Cour sableuse industrielle, bâtiments ocre/gris et grande conduite au premier plan.",
+        "Montagnes et ciel sombre ; pas de HUD, le petit Scorpion de la référence a été retiré."
+      ],
+      "reservations": [
+        "Structures rendues plus lisibles, contraste et jaunes rehaussés par rapport à la capture.",
+        "Microstructures, texture du sol, panneaux et nuages réinterprétés ; aucune certification 1:1.",
+        "Image maîtresse unique RGB ; aucune couche de parallaxe ni géométrie jouable séparée validée ici."
+      ],
+      "structural_regeneration_required": false
+    }
+  ],
+  "not_yet_reviewed_here": [],
+  "no_asset_to_review": [
+    {
+      "entry_id": "chief_h4_markvi",
+      "status": "service_rejected_without_png",
+      "result_record": "work/wave15/root_generation_results.json::chief_h4_reference_v01",
+      "service_moderation_categories": ["other"],
+      "reference_audit_retained": true
+    },
+    {
+      "entry_id": "costume_cortana_h4",
+      "status": "service_rejected_without_png",
+      "result_record": "work/wave15/root_generation_results.json::cortana_h4_reference_v01",
+      "service_moderation_categories": ["sexual"],
+      "reference_audit_retained": true
+    }
+  ],
+  "assigned_available_assets_reviewed": true
+}

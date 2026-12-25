@@ -1,0 +1,74 @@
+[
+  {
+    "id": "kelly_h5_reference_v01",
+    "entity_id": "kelly_h5",
+    "path": "assets/characters_wave15/kelly_h5_reference_v01.png",
+    "source_version": "Halo 5: Guardians — rendu promotionnel Kelly HERMES GEN2 (2015)",
+    "observed_facing": "front_three_quarter_toward_image_right",
+    "notes": [
+      "Kelly Halo 5 : armure HERMES GEN2 bleu-gris à liserés dorés, grande visière ambre, sous-combinaison noire et shotgun diagonal comparés au rendu promotionnel complet.",
+      "Corps et arme entiers ; marges gauche/haut/droite/bas de 17/12/14/16 px au seuil alpha > 16. Cadrage à élargir avant animation.",
+      "Référence de 540 × 1020 px : microdétails du fusil, usure et petits marquages réinterprétés ; absence de vues de dos. Un alpha résiduel de 1 au coin inférieur gauche reste conservé, sans nettoyage automatique."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:H5G-Render-Kelly.png",
+      "https://www.halopedia.org/images/b/b6/H5G-Render-Kelly.png?71a63",
+      "https://web.archive.org/web/20150629031730/https://www.halowaypoint.com/en-us/games/halo-5-guardians/xbox-one"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "whole_object_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "character_prompts.json::kelly_h5_reference_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V15 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "romeo_odst_reference_v01",
+    "entity_id": "romeo_odst",
+    "path": "assets/characters_wave15/romeo_odst_reference_v01.png",
+    "source_version": "Halo 3: ODST — rendu promotionnel Bungie (2009)",
+    "observed_facing": "front_three_quarter",
+    "notes": [
+      "Romeo casqué avec capteurs ronds sur le côté droit anatomique du front, plastron et épaulette gauche bleu-gris usés, SRS99D-S2 AM diagonal abaissé ; pose et équipement comparés au rendu promotionnel.",
+      "Cadrage insuffisant : sommet du casque au bord supérieur et bottes à 1 px du bord inférieur ; coude droit et canon proches des limites. Marges gauche/haut/droite/bas de 7/0/5/1 px au seuil alpha > 16.",
+      "Version historique à corriger, conservée pour comparaison. La V02 est préférée ; détails fins du fusil, marquages et usure restent réinterprétés."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:Halo3_ODST_Romeo.png",
+      "https://www.halopedia.org/images/4/48/Halo3_ODST_Romeo.png?78bb8",
+      "https://files.bungie.org/odst_assets/"
+    ],
+    "art_status": "needs_correction",
+    "preferred": false,
+    "full_body_visible": false,
+    "whole_object_visible": false,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "character_prompts.json::romeo_odst_reference_v01",
+    "implementation_status": "Pose fixe intégrée au catalogue V15 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "romeo_odst_reference_v02",
+    "entity_id": "romeo_odst",
+    "path": "assets/characters_wave15/romeo_odst_reference_v02.png",
+    "source_version": "Halo 3: ODST — rendu promotionnel Bungie (2009)",
+    "observed_facing": "front_three_quarter",
+    "notes": [
+      "Retouche de cadrage du candidat V01 réalisée par le générateur, avec le rendu promotionnel comme référence des extrémités. Orientation et équipement conservés, sans miroir.",
+      "Personnage et fusil entièrement cadrés : casque, coude droit anatomique, bottes, bipied et bouche du canon visibles. Marges gauche/haut/droite/bas de 69/93/61/74 px au seuil alpha > 16.",
+      "Plastron et épaulette gauche bleu-gris, capteurs ronds du casque et long fusil ODST préservés. Microgéométrie du fusil/bipied, marquages et traces d’usure réinterprétés ; vue fixe, aucune animation ni certification 1:1."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:Halo3_ODST_Romeo.png",
+      "https://www.halopedia.org/images/4/48/Halo3_ODST_Romeo.png?78bb8",
+      "https://files.bungie.org/odst_assets/"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "whole_object_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "character_prompts.json::romeo_odst_reference_v02",
+    "implementation_status": "Pose fixe intégrée au catalogue V15 ; animations et movesets encore à produire."
+  }
+]

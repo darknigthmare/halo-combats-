@@ -1,0 +1,94 @@
+[
+  {
+    "id": "gretchen_spartan_reference_v01",
+    "entity_id": "gretchen_spartan",
+    "status": "fulfilled",
+    "prompt_key": "root_prompts.json::gretchen_spartan_reference_v01",
+    "input_reference_paths": [
+      "/workspace/scratch/09ff880d5fad/reference-inspection/ENC-Gretchen.jpg"
+    ],
+    "output_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-74acf00c-3a99-4e43-b53f-21de067fef11.png",
+    "attempt": 1
+  },
+  {
+    "id": "karve_profile_reference_v01",
+    "entity_id": "event_karve",
+    "status": "fulfilled",
+    "prompt_key": "root_prompts.json::karve_profile_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/ENC-Karve.jpg"
+    ],
+    "output_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-ee4d102c-a71e-4655-86c4-017b28994618.png",
+    "attempt": 1
+  },
+  {
+    "id": "chief_h4_reference_v01",
+    "entity_id": "chief_h4_markvi",
+    "status": "rejected",
+    "prompt_key": "root_prompts.json::chief_h4_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/Halo_4_Master_Chief_front.png",
+      "/tmp/halo-v15-references/H4-MasterChief-Renders.jpg"
+    ],
+    "error_code": "moderation_blocked",
+    "moderation_stage": "output",
+    "moderation_categories": [
+      "other"
+    ],
+    "request_id": "39f2b5b0-7053-4bf5-97c1-1501e789e3b3",
+    "error": "Your request was rejected by the safety system.",
+    "attempt": 1,
+    "output_path": null
+  },
+  {
+    "id": "cortana_h4_reference_v01",
+    "entity_id": "costume_cortana_h4",
+    "status": "rejected",
+    "prompt_key": "root_prompts.json::cortana_h4_reference_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/H4-Cortana-FullBody.png"
+    ],
+    "error_code": "moderation_blocked",
+    "moderation_stage": "output",
+    "moderation_categories": [
+      "sexual"
+    ],
+    "request_id": "69c61c11-994c-4d45-8ec3-0db94068bf9f",
+    "error": "Your request was rejected by the safety system. safety_violations=[sexual].",
+    "attempt": 1,
+    "output_path": null
+  },
+  {
+    "id": "genesis_gateway_master_v01",
+    "entity_id": "st_genesis_h5",
+    "status": "fulfilled",
+    "prompt_key": "root_prompts.json::genesis_gateway_master_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/H5G_-_Genesis_summit.jpg"
+    ],
+    "output_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-cf7887a7-65b2-4c07-808c-b53027dbc74c.png",
+    "attempt": 1
+  },
+  {
+    "id": "sunaion_powerwalkways_master_v01",
+    "entity_id": "st_sunaion_h5",
+    "status": "fulfilled",
+    "prompt_key": "root_prompts.json::sunaion_powerwalkways_master_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/H5G_PK_BattleOfSunaionPower_Screenshot.jpg"
+    ],
+    "output_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-8b95b4ae-8a71-4f98-bdf0-d0e73842536e.png",
+    "attempt": 1
+  },
+  {
+    "id": "boneyard_junkyard_master_v01",
+    "entity_id": "st_boneyard_reach",
+    "status": "fulfilled",
+    "prompt_key": "root_prompts.json::boneyard_junkyard_master_v01",
+    "input_reference_paths": [
+      "/tmp/halo-v15-references/HR_Boneyard_Junkyard.png"
+    ],
+    "output_path": "/workspace/scratch/09ff880d5fad/generated_images/exec-3b3a0add-c178-4ecb-9ce8-e251e504648f.png",
+    "attempt": 1
+  }
+]

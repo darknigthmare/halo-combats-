@@ -1,0 +1,3352 @@
+{
+  "version": 1,
+  "method": "partition by original category, not semantic certification",
+  "counts": {
+    "groups": 70,
+    "occurrences": 264,
+    "partitions": 145
+  },
+  "rows": [
+    {
+      "key": "343guiltyspark",
+      "name": "343 Guilty Spark",
+      "partitions": [
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0006",
+              "name": "343 Guilty Spark",
+              "work_id": "ce",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0228",
+              "name": "343 Guilty Spark",
+              "work_id": "flood",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0309",
+              "name": "343 Guilty Spark",
+              "work_id": "silentium",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0374",
+              "name": "343 Guilty Spark",
+              "work_id": "smoke_shadow",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0376",
+              "name": "343 Guilty Spark",
+              "work_id": "renegades",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0382",
+              "name": "343 Guilty Spark",
+              "work_id": "point_light",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "infinity",
+      "name": "Infinity",
+      "partitions": [
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l1-0028",
+              "name": "Infinity",
+              "work_id": "ce",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0157",
+              "name": "Infinity",
+              "work_id": "h4",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Vaisseaux nommés",
+          "occurrences": [
+            {
+              "id": "audit-l3-0143",
+              "name": "Infinity",
+              "work_id": "h4",
+              "category": "Vaisseaux nommés",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l3-0151",
+              "name": "Infinity",
+              "work_id": "infinite",
+              "category": "Vaisseaux nommés",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "regret",
+      "name": "Regret",
+      "partitions": [
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0038",
+              "name": "Regret",
+              "work_id": "h2",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l2-0027",
+              "name": "Regret",
+              "work_id": "h5",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "highcharity",
+      "name": "High Charity",
+      "partitions": [
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0043",
+              "name": "High Charity",
+              "work_id": "h2",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Vaisseaux nommés",
+          "occurrences": [
+            {
+              "id": "audit-l3-0130",
+              "name": "High Charity",
+              "work_id": "h2",
+              "category": "Vaisseaux nommés",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l3-0136",
+              "name": "High Charity",
+              "work_id": "h3",
+              "category": "Vaisseaux nommés",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "ascension",
+      "name": "Ascension",
+      "partitions": [
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l1-0045",
+              "name": "Ascension",
+              "work_id": "h2",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0231",
+              "name": "Ascension",
+              "work_id": "hw2",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "colossus",
+      "name": "Colossus",
+      "partitions": [
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l1-0049",
+              "name": "Colossus",
+              "work_id": "h2",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Véhicules",
+          "occurrences": [
+            {
+              "id": "audit-l1-0528",
+              "name": "Colossus",
+              "work_id": "hw2",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "foundation",
+      "name": "Foundation",
+      "partitions": [
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l1-0050",
+              "name": "Foundation",
+              "work_id": "h2",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0200",
+              "name": "Foundation",
+              "work_id": "infinite",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "sanctuary",
+      "name": "Sanctuary",
+      "partitions": [
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l1-0059",
+              "name": "Sanctuary",
+              "work_id": "h2",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Lieux",
+          "occurrences": [
+            {
+              "id": "audit-l4-0328",
+              "name": "Sanctuary",
+              "work_id": "silver_s2",
+              "category": "Lieux",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "turf",
+      "name": "Turf",
+      "partitions": [
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l1-0060",
+              "name": "Turf",
+              "work_id": "h2",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0015",
+              "name": "Turf",
+              "work_id": "online",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "cortana",
+      "name": "Cortana",
+      "partitions": [
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0078",
+              "name": "Cortana",
+              "work_id": "h3",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0217",
+              "name": "Cortana",
+              "work_id": "flood",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0243",
+              "name": "Cortana",
+              "work_id": "first_strike",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0418",
+              "name": "Cortana",
+              "work_id": "silver_s1",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0434",
+              "name": "Cortana",
+              "work_id": "silver_s2",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0282",
+              "name": "Cortana",
+              "work_id": "epitaph",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0066",
+              "name": "Cortana",
+              "work_id": "legends_origins1",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l5-0071",
+              "name": "Cortana",
+              "work_id": "legends_origins2",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "orbital",
+      "name": "Orbital",
+      "partitions": [
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l1-0099",
+              "name": "Orbital",
+              "work_id": "h3",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l3-0054",
+              "name": "Orbital",
+              "work_id": "h4",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0047",
+              "name": "Orbital",
+              "work_id": "h5",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "longnightofsolace",
+      "name": "Long Night of Solace",
+      "partitions": [
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0128",
+              "name": "Long Night of Solace",
+              "work_id": "reach",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Vaisseaux nommés",
+          "occurrences": [
+            {
+              "id": "audit-l3-0140",
+              "name": "Long Night of Solace",
+              "work_id": "reach",
+              "category": "Vaisseaux nommés",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "spire",
+      "name": "Spire",
+      "partitions": [
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l1-0140",
+              "name": "Spire",
+              "work_id": "reach",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0205",
+              "name": "Spire",
+              "work_id": "infinite",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "blueteam",
+      "name": "Blue Team",
+      "partitions": [
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0185",
+              "name": "Blue Team",
+              "work_id": "h5",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0044",
+              "name": "Blue Team",
+              "work_id": "fall_reach_cov",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "repository",
+      "name": "Repository",
+      "partitions": [
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0210",
+              "name": "Repository",
+              "work_id": "infinite",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l4-0173",
+              "name": "Repository",
+              "work_id": "hw",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "scarab",
+      "name": "Scarab",
+      "partitions": [
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0220",
+              "name": "Scarab",
+              "work_id": "hw",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Véhicules",
+          "occurrences": [
+            {
+              "id": "audit-l1-0439",
+              "name": "Scarab",
+              "work_id": "h2",
+              "category": "Véhicules",
+              "status": "candidate_review"
+            },
+            {
+              "id": "audit-l1-0455",
+              "name": "Scarab",
+              "work_id": "h3",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0516",
+              "name": "Scarab",
+              "work_id": "hw",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0542",
+              "name": "Scarab",
+              "work_id": "hw2",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "beachhead",
+      "name": "Beachhead",
+      "partitions": [
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0226",
+              "name": "Beachhead",
+              "work_id": "hw",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Firefight",
+          "occurrences": [
+            {
+              "id": "audit-l4-0139",
+              "name": "Beachhead",
+              "work_id": "reach",
+              "category": "Firefight",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "reactor",
+      "name": "Reactor",
+      "partitions": [
+        {
+          "category": "Missions de campagne",
+          "occurrences": [
+            {
+              "id": "audit-l1-0227",
+              "name": "Reactor",
+              "work_id": "hw",
+              "category": "Missions de campagne",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0012",
+              "name": "Reactor",
+              "work_id": "online",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "hunter",
+      "name": "Hunter",
+      "partitions": [
+        {
+          "category": "Ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l1-0258",
+              "name": "Hunter",
+              "work_id": "ce",
+              "category": "Ennemis",
+              "status": "candidate_review"
+            },
+            {
+              "id": "audit-l1-0282",
+              "name": "Hunter",
+              "work_id": "h2",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0310",
+              "name": "Hunter",
+              "work_id": "h3",
+              "category": "Ennemis",
+              "status": "candidate_review"
+            },
+            {
+              "id": "audit-l1-0343",
+              "name": "Hunter",
+              "work_id": "reach",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0357",
+              "name": "Hunter",
+              "work_id": "h4",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0376",
+              "name": "Hunter",
+              "work_id": "h5",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0403",
+              "name": "Hunter",
+              "work_id": "infinite",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l4-0029",
+              "name": "Hunter",
+              "work_id": "h5",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages et ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l4-0198",
+              "name": "Hunter",
+              "work_id": "assault",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0207",
+              "name": "Hunter",
+              "work_id": "strike",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "floodinfectionform",
+      "name": "Flood Infection Form",
+      "partitions": [
+        {
+          "category": "Ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l1-0259",
+              "name": "Flood Infection Form",
+              "work_id": "ce",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0283",
+              "name": "Flood Infection Form",
+              "work_id": "h2",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0311",
+              "name": "Flood Infection Form",
+              "work_id": "h3",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages et ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l4-0199",
+              "name": "Flood Infection Form",
+              "work_id": "assault",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "floodcarrierform",
+      "name": "Flood Carrier Form",
+      "partitions": [
+        {
+          "category": "Ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l1-0260",
+              "name": "Flood Carrier Form",
+              "work_id": "ce",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0284",
+              "name": "Flood Carrier Form",
+              "work_id": "h2",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0312",
+              "name": "Flood Carrier Form",
+              "work_id": "h3",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages et ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l4-0201",
+              "name": "Flood Carrier Form",
+              "work_id": "assault",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "enforcer",
+      "name": "Enforcer",
+      "partitions": [
+        {
+          "category": "Ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l1-0290",
+              "name": "Enforcer",
+              "work_id": "h2",
+              "category": "Ennemis",
+              "status": "candidate_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l3-0043",
+              "name": "Enforcer",
+              "work_id": "h4",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "engineer",
+      "name": "Engineer",
+      "partitions": [
+        {
+          "category": "Ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l1-0344",
+              "name": "Engineer",
+              "work_id": "reach",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l3-0044",
+              "name": "Engineer",
+              "work_id": "h4",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "guta",
+      "name": "Gúta",
+      "partitions": [
+        {
+          "category": "Ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l1-0345",
+              "name": "Gúta",
+              "work_id": "reach",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Faune et créatures",
+          "occurrences": [
+            {
+              "id": "audit-l3-0185",
+              "name": "Gúta",
+              "work_id": "encyclopedia_2022",
+              "category": "Faune et créatures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "prometheanknight",
+      "name": "Promethean Knight",
+      "partitions": [
+        {
+          "category": "Ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l1-0358",
+              "name": "Promethean Knight",
+              "work_id": "h4",
+              "category": "Ennemis",
+              "status": "candidate_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages et ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l4-0208",
+              "name": "Promethean Knight",
+              "work_id": "strike",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "crawler",
+      "name": "Crawler",
+      "partitions": [
+        {
+          "category": "Ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l1-0362",
+              "name": "Crawler",
+              "work_id": "h4",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0382",
+              "name": "Crawler",
+              "work_id": "h5",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages et ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l4-0209",
+              "name": "Crawler",
+              "work_id": "strike",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "watcher",
+      "name": "Watcher",
+      "partitions": [
+        {
+          "category": "Ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l1-0365",
+              "name": "Watcher",
+              "work_id": "h4",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0384",
+              "name": "Watcher",
+              "work_id": "h5",
+              "category": "Ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages et ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l4-0210",
+              "name": "Watcher",
+              "work_id": "strike",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "pelican",
+      "name": "Pelican",
+      "partitions": [
+        {
+          "category": "Véhicules",
+          "occurrences": [
+            {
+              "id": "audit-l1-0428",
+              "name": "Pelican",
+              "work_id": "ce",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0438",
+              "name": "Pelican",
+              "work_id": "h2",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0453",
+              "name": "Pelican",
+              "work_id": "h3",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0463",
+              "name": "Pelican",
+              "work_id": "reach",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0480",
+              "name": "Pelican",
+              "work_id": "h4",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0500",
+              "name": "Pelican",
+              "work_id": "infinite",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0512",
+              "name": "Pelican",
+              "work_id": "hw",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0159",
+              "name": "Pelican",
+              "work_id": "h5",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0080",
+              "name": "Pelican",
+              "work_id": "landfall",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "warthog",
+      "name": "Warthog",
+      "partitions": [
+        {
+          "category": "Véhicules",
+          "occurrences": [
+            {
+              "id": "audit-l1-0429",
+              "name": "Warthog",
+              "work_id": "h2",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0440",
+              "name": "Warthog",
+              "work_id": "h3",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0456",
+              "name": "Warthog",
+              "work_id": "reach",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0473",
+              "name": "Warthog",
+              "work_id": "h4",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0488",
+              "name": "Warthog",
+              "work_id": "infinite",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0501",
+              "name": "Warthog",
+              "work_id": "hw",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0522",
+              "name": "Warthog",
+              "work_id": "hw2",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0146",
+              "name": "Warthog",
+              "work_id": "h5",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0079",
+              "name": "Warthog",
+              "work_id": "landfall",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "cyclops",
+      "name": "Cyclops",
+      "partitions": [
+        {
+          "category": "Véhicules",
+          "occurrences": [
+            {
+              "id": "audit-l1-0508",
+              "name": "Cyclops",
+              "work_id": "hw",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0527",
+              "name": "Cyclops",
+              "work_id": "hw2",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l4-0015",
+              "name": "Cyclops",
+              "work_id": "h5",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "fraggrenade",
+      "name": "Frag Grenade",
+      "partitions": [
+        {
+          "category": "Armes",
+          "occurrences": [
+            {
+              "id": "audit-l1-0556",
+              "name": "Frag Grenade",
+              "work_id": "ce",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0574",
+              "name": "Frag Grenade",
+              "work_id": "h2",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0598",
+              "name": "Frag Grenade",
+              "work_id": "h3",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0626",
+              "name": "Frag Grenade",
+              "work_id": "infinite",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0085",
+              "name": "Frag Grenade",
+              "work_id": "reach",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0113",
+              "name": "Frag Grenade",
+              "work_id": "h4",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0143",
+              "name": "Frag Grenade",
+              "work_id": "h5",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Projectiles et effets",
+          "occurrences": [
+            {
+              "id": "audit-l3-0228",
+              "name": "Frag grenade",
+              "work_id": "ce",
+              "category": "Projectiles et effets",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "plasmagrenade",
+      "name": "Plasma Grenade",
+      "partitions": [
+        {
+          "category": "Armes",
+          "occurrences": [
+            {
+              "id": "audit-l1-0557",
+              "name": "Plasma Grenade",
+              "work_id": "ce",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0575",
+              "name": "Plasma Grenade",
+              "work_id": "h2",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0599",
+              "name": "Plasma Grenade",
+              "work_id": "h3",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0627",
+              "name": "Plasma Grenade",
+              "work_id": "infinite",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0086",
+              "name": "Plasma Grenade",
+              "work_id": "reach",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0114",
+              "name": "Plasma Grenade",
+              "work_id": "h4",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0144",
+              "name": "Plasma Grenade",
+              "work_id": "h5",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Projectiles et effets",
+          "occurrences": [
+            {
+              "id": "audit-l3-0230",
+              "name": "Plasma grenade",
+              "work_id": "ce",
+              "category": "Projectiles et effets",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "sentinelbeam",
+      "name": "Sentinel Beam",
+      "partitions": [
+        {
+          "category": "Armes",
+          "occurrences": [
+            {
+              "id": "audit-l1-0573",
+              "name": "Sentinel Beam",
+              "work_id": "h2",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0596",
+              "name": "Sentinel Beam",
+              "work_id": "h3",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l1-0623",
+              "name": "Sentinel Beam",
+              "work_id": "infinite",
+              "category": "Armes",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Projectiles et effets",
+          "occurrences": [
+            {
+              "id": "audit-l3-0232",
+              "name": "Sentinel beam",
+              "work_id": "ce",
+              "category": "Projectiles et effets",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l3-0248",
+              "name": "Sentinel beam",
+              "work_id": "h2",
+              "category": "Projectiles et effets",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l3-0274",
+              "name": "Sentinel beam",
+              "work_id": "h3",
+              "category": "Projectiles et effets",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "breaker",
+      "name": "Breaker",
+      "partitions": [
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l2-0049",
+              "name": "Breaker",
+              "work_id": "infinite",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l4-0008",
+              "name": "Breaker",
+              "work_id": "h5",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "goblin",
+      "name": "Goblin",
+      "partitions": [
+        {
+          "category": "Véhicules",
+          "occurrences": [
+            {
+              "id": "audit-l2-0157",
+              "name": "Goblin",
+              "work_id": "h5",
+              "category": "Véhicules",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l4-0024",
+              "name": "Goblin",
+              "work_id": "h5",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "jamescutter",
+      "name": "James Cutter",
+      "partitions": [
+        {
+          "category": "Commandants",
+          "occurrences": [
+            {
+              "id": "audit-l2-0161",
+              "name": "James Cutter",
+              "work_id": "hw2",
+              "category": "Commandants",
+              "status": "candidate_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0058",
+              "name": "James Cutter",
+              "work_id": "genesis_comic",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "ellenanders",
+      "name": "Ellen Anders",
+      "partitions": [
+        {
+          "category": "Commandants",
+          "occurrences": [
+            {
+              "id": "audit-l2-0162",
+              "name": "Ellen Anders",
+              "work_id": "hw2",
+              "category": "Commandants",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0060",
+              "name": "Ellen Anders",
+              "work_id": "genesis_comic",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "atriox",
+      "name": "Atriox",
+      "partitions": [
+        {
+          "category": "Commandants",
+          "occurrences": [
+            {
+              "id": "audit-l2-0164",
+              "name": "Atriox",
+              "work_id": "hw2",
+              "category": "Commandants",
+              "status": "candidate_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0491",
+              "name": "Atriox",
+              "work_id": "rise_atriox",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0272",
+              "name": "Atriox",
+              "work_id": "shadows_reach",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0278",
+              "name": "Atriox",
+              "work_id": "outcasts",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [
+        {
+          "id": "atriox_hw2",
+          "work_id": "hw2",
+          "category": "character",
+          "has_visual": true
+        }
+      ],
+      "merge_allowed": false
+    },
+    {
+      "key": "decimus",
+      "name": "Decimus",
+      "partitions": [
+        {
+          "category": "Commandants",
+          "occurrences": [
+            {
+              "id": "audit-l2-0165",
+              "name": "Decimus",
+              "work_id": "hw2",
+              "category": "Commandants",
+              "status": "candidate_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0492",
+              "name": "Decimus",
+              "work_id": "rise_atriox",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [
+        {
+          "id": "decimus_hw2",
+          "work_id": "hw2",
+          "category": "character",
+          "has_visual": true
+        }
+      ],
+      "merge_allowed": false
+    },
+    {
+      "key": "averyjohnson",
+      "name": "Avery Johnson",
+      "partitions": [
+        {
+          "category": "Commandants",
+          "occurrences": [
+            {
+              "id": "audit-l2-0168",
+              "name": "Avery Johnson",
+              "work_id": "hw2",
+              "category": "Commandants",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0219",
+              "name": "Avery Johnson",
+              "work_id": "flood",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0238",
+              "name": "Avery Johnson",
+              "work_id": "first_strike",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0261",
+              "name": "Avery Johnson",
+              "work_id": "contact_harvest",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0253",
+              "name": "Avery Johnson",
+              "work_id": "silent_storm",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0306",
+              "name": "Avery Johnson",
+              "work_id": "graphic_novel",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [
+        {
+          "id": "johnson_h3",
+          "work_id": "h3",
+          "category": "character",
+          "has_visual": true
+        }
+      ],
+      "merge_allowed": false
+    },
+    {
+      "key": "pavium",
+      "name": "Pavium",
+      "partitions": [
+        {
+          "category": "Commandants",
+          "occurrences": [
+            {
+              "id": "audit-l2-0173",
+              "name": "Pavium",
+              "work_id": "hw2",
+              "category": "Commandants",
+              "status": "candidate_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0367",
+              "name": "Pavium",
+              "work_id": "divine_wind",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [
+        {
+          "id": "pavium_hw2",
+          "work_id": "hw2",
+          "category": "character",
+          "has_visual": true
+        }
+      ],
+      "merge_allowed": false
+    },
+    {
+      "key": "voridus",
+      "name": "Voridus",
+      "partitions": [
+        {
+          "category": "Commandants",
+          "occurrences": [
+            {
+              "id": "audit-l2-0174",
+              "name": "Voridus",
+              "work_id": "hw2",
+              "category": "Commandants",
+              "status": "candidate_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0368",
+              "name": "Voridus",
+              "work_id": "divine_wind",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [
+        {
+          "id": "voridus_hw2",
+          "work_id": "hw2",
+          "category": "character",
+          "has_visual": true
+        }
+      ],
+      "merge_allowed": false
+    },
+    {
+      "key": "marines",
+      "name": "Marines",
+      "partitions": [
+        {
+          "category": "Unités terrestres et aériennes",
+          "occurrences": [
+            {
+              "id": "audit-l2-0176",
+              "name": "Marines",
+              "work_id": "hw2",
+              "category": "Unités terrestres et aériennes",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0077",
+              "name": "Marines",
+              "work_id": "landfall",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "odst",
+      "name": "ODST",
+      "partitions": [
+        {
+          "category": "Unités terrestres et aériennes",
+          "occurrences": [
+            {
+              "id": "audit-l2-0178",
+              "name": "ODST",
+              "work_id": "hw2",
+              "category": "Unités terrestres et aériennes",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l3-0015",
+              "name": "ODST",
+              "work_id": "reach",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l3-0034",
+              "name": "ODST",
+              "work_id": "h3",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0076",
+              "name": "ODST",
+              "work_id": "landfall",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l5-0083",
+              "name": "ODST",
+              "work_id": "we_are_odst",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "john117",
+      "name": "John-117",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0197",
+              "name": "John-117",
+              "work_id": "fall_reach",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0216",
+              "name": "John-117",
+              "work_id": "flood",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0229",
+              "name": "John-117",
+              "work_id": "first_strike",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0405",
+              "name": "John-117",
+              "work_id": "silver_s1",
+              "category": "Personnages",
+              "status": "candidate_review"
+            },
+            {
+              "id": "audit-l2-0420",
+              "name": "John-117",
+              "work_id": "silver_s2",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0445",
+              "name": "John-117",
+              "work_id": "fud",
+              "category": "Personnages",
+              "status": "candidate_review"
+            },
+            {
+              "id": "audit-l2-0455",
+              "name": "John-117",
+              "work_id": "legends_package",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0469",
+              "name": "John-117",
+              "work_id": "legends_homecoming",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0485",
+              "name": "John-117",
+              "work_id": "escalation",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0249",
+              "name": "John-117",
+              "work_id": "silent_storm",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0258",
+              "name": "John-117",
+              "work_id": "oblivion",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0265",
+              "name": "John-117",
+              "work_id": "shadows_reach",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0293",
+              "name": "John-117",
+              "work_id": "uprising",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0297",
+              "name": "John-117",
+              "work_id": "collateral",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0305",
+              "name": "John-117",
+              "work_id": "graphic_novel",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0037",
+              "name": "John-117",
+              "work_id": "fall_reach_boot",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l5-0043",
+              "name": "John-117",
+              "work_id": "fall_reach_cov",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l5-0047",
+              "name": "John-117",
+              "work_id": "fall_reach_inv",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l5-0067",
+              "name": "John-117",
+              "work_id": "legends_origins1",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l5-0072",
+              "name": "John-117",
+              "work_id": "legends_origins2",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "kelly087",
+      "name": "Kelly-087",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0198",
+              "name": "Kelly-087",
+              "work_id": "fall_reach",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0230",
+              "name": "Kelly-087",
+              "work_id": "first_strike",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0257",
+              "name": "Kelly-087",
+              "work_id": "ghosts_onyx",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0343",
+              "name": "Kelly-087",
+              "work_id": "last_light",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0446",
+              "name": "Kelly-087",
+              "work_id": "fud",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0456",
+              "name": "Kelly-087",
+              "work_id": "legends_package",
+              "category": "Personnages",
+              "status": "candidate_review"
+            },
+            {
+              "id": "audit-l2-0487",
+              "name": "Kelly-087",
+              "work_id": "escalation",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0250",
+              "name": "Kelly-087",
+              "work_id": "silent_storm",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0259",
+              "name": "Kelly-087",
+              "work_id": "oblivion",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0266",
+              "name": "Kelly-087",
+              "work_id": "shadows_reach",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0298",
+              "name": "Kelly-087",
+              "work_id": "collateral",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0040",
+              "name": "Kelly-087",
+              "work_id": "fall_reach_boot",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [
+        {
+          "id": "kelly_h5",
+          "work_id": "h5",
+          "category": "character",
+          "has_visual": true
+        }
+      ],
+      "merge_allowed": false
+    },
+    {
+      "key": "samuel034",
+      "name": "Samuel-034",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0201",
+              "name": "Samuel-034",
+              "work_id": "fall_reach",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0041",
+              "name": "Samuel-034",
+              "work_id": "fall_reach_boot",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [
+        {
+          "id": "samuel_animated",
+          "work_id": "animated_reach",
+          "category": "character",
+          "has_visual": false
+        }
+      ],
+      "merge_allowed": false
+    },
+    {
+      "key": "catherinehalsey",
+      "name": "Catherine Halsey",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0202",
+              "name": "Catherine Halsey",
+              "work_id": "fall_reach",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0237",
+              "name": "Catherine Halsey",
+              "work_id": "first_strike",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0248",
+              "name": "Catherine Halsey",
+              "work_id": "ghosts_onyx",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0321",
+              "name": "Catherine Halsey",
+              "work_id": "glasslands",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0409",
+              "name": "Catherine Halsey",
+              "work_id": "silver_s1",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0424",
+              "name": "Catherine Halsey",
+              "work_id": "silver_s2",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0460",
+              "name": "Catherine Halsey",
+              "work_id": "legends_package",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0038",
+              "name": "Catherine Halsey",
+              "work_id": "fall_reach_boot",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l5-0049",
+              "name": "Catherine Halsey",
+              "work_id": "fall_reach_inv",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "jacobkeyes",
+      "name": "Jacob Keyes",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0203",
+              "name": "Jacob Keyes",
+              "work_id": "fall_reach",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0218",
+              "name": "Jacob Keyes",
+              "work_id": "flood",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0275",
+              "name": "Jacob Keyes",
+              "work_id": "cole_protocol",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0410",
+              "name": "Jacob Keyes",
+              "work_id": "silver_s1",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0425",
+              "name": "Jacob Keyes",
+              "work_id": "silver_s2",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0048",
+              "name": "Jacob Keyes",
+              "work_id": "fall_reach_inv",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [
+        {
+          "id": "jacob_keyes_ce",
+          "work_id": "ce",
+          "category": "character",
+          "has_visual": false
+        }
+      ],
+      "merge_allowed": false
+    },
+    {
+      "key": "franklinmendez",
+      "name": "Franklin Mendez",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0204",
+              "name": "Franklin Mendez",
+              "work_id": "fall_reach",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0247",
+              "name": "Franklin Mendez",
+              "work_id": "ghosts_onyx",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0039",
+              "name": "Franklin Mendez",
+              "work_id": "fall_reach_boot",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "chakas",
+      "name": "Chakas",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0288",
+              "name": "Chakas",
+              "work_id": "cryptum",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0293",
+              "name": "Chakas",
+              "work_id": "primordium",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0091",
+              "name": "Chakas",
+              "work_id": "rebirth",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "riser",
+      "name": "Riser",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0289",
+              "name": "Riser",
+              "work_id": "cryptum",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0294",
+              "name": "Riser",
+              "work_id": "primordium",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0092",
+              "name": "Riser",
+              "work_id": "rebirth",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "mendicantbias",
+      "name": "Mendicant Bias",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0291",
+              "name": "Mendicant Bias",
+              "work_id": "cryptum",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0297",
+              "name": "Mendicant Bias",
+              "work_id": "primordium",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0306",
+              "name": "Mendicant Bias",
+              "work_id": "silentium",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0094",
+              "name": "Mendicant Bias",
+              "work_id": "trial_mendicant",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "blackbox",
+      "name": "Black-Box",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0317",
+              "name": "Black-Box",
+              "work_id": "glasslands",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0328",
+              "name": "Black-Box",
+              "work_id": "thursday_war",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l2-0338",
+              "name": "Black-Box",
+              "work_id": "mortal_dictata",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0032",
+              "name": "Black-Box",
+              "work_id": "saints_testimony",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "iona",
+      "name": "Iona",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0474",
+              "name": "Iona",
+              "work_id": "blood_line",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0030",
+              "name": "Iona",
+              "work_id": "saints_testimony",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "sarahpalmer",
+      "name": "Sarah Palmer",
+      "partitions": [
+        {
+          "category": "Personnages",
+          "occurrences": [
+            {
+              "id": "audit-l2-0477",
+              "name": "Sarah Palmer",
+              "work_id": "escalation",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0289",
+              "name": "Sarah Palmer",
+              "work_id": "initiation",
+              "category": "Personnages",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Personnages et ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l4-0191",
+              "name": "Sarah Palmer",
+              "work_id": "assault",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [
+        {
+          "id": "palmer_h4",
+          "work_id": "h4",
+          "category": "character",
+          "has_visual": true
+        }
+      ],
+      "merge_allowed": false
+    },
+    {
+      "key": "markvb",
+      "name": "Mark V[B]",
+      "partitions": [
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l3-0001",
+              "name": "Mark V[B]",
+              "work_id": "reach",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Noyaux d’armure",
+          "occurrences": [
+            {
+              "id": "audit-l3-0075",
+              "name": "Mark V[B]",
+              "work_id": "infinite",
+              "category": "Noyaux d’armure",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "markiv",
+      "name": "Mark IV",
+      "partitions": [
+        {
+          "category": "Noyaux d’armure",
+          "occurrences": [
+            {
+              "id": "audit-l3-0076",
+              "name": "Mark IV",
+              "work_id": "infinite",
+              "category": "Noyaux d’armure",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l4-0036",
+              "name": "Mark IV",
+              "work_id": "h5",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "pillarofautumn",
+      "name": "Pillar of Autumn",
+      "partitions": [
+        {
+          "category": "Vaisseaux nommés",
+          "occurrences": [
+            {
+              "id": "audit-l3-0127",
+              "name": "Pillar of Autumn",
+              "work_id": "ce",
+              "category": "Vaisseaux nommés",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l3-0138",
+              "name": "Pillar of Autumn",
+              "work_id": "reach",
+              "category": "Vaisseaux nommés",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0051",
+              "name": "Pillar of Autumn",
+              "work_id": "fall_reach_inv",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "spiritoffire",
+      "name": "Spirit of Fire",
+      "partitions": [
+        {
+          "category": "Vaisseaux nommés",
+          "occurrences": [
+            {
+              "id": "audit-l3-0146",
+              "name": "Spirit of Fire",
+              "work_id": "hw",
+              "category": "Vaisseaux nommés",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l3-0149",
+              "name": "Spirit of Fire",
+              "work_id": "hw2",
+              "category": "Vaisseaux nommés",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0062",
+              "name": "Spirit of Fire",
+              "work_id": "genesis_comic",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "blindwolf",
+      "name": "Blind wolf",
+      "partitions": [
+        {
+          "category": "Faune et créatures",
+          "occurrences": [
+            {
+              "id": "audit-l3-0186",
+              "name": "Blind wolf",
+              "work_id": "encyclopedia_2022",
+              "category": "Faune et créatures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Digsite et prototypes à vérifier",
+          "occurrences": [
+            {
+              "id": "audit-l4-0333",
+              "name": "Blind Wolf",
+              "work_id": "ce",
+              "category": "Digsite et prototypes à vérifier",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "thornbeast",
+      "name": "Thorn beast",
+      "partitions": [
+        {
+          "category": "Faune et créatures",
+          "occurrences": [
+            {
+              "id": "audit-l3-0187",
+              "name": "Thorn beast",
+              "work_id": "encyclopedia_2022",
+              "category": "Faune et créatures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Digsite et prototypes à vérifier",
+          "occurrences": [
+            {
+              "id": "audit-l4-0334",
+              "name": "Thorn Beast",
+              "work_id": "ce",
+              "category": "Digsite et prototypes à vérifier",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "drinol",
+      "name": "Drinol",
+      "partitions": [
+        {
+          "category": "Faune et créatures",
+          "occurrences": [
+            {
+              "id": "audit-l3-0188",
+              "name": "Drinol",
+              "work_id": "encyclopedia_2022",
+              "category": "Faune et créatures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Digsite et prototypes à vérifier",
+          "occurrences": [
+            {
+              "id": "audit-l4-0335",
+              "name": "Drinol",
+              "work_id": "ce",
+              "category": "Digsite et prototypes à vérifier",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "helioskrill",
+      "name": "Helioskrill",
+      "partitions": [
+        {
+          "category": "Faune et créatures",
+          "occurrences": [
+            {
+              "id": "audit-l3-0189",
+              "name": "Helioskrill",
+              "work_id": "encyclopedia_2022",
+              "category": "Faune et créatures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Armures",
+          "occurrences": [
+            {
+              "id": "audit-l4-0026",
+              "name": "Helioskrill",
+              "work_id": "h5",
+              "category": "Armures",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "needlersupercombine",
+      "name": "Needler supercombine",
+      "partitions": [
+        {
+          "category": "Projectiles et effets",
+          "occurrences": [
+            {
+              "id": "audit-l3-0225",
+              "name": "Needler supercombine",
+              "work_id": "ce",
+              "category": "Projectiles et effets",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Projectiles et effets complémentaires",
+          "occurrences": [
+            {
+              "id": "audit-l3-0379",
+              "name": "Needler supercombine",
+              "work_id": "infinite",
+              "category": "Projectiles et effets complémentaires",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "installation04",
+      "name": "Installation 04",
+      "partitions": [
+        {
+          "category": "Firefight",
+          "occurrences": [
+            {
+              "id": "audit-l4-0148",
+              "name": "Installation 04",
+              "work_id": "reach",
+              "category": "Firefight",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Cartes multijoueur",
+          "occurrences": [
+            {
+              "id": "audit-l4-0162",
+              "name": "Installation 04",
+              "work_id": "cea",
+              "category": "Cartes multijoueur",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "Lieux",
+          "occurrences": [
+            {
+              "id": "audit-l4-0331",
+              "name": "Installation 04",
+              "work_id": "silver_s2",
+              "category": "Lieux",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "elite",
+      "name": "Elite",
+      "partitions": [
+        {
+          "category": "Personnages et ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l4-0194",
+              "name": "Elite",
+              "work_id": "assault",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0203",
+              "name": "Elite",
+              "work_id": "strike",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0019",
+              "name": "Elite",
+              "work_id": "recruit",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "grunt",
+      "name": "Grunt",
+      "partitions": [
+        {
+          "category": "Personnages et ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l4-0195",
+              "name": "Grunt",
+              "work_id": "assault",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0204",
+              "name": "Grunt",
+              "work_id": "strike",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0020",
+              "name": "Grunt",
+              "work_id": "recruit",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "brute",
+      "name": "Brute",
+      "partitions": [
+        {
+          "category": "Personnages et ennemis",
+          "occurrences": [
+            {
+              "id": "audit-l4-0197",
+              "name": "Brute",
+              "work_id": "assault",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            },
+            {
+              "id": "audit-l4-0206",
+              "name": "Brute",
+              "work_id": "strike",
+              "category": "Personnages et ennemis",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0084",
+              "name": "Brute",
+              "work_id": "we_are_odst",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    },
+    {
+      "key": "reach",
+      "name": "Reach",
+      "partitions": [
+        {
+          "category": "Lieux",
+          "occurrences": [
+            {
+              "id": "audit-l4-0326",
+              "name": "Reach",
+              "work_id": "silver_s2",
+              "category": "Lieux",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        },
+        {
+          "category": "unclassified_candidate",
+          "occurrences": [
+            {
+              "id": "audit-l5-0050",
+              "name": "Reach",
+              "work_id": "fall_reach_inv",
+              "category": "unclassified_candidate",
+              "status": "no_named_match_review"
+            }
+          ],
+          "decision": "retain_pending_semantic_review"
+        }
+      ],
+      "historical": [],
+      "merge_allowed": false
+    }
+  ]
+}

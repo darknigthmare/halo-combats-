@@ -1,0 +1,6362 @@
+{
+  "version": 1,
+  "counts": {
+    "Commandants": {
+      "total": 15,
+      "matched": 8,
+      "unmatched": 7
+    },
+    "Personnages": {
+      "total": 418,
+      "matched": 35,
+      "unmatched": 383
+    },
+    "Armures": {
+      "total": 149,
+      "matched": 0,
+      "unmatched": 149
+    },
+    "Noyaux d’armure": {
+      "total": 9,
+      "matched": 0,
+      "unmatched": 9
+    },
+    "Personnages et ennemis": {
+      "total": 20,
+      "matched": 1,
+      "unmatched": 19
+    }
+  },
+  "rows": [
+    {
+      "audit_id": "audit-l2-0161",
+      "name": "James Cutter",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [
+        {
+          "id": "costume_cutter_hw2",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0162",
+      "name": "Ellen Anders",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0163",
+      "name": "Isabel",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [
+        {
+          "id": "isabel_hw2",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0164",
+      "name": "Atriox",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [
+        {
+          "id": "atriox_hw2",
+          "assets": 2
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0165",
+      "name": "Decimus",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [
+        {
+          "id": "decimus_hw2",
+          "assets": 2
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0166",
+      "name": "Shipmaster Let 'Volir",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0167",
+      "name": "Morgan Kinsano",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0168",
+      "name": "Avery Johnson",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0169",
+      "name": "Jerome-092",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [
+        {
+          "id": "jerome_hw2",
+          "assets": 2
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0170",
+      "name": "The Arbiter Ripa 'Moramee",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0171",
+      "name": "Serina",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0172",
+      "name": "Yapyap",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0173",
+      "name": "Pavium",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [
+        {
+          "id": "pavium_hw2",
+          "assets": 1
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0174",
+      "name": "Voridus",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [
+        {
+          "id": "voridus_hw2",
+          "assets": 1
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0175",
+      "name": "Colony",
+      "work_id": "hw2",
+      "category": "Commandants",
+      "candidates": [
+        {
+          "id": "colony_single_body_hw2",
+          "assets": 1
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0197",
+      "name": "John-117",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0198",
+      "name": "Kelly-087",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0199",
+      "name": "Fred-104",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0200",
+      "name": "Linda-058",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0201",
+      "name": "Samuel-034",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0202",
+      "name": "Catherine Halsey",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0203",
+      "name": "Jacob Keyes",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0204",
+      "name": "Franklin Mendez",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0205",
+      "name": "Déjà",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0206",
+      "name": "James-005",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0207",
+      "name": "Joshua-029",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0208",
+      "name": "Grace-093",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0209",
+      "name": "Anton-044",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0210",
+      "name": "Li-008",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0211",
+      "name": "William-043",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0212",
+      "name": "Daisy-023",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0213",
+      "name": "Kurt-051",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0214",
+      "name": "Michael Stanforth",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0215",
+      "name": "Wallace Jenkins",
+      "work_id": "fall_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0216",
+      "name": "John-117",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0217",
+      "name": "Cortana",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0218",
+      "name": "Jacob Keyes",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0219",
+      "name": "Avery Johnson",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0220",
+      "name": "Wallace Jenkins",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0221",
+      "name": "Carol Rawley",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0222",
+      "name": "Melissa McKay",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0223",
+      "name": "Antonio Silva",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0224",
+      "name": "Zuka 'Zamamee",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0225",
+      "name": "Yayap",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0226",
+      "name": "Foehammer",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0227",
+      "name": "Marvin Mobuto",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0228",
+      "name": "343 Guilty Spark",
+      "work_id": "flood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0229",
+      "name": "John-117",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0230",
+      "name": "Kelly-087",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0231",
+      "name": "Fred-104",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0232",
+      "name": "Linda-058",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0233",
+      "name": "William-043",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0234",
+      "name": "Grace-093",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0235",
+      "name": "Anton-044",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0236",
+      "name": "Li-008",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0237",
+      "name": "Catherine Halsey",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0238",
+      "name": "Avery Johnson",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0239",
+      "name": "Elias Haverson",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0240",
+      "name": "Shiela Polaski",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0241",
+      "name": "Locklear",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0242",
+      "name": "Whitcomb",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0243",
+      "name": "Cortana",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0244",
+      "name": "Ascendant Justice AI",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0245",
+      "name": "Tartarus",
+      "work_id": "first_strike",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0246",
+      "name": "Kurt-051",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "kurt_spi",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0247",
+      "name": "Franklin Mendez",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0248",
+      "name": "Catherine Halsey",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0249",
+      "name": "Tom-B292",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0250",
+      "name": "Lucy-B091",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "lucy_b091",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0251",
+      "name": "Ash-G099",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0252",
+      "name": "Olivia-G291",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0253",
+      "name": "Mark-G313",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0254",
+      "name": "Dante-G188",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0255",
+      "name": "Holly-G003",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0256",
+      "name": "Fred-104",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0257",
+      "name": "Kelly-087",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0258",
+      "name": "Linda-058",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0259",
+      "name": "William-043",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0260",
+      "name": "Voro Nar 'Mantakree",
+      "work_id": "ghosts_onyx",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0261",
+      "name": "Avery Johnson",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0262",
+      "name": "Nolan Byrne",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0263",
+      "name": "Jilan al-Cygni",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0264",
+      "name": "Mack",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0265",
+      "name": "Sif",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0266",
+      "name": "Dadab",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0267",
+      "name": "Lighter Than Some",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0268",
+      "name": "Maccabeus",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0269",
+      "name": "Tartarus",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0270",
+      "name": "Chur'R-Yar",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0271",
+      "name": "Ord Casto",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0272",
+      "name": "Lod Mron",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0273",
+      "name": "Hod Rumnt",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0274",
+      "name": "Henry Gibson",
+      "work_id": "contact_harvest",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0275",
+      "name": "Jacob Keyes",
+      "work_id": "cole_protocol",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0276",
+      "name": "Jai-006",
+      "work_id": "cole_protocol",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "jai_gray_team",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0277",
+      "name": "Adriana-111",
+      "work_id": "cole_protocol",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "adriana_gray_team",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0278",
+      "name": "Michael-120",
+      "work_id": "cole_protocol",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0279",
+      "name": "Ignatio Delgado",
+      "work_id": "cole_protocol",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0280",
+      "name": "Diego Esquival",
+      "work_id": "cole_protocol",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0281",
+      "name": "Thel 'Vadamee",
+      "work_id": "cole_protocol",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0282",
+      "name": "Zhar",
+      "work_id": "cole_protocol",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0283",
+      "name": "Reth",
+      "work_id": "cole_protocol",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0284",
+      "name": "Peter Bonifacio",
+      "work_id": "cole_protocol",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0285",
+      "name": "Bornstellar Makes Eternal Lasting",
+      "work_id": "cryptum",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0286",
+      "name": "Ur-Didact",
+      "work_id": "cryptum",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0287",
+      "name": "Librarian",
+      "work_id": "cryptum",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0288",
+      "name": "Chakas",
+      "work_id": "cryptum",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0289",
+      "name": "Riser",
+      "work_id": "cryptum",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0290",
+      "name": "Faber",
+      "work_id": "cryptum",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0291",
+      "name": "Mendicant Bias",
+      "work_id": "cryptum",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0292",
+      "name": "The Primordial",
+      "work_id": "cryptum",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0293",
+      "name": "Chakas",
+      "work_id": "primordium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0294",
+      "name": "Riser",
+      "work_id": "primordium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0295",
+      "name": "Vinnevra",
+      "work_id": "primordium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0296",
+      "name": "Gamelpar",
+      "work_id": "primordium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0297",
+      "name": "Mendicant Bias",
+      "work_id": "primordium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0298",
+      "name": "The Primordial",
+      "work_id": "primordium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0299",
+      "name": "Forthencho",
+      "work_id": "primordium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0300",
+      "name": "Bornstellar",
+      "work_id": "primordium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0301",
+      "name": "Ur-Didact",
+      "work_id": "silentium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0302",
+      "name": "IsoDidact",
+      "work_id": "silentium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0303",
+      "name": "Librarian",
+      "work_id": "silentium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0304",
+      "name": "Catalog",
+      "work_id": "silentium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0305",
+      "name": "Faber",
+      "work_id": "silentium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0306",
+      "name": "Mendicant Bias",
+      "work_id": "silentium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0307",
+      "name": "Offensive Bias",
+      "work_id": "silentium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0308",
+      "name": "The Primordial",
+      "work_id": "silentium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0309",
+      "name": "343 Guilty Spark",
+      "work_id": "silentium",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0310",
+      "name": "Margaret Parangosky",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0311",
+      "name": "Serin Osman",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0312",
+      "name": "Naomi-010",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "naomi_kilo5",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0313",
+      "name": "Vaz Beloi",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0314",
+      "name": "Mal Geffen",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0315",
+      "name": "Lian Devereaux",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0316",
+      "name": "Phillips",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0317",
+      "name": "Black-Box",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0318",
+      "name": "Jul 'Mdama",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0319",
+      "name": "Raia 'Mdama",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0320",
+      "name": "Thel 'Vadam",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0321",
+      "name": "Catherine Halsey",
+      "work_id": "glasslands",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0322",
+      "name": "Serin Osman",
+      "work_id": "thursday_war",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0323",
+      "name": "Naomi-010",
+      "work_id": "thursday_war",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0324",
+      "name": "Vaz Beloi",
+      "work_id": "thursday_war",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0325",
+      "name": "Mal Geffen",
+      "work_id": "thursday_war",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0326",
+      "name": "Lian Devereaux",
+      "work_id": "thursday_war",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0327",
+      "name": "Evan Phillips",
+      "work_id": "thursday_war",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0328",
+      "name": "Black-Box",
+      "work_id": "thursday_war",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0329",
+      "name": "Jul 'Mdama",
+      "work_id": "thursday_war",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0330",
+      "name": "Avu Med 'Telcam",
+      "work_id": "thursday_war",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0331",
+      "name": "Thel 'Vadam",
+      "work_id": "thursday_war",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0332",
+      "name": "Serin Osman",
+      "work_id": "mortal_dictata",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0333",
+      "name": "Naomi-010",
+      "work_id": "mortal_dictata",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0334",
+      "name": "Vaz Beloi",
+      "work_id": "mortal_dictata",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0335",
+      "name": "Mal Geffen",
+      "work_id": "mortal_dictata",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0336",
+      "name": "Lian Devereaux",
+      "work_id": "mortal_dictata",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0337",
+      "name": "Evan Phillips",
+      "work_id": "mortal_dictata",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0338",
+      "name": "Black-Box",
+      "work_id": "mortal_dictata",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0339",
+      "name": "Staffan Sentzke",
+      "work_id": "mortal_dictata",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0340",
+      "name": "Chol Von",
+      "work_id": "mortal_dictata",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0341",
+      "name": "Veta Lopis",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "veta_lopis",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0342",
+      "name": "Fred-104",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0343",
+      "name": "Kelly-087",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0344",
+      "name": "Linda-058",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0345",
+      "name": "Ash-G099",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "ash_ferret",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0346",
+      "name": "Olivia-G291",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "olivia_g291",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0347",
+      "name": "Mark-G313",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "mark_ferret",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0348",
+      "name": "Castor",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0349",
+      "name": "Intrepid Eye",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0350",
+      "name": "Dokab",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0351",
+      "name": "Gadogai",
+      "work_id": "last_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0352",
+      "name": "Veta Lopis",
+      "work_id": "retribution",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0353",
+      "name": "Ash-G099",
+      "work_id": "retribution",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0354",
+      "name": "Olivia-G291",
+      "work_id": "retribution",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0355",
+      "name": "Mark-G313",
+      "work_id": "retribution",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0356",
+      "name": "Fred-104",
+      "work_id": "retribution",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0357",
+      "name": "Intrepid Eye",
+      "work_id": "retribution",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0358",
+      "name": "Castor",
+      "work_id": "retribution",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0359",
+      "name": "Gadogai",
+      "work_id": "retribution",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0360",
+      "name": "Veta Lopis",
+      "work_id": "divine_wind",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0361",
+      "name": "Ash-G099",
+      "work_id": "divine_wind",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0362",
+      "name": "Olivia-G291",
+      "work_id": "divine_wind",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0363",
+      "name": "Mark-G313",
+      "work_id": "divine_wind",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0364",
+      "name": "Castor",
+      "work_id": "divine_wind",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0365",
+      "name": "Gadogai",
+      "work_id": "divine_wind",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0366",
+      "name": "Intrepid Eye",
+      "work_id": "divine_wind",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0367",
+      "name": "Pavium",
+      "work_id": "divine_wind",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0368",
+      "name": "Voridus",
+      "work_id": "divine_wind",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0369",
+      "name": "Rion Forge",
+      "work_id": "smoke_shadow",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0370",
+      "name": "Cade",
+      "work_id": "smoke_shadow",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0371",
+      "name": "Lessa",
+      "work_id": "smoke_shadow",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0372",
+      "name": "Niko",
+      "work_id": "smoke_shadow",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0373",
+      "name": "Ram Chalva",
+      "work_id": "smoke_shadow",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0374",
+      "name": "343 Guilty Spark",
+      "work_id": "smoke_shadow",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0375",
+      "name": "Rion Forge",
+      "work_id": "renegades",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0376",
+      "name": "343 Guilty Spark",
+      "work_id": "renegades",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0377",
+      "name": "Lessa",
+      "work_id": "renegades",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0378",
+      "name": "Niko",
+      "work_id": "renegades",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0379",
+      "name": "Ram Chalva",
+      "work_id": "renegades",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0380",
+      "name": "Gek 'Lhar",
+      "work_id": "renegades",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0381",
+      "name": "Rion Forge",
+      "work_id": "point_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0382",
+      "name": "343 Guilty Spark",
+      "work_id": "point_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0383",
+      "name": "Lessa",
+      "work_id": "point_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0384",
+      "name": "Niko",
+      "work_id": "point_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0385",
+      "name": "Ram Chalva",
+      "work_id": "point_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0386",
+      "name": "Little Bit",
+      "work_id": "point_light",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0387",
+      "name": "Saskia Nazari",
+      "work_id": "battle_born",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0388",
+      "name": "Dorian Nguyen",
+      "work_id": "battle_born",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0389",
+      "name": "Evie Rousseau",
+      "work_id": "battle_born",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0390",
+      "name": "Victor Gallardo",
+      "work_id": "battle_born",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0391",
+      "name": "Owen-B096",
+      "work_id": "battle_born",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0392",
+      "name": "Saskia Nazari",
+      "work_id": "meridian_divide",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0393",
+      "name": "Dorian Nguyen",
+      "work_id": "meridian_divide",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0394",
+      "name": "Evie Rousseau",
+      "work_id": "meridian_divide",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0395",
+      "name": "Victor Gallardo",
+      "work_id": "meridian_divide",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0396",
+      "name": "Owen-B096",
+      "work_id": "meridian_divide",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0397",
+      "name": "Bonita Stone",
+      "work_id": "rubicon",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "bonita_stone",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0398",
+      "name": "Nina Kovan",
+      "work_id": "rubicon",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "nina_kovan",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0399",
+      "name": "Tomas Horvath",
+      "work_id": "rubicon",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0400",
+      "name": "Vedrana Makovich",
+      "work_id": "rubicon",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0401",
+      "name": "Bertold Vettel",
+      "work_id": "rubicon",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0402",
+      "name": "Lucas Browning",
+      "work_id": "rubicon",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0403",
+      "name": "Gorian",
+      "work_id": "rubicon",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0404",
+      "name": "Jega 'Rdomnai",
+      "work_id": "rubicon",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0405",
+      "name": "John-117",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "chief_silver",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0406",
+      "name": "Kai-125",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "kai_silver",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0407",
+      "name": "Riz-028",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "riz_silver",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0408",
+      "name": "Vannak-134",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "vannak_silver",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0409",
+      "name": "Catherine Halsey",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0410",
+      "name": "Jacob Keyes",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0411",
+      "name": "Miranda Keyes",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0412",
+      "name": "Margaret Parangosky",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0413",
+      "name": "Kwan Ha",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0414",
+      "name": "Soren-066",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0415",
+      "name": "Laera",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0416",
+      "name": "Kessler",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0417",
+      "name": "Makee",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "makee_silver",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0418",
+      "name": "Cortana",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0419",
+      "name": "Vinsher Grath",
+      "work_id": "silver_s1",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0420",
+      "name": "John-117",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0421",
+      "name": "Kai-125",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0422",
+      "name": "Riz-028",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0423",
+      "name": "Vannak-134",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0424",
+      "name": "Catherine Halsey",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0425",
+      "name": "Jacob Keyes",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0426",
+      "name": "Miranda Keyes",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0427",
+      "name": "Margaret Parangosky",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0428",
+      "name": "James Ackerson",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0429",
+      "name": "Kwan Ha",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0430",
+      "name": "Soren-066",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0431",
+      "name": "Laera",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0432",
+      "name": "Kessler",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0433",
+      "name": "Makee",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0434",
+      "name": "Cortana",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0435",
+      "name": "Var 'Gatanai",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0436",
+      "name": "Talia Perez",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0437",
+      "name": "Louis-036",
+      "work_id": "silver_s2",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0438",
+      "name": "Thomas Lasky",
+      "work_id": "fud",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "lasky_cadet_fud",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0439",
+      "name": "Chyler Silva",
+      "work_id": "fud",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "chyler_fud",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0440",
+      "name": "Michael Sullivan",
+      "work_id": "fud",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0441",
+      "name": "April Orenski",
+      "work_id": "fud",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0442",
+      "name": "Walter Vickers",
+      "work_id": "fud",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0443",
+      "name": "Junjie Chen",
+      "work_id": "fud",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0444",
+      "name": "Dimah Tchakova",
+      "work_id": "fud",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0445",
+      "name": "John-117",
+      "work_id": "fud",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "chief_fud_live",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0446",
+      "name": "Kelly-087",
+      "work_id": "fud",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0447",
+      "name": "Fred-104",
+      "work_id": "fud",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0448",
+      "name": "Jameson Locke",
+      "work_id": "nightfall",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0449",
+      "name": "Randall Aiken",
+      "work_id": "nightfall",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "randall_nightfall",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0450",
+      "name": "Talitha Macer",
+      "work_id": "nightfall",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "talitha_nightfall",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0451",
+      "name": "Gregory Aio Ramos",
+      "work_id": "nightfall",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0452",
+      "name": "Michael Horrigan",
+      "work_id": "nightfall",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0453",
+      "name": "Alistair Bov Estrin",
+      "work_id": "nightfall",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0454",
+      "name": "Samantha Wisner",
+      "work_id": "nightfall",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0455",
+      "name": "John-117",
+      "work_id": "legends_package",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0456",
+      "name": "Kelly-087",
+      "work_id": "legends_package",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "kelly_legends_package",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0457",
+      "name": "Fred-104",
+      "work_id": "legends_package",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "fred_legends_package",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0458",
+      "name": "Solomon-069",
+      "work_id": "legends_package",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "solomon_legends",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0459",
+      "name": "Arthur-079",
+      "work_id": "legends_package",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "arthur_legends",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0460",
+      "name": "Catherine Halsey",
+      "work_id": "legends_package",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0461",
+      "name": "Thel 'Vadamee",
+      "work_id": "legends_package",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0462",
+      "name": "Cal-141",
+      "work_id": "legends_babysitter",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "cal_legends",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0463",
+      "name": "O'Brien",
+      "work_id": "legends_babysitter",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0464",
+      "name": "Dutch",
+      "work_id": "legends_babysitter",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0465",
+      "name": "Cortez",
+      "work_id": "legends_babysitter",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0466",
+      "name": "Checkman",
+      "work_id": "legends_babysitter",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0467",
+      "name": "Daisy-023",
+      "work_id": "legends_homecoming",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "daisy_legends",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0468",
+      "name": "Ralph-103",
+      "work_id": "legends_homecoming",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0469",
+      "name": "John-117",
+      "work_id": "legends_homecoming",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0470",
+      "name": "Margaret-053",
+      "work_id": "blood_line",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "margaret_black_one",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0471",
+      "name": "Roma-143",
+      "work_id": "blood_line",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "roma_black_two",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0472",
+      "name": "Otto-031",
+      "work_id": "blood_line",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "otto_black_three",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0473",
+      "name": "Victor-101",
+      "work_id": "blood_line",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "victor_black_four",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0474",
+      "name": "Iona",
+      "work_id": "blood_line",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0475",
+      "name": "Reff 'Talamee",
+      "work_id": "blood_line",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0476",
+      "name": "Thon 'Talamee",
+      "work_id": "blood_line",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0477",
+      "name": "Sarah Palmer",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0478",
+      "name": "Thomas Lasky",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0479",
+      "name": "Thel 'Vadam",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0480",
+      "name": "Naiya Ray",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "naiya_ray",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0481",
+      "name": "Gabriel Thorne",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0482",
+      "name": "Jul 'Mdama",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0483",
+      "name": "Halsey",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0484",
+      "name": "Ur-Didact",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0485",
+      "name": "John-117",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0486",
+      "name": "Fred-104",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0487",
+      "name": "Kelly-087",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0488",
+      "name": "Linda-058",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0489",
+      "name": "Daniel Clayton",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0490",
+      "name": "Vata 'Gajat",
+      "work_id": "escalation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0491",
+      "name": "Atriox",
+      "work_id": "rise_atriox",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0492",
+      "name": "Decimus",
+      "work_id": "rise_atriox",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0493",
+      "name": "Let 'Volir",
+      "work_id": "rise_atriox",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0494",
+      "name": "Itho 'Hesiike",
+      "work_id": "rise_atriox",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0495",
+      "name": "Sig Raan",
+      "work_id": "rise_atriox",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0496",
+      "name": "Jovus",
+      "work_id": "rise_atriox",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0497",
+      "name": "Linda-058",
+      "work_id": "lone_wolf",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "linda_lonewolf",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0498",
+      "name": "Chen",
+      "work_id": "lone_wolf",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l2-0499",
+      "name": "Athos",
+      "work_id": "lone_wolf",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0001",
+      "name": "Mark V[B]",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0002",
+      "name": "Mark V",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0003",
+      "name": "Mark VI",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0004",
+      "name": "Air Assault",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0005",
+      "name": "EVA",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0006",
+      "name": "EOD",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0007",
+      "name": "CQB",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0008",
+      "name": "CQC",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0009",
+      "name": "Recon",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0010",
+      "name": "Scout",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0011",
+      "name": "Security",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0012",
+      "name": "Operator",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0013",
+      "name": "Pilot",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0014",
+      "name": "Military Police",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0015",
+      "name": "ODST",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0016",
+      "name": "GUNGNIR",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0017",
+      "name": "JFO",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0018",
+      "name": "HAZOP",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0019",
+      "name": "Commando",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0020",
+      "name": "Grenadier",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0021",
+      "name": "UA Multi-Threat",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0022",
+      "name": "FJ/PARA",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0023",
+      "name": "Collar/Breacher",
+      "work_id": "reach",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0024",
+      "name": "Mark VI",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0025",
+      "name": "Mark V",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0026",
+      "name": "CQB",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0027",
+      "name": "EVA",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0028",
+      "name": "EOD",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0029",
+      "name": "Hayabusa",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0030",
+      "name": "Recon",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0031",
+      "name": "Scout",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0032",
+      "name": "Security",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0033",
+      "name": "Rogue",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0034",
+      "name": "ODST",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0035",
+      "name": "Katana",
+      "work_id": "h3",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0036",
+      "name": "Recruit",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0037",
+      "name": "Warrior",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0038",
+      "name": "Air Assault",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0039",
+      "name": "Aviator",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0040",
+      "name": "CIO",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0041",
+      "name": "Commando",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0042",
+      "name": "Defender",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0043",
+      "name": "Enforcer",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0044",
+      "name": "Engineer",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0045",
+      "name": "EOD",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0046",
+      "name": "EVA",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0047",
+      "name": "Fotus",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0048",
+      "name": "GUNGNIR",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0049",
+      "name": "Hazop",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0050",
+      "name": "Infiltrator",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0051",
+      "name": "Interceptor",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0052",
+      "name": "Mark VI",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0053",
+      "name": "Oceanic",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0054",
+      "name": "Orbital",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0055",
+      "name": "Pathfinder",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0056",
+      "name": "Pioneer",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0057",
+      "name": "Protector",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0058",
+      "name": "Recon",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0059",
+      "name": "Rogue",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0060",
+      "name": "Scout",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0061",
+      "name": "Security",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0062",
+      "name": "Soldier",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0063",
+      "name": "Stalker",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0064",
+      "name": "Strider",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0065",
+      "name": "Tracker",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0066",
+      "name": "Vanguard",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0067",
+      "name": "Venator",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0068",
+      "name": "War Master",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0069",
+      "name": "Wetwork",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0070",
+      "name": "Operator",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0071",
+      "name": "Ranger",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0072",
+      "name": "Raider",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0073",
+      "name": "Scanner",
+      "work_id": "h4",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0074",
+      "name": "Mark VII",
+      "work_id": "infinite",
+      "category": "Noyaux d’armure",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0075",
+      "name": "Mark V[B]",
+      "work_id": "infinite",
+      "category": "Noyaux d’armure",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0076",
+      "name": "Mark IV",
+      "work_id": "infinite",
+      "category": "Noyaux d’armure",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0077",
+      "name": "RAKSHASA",
+      "work_id": "infinite",
+      "category": "Noyaux d’armure",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0078",
+      "name": "MIRAGE IIC",
+      "work_id": "infinite",
+      "category": "Noyaux d’armure",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0079",
+      "name": "HAZMAT",
+      "work_id": "infinite",
+      "category": "Noyaux d’armure",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0080",
+      "name": "YOROI",
+      "work_id": "infinite",
+      "category": "Noyaux d’armure",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0081",
+      "name": "EAGLESTRIKE",
+      "work_id": "infinite",
+      "category": "Noyaux d’armure",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l3-0082",
+      "name": "CHIMERA",
+      "work_id": "infinite",
+      "category": "Noyaux d’armure",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0001",
+      "name": "Achilles",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0002",
+      "name": "Air Assault",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0003",
+      "name": "Anubis",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0004",
+      "name": "Argus",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0005",
+      "name": "Athlon",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0006",
+      "name": "Aviator",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0007",
+      "name": "Bastion",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0008",
+      "name": "Breaker",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0009",
+      "name": "Buccaneer",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0010",
+      "name": "Centurion",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0011",
+      "name": "Cinder",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0012",
+      "name": "CIO",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0013",
+      "name": "Commando",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0014",
+      "name": "Copperhead",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0015",
+      "name": "Cyclops",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0016",
+      "name": "Deadeye",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0017",
+      "name": "Defender",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0018",
+      "name": "Dynast",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0019",
+      "name": "EOD",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0020",
+      "name": "EVA",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0021",
+      "name": "FENRIR",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0022",
+      "name": "FOTUS",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0023",
+      "name": "Freebooter",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0024",
+      "name": "Goblin",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0025",
+      "name": "GUNGNIR",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0026",
+      "name": "Helioskrill",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0027",
+      "name": "Hellcat",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0028",
+      "name": "Hermes",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0029",
+      "name": "Hunter",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0030",
+      "name": "Indomitable",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0031",
+      "name": "Interceptor",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0032",
+      "name": "Intruder",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0033",
+      "name": "Jumpmaster",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0034",
+      "name": "Kestrel",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0035",
+      "name": "Locus",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0036",
+      "name": "Mark IV",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0037",
+      "name": "Mark V Alpha",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0038",
+      "name": "Mark V Delta",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0039",
+      "name": "Mark VI",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0040",
+      "name": "Mark VI Gen1",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0041",
+      "name": "Maverick",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0042",
+      "name": "Noble",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0043",
+      "name": "Nomad",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0044",
+      "name": "Oceanic",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0045",
+      "name": "Olympia",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0046",
+      "name": "Operator",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0047",
+      "name": "Orbital",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0048",
+      "name": "Pathfinder",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0049",
+      "name": "Pilot",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0050",
+      "name": "Pioneer",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0051",
+      "name": "Protector",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0052",
+      "name": "Raider",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0053",
+      "name": "Ranger",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0054",
+      "name": "Recruit",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0055",
+      "name": "Recon",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0056",
+      "name": "Reaper",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0057",
+      "name": "Rogue",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0058",
+      "name": "Scanner",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0059",
+      "name": "Scout",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0060",
+      "name": "Seeker",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0061",
+      "name": "Shinobi",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0062",
+      "name": "Soldier",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0063",
+      "name": "Stalker",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0064",
+      "name": "Strider",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0065",
+      "name": "Teishin",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0066",
+      "name": "Tracker",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0067",
+      "name": "Tracer",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0068",
+      "name": "Valkyrie",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0069",
+      "name": "Vanguard",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0070",
+      "name": "Venator",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0071",
+      "name": "Venture",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0072",
+      "name": "Vigilant",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0073",
+      "name": "Viper",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0074",
+      "name": "War Master",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0075",
+      "name": "Warrior",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0076",
+      "name": "Wetwork",
+      "work_id": "h5",
+      "category": "Armures",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0191",
+      "name": "Sarah Palmer",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0192",
+      "name": "Edward Davis",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [
+        {
+          "id": "edward_davis_assault",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0193",
+      "name": "Merg Vol",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0194",
+      "name": "Elite",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0195",
+      "name": "Grunt",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0196",
+      "name": "Jackal",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0197",
+      "name": "Brute",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0198",
+      "name": "Hunter",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0199",
+      "name": "Flood Infection Form",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0200",
+      "name": "Flood Combat Form",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0201",
+      "name": "Flood Carrier Form",
+      "work_id": "assault",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0202",
+      "name": "Spartan-IV protagoniste",
+      "work_id": "strike",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0203",
+      "name": "Elite",
+      "work_id": "strike",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0204",
+      "name": "Grunt",
+      "work_id": "strike",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0205",
+      "name": "Jackal",
+      "work_id": "strike",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0206",
+      "name": "Brute",
+      "work_id": "strike",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0207",
+      "name": "Hunter",
+      "work_id": "strike",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0208",
+      "name": "Promethean Knight",
+      "work_id": "strike",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0209",
+      "name": "Crawler",
+      "work_id": "strike",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0210",
+      "name": "Watcher",
+      "work_id": "strike",
+      "category": "Personnages et ennemis",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0211",
+      "name": "Olympia Vale",
+      "work_id": "hunters_dark",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0212",
+      "name": "Luther Mann",
+      "work_id": "hunters_dark",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0213",
+      "name": "Henry Lamb",
+      "work_id": "hunters_dark",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0214",
+      "name": "Frank Kodiak",
+      "work_id": "hunters_dark",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0215",
+      "name": "Elias Holt",
+      "work_id": "hunters_dark",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0216",
+      "name": "N'tho 'Sraom",
+      "work_id": "hunters_dark",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0217",
+      "name": "Usze 'Taham",
+      "work_id": "hunters_dark",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0218",
+      "name": "000 Tragic Solitude",
+      "work_id": "hunters_dark",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0219",
+      "name": "Jai-006",
+      "work_id": "envoy",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0220",
+      "name": "Adriana-111",
+      "work_id": "envoy",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0221",
+      "name": "Michael-120",
+      "work_id": "envoy",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0222",
+      "name": "Melody Azikiwe",
+      "work_id": "envoy",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0223",
+      "name": "Rojka 'Kasaan",
+      "work_id": "envoy",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0224",
+      "name": "Hekabe",
+      "work_id": "envoy",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0225",
+      "name": "Glyke",
+      "work_id": "envoy",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0226",
+      "name": "Ussa 'Xellus",
+      "work_id": "broken_circle",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "ussa_xellus",
+          "assets": 0
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0227",
+      "name": "Sooln 'Xellus",
+      "work_id": "broken_circle",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0228",
+      "name": "Mken 'Scre'ah'ben",
+      "work_id": "broken_circle",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0229",
+      "name": "Vervum L'kosur",
+      "work_id": "broken_circle",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0230",
+      "name": "Trok 'Tanghil",
+      "work_id": "broken_circle",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0231",
+      "name": "Zo Resken",
+      "work_id": "broken_circle",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0232",
+      "name": "G'torik 'Klemmee",
+      "work_id": "broken_circle",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0233",
+      "name": "Edward Buck",
+      "work_id": "new_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0234",
+      "name": "Veronica Dare",
+      "work_id": "new_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0235",
+      "name": "Kojo Agu",
+      "work_id": "new_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0236",
+      "name": "Michael Crespo",
+      "work_id": "new_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0237",
+      "name": "Taylor Miles",
+      "work_id": "new_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0238",
+      "name": "Gretchen Ketola",
+      "work_id": "new_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0239",
+      "name": "Jun-A266",
+      "work_id": "new_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0240",
+      "name": "Rookie",
+      "work_id": "new_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0241",
+      "name": "Edward Buck",
+      "work_id": "bad_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0242",
+      "name": "Veronica Dare",
+      "work_id": "bad_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0243",
+      "name": "Kojo Agu",
+      "work_id": "bad_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0244",
+      "name": "Michael Crespo",
+      "work_id": "bad_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0245",
+      "name": "Taylor Miles",
+      "work_id": "bad_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0246",
+      "name": "Gretchen Ketola",
+      "work_id": "bad_blood",
+      "category": "Personnages",
+      "candidates": [
+        {
+          "id": "gretchen_spartan",
+          "assets": 1
+        }
+      ],
+      "status": "incarnation_review",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0247",
+      "name": "Alpha-Nine",
+      "work_id": "bad_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0248",
+      "name": "Leonidas",
+      "work_id": "bad_blood",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0249",
+      "name": "John-117",
+      "work_id": "silent_storm",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0250",
+      "name": "Kelly-087",
+      "work_id": "silent_storm",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0251",
+      "name": "Fred-104",
+      "work_id": "silent_storm",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0252",
+      "name": "Linda-058",
+      "work_id": "silent_storm",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0253",
+      "name": "Avery Johnson",
+      "work_id": "silent_storm",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0254",
+      "name": "Hector Nyeto",
+      "work_id": "silent_storm",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0255",
+      "name": "Halima Ascot",
+      "work_id": "silent_storm",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0256",
+      "name": "Nizat 'Kvarosee",
+      "work_id": "silent_storm",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0257",
+      "name": "Tel 'Szatulai",
+      "work_id": "silent_storm",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0258",
+      "name": "John-117",
+      "work_id": "oblivion",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0259",
+      "name": "Kelly-087",
+      "work_id": "oblivion",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0260",
+      "name": "Fred-104",
+      "work_id": "oblivion",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0261",
+      "name": "Linda-058",
+      "work_id": "oblivion",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0262",
+      "name": "Nizat 'Kvarosee",
+      "work_id": "oblivion",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0263",
+      "name": "Amalea Petrov",
+      "work_id": "oblivion",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0264",
+      "name": "Sasa",
+      "work_id": "oblivion",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0265",
+      "name": "John-117",
+      "work_id": "shadows_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0266",
+      "name": "Kelly-087",
+      "work_id": "shadows_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0267",
+      "name": "Fred-104",
+      "work_id": "shadows_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0268",
+      "name": "Linda-058",
+      "work_id": "shadows_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0269",
+      "name": "Escharum",
+      "work_id": "shadows_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0270",
+      "name": "Castor",
+      "work_id": "shadows_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0271",
+      "name": "Gadogai",
+      "work_id": "shadows_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0272",
+      "name": "Atriox",
+      "work_id": "shadows_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0273",
+      "name": "Bella Disztl",
+      "work_id": "shadows_reach",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0274",
+      "name": "Thel 'Vadam",
+      "work_id": "outcasts",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0275",
+      "name": "Olympia Vale",
+      "work_id": "outcasts",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0276",
+      "name": "Rosa Fuertes",
+      "work_id": "outcasts",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0277",
+      "name": "Gadogai",
+      "work_id": "outcasts",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0278",
+      "name": "Atriox",
+      "work_id": "outcasts",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0279",
+      "name": "Keely Iyuska",
+      "work_id": "outcasts",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0280",
+      "name": "Nizat 'Kvarosee",
+      "work_id": "outcasts",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0281",
+      "name": "Ur-Didact",
+      "work_id": "epitaph",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0282",
+      "name": "Cortana",
+      "work_id": "epitaph",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0283",
+      "name": "Warden Eternal",
+      "work_id": "epitaph",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0284",
+      "name": "Forthencho",
+      "work_id": "epitaph",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0285",
+      "name": "Librarian",
+      "work_id": "epitaph",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0286",
+      "name": "Haruspis",
+      "work_id": "epitaph",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0287",
+      "name": "Taylor Miles",
+      "work_id": "helljumper",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0288",
+      "name": "Kojo Agu",
+      "work_id": "helljumper",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0289",
+      "name": "Sarah Palmer",
+      "work_id": "initiation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0290",
+      "name": "Jun-A266",
+      "work_id": "initiation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0291",
+      "name": "Ilsa Zane",
+      "work_id": "initiation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0292",
+      "name": "Thomas Lasky",
+      "work_id": "initiation",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0293",
+      "name": "John-117",
+      "work_id": "uprising",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0294",
+      "name": "Ruwan Ackerson",
+      "work_id": "uprising",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0295",
+      "name": "Myras Tyla",
+      "work_id": "uprising",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0296",
+      "name": "James Ackerson",
+      "work_id": "uprising",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0297",
+      "name": "John-117",
+      "work_id": "collateral",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0298",
+      "name": "Kelly-087",
+      "work_id": "collateral",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0299",
+      "name": "Fred-104",
+      "work_id": "collateral",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0300",
+      "name": "Linda-058",
+      "work_id": "collateral",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0301",
+      "name": "Rtas 'Vadumee",
+      "work_id": "graphic_novel",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0302",
+      "name": "Bero 'Kusovai",
+      "work_id": "graphic_novel",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0303",
+      "name": "Kusovai",
+      "work_id": "graphic_novel",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0304",
+      "name": "Maria-062",
+      "work_id": "graphic_novel",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0305",
+      "name": "John-117",
+      "work_id": "graphic_novel",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0306",
+      "name": "Avery Johnson",
+      "work_id": "graphic_novel",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0307",
+      "name": "Rebecca",
+      "work_id": "mona_lisa",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0308",
+      "name": "John Smith",
+      "work_id": "mona_lisa",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0309",
+      "name": "Henry",
+      "work_id": "mona_lisa",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0310",
+      "name": "Lopez",
+      "work_id": "mona_lisa",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0311",
+      "name": "Benti",
+      "work_id": "mona_lisa",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0312",
+      "name": "MacGraw",
+      "work_id": "mona_lisa",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0313",
+      "name": "Clarence",
+      "work_id": "mona_lisa",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0314",
+      "name": "Ngoc Benti",
+      "work_id": "mona_lisa",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0315",
+      "name": "Jonah-B283",
+      "work_id": "headhunter",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0316",
+      "name": "Roland-B210",
+      "work_id": "headhunter",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0317",
+      "name": "Michael Baird",
+      "work_id": "midlothian",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0318",
+      "name": "Mo Ye",
+      "work_id": "midlothian",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0319",
+      "name": "Unnamed Sangheili Shipmaster",
+      "work_id": "the_return",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0320",
+      "name": "Benjamin Giraud",
+      "work_id": "hunt_truth",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0321",
+      "name": "Maya Sankar",
+      "work_id": "hunt_truth",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0322",
+      "name": "Mshak Moradi",
+      "work_id": "hunt_truth",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0323",
+      "name": "Ray Kurzig",
+      "work_id": "hunt_truth",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0324",
+      "name": "Petra Janecek",
+      "work_id": "hunt_truth",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    },
+    {
+      "audit_id": "audit-l4-0325",
+      "name": "Anthony Petrosky",
+      "work_id": "hunt_truth",
+      "category": "Personnages",
+      "candidates": [],
+      "status": "unresolved",
+      "source_status": "not_checked",
+      "visual_status": "unverified"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "version": 13,
+  "checkedAt": "2026-12-14T10:12:37.605Z",
+  "scope": "DOM event contract with real native Canvas rasterization; no browser, CSS/layout or mobile device verification",
+  "success": true,
+  "checks": [
+    {
+      "name": "application initializes against every declared HTML control",
+      "passed": true
+    },
+    {
+      "name": "all local PNG bindings decode with real image bytes",
+      "passed": true
+    },
+    {
+      "name": "fire button invokes a damaging M9 trajectory and updates HUD text",
+      "passed": true
+    },
+    {
+      "name": "pause control freezes all rule state and displays the paused overlay",
+      "passed": true
+    },
+    {
+      "name": "resume control resolves the existing attached plasma grenade",
+      "passed": true
+    },
+    {
+      "name": "equipment card selection, real Needler hits and counter display agree",
+      "passed": true
+    },
+    {
+      "name": "reload control updates the actual magazine from a finite reserve",
+      "passed": true
+    },
+    {
+      "name": "target selector resets the round and excludes nonliving needle stacks",
+      "passed": true
+    },
+    {
+      "name": "cover toggle changes the real collision geometry",
+      "passed": true
+    },
+    {
+      "name": "numbered keyboard selection dispatches the same equipment state",
+      "passed": true
+    },
+    {
+      "name": "all raster sprites are drawn complete, with positive dimensions and without clipping or mirrors",
+      "passed": true
+    },
+    {
+      "name": "new Dynamo card loads its V13 sprite and its real field causes spaced damage",
+      "passed": true
+    },
+    {
+      "name": "Dynamo user flow ends its field without additional delayed damage",
+      "passed": true
+    }
+  ],
+  "count": 13,
+  "drawCalls": 90,
+  "files": {
+    "prototype/projectiles_v13/rules.js": "17b4b61303c44de2a90c6c6521802661a11dce339c58caaa766d409e5cdee6f9",
+    "prototype/projectiles_v13/assets.js": "a00e4bd501301e9fe80e9a104eaca724b4be6eb74b27a4d80c285f077a9840ee",
+    "prototype/projectiles_v13/app.js": "3242f578b973773c5ba894cc9e1b3a0b8dae6573f5d68e3bb4436c3ebf019790"
+  }
+}

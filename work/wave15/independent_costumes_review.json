@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-14",
+  "reviewer": "halo_reference_audit",
+  "scope": "Independent final visual review of the two additional V15 costumes against their inspected source images and published variant labels.",
+  "references_record": "work/wave15/additional_costume_reference_audit.json",
+  "asset_records_reviewed": "work/wave15/additional_costume_asset_records.json",
+  "certification_1_to_1": false,
+  "structural_corrections_required": [],
+  "reviews": [
+    {
+      "entry_id": "johnson_ce",
+      "asset": "assets/costumes_wave15/johnson_ce_reference_v01.png",
+      "sha256": "eba9ef90a65eea3ee3fac6815dcef4e997f36750f39cecfaa1fac5c8c9d96146",
+      "size": [839, 1875],
+      "mode": "RGBA",
+      "alpha_extrema": [0, 255],
+      "alpha_nonzero_bbox": [0, 28, 833, 1875],
+      "reference_images_inspected": [
+        "/tmp/halo-v15-costume-references/johnson_ce.png",
+        "/tmp/halo-v15-costume-references/johnson_ce_closeup_preview.png"
+      ],
+      "reference_urls": [
+        "https://www.halopedia.org/File:HaloCE-SgtAveryJohnson.png",
+        "https://www.halopedia.org/images/7/7b/HaloCE-SgtAveryJohnson.png?bcfe8",
+        "https://www.halopedia.org/File:HTMCC-HCE_Johnson_CloseUp.png",
+        "https://halo.wiki.gallery/images/thumb/c/ca/HTMCC-HCE_Johnson_CloseUp.png/800px-HTMCC-HCE_Johnson_CloseUp.png?20260827122928"
+      ],
+      "reference_provenance": "Community screenshots of Halo: Combat Evolved classic graphics, including an explicitly identified MCC classic close-up; not an official press kit. Full-body source metadata is incomplete and its resolution is only 272 x 608.",
+      "source_variant": "Halo: Combat Evolved classic graphics, with MCC classic close-up used for cap, face and rifle details.",
+      "decision": "coherent_static_costume_candidate_with_reservations",
+      "checks": {
+        "soft_ce_cap_not_anniversary_helmet": true,
+        "classic_fatigues_and_vest_preserved": true,
+        "moustached_face_consistent_with_closeup": true,
+        "rifle_and_standing_pose_consistent": true,
+        "whole_cap_body_hands_rifle_and_feet_visible": true,
+        "no_structural_regeneration_required": true
+      },
+      "observations": [
+        "Casquette souple grise à insigne, sans casque Anniversary ni pièces Halo 2/3.",
+        "Treillis gris-vert, gilet clair à sangles sombres, moustache, bottes et MA5B levé cohérents avec les captures.",
+        "Le gros plan classique explique la pose du visage, de la casquette et du fusil reproduite dans le résultat."
+      ],
+      "reservations": [
+        "Insigne, microtextures et surfaces masquées restent reconstruits à partir de références de résolution limitée.",
+        "Acceptation comme candidate statique cohérente, sans certification 1:1 ni validation d'animation."
+      ]
+    },
+    {
+      "entry_id": "chimera_firewall",
+      "asset": "assets/costumes_wave15/chimera_firewall_reference_v01.png",
+      "sha256": "90e95f8694d9b7477cfc1b916639eaa71b9c7a1fcb8aed1afb8bd1b896363d3d",
+      "size": [1024, 1536],
+      "mode": "RGBA",
+      "alpha_extrema": [0, 254],
+      "alpha_nonzero_bbox": [19, 23, 994, 1536],
+      "reference_original": "/tmp/halo-v15-costume-references/chimera_armor_hall.png",
+      "reference_original_dimensions": [3840, 2160],
+      "reference_inspection_view": "/tmp/halo-v15-costume-references/chimera_inspection.png",
+      "inspection_method": "Inspected the existing scaled viewport capture of the unmodified official Armor Hall screenshot because the original image exceeded tool display limits. Compared the generated PNG directly. No source or generated image bytes were edited for this review.",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/13604235246356-Halo-Infinite-Season-3-Echoes-Within-Patch-Notes",
+        "https://support.halowaypoint.com/hc/article_attachments/13634234439060",
+        "https://www.halowaypoint.com/news/canon-fodder-system-shocks"
+      ],
+      "source_variant": "Exact central CHIMERA mannequin configuration pictured in the official Halo Infinite Season 3 Armor Hall screenshot; not a claim about all default options or all CHIMERA configurations.",
+      "decision": "coherent_static_costume_candidate_with_reservations",
+      "checks": {
+        "central_chimera_mannequin_only": true,
+        "pale_plates_dark_synthetic_body_and_magenta_accents_preserved": true,
+        "yellow_orange_visor_and_patterned_shoulders_preserved": true,
+        "empty_lowered_hands_and_three_quarter_pose_preserved": true,
+        "no_parts_from_bulky_right_hand_suit": true,
+        "not_based_on_cropped_alternate_pk01_promo": true,
+        "whole_helmet_fingers_and_feet_visible": true,
+        "no_structural_regeneration_required": true
+      },
+      "transparency_spot_checks": [
+        {"xy": [100, 500], "rgba": [1, 0, 0, 0]},
+        {"xy": [200, 300], "rgba": [9, 9, 10, 0]},
+        {"xy": [450, 20], "rgba": [101, 101, 98, 0]},
+        {"xy": [850, 800], "rgba": [19, 19, 19, 0]},
+        {"xy": [600, 1525], "rgba": [48, 50, 52, 0]}
+      ],
+      "transparency_observation": "The gray glow visible when previewing stored RGB is under zero alpha at five independently measured background points. It does not justify a structural regeneration or automatic pixel editing.",
+      "continuity_validation": {
+        "baseline_entry_continuity": "core_simulation_frame",
+        "baseline_file_checked": "data/universe_catalog_v14.json",
+        "new_asset_record_preserves_distinction": true,
+        "official_article_read": "https://www.halowaypoint.com/news/canon-fodder-system-shocks",
+        "meaning": "Precipice's framing and the occurrence of its simulations are canonical; the events inside the marked simulations must not be presented as events that actually occurred in the primary chronology.",
+        "final_catalogue_build": "Root owns final V15 data integration. This review verifies the baseline label and new input record wording, not a future build."
+      },
+      "reservations": [
+        "The official screenshot locks the visible configuration, but does not enumerate every cosmetic option name.",
+        "Fine cable paths, engravings and hidden surfaces remain reconstructed; no 1:1 certification.",
+        "Acceptation comme candidate statique cohérente, sans validation d'animation."
+      ]
+    }
+  ]
+}

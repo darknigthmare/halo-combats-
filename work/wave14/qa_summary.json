@@ -1,0 +1,170 @@
+{
+  "version": 14,
+  "date": "2026-12-14",
+  "result": "passed",
+  "baseline_commit": "288024afeb509be39692d033d6ec0df62c296f0f",
+  "counts": {
+    "entries": 256,
+    "legacy_entries": 256,
+    "new_entries": 0,
+    "titles": 112,
+    "titles_with_entries": 50,
+    "by_category": {
+      "boss": 34,
+      "character": 128,
+      "costume": 24,
+      "projectile": 19,
+      "stage": 46,
+      "vfx": 5
+    },
+    "new_by_category": {},
+    "coverage_by_category": {
+      "boss": {
+        "entries": 34,
+        "illustrated": 22,
+        "missing": 12
+      },
+      "character": {
+        "entries": 128,
+        "illustrated": 60,
+        "missing": 68
+      },
+      "costume": {
+        "entries": 24,
+        "illustrated": 5,
+        "missing": 19
+      },
+      "projectile": {
+        "entries": 19,
+        "illustrated": 6,
+        "missing": 13
+      },
+      "stage": {
+        "entries": 46,
+        "illustrated": 12,
+        "missing": 34
+      },
+      "vfx": {
+        "entries": 5,
+        "illustrated": 0,
+        "missing": 5
+      }
+    },
+    "unique_png_assets": 137,
+    "legacy_png_assets": 123,
+    "new_png_assets": 14,
+    "new_png_by_category": {
+      "character": 6,
+      "costume": 4,
+      "stage": 4
+    },
+    "illustrated_entries": 105,
+    "missing_images": 151,
+    "missing_images_before": 163,
+    "newly_illustrated_entries": 12,
+    "enriched_existing_entries": 0,
+    "corrected_existing_entries": 0,
+    "generation_calls": 19,
+    "generation_successes": 14,
+    "generation_rejections": 5,
+    "certified_1_to_1_assets": 0,
+    "new_animation_clips": 0,
+    "independent_parallax_layers": 0,
+    "original_expansion_counted_separately": true
+  },
+  "checks": {
+    "node": {
+      "passed": 7,
+      "failed": 0,
+      "receipt": "prototype/qa_v14/catalog_node_results.tap"
+    },
+    "simulated_dom": {
+      "passed": 11,
+      "failed": 0,
+      "receipt": "prototype/qa_v14/catalog_dom_results.json"
+    },
+    "chromium_http": {
+      "passed": 59,
+      "failed": 0,
+      "receipt": "work/wave14/browser/report.json"
+    },
+    "chromium_file_offline": {
+      "passed": 20,
+      "failed": 0,
+      "receipt": "work/wave14/browser/offline_report.json"
+    },
+    "final_capture_readiness": {
+      "passed": 4,
+      "failed": 0,
+      "receipt": "work/wave14/browser/capture_report.json"
+    },
+    "historical_png_sha256": {
+      "preserved": 123,
+      "all_passed": true,
+      "receipt": "work/wave14/reconciliation.json"
+    }
+  },
+  "browser": {
+    "name": "Chromium",
+    "version": "158.0.8127.0",
+    "headless": true,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "physical_device_test": false,
+    "screenshots": 14,
+    "receipt": "work/wave14/browser/summary.json"
+  },
+  "verified_final_browser_inputs": [
+    {
+      "path": "data/universe_catalog_v14.json",
+      "sha256": "13e29fb271a07d0e013066faf697de897493dd4d00408c87918e95e8f7e65101"
+    },
+    {
+      "path": "prototype/universe_v14/catalog.js",
+      "sha256": "e1c8dc77a878447ded7b298ad81d456a353e00b5a0067269b47a0631a51ee5d3"
+    },
+    {
+      "path": "prototype/universe_v14/app.js",
+      "sha256": "84c31fb1e1290fdcd15eae81a5795cfbd198eef7cba71ddcb42e935258486c50"
+    },
+    {
+      "path": "prototype/halo_universe_v14.html",
+      "sha256": "043405d96287b7ada6fb72a1f8446a776eab532a984ac74989b167a7157c35a9"
+    },
+    {
+      "path": "index.html",
+      "sha256": "968c3dd52ea5acd784e39b7e320c0a0d71397e453dce5905f1c35300d02f392d"
+    }
+  ],
+  "independent_reviews": [
+    "work/wave14/independent_characters_review.json",
+    "work/wave14/independent_followup_review.json",
+    "work/wave14/independent_lasky_review.json",
+    "work/wave14/independent_stages_review.json"
+  ],
+  "root_visual_review": [
+    "work/wave14/browser/catalog-latest-desktop.png",
+    "work/wave14/browser/detail-cairo-mobile.png"
+  ],
+  "fixes_verified": [
+    "Selected asset status updates for Ethan V02 -> V01 -> V02",
+    "Lasky obsolete no-image note replaced while retaining proposed/unimplemented gameplay status",
+    "V13 navigation points to current V14 catalogue"
+  ],
+  "limitations": [
+    "New character/costume images are static catalogue candidates, not animated fighters.",
+    "Four stage masters are flattened RGB images without separate parallax layers or playable collisions.",
+    "No new image has global 1:1 certification.",
+    "Browser checks cover the tested pages and actions, not physical devices or complete game acceptance.",
+    "V13 gameplay test receipts are historical and were not rerun or counted as V14 checks."
+  ],
+  "archive_note": "Browser reports and scripts are byte-identical copies of the execution records. Absolute paths inside them name the original execution environment; their archived files are colocated under work/wave14/browser."
+}

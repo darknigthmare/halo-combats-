@@ -1,0 +1,64 @@
+[
+  {
+    "path": "assets/costumes_wave15/johnson_ce_reference_v01.png",
+    "width": 839,
+    "height": 1875,
+    "mode": "RGBA",
+    "sha256": "eba9ef90a65eea3ee3fac6815dcef4e997f36750f39cecfaa1fac5c8c9d96146",
+    "bytes": 1150125,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "alpha_zero_pixels": 890587,
+    "alpha_bbox_threshold16": [
+      82,
+      55,
+      732,
+      1842
+    ],
+    "margins_threshold16": {
+      "left": 82,
+      "top": 55,
+      "right": 107,
+      "bottom": 33
+    },
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "path": "assets/costumes_wave15/chimera_firewall_reference_v01.png",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "sha256": "90e95f8694d9b7477cfc1b916639eaa71b9c7a1fcb8aed1afb8bd1b896363d3d",
+    "bytes": 1901056,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "alpha_zero_pixels": 1094687,
+    "alpha_bbox_threshold16": [
+      247,
+      51,
+      788,
+      1503
+    ],
+    "margins_threshold16": {
+      "left": 247,
+      "top": 51,
+      "right": 236,
+      "bottom": 33
+    },
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

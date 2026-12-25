@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "scope": "paths 25–36; header only",
+  "results": [
+    {
+      "path": "assets/characters_wave14/victor_ramos_raven_static_v01.png",
+      "git_blob_sha": "a37f7806eb4981179fd17bd942c256d6db7d1a75",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 980,
+      "height": 1605,
+      "declared_width": 980,
+      "declared_height": 1605,
+      "bit_depth": 8,
+      "color_type": 6,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/costumes_wave15/johnson_ce_reference_v01.png",
+      "git_blob_sha": "6eb07d54b1a0ada9223daf445d0c7580105d3910",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 839,
+      "height": 1875,
+      "declared_width": 839,
+      "declared_height": 1875,
+      "bit_depth": 8,
+      "color_type": 6,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/costumes_wave15/chimera_firewall_reference_v01.png",
+      "git_blob_sha": "d72ac52d9223ad91f3f00bf184a61aa3e686eaca",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 1024,
+      "height": 1536,
+      "declared_width": 1024,
+      "declared_height": 1536,
+      "bit_depth": 8,
+      "color_type": 6,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+      "git_blob_sha": "d42ee7a843779e78a747032be3b5033439dd04a7",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 803,
+      "height": 1959,
+      "declared_width": 803,
+      "declared_height": 1959,
+      "bit_depth": 8,
+      "color_type": 6,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/costumes_wave14/arbiter_h2a_blur_static_v01.png",
+      "git_blob_sha": "12475fffe5bdcbd254ac9d5809ea857b2bb0a2d6",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 1024,
+      "height": 1536,
+      "declared_width": 1024,
+      "declared_height": 1536,
+      "bit_depth": 8,
+      "color_type": 6,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+      "git_blob_sha": "a3e37df98501fedcd6f721b8e80586f1308f3f2c",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 1024,
+      "height": 1536,
+      "declared_width": 1024,
+      "declared_height": 1536,
+      "bit_depth": 8,
+      "color_type": 6,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+      "error": "UNKNOWN: Error code: UNKNOWN; Error: Action failed"
+    },
+    {
+      "path": "assets/stages_wave15/genesis_gateway_master_v01.png",
+      "git_blob_sha": "9d45a9519e8b9c200b5ab699510c58ea02ecf669",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 1672,
+      "height": 941,
+      "declared_width": 1672,
+      "declared_height": 941,
+      "bit_depth": 8,
+      "color_type": 2,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/stages_wave14/library_ce_master_v01.png",
+      "git_blob_sha": "537c3878b4097c3df3d04019760caa96abe7f6d7",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 1672,
+      "height": 941,
+      "declared_width": 1672,
+      "declared_height": 941,
+      "bit_depth": 8,
+      "color_type": 2,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/stages_wave16/meridian_station_h5_reference_v01.png",
+      "git_blob_sha": "1adaa77b2edb295da6535d9fcafe4cdf8164bd79",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 1672,
+      "height": 941,
+      "declared_width": 1672,
+      "declared_height": 941,
+      "bit_depth": 8,
+      "color_type": 2,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/stages_wave16/silent_auditorium_intact_reference_v01.png",
+      "git_blob_sha": "ef74a2b18e91653eab2d4e648f00f432e684969b",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 1672,
+      "height": 941,
+      "declared_width": 1672,
+      "declared_height": 941,
+      "bit_depth": 8,
+      "color_type": 2,
+      "lfs_pointer": false
+    },
+    {
+      "path": "assets/stages_wave13/truth_hangar_ce_master_v01.png",
+      "git_blob_sha": "a2966d0f8e875d1017a75acf38d97522097aec5e",
+      "png_signature": true,
+      "ihdr": true,
+      "width": 1672,
+      "height": 941,
+      "declared_width": 1672,
+      "declared_height": 941,
+      "bit_depth": 8,
+      "color_type": 2,
+      "lfs_pointer": false
+    }
+  ]
+}

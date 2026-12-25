@@ -1,0 +1,977 @@
+{
+  "version": 1,
+  "counts": {
+    "boss": 10,
+    "costume": 17,
+    "stage": 27,
+    "vfx": 5,
+    "projectile": 13
+  },
+  "rows": [
+    {
+      "id": "boss_abaddon",
+      "name": "Abaddon",
+      "work": "Halo: Fractures",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza"
+      ],
+      "visual_lock": "Art officiel disponible ; une rencontre 2D constitue une adaptation non canonique.",
+      "required_evidence": "whole subject, scale, weak points and encounter reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "boss_thanolekgolo",
+      "name": "Essaim Thanolekgolo",
+      "work": "Halo: Nightfall",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-of-protocols-and-prisons",
+        "https://www.halopedia.org/Halo:_Nightfall"
+      ],
+      "visual_lock": "Préserver le comportement d’essaim ; toute silhouette fixe n’est qu’un état animé.",
+      "required_evidence": "whole subject, scale, weak points and encounter reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "boss_helioskrill",
+      "name": "Helioskrill — animal",
+      "work": "Halo Encyclopedia (2022)",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-encyclopedia-extravaganza"
+      ],
+      "visual_lock": "L’animal illustré est distinct de l’armure MJOLNIR HELIOSKRILL.",
+      "required_evidence": "whole subject, scale, weak points and encounter reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "boss_johnson_green",
+      "name": "Johnson — Green Machine",
+      "work": "Halo Wars 2",
+      "category": "boss",
+      "reference_urls": [
+        "https://news.xbox.com/en-us/2017/05/24/sgt-johnson-fights-halo-wars-2-xbox-one-windows-10/"
+      ],
+      "visual_lock": "MARK I[J] de HW2 ; ne pas annoncer Johnson ressuscité dans le canon.",
+      "required_evidence": "whole subject, scale, weak points and encounter reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "boss_kinsano_cyclops",
+      "name": "Kinsano — Flame Cyclops",
+      "work": "Halo Wars 2",
+      "category": "boss",
+      "reference_urls": [
+        "https://news.xbox.com/en-us/2017/03/20/kinsano-brings-heat-halo-wars-2-xbox-one-windows-10-today/",
+        "https://www.halopedia.org/Halo_Wars_2",
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Machine et pilote liés ; le statut de boss est une proposition Halo Combats.",
+      "required_evidence": "whole subject, scale, weak points and encounter reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "boss_scarab_banished_hw2",
+      "name": "Scarab paria — Halo Wars 2",
+      "work": "Halo Wars 2",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-give-em-lore",
+        "https://www.halopedia.org/Halo_Wars_2"
+      ],
+      "visual_lock": "Garder la variante Banished et ses modules, sans mélange Infinite.",
+      "required_evidence": "whole subject, scale, weak points and encounter reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "boss_scarab_ftr",
+      "name": "Scarab — Fireteam Raven",
+      "work": "Halo: Fireteam Raven",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/thats-so-raven"
+      ],
+      "visual_lock": "Incarnation Raven à comparer au modèle Halo 3 ; mutualisation seulement après comparaison.",
+      "required_evidence": "whole subject, scale, weak points and encounter reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "boss_scarab_h2_protos",
+      "name": "Scarab — incarnation Halo 2",
+      "work": "Halo 2",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-give-em-lore",
+        "https://www.halopedia.org/Campaign"
+      ],
+      "visual_lock": "Modèle Halo 2 distinct du Deutoros Halo 3 ; aucune simple recoloration.",
+      "required_evidence": "whole subject, scale, weak points and encounter reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "boss_super_scarab_hw",
+      "name": "Super Scarab",
+      "work": "Halo Wars",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-give-em-lore",
+        "https://www.halopedia.org/Halo_Wars"
+      ],
+      "visual_lock": "Verrouiller le Super Scarab de la campagne Halo Wars.",
+      "required_evidence": "whole subject, scale, weak points and encounter reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "boss_vulture_hw",
+      "name": "Vulture — Halo Wars",
+      "work": "Halo Wars",
+      "category": "boss",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo_Wars"
+      ],
+      "visual_lock": "Choisir Halo Wars 2009 ; vue et armements de la variante à documenter.",
+      "required_evidence": "whole subject, scale, weak points and encounter reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "costume_cortana_h3",
+      "name": "Cortana — Halo 3",
+      "work": "Halo 3",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Modèle Halo 3 indépendant de CE, Anniversary et Halo 4 ; même identité Cortana.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "costume_cortana_h4",
+      "name": "Cortana — Halo 4",
+      "work": "Halo 4",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/womens-history-month-2024"
+      ],
+      "visual_lock": "Conserver le visage et la géométrie Halo 4 ; ne pas synthétiser les trois modèles.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "eaglestrike_entrenched",
+      "name": "EAGLESTRIKE — configuration Entrenched de base",
+      "work": "Halo Infinite — Fracture: Entrenched",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/fracture-entrenched-event"
+      ],
+      "visual_lock": "Configuration cosmétique anonyme d’univers alternatif.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "fred_legends_package",
+      "name": "Fred-104 — The Package",
+      "work": "Halo Legends — The Package",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "visual_lock": "Préserver le design et les armes visibles dans The Package.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "costume_cutter_hw2",
+      "name": "James Cutter — Halo Wars 2",
+      "work": "Halo Wars 2",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-fireside"
+      ],
+      "visual_lock": "Variante liée au même Cutter ; utiliser les cinématiques Halo Wars 2.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "chief_campaign_evolved",
+      "name": "John-117 — Campaign Evolved",
+      "work": "Halo: Campaign Evolved",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-campaign-evolved-out-now"
+      ],
+      "visual_lock": "Remake publié : verrouiller son modèle et son style de base distincts de CE/CEA.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "chief_fud_live",
+      "name": "John-117 — Forward Unto Dawn",
+      "work": "Halo 4: Forward Unto Dawn",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo_4:_Forward_Unto_Dawn",
+        "https://www.halowaypoint.com/news/silver-debrief-a-new-beginning"
+      ],
+      "visual_lock": "S’appuyer sur le costume filmé ; ne pas déduire toutes ses pièces de son époque narrative.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "chief_h2_classic",
+      "name": "John-117 — Halo 2 classique",
+      "work": "Halo 2",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "visual_lock": "Verrouiller sur le modèle 2004, sans pièces de H2A.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "chief_h4_markvi",
+      "name": "John-117 — Halo 4",
+      "work": "Halo 4",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "visual_lock": "Verrouiller l’armure Halo 4, sans mélange avec GEN3 Infinite.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "chief_h5_markvi",
+      "name": "John-117 — Halo 5",
+      "work": "Halo 5: Guardians",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "visual_lock": "Vérifier la version Halo 5 séparément du modèle Halo 4.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "costume_chief_ce_mark_v",
+      "name": "John-117 — Mark V CE classique",
+      "work": "Halo: Combat Evolved",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "visual_lock": "Version historique déjà évoquée dans fighters.json ; formaliser une fiche visuelle propre.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "chief_h3_markvi",
+      "name": "John-117 — Mark VI Halo 3",
+      "work": "Halo 3",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "visual_lock": "Variante déjà évoquée dans fighters.json ; ne pas la compter comme nouveau personnage.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "chief_silver",
+      "name": "John-117 — série TV",
+      "work": "Halo — Television Series, Season One",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/silver-debrief-a-new-beginning"
+      ],
+      "visual_lock": "La version Silver appartient à une continuité indépendante.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "kelly_legends_package",
+      "name": "Kelly-087 — The Package",
+      "work": "Halo Legends — The Package",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "visual_lock": "Employer le modèle CGI de The Package ; garder séparé le modèle HERMES Halo 5.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "linda_lonewolf",
+      "name": "Linda-058 — Lone Wolf",
+      "work": "Halo: Lone Wolf",
+      "category": "costume",
+      "reference_urls": [
+        "https://digital.darkhorse.com/books/63b48e0c77784d12a5d6567009cdf7d7/halo-lone-wolf-1"
+      ],
+      "visual_lock": "Sélectionner un numéro et des vues concordantes ; éviter le mélange de styles de couverture.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "arbiter_h2_classic",
+      "name": "Thel ’Vadam — Arbiter Halo 2 classique",
+      "work": "Halo 2",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "visual_lock": "Version 2004 séparée du harnais Halo 3 existant.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "yoroi_tenrai",
+      "name": "YOROI — configuration Tenrai de base",
+      "work": "Halo Infinite — Fracture: Tenrai",
+      "category": "costume",
+      "reference_urls": [
+        "https://www.halowaypoint.com/en-us/news/fracture-tenrai-event-launch"
+      ],
+      "visual_lock": "Configuration cosmétique anonyme ; ce n’est pas un personnage canonique nommé.",
+      "required_evidence": "full body matching incarnation, asymmetries and equipment",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_algolis_legends",
+      "name": "Algolis — site de Prototype",
+      "work": "Halo Legends — Prototype",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Prototype"
+      ],
+      "visual_lock": "Cadre de l’épisode ; machines et bâtiments à documenter.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_alpha_base_raven",
+      "name": "Alpha Base",
+      "work": "Halo: Fireteam Raven",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/thats-so-raven"
+      ],
+      "visual_lock": "Prendre une référence Raven pour le visuel, The Flood pour le contexte complémentaire.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_alpha_shard",
+      "name": "Alpha Shard",
+      "work": "Halo: Nightfall",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-high-value-histories"
+      ],
+      "visual_lock": "Roche, lumière et horizon à relever dans Nightfall.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_arcadia_hw",
+      "name": "Arcadia — zone urbaine",
+      "work": "Halo Wars",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/en-us/news/canon-fodder-local-units",
+        "https://www.halopedia.org/Halo_Wars"
+      ],
+      "visual_lock": "Choisir une mission et un quartier plutôt qu’une ville composite.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_corbulo_fud",
+      "name": "Corbulo Academy",
+      "work": "Halo 4: Forward Unto Dawn",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/halo-4-tenth-anniversary"
+      ],
+      "visual_lock": "Photogrammes de la cour / entraînement à sélectionner avant reconstruction.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_draetheus_assault",
+      "name": "Draetheus V — zone d’évacuation",
+      "work": "Halo: Spartan Assault",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Spartan_Assault"
+      ],
+      "visual_lock": "Verrouiller une mission ; l’aire de combat 2D sera une adaptation originale.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_etran_hw",
+      "name": "Etran Harborage — intérieur du monde bouclier",
+      "work": "Halo Wars",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/en-us/news/canon-fodder-local-units",
+        "https://www.halopedia.org/Halo_Wars"
+      ],
+      "visual_lock": "Choisir un lieu de la campagne et la source d’éclairage correspondante.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_gamma_strike",
+      "name": "Gamma Halo — complexe de l’artefact",
+      "work": "Halo: Spartan Strike",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Spartan_Strike"
+      ],
+      "visual_lock": "Conserver le design Spartan Strike ; préciser le cadre de simulation.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_harvest_hw",
+      "name": "Harvest — site forerunner",
+      "work": "Halo Wars",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/en-us/news/canon-fodder-local-units",
+        "https://www.halopedia.org/Halo_Wars"
+      ],
+      "visual_lock": "Employer l’état visuel Halo Wars 2009, pas une vue générique de colonie.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_heian_legends",
+      "name": "Heian — ruines de The Babysitter",
+      "work": "Halo Legends — The Babysitter",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Archive:Halo_Waypoint/2009_to_2014/Universe/Halo_Legends"
+      ],
+      "visual_lock": "Conserver la direction artistique de l’épisode plutôt qu’un décor Infinite.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_mantle_h4",
+      "name": "Mantle’s Approach — coursive du final",
+      "work": "Halo 4",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Mantle%27s_Approach"
+      ],
+      "visual_lock": "Choisir une section précise de Midnight ; vaisseau entier non nécessaire au plan de combat.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_paxopolis",
+      "name": "Paxopolis — Onyx",
+      "work": "Halo: Legacy of Onyx",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/official-halo-book-guide",
+        "https://www.halopedia.org/Paxopolis"
+      ],
+      "visual_lock": "Lieu textuellement établi ; géométrie précise non certifiée, reconstruction à signaler.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_sanghelios_camp_h5",
+      "name": "Sanghelios — campement de l’Arbiter",
+      "work": "Halo 5: Guardians",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "visual_lock": "Distinguer le campement des passerelles de Sunaion déjà listées.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_sedra_nightfall",
+      "name": "Sedra — rue coloniale",
+      "work": "Halo: Nightfall",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo:_Nightfall"
+      ],
+      "visual_lock": "Lieu de Nightfall, sans architecture empruntée à Reach.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_spirit_hangar_hw2",
+      "name": "Spirit of Fire — hangar",
+      "work": "Halo Wars 2",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Halo_Wars_2"
+      ],
+      "visual_lock": "Sélectionner des images concordantes du hangar ; ne pas reprendre le Pillar of Autumn.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_ivanoff_h4",
+      "name": "Station Ivanoff — salle du Compositeur",
+      "work": "Halo 4",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Ivanoff_Station"
+      ],
+      "visual_lock": "Scène du niveau Composer ; acquérir vues des accès et de l’échelle.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_spire_infinite",
+      "name": "Zeta Halo — flèche de reconstruction",
+      "work": "Halo Infinite",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halopedia.org/Campaign"
+      ],
+      "visual_lock": "Une flèche précise ; architecture Infinite exclusivement.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_requiem_h4",
+      "name": "Antichambre de Requiem",
+      "work": "Halo 4",
+      "category": "stage",
+      "reference_urls": [],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_ark_hw2",
+      "name": "Avant poste de l’Arche",
+      "work": "Halo Wars 2",
+      "category": "stage",
+      "reference_urls": [],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_ark_h3",
+      "name": "Cartographe de l’Arche",
+      "work": "Halo 3",
+      "category": "stage",
+      "reference_urls": [],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_high_charity_h2",
+      "name": "Grand hall de Grande Bonté",
+      "work": "Halo 2",
+      "category": "stage",
+      "reference_urls": [],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_cortana_h3",
+      "name": "Grande Bonté infectée",
+      "work": "Halo 3",
+      "category": "stage",
+      "reference_urls": [],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_autumn_ce",
+      "name": "Hangar du Pillar of Autumn",
+      "work": "Halo: Combat Evolved",
+      "category": "stage",
+      "reference_urls": [],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_reckoning_infinite",
+      "name": "Maison du Jugement",
+      "work": "Halo Infinite",
+      "category": "stage",
+      "reference_urls": [
+        "https://www.halowaypoint.com/news/canon-fodder-fiction-festivities"
+      ],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_zeta_infinite",
+      "name": "Plateau fracturé de Zeta Halo",
+      "work": "Halo Infinite",
+      "category": "stage",
+      "reference_urls": [],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_delta_halo_h2",
+      "name": "Ruines de Delta Halo",
+      "work": "Halo 2",
+      "category": "stage",
+      "reference_urls": [],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "st_new_alex_reach",
+      "name": "Toit de Nouvelle Alexandrie",
+      "work": "Halo: Reach",
+      "category": "stage",
+      "reference_urls": [],
+      "visual_lock": "Conserver l’incarnation exacte indiquée et ses asymétries ; ne pas mélanger les versions.",
+      "required_evidence": "matching location captures, camera and layer separation",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "vfx_needler_supercombine_infinite",
+      "name": "Supercombine du Needler",
+      "work": "Halo Infinite",
+      "category": "vfx",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Explosion cristalline magenta ; événements de dégâts et pixels distincts, pas de réutilisation d’un autre opus.",
+      "required_evidence": "matching effect sequence, timing and transparency",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_plasma_pistol_bolt_infinite",
+      "name": "Pistolet à plasma · tir normal",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Petite décharge verte Infinite, capture de départ/vol/impact à documenter.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_plasma_pistol_overcharge_infinite",
+      "name": "Pistolet à plasma · surcharge",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Orbe vert de surcharge Infinite ; comportement EMP fixé au profil CU32 (30 avril 2024), distinct du lancement.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_pulse_carbine_infinite",
+      "name": "Carabine à impulsion · décharge",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Une décharge de carabine Infinite ; les rafales sont des entités répétées, pas une planche collée.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_ravager_bolt_infinite",
+      "name": "Ravageur · décharge",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Plasma rouge du Ravageur Infinite ; matière et silhouette à verrouiller sur captures.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_ravager_charged_infinite",
+      "name": "Ravageur · charge",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Projectile chargé rouge distinct des tirs normaux ; ne pas confondre avec un canon à combustible.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "vfx_ravager_pool_infinite",
+      "name": "Ravageur · nappe de plasma",
+      "work": "Halo Infinite",
+      "category": "vfx",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Nappe rouge au sol ; raccord au sol réel, sans volume flottant ni décor inclus.",
+      "required_evidence": "matching effect sequence, timing and transparency",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_cindershot_infinite",
+      "name": "Calcineur · orbe",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Lumière solide Infinite ; séparer orbe, traînée et détonation.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_heatwave_infinite",
+      "name": "Vague de chaleur · particule",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Une particule orange de lumière solide ; six entités dans le patron de tir, sans aplat à six projectiles.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_hydra_infinite",
+      "name": "Hydra · micromissile",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Missile physique Infinite entier ; moteur et traînée à produire séparément.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_spnkr_infinite",
+      "name": "SPNKr · roquette",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Roquette Infinite et proportions à documenter ; aucune arme entière dans le sprite de projectile.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_disruptor_infinite",
+      "name": "Disrupteur · décharge",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Décharge électrique Infinite ; aspect exact à confirmer avec captures de gameplay.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "vfx_shock_rifle_infinite",
+      "name": "Fusil électrique · décharge",
+      "work": "Halo Infinite",
+      "category": "vfx",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Tracé électrique du fusil Infinite ; garder la résolution de touche distincte du trait lumineux.",
+      "required_evidence": "matching effect sequence, timing and transparency",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "vfx_sentinel_beam_infinite",
+      "name": "Laser de sentinelle · faisceau",
+      "work": "Halo Infinite",
+      "category": "vfx",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Faisceau du modèle Infinite ; origine, terminaison et occlusion à relier au porteur.",
+      "required_evidence": "matching effect sequence, timing and transparency",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_stalker_infinite",
+      "name": "Fusil traqueur · décharge",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Décharge du fusil traqueur Infinite ; ne pas réutiliser le faisceau de sentinelle.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_mangler_infinite",
+      "name": "Déchiqueteur · pointe",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Munition du Déchiqueteur Infinite ; modèle à documenter indépendamment de l’arme.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "proj_spike_shrapnel_infinite",
+      "name": "Grenade à pointes · éclat",
+      "work": "Halo Infinite",
+      "category": "projectile",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Un éclat métallique du modèle Infinite ; forme à capturer séparément du corps de grenade.",
+      "required_evidence": "isolated in-flight object, trajectory and impact reference",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    },
+    {
+      "id": "vfx_gravity_hammer_infinite",
+      "name": "Marteau antigravité · onde",
+      "work": "Halo Infinite",
+      "category": "vfx",
+      "reference_urls": [
+        "https://support.halowaypoint.com/hc/en-us/articles/6882880281364-Halo-Infinite-Weapon-Equipment-and-Vehicle-Inventory",
+        "https://support.halowaypoint.com/hc/en-us/articles/25897330878868-Halo-Infinite-Banished-Honor-Update-Patch-Notes",
+        "https://www.halowaypoint.com/news/banished-honor-sandbox"
+      ],
+      "visual_lock": "Onde et poussière séparées du marteau et du sol ; incarnation Infinite explicitement verrouillée.",
+      "required_evidence": "matching effect sequence, timing and transparency",
+      "status": "reference_acquisition_required",
+      "fidelity_certified": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "key": "chief_h2a_blur_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/chief_h2_anniversary.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: a single individual full-body transparent PNG costume sprite for Halo Combats. Subject John-117 in the specific Halo 2 Anniversary CINEMATIC BLUR incarnation shown by this reference, without mixing any game editions. Faithfully recreate the same complete standing three-quarter pose, proportions, weathered green Mark VI armour, large gold visor, angular chest and shoulders, black ribbed undersuit, kneepads and blocky boots. Keep the BR55 battle rifle exactly as shown held across torso angled down to viewer RIGHT, black weapon with carry handle and optic. Match the silhouette and all visible armour pieces and asymmetries. Polish into a crisp realistic 2D game-sprite render without changing the model design. Entire helmet, weapon muzzle, fingers and both feet, add 7% clear margin around silhouette. True transparent native-alpha background, no white or black backdrop, no floor or shadow plane, no extra objects, no text or frame. No invented white 117, no MA5 weapon, no Halo Infinite pieces."
+    }
+  },
+  {
+    "key": "arbiter_h2a_blur_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/arbiter_h2_anniversary.jpg"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: single full-body transparent PNG costume sprite for Halo Combats. The reference is a FOUR VIEW MODEL SHEET. Produce ONLY ONE figure: Thel 'Vadam, the Arbiter, in Halo 2 Anniversary's CINEMATIC BLUR armour, matching the large left-hand three-quarter figure on the sheet. Use the other views only to resolve its forms. Preserve exact tall Sangheili proportions, four mandibles, head shape, engraved silver-black ceremonial armour, pointed layered shoulders, curved tall chest piece, overlapping forearm lamellae, finger structure and digitigrade split feet. Keep the reference's relaxed arm-out posture and EMPTY hands, no sword. Crisp realistic game sprite with the same silver metal reflectance, no redesign or modern Halo 5 gold armour. One entire silhouette from crest to toes, centered with 8% margin. Genuine transparent alpha background, no sheet, no other views, no floor or shadow, no words, no logo, no frame. No human hands or human boots."
+    }
+  },
+  {
+    "key": "chief_ce_markv_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/costume_chief_ce_mark_v.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG costume sprite for Halo Combats. Faithfully depict John-117's classic 2001 Halo: Combat Evolved MARK V in the supplied actual game-model reference. Preserve its low-poly faceted silhouette, broad angular gold-black visor, large simple olive-green shoulder plates, chunky ventilated chin, black ribbed undersuit, narrow black utility belt and heavy blocky boots. Keep exactly the source aiming pose, camera and overlap of legs, including the strongly foreshortened MA5B pointing toward the camera. Translate textures cleanly into a crisp game sprite while retaining the simple period-correct geometry; do not modernize, add extra plates or import Anniversary, Halo 2 or Infinite armour. Whole body, firearm, fingers and feet completely inside canvas with 8% clear margins. Transparent native-alpha background, no floor or shadow, no words, no watermark, no frame. No extra 117 marking. One figure and one weapon only."
+    }
+  },
+  {
+    "key": "chief_h5_markvi_static_v01",
+    "args": {
+      "referenced_image_paths": [
+        "/tmp/halo-refs-1827faf/chief_h5_markvi.png"
+      ],
+      "transparent_background": true,
+      "prompt": "Use case: identity-preserve. Asset type: one individual full-body transparent PNG costume sprite for Halo Combats. Recreate John-117's Halo 5: Guardians Mark VI GEN2 incarnation from the supplied official reference. Keep the same entire standing three-quarter pose, rifle diagonally across torso with muzzle down to viewer right, left leg forward, gold honeycomb-pattern visor, detailed grey-green technical chin, olive segmented torso plates and shoulder panels, black undersuit, all knee and shin armour and boots. Preserve the MA5D weapon's exact design, grip and orientation, NOT a Halo CE MA5B or Infinite MA40. Sharp realistic polished game sprite, faithful proportions and asymmetries. Entire helmet, gun, hands and feet within the image with 7% clear margin. Genuine transparent alpha background, no checkerboard, no white background, no floor, no shadow plane, no environment, no caption or frame. Do not add a white 117 or other markings absent from reference."
+    }
+  }
+]

@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: les 111 PNG V10 et leur métadonnée de manifeste restent intacts
+ok 1 - les 111 PNG V10 et leur métadonnée de manifeste restent intacts
+  ---
+  duration_ms: 401.435249
+  type: 'test'
+  ...
+# Subtest: les identités, œuvres et continuités héritées restent distinctes de l’extension originale
+ok 2 - les identités, œuvres et continuités héritées restent distinctes de l’extension originale
+  ---
+  duration_ms: 1.880728
+  type: 'test'
+  ...
+# Subtest: chaque nouveau PNG provient d’un record unique et ses octets/dimensions correspondent au manifeste
+ok 3 - chaque nouveau PNG provient d’un record unique et ses octets/dimensions correspondent au manifeste
+  ---
+  duration_ms: 45.2978
+  type: 'test'
+  ...
+# Subtest: toutes les images et préférences sont reliées à une seule entrée de manifeste existante
+ok 4 - toutes les images et préférences sont reliées à une seule entrée de manifeste existante
+  ---
+  duration_ms: 2.018464
+  type: 'test'
+  ...
+# Subtest: les compteurs se recalculent depuis les records, les fiches et les tentatives actuels, sans nombre V13 figé
+ok 5 - les compteurs se recalculent depuis les records, les fiches et les tentatives actuels, sans nombre V13 figé
+  ---
+  duration_ms: 2.003121
+  type: 'test'
+  ...
+# Subtest: le filtre Nouveautés inclut exactement les fiches portant un asset V13, y compris les corrections
+ok 6 - le filtre Nouveautés inclut exactement les fiches portant un asset V13, y compris les corrections
+  ---
+  duration_ms: 2.17506
+  type: 'test'
+  ...
+# Subtest: les données embarquées hors ligne sont exactement le JSON V13 et la page charge leur bon nom global
+ok 7 - les données embarquées hors ligne sont exactement le JSON V13 et la page charge leur bon nom global
+  ---
+  duration_ms: 16.179092
+  type: 'test'
+  ...
+# Subtest: les sept profils de projectile décrivent un laboratoire partiel et gardent les limites du jeu complet
+ok 8 - les sept profils de projectile décrivent un laboratoire partiel et gardent les limites du jeu complet
+  ---
+  duration_ms: 0.67132
+  type: 'test'
+  ...
+# Subtest: les nouvelles tâches ont des preuves présentes sans transformer une pose en jeu terminé
+ok 9 - les nouvelles tâches ont des preuves présentes sans transformer une pose en jeu terminé
+  ---
+  duration_ms: 0.97821
+  type: 'test'
+  ...
+# Subtest: les routes locales et nouvelles entrées du catalogue pointent vers des fichiers livrés
+ok 10 - les routes locales et nouvelles entrées du catalogue pointent vers des fichiers livrés
+  ---
+  duration_ms: 0.812101
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 633.173883

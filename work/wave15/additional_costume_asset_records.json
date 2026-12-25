@@ -1,0 +1,53 @@
+[
+  {
+    "id": "johnson_ce_reference_v01",
+    "entity_id": "johnson_ce",
+    "path": "assets/costumes_wave15/johnson_ce_reference_v01.png",
+    "source_version": "Halo: Combat Evolved — graphismes classiques (capture en pied et complément MCC classique)",
+    "observed_facing": "front_three_quarter_toward_image_left",
+    "notes": [
+      "Costume CE classique de Johnson : casquette souple grise à insigne, treillis gris-vert, gilet clair à sangles sombres, moustache, bottes noires et MA5B levé. Le modèle Anniversary et les tenues Halo 2/3 ne servent pas de références.",
+      "Corps, casquette, mains, coudes, arme et bottes entiers ; marges gauche/haut/droite/bas de 82/55/107/33 px au seuil alpha > 16.",
+      "La capture en pied fait 272 × 608 px ; un gros plan MCC en graphismes CE classiques précise visage, casquette et arme. Insigne, microtextures et géométrie des zones masquées restent reconstruits ; sources de contributeurs, non kit presse officiel."
+    ],
+    "reference_urls": [
+      "https://www.halopedia.org/File:HaloCE-SgtAveryJohnson.png",
+      "https://www.halopedia.org/images/7/7b/HaloCE-SgtAveryJohnson.png?bcfe8",
+      "https://www.halopedia.org/File:HTMCC-HCE_Johnson_CloseUp.png",
+      "https://halo.wiki.gallery/images/thumb/c/ca/HTMCC-HCE_Johnson_CloseUp.png/800px-HTMCC-HCE_Johnson_CloseUp.png?20260827122928"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "whole_object_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "additional_costume_prompts.json::johnson_ce_reference_v01",
+    "visual_lock": "Johnson en graphismes CE classiques : casquette souple (pas casque), treillis et gilet gris-vert, MA5B ; aucune pièce Anniversary ou Halo 2/3. Les références en pied et gros plan classique fixent l’incarnation.",
+    "implementation_status": "Pose fixe intégrée au catalogue V15 ; animations et movesets encore à produire."
+  },
+  {
+    "id": "chimera_firewall_reference_v01",
+    "entity_id": "chimera_firewall",
+    "path": "assets/costumes_wave15/chimera_firewall_reference_v01.png",
+    "source_version": "Halo Infinite — CHIMERA de l’Armor Hall, configuration illustrée dans les notes officielles Saison 3",
+    "observed_facing": "front_three_quarter_toward_image_left",
+    "notes": [
+      "Configuration CHIMERA du mannequin central de la capture officielle Armor Hall : plaques gris clair, visière jaune/orangée, structure synthétique bleu-noir et accents de câbles magenta, épaulières à motif, mains vides et bottes mécaniques.",
+      "Corps entier, casque, doigts et pieds cadrés ; marges gauche/haut/droite/bas de 247/51/236/33 px au seuil alpha > 16. Transparence native vérifiée : les zones de halo gris dans le RGB de prévisualisation sont sous alpha zéro aux points de contrôle.",
+      "La capture officielle documente cette configuration précise, pas toutes les permutations CHIMERA. Les détails fins des câbles, gravures et parties masquées restent reconstruits. La distinction entre cadre canonique et simulation FIREWALL demeure celle de la fiche existante."
+    ],
+    "reference_urls": [
+      "https://support.halowaypoint.com/hc/en-us/articles/13604235246356-Halo-Infinite-Season-3-Echoes-Within-Patch-Notes",
+      "https://support.halowaypoint.com/hc/article_attachments/13634234439060",
+      "https://www.halowaypoint.com/news/canon-fodder-system-shocks"
+    ],
+    "art_status": "candidate",
+    "preferred": true,
+    "full_body_visible": true,
+    "whole_object_visible": true,
+    "render_role": "static_catalogue_preview",
+    "prompt_key": "additional_costume_prompts.json::chimera_firewall_reference_v01",
+    "visual_lock": "Reproduire uniquement le mannequin central CHIMERA de la capture officielle Armor Hall des notes Saison 3, mains vides ; ne pas emprunter la grosse armure à droite ni d’autres configurations. Cadre canonique et événements simulés restent distingués.",
+    "implementation_status": "Pose fixe intégrée au catalogue V15 ; animations et movesets encore à produire."
+  }
+]

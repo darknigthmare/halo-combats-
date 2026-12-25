@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-14",
+  "mode": "file:// with Playwright context offline=true",
+  "errors": [],
+  "failedRequests": [],
+  "checks": [
+    {
+      "name": "Local portal loads offline",
+      "passed": true,
+      "observed": "file:///tmp/halo-combats-1827faf/index.html"
+    },
+    {
+      "name": "Local V14 catalogue bundle loads offline",
+      "passed": true,
+      "observed": "12 fiches sur 256"
+    },
+    {
+      "name": "Local latest filter enabled",
+      "passed": true,
+      "observed": "file:///tmp/halo-combats-1827faf/prototype/halo_universe_v14.html#nouveautes"
+    },
+    {
+      "name": "Local image offline: ava_lang_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/ava_lang_raven_static_v01.png",
+        "width": 1199,
+        "height": 1312
+      }
+    },
+    {
+      "name": "Local image offline: ethan_graves_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/ethan_graves_raven_static_v01.png",
+        "width": 1254,
+        "height": 1254
+      }
+    },
+    {
+      "name": "Local image offline: ethan_graves_raven_clean_v02",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+        "width": 1254,
+        "height": 1254
+      }
+    },
+    {
+      "name": "Local Ethan V02 V01 V02 badge sequence",
+      "passed": true,
+      "observed": [
+        "Candidat",
+        "À corriger",
+        "Candidat"
+      ]
+    },
+    {
+      "name": "Local image offline: marcus_hudson_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+        "width": 1005,
+        "height": 1565
+      }
+    },
+    {
+      "name": "Local image offline: palmer_h4_static_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/palmer_h4_static_v01.png",
+        "width": 883,
+        "height": 1781
+      }
+    },
+    {
+      "name": "Local image offline: victor_ramos_raven_static_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/victor_ramos_raven_static_v01.png",
+        "width": 980,
+        "height": 1605
+      }
+    },
+    {
+      "name": "Local image offline: chief_h2a_blur_static_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+        "width": 803,
+        "height": 1959
+      }
+    },
+    {
+      "name": "Local image offline: arbiter_h2a_blur_static_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_static_v01.png",
+        "width": 1024,
+        "height": 1536
+      }
+    },
+    {
+      "name": "Local image offline: arbiter_h2a_blur_clean_v02",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+        "width": 1024,
+        "height": 1536
+      }
+    },
+    {
+      "name": "Local image offline: lasky_h4_officer_static_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+        "width": 877,
+        "height": 1794
+      }
+    },
+    {
+      "name": "Local image offline: library_ce_master_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/library_ce_master_v01.png",
+        "width": 1672,
+        "height": 941
+      }
+    },
+    {
+      "name": "Local image offline: metropolis_h2_master_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/metropolis_h2_master_v01.png",
+        "width": 1672,
+        "height": 941
+      }
+    },
+    {
+      "name": "Local image offline: cairo_h2_commons_master_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/cairo_h2_commons_master_v01.png",
+        "width": 1672,
+        "height": 941
+      }
+    },
+    {
+      "name": "Local image offline: control_room_ce_master_v01",
+      "passed": true,
+      "observed": {
+        "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/control_room_ce_master_v01.png",
+        "width": 1672,
+        "height": 941
+      }
+    },
+    {
+      "name": "No offline runtime exceptions",
+      "passed": true,
+      "observed": []
+    },
+    {
+      "name": "No offline failed requests",
+      "passed": true,
+      "observed": []
+    }
+  ],
+  "assets": [
+    {
+      "entryId": "ava_lang_raven",
+      "assetId": "ava_lang_raven_static_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/ava_lang_raven_static_v01.png",
+      "width": 1199,
+      "height": 1312
+    },
+    {
+      "entryId": "ethan_graves_raven",
+      "assetId": "ethan_graves_raven_static_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/ethan_graves_raven_static_v01.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "entryId": "ethan_graves_raven",
+      "assetId": "ethan_graves_raven_clean_v02",
+      "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/ethan_graves_raven_clean_v02.png",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "entryId": "marcus_hudson_raven",
+      "assetId": "marcus_hudson_raven_static_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/marcus_hudson_raven_static_v01.png",
+      "width": 1005,
+      "height": 1565
+    },
+    {
+      "entryId": "palmer_h4",
+      "assetId": "palmer_h4_static_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/palmer_h4_static_v01.png",
+      "width": 883,
+      "height": 1781
+    },
+    {
+      "entryId": "victor_ramos_raven",
+      "assetId": "victor_ramos_raven_static_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/characters_wave14/victor_ramos_raven_static_v01.png",
+      "width": 980,
+      "height": 1605
+    },
+    {
+      "entryId": "chief_h2_anniversary",
+      "assetId": "chief_h2a_blur_static_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/chief_h2a_blur_static_v01.png",
+      "width": 803,
+      "height": 1959
+    },
+    {
+      "entryId": "arbiter_h2_anniversary",
+      "assetId": "arbiter_h2a_blur_static_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_static_v01.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "entryId": "arbiter_h2_anniversary",
+      "assetId": "arbiter_h2a_blur_clean_v02",
+      "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/arbiter_h2a_blur_clean_v02.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "entryId": "costume_lasky_h4",
+      "assetId": "lasky_h4_officer_static_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/costumes_wave14/lasky_h4_officer_static_v01.png",
+      "width": 877,
+      "height": 1794
+    },
+    {
+      "entryId": "st_library_ce",
+      "assetId": "library_ce_master_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/library_ce_master_v01.png",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "entryId": "st_metropolis_h2",
+      "assetId": "metropolis_h2_master_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/metropolis_h2_master_v01.png",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "entryId": "st_cairo_h2",
+      "assetId": "cairo_h2_commons_master_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/cairo_h2_commons_master_v01.png",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "entryId": "st_control_room_ce",
+      "assetId": "control_room_ce_master_v01",
+      "src": "file:///tmp/halo-combats-1827faf/assets/stages_wave14/control_room_ce_master_v01.png",
+      "width": 1672,
+      "height": 941
+    }
+  ],
+  "screenshots": [
+    "/tmp/halo-v14-browser-qa/file-offline-catalog.png",
+    "/tmp/halo-v14-browser-qa/file-offline-ethan-v01.png"
+  ],
+  "passed": true
+}

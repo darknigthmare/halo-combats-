@@ -1,0 +1,538 @@
+TAP version 13
+# Subtest: les 104 PNG et enregistrements historiques sont conservés, les 7 nouveaux correspondent à leurs empreintes
+ok 1 - les 104 PNG et enregistrements historiques sont conservés, les 7 nouveaux correspondent à leurs empreintes
+  ---
+  duration_ms: 764.944496
+  type: 'test'
+  ...
+# Subtest: les 232 identités restent, la seule correction d’œuvre héritée est le Chevalier Halo 4
+ok 2 - les 232 identités restent, la seule correction d’œuvre héritée est le Chevalier Halo 4
+  ---
+  duration_ms: 1.331798
+  type: 'test'
+  ...
+# Subtest: les compteurs distinguent la cohorte héritée de la nouvelle liste de production
+ok 3 - les compteurs distinguent la cohorte héritée de la nouvelle liste de production
+  ---
+  duration_ms: 3.172933
+  type: 'test'
+  ...
+# Subtest: les catégories projectile et VFX sont filtrables sans doublon ni fausse jouabilité
+ok 4 - les catégories projectile et VFX sont filtrables sans doublon ni fausse jouabilité
+  ---
+  duration_ms: 17.150216
+  type: 'test'
+  ...
+# Subtest: le profil CU32 évite de reprendre une description officielle périmée
+ok 5 - le profil CU32 évite de reprendre une description officielle périmée
+  ---
+  duration_ms: 0.372218
+  type: 'test'
+  ...
+# Subtest: la version embarquée hors ligne contient exactement le JSON V10
+ok 6 - la version embarquée hors ligne contient exactement le JSON V10
+  ---
+  duration_ms: 28.153776
+  type: 'test'
+  ...
+# Subtest: les trois guides intégrés sont les originaux intégraux et toutes leurs sections sont tracées
+ok 7 - les trois guides intégrés sont les originaux intégraux et toutes leurs sections sont tracées
+  ---
+  duration_ms: 3.95764
+  type: 'test'
+  ...
+# Subtest: aucun refus de génération n’est transformé en nouveau PNG et les réserves restent exposées
+ok 8 - aucun refus de génération n’est transformé en nouveau PNG et les réserves restent exposées
+  ---
+  duration_ms: 0.711789
+  type: 'test'
+  ...
+# Subtest: locked information remains inspectable without changing the selected team
+ok 9 - locked information remains inspectable without changing the selected team
+  ---
+  duration_ms: 2.137779
+  type: 'test'
+  ...
+# Subtest: a secret view exposes neither identity nor image; its clue is deliberately neutral
+ok 10 - a secret view exposes neither identity nor image; its clue is deliberately neutral
+  ---
+  duration_ms: 0.544297
+  type: 'test'
+  ...
+# Subtest: AND and OR conditions have independent branches and do not grant access by preview
+ok 11 - AND and OR conditions have independent branches and do not grant access by preview
+  ---
+  duration_ms: 0.267982
+  type: 'test'
+  ...
+# Subtest: claim is idempotent and an owned costume is retained while its parent is locked
+ok 12 - claim is idempotent and an owned costume is retained while its parent is locked
+  ---
+  duration_ms: 1.427573
+  type: 'test'
+  ...
+# Subtest: temporary expiry or revocation cannot remove a second permanent source
+ok 13 - temporary expiry or revocation cannot remove a second permanent source
+  ---
+  duration_ms: 0.678408
+  type: 'test'
+  ...
+# Subtest: pending verification stays unknown and older grant events are ignored
+ok 14 - pending verification stays unknown and older grant events are ignored
+  ---
+  duration_ms: 0.409675
+  type: 'test'
+  ...
+# Subtest: earned permanent rights remain claimable during a temporary access window
+ok 15 - earned permanent rights remain claimable during a temporary access window
+  ---
+  duration_ms: 0.480021
+  type: 'test'
+  ...
+# Subtest: an acquired missing PNG is a production issue, never a false payment lock
+ok 16 - an acquired missing PNG is a production issue, never a false payment lock
+  ---
+  duration_ms: 0.955333
+  type: 'test'
+  ...
+# Subtest: Silver and Fractures never leak into a principal-timeline team
+ok 17 - Silver and Fractures never leak into a principal-timeline team
+  ---
+  duration_ms: 0.314842
+  type: 'test'
+  ...
+# Subtest: duplicate characters and unavailable random picks are excluded
+ok 18 - duplicate characters and unavailable random picks are excluded
+  ---
+  duration_ms: 0.731739
+  type: 'test'
+  ...
+# Subtest: archive prerequisites have no circular dependency or repeated reward mutation
+ok 19 - archive prerequisites have no circular dependency or repeated reward mutation
+  ---
+  duration_ms: 0.291788
+  type: 'test'
+  ...
+# Subtest: a support cannot be committed to assist and tag in the same frame
+ok 20 - a support cannot be committed to assist and tag in the same frame
+  ---
+  duration_ms: 0.752489
+  type: 'test'
+  ...
+# Subtest: resource failure and hitstun never spend gauge
+ok 21 - resource failure and hitstun never spend gauge
+  ---
+  duration_ms: 0.367482
+  type: 'test'
+  ...
+# Subtest: assist has arrival, impact, exit, then recovery rather than an instant refill
+ok 22 - assist has arrival, impact, exit, then recovery rather than an instant refill
+  ---
+  duration_ms: 1.075254
+  type: 'test'
+  ...
+# Subtest: interrupting the assistant damages its own health, retains cost and starts recovery
+ok 23 - interrupting the assistant damages its own health, retains cost and starts recovery
+  ---
+  duration_ms: 1.31264
+  type: 'test'
+  ...
+# Subtest: KO relay is free even when the surviving reserve is recovering
+ok 24 - KO relay is free even when the surviving reserve is recovering
+  ---
+  duration_ms: 0.32678
+  type: 'test'
+  ...
+# Subtest: voluntary tag transfers controls on frame 18 and preserves health and combo budget
+ok 25 - voluntary tag transfers controls on frame 18 and preserves health and combo budget
+  ---
+  duration_ms: 0.321112
+  type: 'test'
+  ...
+# Subtest: normal attacks cannot exceed the shared gain cap within one combo
+ok 26 - normal attacks cannot exceed the shared gain cap within one combo
+  ---
+  duration_ms: 0.740021
+  type: 'test'
+  ...
+# Subtest: pause freezes frame, recoveries and state transitions
+ok 27 - pause freezes frame, recoveries and state transitions
+  ---
+  duration_ms: 0.590296
+  type: 'test'
+  ...
+# Subtest: taunts grant nothing and a hit cancels them into hitstun
+ok 28 - taunts grant nothing and a hit cancels them into hitstun
+  ---
+  duration_ms: 19.643773
+  type: 'test'
+  ...
+# Subtest: super confirms its scene only on hit; block and miss keep their cost and resolve quickly
+ok 29 - super confirms its scene only on hit; block and miss keep their cost and resolve quickly
+  ---
+  duration_ms: 5.382298
+  type: 'test'
+  ...
+# Subtest: committed super scene freezes cooldowns and skip has the identical final simulation state
+ok 30 - committed super scene freezes cooldowns and skip has the identical final simulation state
+  ---
+  duration_ms: 2.071619
+  type: 'test'
+  ...
+# Subtest: super startup is interruptible without refund and cannot double-spend with a tag
+ok 31 - super startup is interruptible without refund and cannot double-spend with a tag
+  ---
+  duration_ms: 0.443415
+  type: 'test'
+  ...
+# Subtest: finisher cannot precede victory and cannot resurrect a KO partner
+ok 32 - finisher cannot precede victory and cannot resurrect a KO partner
+  ---
+  duration_ms: 1.231619
+  type: 'test'
+  ...
+# Subtest: finisher fallback and specific scene use exact duo, era, stage and opponent constraints
+ok 33 - finisher fallback and specific scene use exact duo, era, stage and opponent constraints
+  ---
+  duration_ms: 1.510557
+  type: 'test'
+  ...
+# Subtest: selection and earned milestones are independent of image animation production
+ok 34 - selection and earned milestones are independent of image animation production
+  ---
+  duration_ms: 1.449846
+  type: 'test'
+  ...
+# Subtest: precision targets accept one hit each and score can be persisted only after the run
+ok 35 - precision targets accept one hit each and score can be persisted only after the run
+  ---
+  duration_ms: 116.129966
+  type: 'test'
+  ...
+# Subtest: missed bonus can be retried without taking away earned progress
+ok 36 - missed bonus can be retried without taking away earned progress
+  ---
+  duration_ms: 5.857531
+  type: 'test'
+  ...
+# Subtest: saved progress round-trips without granting unknown IDs or accepting future/corrupt formats
+ok 37 - saved progress round-trips without granting unknown IDs or accepting future/corrupt formats
+  ---
+  duration_ms: 2.32478
+  type: 'test'
+  ...
+# Subtest: all representative PNG references exist, and all retained IDs are unique
+ok 38 - all representative PNG references exist, and all retained IDs are unique
+  ---
+  duration_ms: 51.559687
+  type: 'test'
+  ...
+# Subtest: les 111 PNG V10 et leur métadonnée de manifeste restent intacts
+ok 39 - les 111 PNG V10 et leur métadonnée de manifeste restent intacts
+  ---
+  duration_ms: 633.712428
+  type: 'test'
+  ...
+# Subtest: les identités, œuvres et continuités héritées restent distinctes de l’extension originale
+ok 40 - les identités, œuvres et continuités héritées restent distinctes de l’extension originale
+  ---
+  duration_ms: 2.424469
+  type: 'test'
+  ...
+# Subtest: chaque nouveau PNG provient d’un record unique et ses octets/dimensions correspondent au manifeste
+ok 41 - chaque nouveau PNG provient d’un record unique et ses octets/dimensions correspondent au manifeste
+  ---
+  duration_ms: 43.459389
+  type: 'test'
+  ...
+# Subtest: toutes les images et préférences sont reliées à une seule entrée de manifeste existante
+ok 42 - toutes les images et préférences sont reliées à une seule entrée de manifeste existante
+  ---
+  duration_ms: 2.103237
+  type: 'test'
+  ...
+# Subtest: les compteurs se recalculent depuis les records, les fiches et les tentatives actuels, sans nombre V13 figé
+ok 43 - les compteurs se recalculent depuis les records, les fiches et les tentatives actuels, sans nombre V13 figé
+  ---
+  duration_ms: 2.162826
+  type: 'test'
+  ...
+# Subtest: le filtre Nouveautés inclut exactement les fiches portant un asset V13, y compris les corrections
+ok 44 - le filtre Nouveautés inclut exactement les fiches portant un asset V13, y compris les corrections
+  ---
+  duration_ms: 2.200362
+  type: 'test'
+  ...
+# Subtest: les données embarquées hors ligne sont exactement le JSON V13 et la page charge leur bon nom global
+ok 45 - les données embarquées hors ligne sont exactement le JSON V13 et la page charge leur bon nom global
+  ---
+  duration_ms: 13.765151
+  type: 'test'
+  ...
+# Subtest: les sept profils de projectile décrivent un laboratoire partiel et gardent les limites du jeu complet
+ok 46 - les sept profils de projectile décrivent un laboratoire partiel et gardent les limites du jeu complet
+  ---
+  duration_ms: 0.767572
+  type: 'test'
+  ...
+# Subtest: les nouvelles tâches ont des preuves présentes sans transformer une pose en jeu terminé
+ok 47 - les nouvelles tâches ont des preuves présentes sans transformer une pose en jeu terminé
+  ---
+  duration_ms: 1.059841
+  type: 'test'
+  ...
+# Subtest: les routes locales et nouvelles entrées du catalogue pointent vers des fichiers livrés
+ok 48 - les routes locales et nouvelles entrées du catalogue pointent vers des fichiers livrés
+  ---
+  duration_ms: 0.616926
+  type: 'test'
+  ...
+# Subtest: all displayed PNG bindings resolve; the authored sources and projectile IDs remain explicit
+ok 49 - all displayed PNG bindings resolve; the authored sources and projectile IDs remain explicit
+  ---
+  duration_ms: 5.792484
+  type: 'test'
+  ...
+# Subtest: swept collision catches a fast crystal crossing a thin target in one frame
+ok 50 - swept collision catches a fast crystal crossing a thin target in one frame
+  ---
+  duration_ms: 3.15826
+  type: 'test'
+  ...
+# Subtest: the first wall blocks a fast shot before a target behind it
+ok 51 - the first wall blocks a fast shot before a target behind it
+  ---
+  duration_ms: 0.442334
+  type: 'test'
+  ...
+# Subtest: invalid input, cooldown and an exhausted grenade stock never spend extra ammunition
+ok 52 - invalid input, cooldown and an exhausted grenade stock never spend extra ammunition
+  ---
+  duration_ms: 2.661254
+  type: 'test'
+  ...
+# Subtest: reload waits for the full duration, transfers only the remaining reserve and refuses concurrent fire
+ok 53 - reload waits for the full duration, transfers only the remaining reserve and refuses concurrent fire
+  ---
+  duration_ms: 0.480902
+  type: 'test'
+  ...
+# Subtest: M9 detonates once at the fuse deadline and retains no damaging body afterward
+ok 54 - M9 detonates once at the fuse deadline and retains no damaging body afterward
+  ---
+  duration_ms: 1.305068
+  type: 'test'
+  ...
+# Subtest: M9 resolves a ground rebound without sinking through the collision plane
+ok 55 - M9 resolves a ground rebound without sinking through the collision plane
+  ---
+  duration_ms: 2.248004
+  type: 'test'
+  ...
+# Subtest: a launched grenade keeps its source and damage credit across a tag
+ok 56 - a launched grenade keeps its source and damage credit across a tag
+  ---
+  duration_ms: 0.629034
+  type: 'test'
+  ...
+# Subtest: an emitted grenade survives owner KO without allowing its owner to fire or resurrect
+ok 57 - an emitted grenade survives owner KO without allowing its owner to fire or resurrect
+  ---
+  duration_ms: 0.670176
+  type: 'test'
+  ...
+# Subtest: pause and cinematic freeze all timers, positions, ammo and damage
+ok 58 - pause and cinematic freeze all timers, positions, ammo and damage
+  ---
+  duration_ms: 1.816957
+  type: 'test'
+  ...
+# Subtest: CU32 spike fuse never starts in flight and lifetime expiry does not invent an airburst
+ok 59 - CU32 spike fuse never starts in flight and lifetime expiry does not invent an airburst
+  ---
+  duration_ms: 0.285889
+  type: 'test'
+  ...
+# Subtest: spike receives a full 72-frame fuse at contact and emits one group of twelve fragments
+ok 60 - spike receives a full 72-frame fuse at contact and emits one group of twelve fragments
+  ---
+  duration_ms: 6.01595
+  type: 'test'
+  ...
+# Subtest: a late spike contact completes its fuse even if its flight lifetime is then exceeded
+ok 61 - a late spike contact completes its fuse even if its flight lifetime is then exceeded
+  ---
+  duration_ms: 0.49969
+  type: 'test'
+  ...
+# Subtest: plasma follows the actual target offset and drops at its last location when the target disappears
+ok 62 - plasma follows the actual target offset and drops at its last location when the target disappears
+  ---
+  duration_ms: 0.339369
+  type: 'test'
+  ...
+# Subtest: plasma sticks to a vehicle target but bounces off a structural surface
+ok 63 - plasma sticks to a vehicle target but bounces off a structural surface
+  ---
+  duration_ms: 0.21943
+  type: 'test'
+  ...
+# Subtest: Needler consumes exactly one seven-crystal stack and does not repeat its supercombine
+ok 64 - Needler consumes exactly one seven-crystal stack and does not repeat its supercombine
+  ---
+  duration_ms: 1.590377
+  type: 'test'
+  ...
+# Subtest: Needler counters are separated by source and cannot combine across two teammates
+ok 65 - Needler counters are separated by source and cannot combine across two teammates
+  ---
+  duration_ms: 25.088045
+  type: 'test'
+  ...
+# Subtest: individual crystals expire on their own deadline; another hit cannot refresh the old stack
+ok 66 - individual crystals expire on their own deadline; another hit cannot refresh the old stack
+  ---
+  duration_ms: 7.274529
+  type: 'test'
+  ...
+# Subtest: crystals never stick, home or accumulate on vehicle and structure targets
+ok 67 - crystals never stick, home or accumulate on vehicle and structure targets
+  ---
+  duration_ms: 0.594883
+  type: 'test'
+  ...
+# Subtest: friendly targets are excluded from homing, attachment and damage
+ok 68 - friendly targets are excluded from homing, attachment and damage
+  ---
+  duration_ms: 0.350376
+  type: 'test'
+  ...
+# Subtest: target KO clears accumulated crystals and prevents posthumous supercombines
+ok 69 - target KO clears accumulated crystals and prevents posthumous supercombines
+  ---
+  duration_ms: 1.171188
+  type: 'test'
+  ...
+# Subtest: spike burst and fragments share one bounded per-target damage budget
+ok 70 - spike burst and fragments share one bounded per-target damage budget
+  ---
+  duration_ms: 0.721663
+  type: 'test'
+  ...
+# Subtest: solid cover blocks radial damage as well as a direct projectile
+ok 71 - solid cover blocks radial damage as well as a direct projectile
+  ---
+  duration_ms: 0.404547
+  type: 'test'
+  ...
+# Subtest: homing is bounded and disappears when its living target is removed
+ok 72 - homing is bounded and disappears when its living target is removed
+  ---
+  duration_ms: 0.347191
+  type: 'test'
+  ...
+# Subtest: step grouping is deterministic and state can be resumed from a plain JSON snapshot
+ok 73 - step grouping is deterministic and state can be resumed from a plain JSON snapshot
+  ---
+  duration_ms: 172.39421
+  type: 'test'
+  ...
+# Subtest: round end clears every live entity and stack; a restart gets fresh IDs and supplies
+ok 74 - round end clears every live entity and stack; a restart gets fresh IDs and supplies
+  ---
+  duration_ms: 5.052954
+  type: 'test'
+  ...
+# Subtest: a tag cancels an unfinished reload without consuming reserve or filling a magazine
+ok 75 - a tag cancels an unfinished reload without consuming reserve or filling a magazine
+  ---
+  duration_ms: 1.253411
+  type: 'test'
+  ...
+# Subtest: the controllable emitter cannot walk through the range cover
+ok 76 - the controllable emitter cannot walk through the range cover
+  ---
+  duration_ms: 3.278842
+  type: 'test'
+  ...
+# Subtest: Dynamo arms on contact, waits twelve frames and damages only at thirty-frame intervals
+ok 77 - Dynamo arms on contact, waits twelve frames and damages only at thirty-frame intervals
+  ---
+  duration_ms: 2.001044
+  type: 'test'
+  ...
+# Subtest: Dynamo expiry and pause bound its area damage and prevent a perpetual field
+ok 78 - Dynamo expiry and pause bound its area damage and prevent a perpetual field
+  ---
+  duration_ms: 1.981084
+  type: 'test'
+  ...
+# Subtest: Dynamo field respects a solid obstruction and friendly-fire exclusion
+ok 79 - Dynamo field respects a solid obstruction and friendly-fire exclusion
+  ---
+  duration_ms: 1.919531
+  type: 'test'
+  ...
+# Subtest: Dynamo does not acquire an unsourced EMP status or detonate while still in flight
+ok 80 - Dynamo does not acquire an unsourced EMP status or detonate while still in flight
+  ---
+  duration_ms: 0.310145
+  type: 'test'
+  ...
+# Subtest: recherche sans accents et apostrophes typographiques
+ok 81 - recherche sans accents et apostrophes typographiques
+  ---
+  duration_ms: 2.357699
+  type: 'test'
+  ...
+# Subtest: les six filtres se combinent et les continuités restent séparées
+ok 82 - les six filtres se combinent et les continuités restent séparées
+  ---
+  duration_ms: 0.43968
+  type: 'test'
+  ...
+# Subtest: le filtre manquants exclut les candidats et les images à corriger
+ok 83 - le filtre manquants exclut les candidats et les images à corriger
+  ---
+  duration_ms: 0.169515
+  type: 'test'
+  ...
+# Subtest: une image préférée est choisie sans modifier les variantes
+ok 84 - une image préférée est choisie sans modifier les variantes
+  ---
+  duration_ms: 1.810547
+  type: 'test'
+  ...
+# Subtest: les statistiques comptent les PNG distincts et les œuvres réellement liées
+ok 85 - les statistiques comptent les PNG distincts et les œuvres réellement liées
+  ---
+  duration_ms: 0.609154
+  type: 'test'
+  ...
+# Subtest: les images utilisent uniquement des chemins locaux sans traversée
+ok 86 - les images utilisent uniquement des chemins locaux sans traversée
+  ---
+  duration_ms: 0.28628
+  type: 'test'
+  ...
+# Subtest: les références autorisent uniquement les URL web explicites
+ok 87 - les références autorisent uniquement les URL web explicites
+  ---
+  duration_ms: 0.411338
+  type: 'test'
+  ...
+# Subtest: le tri des résultats ne modifie pas le catalogue source
+ok 88 - le tri des résultats ne modifie pas le catalogue source
+  ---
+  duration_ms: 0.429435
+  type: 'test'
+  ...
+1..88
+# tests 88
+# suites 0
+# pass 88
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1009.660108

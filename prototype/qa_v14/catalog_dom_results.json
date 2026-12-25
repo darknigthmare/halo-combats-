@@ -1,0 +1,63 @@
+{
+  "version": 14,
+  "checkedAt": "2026-12-14T12:57:18.279Z",
+  "scope": "DOM simulé : gestionnaires réels, filtres, fiches et navigation hors ligne ; aucun contrôle navigateur, CSS ou appareil",
+  "success": true,
+  "count": 11,
+  "checks": [
+    {
+      "name": "ouverture hors ligne : les données embarquées initialisent l’interface et ses compteurs sans réseau",
+      "passed": true
+    },
+    {
+      "name": "l’ancre #nouveautes active le filtre et ne montre que les fiches portant un PNG V14",
+      "passed": true
+    },
+    {
+      "name": "désactivation du filtre et pagination préservent les fiches historiques sans répétition",
+      "passed": true
+    },
+    {
+      "name": "la catégorie se combine au filtre du dernier lot par les vrais boutons",
+      "passed": true
+    },
+    {
+      "name": "recherche normalisée et filtre d’œuvre trouvent le sujet sans mélanger son incarnation",
+      "passed": true
+    },
+    {
+      "name": "la fiche ouvre le PNG préféré entier, ses références et le statut de prototype limité",
+      "passed": true
+    },
+    {
+      "name": "navigation de fiche et fermeture restent dans la sélection filtrée",
+      "passed": true
+    },
+    {
+      "name": "sélection d’une variante historique et erreur d’image ne modifient jamais le catalogue",
+      "passed": true
+    },
+    {
+      "name": "Ethan V02 → V01 → V02 : le badge et les options suivent la revue du visuel sans changer le statut de la fiche",
+      "passed": true
+    },
+    {
+      "name": "les manquants conservent une fiche consultable sans PNG fictif ni verrou de paiement",
+      "passed": true
+    },
+    {
+      "name": "une recherche vide affiche un état explicite et sa réinitialisation restaure le catalogue",
+      "passed": true
+    }
+  ],
+  "dataSnapshot": {
+    "entries": 256,
+    "pngs": 137,
+    "latestEntries": 12
+  },
+  "testedFiles": {
+    "prototype/halo_universe_v14.html": "043405d96287b7ada6fb72a1f8446a776eab532a984ac74989b167a7157c35a9",
+    "prototype/universe_v14/catalog.js": "e1c8dc77a878447ded7b298ad81d456a353e00b5a0067269b47a0631a51ee5d3",
+    "prototype/universe_v14/app.js": "84c31fb1e1290fdcd15eae81a5795cfbd198eef7cba71ddcb42e935258486c50"
+  }
+}
